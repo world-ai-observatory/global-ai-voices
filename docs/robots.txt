@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://world-ai-observatory.github.io/global-ai-voices/sitemap.xml

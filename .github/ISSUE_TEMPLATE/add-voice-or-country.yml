@@ -1,0 +1,19 @@
+name: "🌍 Nominate an AI Voice or Add a New Country"
+description: "Suggest a builder, researcher, educator, founder, or launch a new country page."
+title: "[Voice / Country]: "
+labels: ["new-voice", "country-extension"]
+body:
+  - type: input
+    id: country
+    attributes:
+      label: Country (or Digital Nomads)
+      placeholder: e.g., Germany, Japan, Iceland, Morocco
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Name, Role Track & Public Verification URLs
+      placeholder: GitHub, Google Scholar / OpenAlex, LinkedIn, X/Bluesky, YouTube, or Lab URL
+    validations:
+      required: true

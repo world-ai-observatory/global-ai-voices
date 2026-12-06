@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Global AI Voices: Country-by-Country Directory of AI Builders, Researchers, Educators & Audited Predictions Ledger"
+message: "If you cite this open directory, dataset, or empirical ledger in journalism, research, or policy reports, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "World AI Observatory"
+repository-code: "https://github.com/world-ai-observatory/global-ai-voices"
+url: "https://world-ai-observatory.github.io/global-ai-voices/"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-06"
+keywords:
+  - "AI voices by country"
+  - "top AI researchers"
+  - "AI influencers directory"
+  - "open-source AI builders"
+  - "AI doomers predictions"
+  - "World AI Observatory"

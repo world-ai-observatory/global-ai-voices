@@ -1,0 +1,19 @@
+name: "⚠️ Submit an AI Doomer / Hype Prediction Audit"
+description: "Log a dated, URL-verified AI doom claim, missed AGI deadline, or vindicated forecast."
+title: "[Prediction Audit]: "
+labels: ["predictions-ledger", "fact-check"]
+body:
+  - type: input
+    id: speaker
+    attributes:
+      label: Speaker / Report & Date
+      placeholder: e.g., Speaker Name (YYYY-MM)
+    validations:
+      required: true
+  - type: textarea
+    id: claim_and_evidence
+    attributes:
+      label: Dated Primary Source URL, Exact Claim & Empirical Outcome
+      placeholder: Provide primary link, target horizon, and objective 2026 outcome data.
+    validations:
+      required: true
