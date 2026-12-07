@@ -32,18 +32,18 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **ELLIS (European Laboratory for Learning and Intelligent Systems)** | `🛠️ Pragmatic Builder & Educator` | `Pan-European Research Network` | 43 Units across Europe | [Web (`ellis.eu`)](https://ellis.eu/) · [X `@ELLISforEurope`](https://x.com/ELLISforEurope) · [LinkedIn](https://www.linkedin.com/company/ellis-for-europe/) | Retaining Europe's elite ML/PhD talent across 43 research institutes, fellowships, and cross-border PhD exchanges. |
+| `1` | **ELLIS (European Laboratory for Learning and Intelligent Systems)** | `🛠️ Pragmatic Builder & Educator` | `Pan-European Research Network` | 43 Units across Europe | [Web (`ellis.eu`)](https://ellis.eu/) · [X `@ELLISforEurope`](https://x.com/ELLISforEurope) · [LinkedIn](https://www.linkedin.com/company/ellisforeurope/) | Retaining Europe's elite ML/PhD talent across 43 research institutes, fellowships, and cross-border PhD exchanges. |
 | `2` | **LAION (Large-Scale Artificial Intelligence Open Network)** | `🔓 Open-Weight & Sovereign Champion` | `Open-Source Dataset Non-Profit` | Hamburg / Pan-European | [Web (`laion.ai`)](https://laion.ai/) · [GitHub (`LAION-AI`)](https://github.com/LAION-AI) · [X `@laion_ai`](https://x.com/laion_ai) | Open multimodal datasets (`LAION-5B`), `OpenCLIP`, open evaluation benchmarks, and democratized foundation research. |
-| `3` | **Dr. Lucilla Sioli & European AI Office** | `⚖️ Safety, Security & Governance Critic` | `Regulatory & Policy Institution` | Brussels, Belgium | [LinkedIn](https://www.linkedin.com/in/lucilla-sioli-2b8b752/) · [Web (`EU AI Office`)](https://digital-strategy.ec.europa.eu/en/policies/ai-office) | Implementation of the EU AI Act, General-Purpose AI (`GPAI`) Codes of Practice, and `GenAI4EU` industrial uptake. |
-| `4` | **Dragoș Tudorache** | `⚖️ Safety, Security & Governance Critic` | `AI Governance Voice` | Brussels / Bucharest | [LinkedIn](https://www.linkedin.com/in/dragos-tudorache/) · [X `@IoanDragosT`](https://x.com/IoanDragosT) | Democratic AI governance, transatlantic standards alignment, and post-AI-Act European competitiveness. |
-| `5` | **Brando Benifei** | `⚖️ Safety, Security & Governance Critic` | `AI Policy Voice` | Brussels / Milan | [LinkedIn](https://www.linkedin.com/in/brandobenifei/) · [X `@brandobenifei`](https://x.com/brandobenifei) | Workplace AI rights, transparency obligations, and European digital regulation. |
+| `3` | **Dr. Lucilla Sioli & European AI Office** | `⚖️ Safety, Security & Governance Critic` | `Regulatory & Policy Institution` | Brussels, Belgium | [LinkedIn](https://www.linkedin.com/in/lucilla-sioli-b944392/) · [Web (`EU AI Office`)](https://digital-strategy.ec.europa.eu/en/policies/ai-office) | Implementation of the EU AI Act, General-Purpose AI (`GPAI`) Codes of Practice, and `GenAI4EU` industrial uptake. |
+| `4` | **Dragoș Tudorache** | `⚖️ Safety, Security & Governance Critic` | `AI Governance Voice` | Brussels / Bucharest | [LinkedIn](https://www.linkedin.com/in/dragos-tudorache-b90191215/) · [X `@IoanDragosT`](https://x.com/IoanDragosT) | Democratic AI governance, transatlantic standards alignment, and post-AI-Act European competitiveness. |
+| `5` | **Brando Benifei** | `⚖️ Safety, Security & Governance Critic` | `AI Policy Voice` | Brussels / Milan | [European Parliament](https://www.europarl.europa.eu/meps/en/124867/BRANDO_BENIFEI/home) · [X `@brandobenifei`](https://x.com/brandobenifei) | Workplace AI rights, transparency obligations, and European digital regulation. |
 | `6` | **OpenEuroLLM Consortium (Jan Hajič & Peter Sarlin)** | `🔓 Open-Weight & Sovereign Champion` | `Open Multilingual Initiative` | Prague / Helsinki / Pan-EU | [Web (`openeurollm.eu`)](https://openeurollm.eu/) | Transparent, open-weight foundation models across all 24 official EU languages trained on EuroHPC. |
-| `7` | **CLAIRE (Confederation of Laboratories for AI Research in Europe — Holger Hoos)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Hybrid AI Research Network` | The Hague / Aachen / Pan-EU | [Web (`claire-ai.org`)](https://claire-ai.org/) · [X `@CLAIRE_ai_org`](https://x.com/CLAIRE_ai_org) | Human-centered & hybrid Neuro-Symbolic AI (`AI 3.0`), formal verification, and mission-driven European AI. |
+| `7` | **CLAIRE (Confederation of Laboratories for AI Research in Europe — Holger Hoos)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Hybrid AI Research Network` | The Hague / Aachen / Pan-EU | [Web (`claire-ai.org`)](https://claire-ai.org/) | Human-centered & hybrid Neuro-Symbolic AI (`AI 3.0`), formal verification, and mission-driven European AI. |
 | `8` | **Robin Wauters (`Tech.eu`)** | `⚖️ Safety, Security & Governance Critic` | `European Tech & AI Chronicler` | Brussels / Pan-European | [LinkedIn](https://www.linkedin.com/in/robinwauters/) · [X `@robinwauters`](https://x.com/robinwauters) · [Web (`tech.eu`)](https://tech.eu/) | European AI funding rounds, M&A exits, deep-tech spinouts, and Brussels policy realities. |
 | `9` | **Maxime Labonne, PhD** | `🔓 Open-Weight & Sovereign Champion` | `Open-Weight LLM Author` | Europe (`Liquid AI` / Open Source) | [X `@maximelabonne`](https://x.com/maximelabonne) · [LinkedIn](https://www.linkedin.com/in/maxime-labonne/) · [GitHub (`mlabonne`)](https://github.com/mlabonne) | `LLM Course` (`45k+` stars), model merging, quantization, and local post-training. |
-| `10` | **Daniel van Strien (`Hugging Face`)** | `🛠️ Pragmatic Builder & Educator` | `Open Datasets & Local VLM Librarian` | Europe | [Bluesky](https://bsky.app/profile/davanstrien.bsky.social) · [X `@vanstriendaniel`](https://x.com/vanstriendaniel) · [LinkedIn](https://www.linkedin.com/in/danielvanstrien/) | Small OCR/document vision models, `GLiNER` structured extraction tutorials, and open cultural datasets. |
+| `10` | **Daniel van Strien (`Hugging Face`)** | `🛠️ Pragmatic Builder & Educator` | `Open Datasets & Local VLM Librarian` | Europe | [Bluesky](https://bsky.app/profile/danielvanstrien.bsky.social) · [X `@vanstriendaniel`](https://x.com/vanstriendaniel) · [LinkedIn](https://www.linkedin.com/in/danielvanstrien/) | Small OCR/document vision models, `GLiNER` structured extraction tutorials, and open cultural datasets. |
 | `11` | **Luca Soldaini, PhD** | `🛠️ Pragmatic Builder & Educator` | `Open Corpus Scientist` | Europe / Seattle (`OLMo` / `Dolma`) | [Bluesky](https://bsky.app/profile/soldaini.net) · [X `@soldni`](https://x.com/soldni) · [Web (`soldaini.net`)](https://soldaini.net/) | 100% open training corpora (`Dolma`, `peS2o`) and scientific transparency. |
-| `12` | **Maria Sukhareva, PhD** | `⚖️ Safety, Security & Governance Critic` | `Enterprise NLP & EU AI Act Critic` | Germany / Pan-European | [LinkedIn](https://www.linkedin.com/in/maria-sukhareva-aa8b9158/) | Candid enterprise lessons on LLM hallucinations, EU AI Act realities, and deterministic NLP baselines. |
+| `12` | **Maria Sukhareva, PhD** | `⚖️ Safety, Security & Governance Critic` | `Enterprise NLP & EU AI Act Critic` | Germany / Pan-European | [LinkedIn](https://www.linkedin.com/in/msukhareva/) | Candid enterprise lessons on LLM hallucinations, EU AI Act realities, and deterministic NLP baselines. |
 
 ---
 
@@ -53,7 +53,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Pan-European Research Network`
 - **Where They Are Based:** 43 Units across Europe
-- **Where to Follow (Platforms & Links):** [Web (`ellis.eu`)](https://ellis.eu/) · [X `@ELLISforEurope`](https://x.com/ELLISforEurope) · [LinkedIn](https://www.linkedin.com/company/ellis-for-europe/)
+- **Where to Follow (Platforms & Links):** [Web (`ellis.eu`)](https://ellis.eu/) · [X `@ELLISforEurope`](https://x.com/ELLISforEurope) · [LinkedIn](https://www.linkedin.com/company/ellisforeurope/)
 - **What They Publish & Report About:** Retaining Europe's elite ML/PhD talent across 43 research institutes, fellowships, and cross-border PhD exchanges.
 - **Why They Are Important / Top Voice:** Europe's flagship grassroots scientific alliance founded by top researchers to counter US hyperscaler brain drain.
 
@@ -69,7 +69,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Regulatory & Policy Institution`
 - **Where They Are Based:** Brussels, Belgium
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/lucilla-sioli-2b8b752/) · [Web (`EU AI Office`)](https://digital-strategy.ec.europa.eu/en/policies/ai-office)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/lucilla-sioli-b944392/) · [Web (`EU AI Office`)](https://digital-strategy.ec.europa.eu/en/policies/ai-office)
 - **What They Publish & Report About:** Implementation of the EU AI Act, General-Purpose AI (`GPAI`) Codes of Practice, and `GenAI4EU` industrial uptake.
 - **Why They Are Important / Top Voice:** Director of the European AI Office in Brussels; shapes compliance rules affecting every global model vendor serving 450M EU citizens.
 
@@ -77,7 +77,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `AI Governance Voice`
 - **Where They Are Based:** Brussels / Bucharest
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/dragos-tudorache/) · [X `@IoanDragosT`](https://x.com/IoanDragosT)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/dragos-tudorache-b90191215/) · [X `@IoanDragosT`](https://x.com/IoanDragosT)
 - **What They Publish & Report About:** Democratic AI governance, transatlantic standards alignment, and post-AI-Act European competitiveness.
 - **Why They Are Important / Top Voice:** Co-rapporteur of the historic EU AI Act in the European Parliament.
 
@@ -85,7 +85,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `AI Policy Voice`
 - **Where They Are Based:** Brussels / Milan
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/brandobenifei/) · [X `@brandobenifei`](https://x.com/brandobenifei)
+- **Where to Follow (Platforms & Links):** [European Parliament](https://www.europarl.europa.eu/meps/en/124867/BRANDO_BENIFEI/home) · [X `@brandobenifei`](https://x.com/brandobenifei)
 - **What They Publish & Report About:** Workplace AI rights, transparency obligations, and European digital regulation.
 - **Why They Are Important / Top Voice:** Co-rapporteur of the EU AI Act shaping human-oversight rules across European enterprises.
 
@@ -101,7 +101,7 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Hybrid AI Research Network`
 - **Where They Are Based:** The Hague / Aachen / Pan-EU
-- **Where to Follow (Platforms & Links):** [Web (`claire-ai.org`)](https://claire-ai.org/) · [X `@CLAIRE_ai_org`](https://x.com/CLAIRE_ai_org)
+- **Where to Follow (Platforms & Links):** [Web (`claire-ai.org`)](https://claire-ai.org/)
 - **What They Publish & Report About:** Human-centered & hybrid Neuro-Symbolic AI (`AI 3.0`), formal verification, and mission-driven European AI.
 - **Why They Are Important / Top Voice:** Co-founded by Prof. Holger Hoos, Philipp Slusallek, and Morten Irgens, championing all of AI (including symbolic reasoning), not just LLMs.
 
@@ -125,7 +125,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Open Datasets & Local VLM Librarian`
 - **Where They Are Based:** Europe
-- **Where to Follow (Platforms & Links):** [Bluesky](https://bsky.app/profile/davanstrien.bsky.social) · [X `@vanstriendaniel`](https://x.com/vanstriendaniel) · [LinkedIn](https://www.linkedin.com/in/danielvanstrien/)
+- **Where to Follow (Platforms & Links):** [Bluesky](https://bsky.app/profile/danielvanstrien.bsky.social) · [X `@vanstriendaniel`](https://x.com/vanstriendaniel) · [LinkedIn](https://www.linkedin.com/in/danielvanstrien/)
 - **What They Publish & Report About:** Small OCR/document vision models, `GLiNER` structured extraction tutorials, and open cultural datasets.
 - **Why They Are Important / Top Voice:** Posts daily hands-on notebooks for small CPU/laptop document AI models (`AI 3.0` workflow fit!).
 
@@ -141,6 +141,6 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Enterprise NLP & EU AI Act Critic`
 - **Where They Are Based:** Germany / Pan-European
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/maria-sukhareva-aa8b9158/)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/msukhareva/)
 - **What They Publish & Report About:** Candid enterprise lessons on LLM hallucinations, EU AI Act realities, and deterministic NLP baselines.
 - **Why They Are Important / Top Voice:** Viral LinkedIn technical voice read across European enterprise AI teams.

@@ -32,19 +32,19 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Prof. Rita Cucchiara (`UNIMORE` / `CINI AIIS`)** | `🔓 Open-Weight & Sovereign Champion` | `Computer Vision & National AI Lab Leader` | Modena / Bologna, Italy | [LinkedIn](https://www.linkedin.com/in/rita-cucchiara-8a6b249/) · [Web (`aimagelab.ing.unimore.it`)](https://aimagelab.ing.unimore.it/) | Human-centric computer vision, video understanding, cultural-heritage AI, and `IT4LIA` EuroHPC AI Factory. |
-| `2` | **Istituto Italiano di Tecnologia (`IIT Genoa` — `Giorgio Metta` & `Daniele Pucci`)** | `🛠️ Pragmatic Builder & Educator` | `Humanoid & Physical Robotics Powerhouse` | Genoa, Italy | [LinkedIn (`Giorgio Metta`)](https://www.linkedin.com/in/giorgio-metta-0639923/) · [GitHub (`robotology`)](https://github.com/robotology) · [Web (`iit.it`)](https://www.iit.it/) | `iCub` & `ergoCub` open-source humanoid robots, tactile skin sensors, and industrial ergonomics. |
-| `3` | **Marco Trombetti & Translated (`Lara`)** | `🛠️ Pragmatic Builder & Educator` | `Human-in-the-Loop Language AI Pioneer` | Rome, Italy (`Pi Campus`) | [LinkedIn](https://www.linkedin.com/in/marcotrombetti/) · [X `@marcotrombetti`](https://x.com/marcotrombetti) · [Web (`translated.com`)](https://translated.com/) | Symbiosis of `500k+` professional human translators reinforcing context-aware neural translation (`Lara`). |
-| `4` | **Marco Uliana / Domyn (formerly `iGenius` — `Uljan Sharka`)** | `⚖️ Safety, Security & Governance Critic` | `Regulated Finance & Sovereign LLM Unicorn` | Milan, Italy | [LinkedIn (`Uljan Sharka`)](https://www.linkedin.com/in/uljansharka/) · [Web (`domyn.com`)](https://www.domyn.com/) | Regulated banking/public-sector models (`Colosseum` trained on `CINECA` / sovereign clusters). |
-| `5` | **Luca Antiga (`Lightning AI` CTO / `PyTorch` Core Co-Author)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Deep Learning Architect` | Bergamo, Italy (`Orobix`) | [X `@lantiga`](https://x.com/lantiga) · [LinkedIn](https://www.linkedin.com/in/lantiga/) · [GitHub (`lantiga`)](https://github.com/lantiga) | Co-author of *Deep Learning with PyTorch*, `PyTorch` core contributor, and industrial ML quality inspection (`Orobix`). |
-| `6` | **Prof. Roberto Navigli (`Sapienza NLP` — `BabelNet` & `Minerva`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Multilingual Knowledge Graphs & Open Italian LLMs` | Rome, Italy (`Sapienza University`) | [X `@robertonavigli`](https://x.com/robertonavigli) · [Web (`BabelNet` / `Babelscape`)](https://babelnet.org/) · [Hugging Face (`sapienzanlp`)](https://huggingface.co/sapienzanlp) | `BabelNet` encyclopedic semantic ontology (`AI 3.0` lexical graphs!) and from-scratch Italian open `Minerva` LLMs. |
+| `1` | **Prof. Rita Cucchiara (`UNIMORE` / `CINI AIIS`)** | `🔓 Open-Weight & Sovereign Champion` | `Computer Vision & National AI Lab Leader` | Modena / Bologna, Italy | [Web (`aimagelab.ing.unimore.it`)](https://aimagelab.ing.unimore.it/) | Human-centric computer vision, video understanding, cultural-heritage AI, and `IT4LIA` EuroHPC AI Factory. |
+| `2` | **Istituto Italiano di Tecnologia (`IIT Genoa` — `Giorgio Metta` & `Daniele Pucci`)** | `🛠️ Pragmatic Builder & Educator` | `Humanoid & Physical Robotics Powerhouse` | Genoa, Italy | [LinkedIn (`Giorgio Metta`)](https://www.linkedin.com/in/giorgio-metta-9ab2025/) · [GitHub (`robotology`)](https://github.com/robotology) · [Web (`iit.it`)](https://www.iit.it/) | `iCub` & `ergoCub` open-source humanoid robots, tactile skin sensors, and industrial ergonomics. |
+| `3` | **Marco Trombetti & Translated (`Lara`)** | `🛠️ Pragmatic Builder & Educator` | `Human-in-the-Loop Language AI Pioneer` | Rome, Italy (`Pi Campus`) | [LinkedIn](https://www.linkedin.com/in/marco-trombetti-707330/) · [X `@marcotrombetti`](https://x.com/marcotrombetti) · [Web (`translated.com`)](https://translated.com/) | Symbiosis of `500k+` professional human translators reinforcing context-aware neural translation (`Lara`). |
+| `4` | **Marco Uliana / Domyn (formerly `iGenius` — `Uljan Sharka`)** | `⚖️ Safety, Security & Governance Critic` | `Regulated Finance & Sovereign LLM Unicorn` | Milan, Italy | [Domyn Official Website](https://domyn.com/) · [Web (`domyn.com`)](https://www.domyn.com/) | Regulated banking/public-sector models (`Colosseum` trained on `CINECA` / sovereign clusters). |
+| `5` | **Luca Antiga (`Lightning AI` CTO / `PyTorch` Core Co-Author)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Deep Learning Architect` | Bergamo, Italy (`Orobix`) | [LinkedIn](https://www.linkedin.com/in/lantiga/) · [GitHub (`lantiga`)](https://github.com/lantiga) | Co-author of *Deep Learning with PyTorch*, `PyTorch` core contributor, and industrial ML quality inspection (`Orobix`). |
+| `6` | **Prof. Roberto Navigli (`Sapienza NLP` — `BabelNet` & `Minerva`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Multilingual Knowledge Graphs & Open Italian LLMs` | Rome, Italy (`Sapienza University`) | [Web (`BabelNet` / `Babelscape`)](https://babelnet.org/) · [Hugging Face (`sapienzanlp`)](https://huggingface.co/sapienzanlp) | `BabelNet` encyclopedic semantic ontology (`AI 3.0` lexical graphs!) and from-scratch Italian open `Minerva` LLMs. |
 | `7` | **Prof. Fosca Giannotti (`Scuola Normale Superiore` — Pisa)** | `⚖️ Safety, Security & Governance Critic` | `Explainable AI (XAI) Pioneer` | Pisa, Italy | [Web (`SNS Pisa`)](https://www.sns.it/en/persona/fosca-giannotti) · [ERC `XAI` Project](https://xai-project.eu/) | Rule-based local & global explanations (`LORE`), mobility data science, and trustworthy decision systems. |
 | `8` | **Bending Spoons (`Luca Ferrari`)** | `🛠️ Pragmatic Builder & Educator` | `Consumer AI Product Scaleup Powerhouse` | Milan, Italy | [LinkedIn (`Bending Spoons`)](https://www.linkedin.com/company/bending-spoons/) · [Web (`bendingspoons.com`)](https://bendingspoons.com/) | High-velocity on-device/cloud photo & productivity AI (`Remini`) and profitable European tech consolidation. |
 | `9` | **Vedrai / Datapizza (`Alessandro Risaro` & `Pierpaolo D'Odorico`)** | `🛠️ Pragmatic Builder & Educator` | `Italian AI Engineering Community` | Milan, Italy | [LinkedIn (`Datapizza`)](https://www.linkedin.com/company/datapizza/) · [YouTube](https://www.youtube.com/@datapizza) · [Web (`datapizza.tech`)](https://datapizza.tech/) | Open-source developer tools, Italian ML engineering tutorials, and connecting `100k+` young Italian STEM builders. |
-| `10` | **Oversonic Robotics (`Fabio Puglia`)** | `🚀 AGI Believer / Scaling Maximalist` | `Industrial Cognitive Humanoid Robotics` | Carate Brianza (Lombardy), Italy | [LinkedIn (`Oversonic`)](https://www.linkedin.com/company/oversonicrobotics/) · [Web (`oversonicrobotics.com`)](https://www.oversonicrobotics.com/) | `RoBee` EN-certified cognitive humanoid robot deployed on Italian manufacturing & hospital floors. |
-| `11` | **Father Paolo Benanti** | `⚖️ Safety, Security & Governance Critic` | `AI Ethics Advisor (UN & G7)` | Rome, Italy (`Pontifical Gregorian University`) | [LinkedIn](https://www.linkedin.com/in/paolobenanti/) · [X `@paolobenanti`](https://x.com/paolobenanti) | *Algor-ethics*, human dignity in automated decisions, G7 Hiroshima/Apulia AI governance, and UN AI Advisory Body. |
+| `10` | **Oversonic Robotics (`Fabio Puglia`)** | `🚀 AGI Believer / Scaling Maximalist` | `Industrial Cognitive Humanoid Robotics` | Carate Brianza (Lombardy), Italy | [LinkedIn (`Oversonic`)](https://www.linkedin.com/company/oversonic-robotics-group) · [Web (`oversonicrobotics.com`)](https://www.oversonicrobotics.com/) | `RoBee` EN-certified cognitive humanoid robot deployed on Italian manufacturing & hospital floors. |
+| `11` | **Father Paolo Benanti** | `⚖️ Safety, Security & Governance Critic` | `AI Ethics Advisor (UN & G7)` | Rome, Italy (`Pontifical Gregorian University`) | [Website](https://www.paolobenanti.com) · [X `@paolobenanti`](https://x.com/paolobenanti) | *Algor-ethics*, human dignity in automated decisions, G7 Hiroshima/Apulia AI governance, and UN AI Advisory Body. |
 | `12` | **Gabriele Sarti, PhD (`Inseq` Interpretability & Italian Open NLP)** | `🛠️ Pragmatic Builder & Educator` | `Mechanistic Attribution & Open Italian Models` | Italy / Groningen | [Bluesky](https://bsky.app/profile/gsarti.com) · [X `@gsarti_`](https://x.com/gsarti_) · [GitHub (`inseq-team/inseq`)](https://github.com/inseq-team/inseq) | Created `Inseq` feature-attribution toolkit for sequence models and open Italian LLM benchmarks. |
-| `13` | **Piero Savastano (`Cheshire Cat AI` — Open-Source Agent Framework)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Creator of Cheshire Cat AI & Italian YouTube Educator` | Rome, Italy | [YouTube (`Piero Savastano`)](https://www.youtube.com/@PieroSavastano) · [GitHub (`cheshire-cat-ai/core`)](https://github.com/cheshire-cat-ai/core) · [LinkedIn](https://www.linkedin.com/in/piero-savastano/) | Hackable, plugin-based self-hosted agent framework (`Cheshire Cat AI`) and Italian neuro-symbolic/cognitive tutorials. |
+| `13` | **Piero Savastano (`Cheshire Cat AI` — Open-Source Agent Framework)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Creator of Cheshire Cat AI & Italian YouTube Educator` | Rome, Italy | [YouTube (`Piero Savastano`)](https://www.youtube.com/@PieroSavastano) · [GitHub (`cheshire-cat-ai/core`)](https://github.com/cheshire-cat-ai/core) · [LinkedIn](https://www.linkedin.com/in/piero-savastano-523b3016/) | Hackable, plugin-based self-hosted agent framework (`Cheshire Cat AI`) and Italian neuro-symbolic/cognitive tutorials. |
 
 ---
 
@@ -54,7 +54,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Computer Vision & National AI Lab Leader`
 - **Where They Are Based:** Modena / Bologna, Italy
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/rita-cucchiara-8a6b249/) · [Web (`aimagelab.ing.unimore.it`)](https://aimagelab.ing.unimore.it/)
+- **Where to Follow (Platforms & Links):** [Web (`aimagelab.ing.unimore.it`)](https://aimagelab.ing.unimore.it/)
 - **What They Publish & Report About:** Human-centric computer vision, video understanding, cultural-heritage AI, and `IT4LIA` EuroHPC AI Factory.
 - **Why They Are Important / Top Voice:** Director of Italy's `CINI` National Lab on AI (`70+` universities) and Rector/Research anchor in Emilia-Romagna.
 
@@ -62,7 +62,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Humanoid & Physical Robotics Powerhouse`
 - **Where They Are Based:** Genoa, Italy
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Giorgio Metta`)](https://www.linkedin.com/in/giorgio-metta-0639923/) · [GitHub (`robotology`)](https://github.com/robotology) · [Web (`iit.it`)](https://www.iit.it/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Giorgio Metta`)](https://www.linkedin.com/in/giorgio-metta-9ab2025/) · [GitHub (`robotology`)](https://github.com/robotology) · [Web (`iit.it`)](https://www.iit.it/)
 - **What They Publish & Report About:** `iCub` & `ergoCub` open-source humanoid robots, tactile skin sensors, and industrial ergonomics.
 - **Why They Are Important / Top Voice:** Europe's premier humanoid & physical robotics research institute.
 
@@ -70,7 +70,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Human-in-the-Loop Language AI Pioneer`
 - **Where They Are Based:** Rome, Italy (`Pi Campus`)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/marcotrombetti/) · [X `@marcotrombetti`](https://x.com/marcotrombetti) · [Web (`translated.com`)](https://translated.com/)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/marco-trombetti-707330/) · [X `@marcotrombetti`](https://x.com/marcotrombetti) · [Web (`translated.com`)](https://translated.com/)
 - **What They Publish & Report About:** Symbiosis of `500k+` professional human translators reinforcing context-aware neural translation (`Lara`).
 - **Why They Are Important / Top Voice:** Textbook exemplar of **Human-AI Reinforcement (`HAIR`)** built profitably in Rome over 25 years.
 
@@ -78,7 +78,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Regulated Finance & Sovereign LLM Unicorn`
 - **Where They Are Based:** Milan, Italy
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Uljan Sharka`)](https://www.linkedin.com/in/uljansharka/) · [Web (`domyn.com`)](https://www.domyn.com/)
+- **Where to Follow (Platforms & Links):** [Domyn Official Website](https://domyn.com/) · [Web (`domyn.com`)](https://www.domyn.com/)
 - **What They Publish & Report About:** Regulated banking/public-sector models (`Colosseum` trained on `CINECA` / sovereign clusters).
 - **Why They Are Important / Top Voice:** Italy's highest-profile generative AI scaleup focused on strict financial governance.
 
@@ -86,7 +86,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Open-Source Deep Learning Architect`
 - **Where They Are Based:** Bergamo, Italy (`Orobix`)
-- **Where to Follow (Platforms & Links):** [X `@lantiga`](https://x.com/lantiga) · [LinkedIn](https://www.linkedin.com/in/lantiga/) · [GitHub (`lantiga`)](https://github.com/lantiga)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/lantiga/) · [GitHub (`lantiga`)](https://github.com/lantiga)
 - **What They Publish & Report About:** Co-author of *Deep Learning with PyTorch*, `PyTorch` core contributor, and industrial ML quality inspection (`Orobix`).
 - **Why They Are Important / Top Voice:** World-class Italian systems engineer building global ML frameworks from Lombardy.
 
@@ -94,7 +94,7 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Multilingual Knowledge Graphs & Open Italian LLMs`
 - **Where They Are Based:** Rome, Italy (`Sapienza University`)
-- **Where to Follow (Platforms & Links):** [X `@robertonavigli`](https://x.com/robertonavigli) · [Web (`BabelNet` / `Babelscape`)](https://babelnet.org/) · [Hugging Face (`sapienzanlp`)](https://huggingface.co/sapienzanlp)
+- **Where to Follow (Platforms & Links):** [Web (`BabelNet` / `Babelscape`)](https://babelnet.org/) · [Hugging Face (`sapienzanlp`)](https://huggingface.co/sapienzanlp)
 - **What They Publish & Report About:** `BabelNet` encyclopedic semantic ontology (`AI 3.0` lexical graphs!) and from-scratch Italian open `Minerva` LLMs.
 - **Why They Are Important / Top Voice:** Two-time ERC grant winner uniting structured semantic ontologies with neural language models.
 
@@ -126,7 +126,7 @@
 - **AI Worldview / Stance Camp:** `🚀 AGI Believer / Scaling Maximalist`
 - **Category / Role:** `Industrial Cognitive Humanoid Robotics`
 - **Where They Are Based:** Carate Brianza (Lombardy), Italy
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Oversonic`)](https://www.linkedin.com/company/oversonicrobotics/) · [Web (`oversonicrobotics.com`)](https://www.oversonicrobotics.com/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Oversonic`)](https://www.linkedin.com/company/oversonic-robotics-group) · [Web (`oversonicrobotics.com`)](https://www.oversonicrobotics.com/)
 - **What They Publish & Report About:** `RoBee` EN-certified cognitive humanoid robot deployed on Italian manufacturing & hospital floors.
 - **Why They Are Important / Top Voice:** Directly addresses Northern Italy's `48.4y` aging factory workforce shortage.
 
@@ -134,7 +134,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `AI Ethics Advisor (UN & G7)`
 - **Where They Are Based:** Rome, Italy (`Pontifical Gregorian University`)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/paolobenanti/) · [X `@paolobenanti`](https://x.com/paolobenanti)
+- **Where to Follow (Platforms & Links):** [Website](https://www.paolobenanti.com) · [X `@paolobenanti`](https://x.com/paolobenanti)
 - **What They Publish & Report About:** *Algor-ethics*, human dignity in automated decisions, G7 Hiroshima/Apulia AI governance, and UN AI Advisory Body.
 - **Why They Are Important / Top Voice:** Engineer-turned-ethicist advising the Italian government, Vatican, and UN on human-centered boundaries.
 
@@ -150,6 +150,6 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Creator of Cheshire Cat AI & Italian YouTube Educator`
 - **Where They Are Based:** Rome, Italy
-- **Where to Follow (Platforms & Links):** [YouTube (`Piero Savastano`)](https://www.youtube.com/@PieroSavastano) · [GitHub (`cheshire-cat-ai/core`)](https://github.com/cheshire-cat-ai/core) · [LinkedIn](https://www.linkedin.com/in/piero-savastano/)
+- **Where to Follow (Platforms & Links):** [YouTube (`Piero Savastano`)](https://www.youtube.com/@PieroSavastano) · [GitHub (`cheshire-cat-ai/core`)](https://github.com/cheshire-cat-ai/core) · [LinkedIn](https://www.linkedin.com/in/piero-savastano-523b3016/)
 - **What They Publish & Report About:** Hackable, plugin-based self-hosted agent framework (`Cheshire Cat AI`) and Italian neuro-symbolic/cognitive tutorials.
 - **Why They Are Important / Top Voice:** Indie Italian open-source maintainer whose community loves GitHub stars & PRs!

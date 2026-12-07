@@ -32,18 +32,18 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Dr. Pratyush Kumar & Vivek Raghavan (`Sarvam AI` & `AI4Bharat`)** | `🔓 Open-Weight & Sovereign Champion` | `Sovereign Indic Voice & Foundation Model Pioneers` | Bengaluru / Chennai, India | [LinkedIn (`Pratyush Kumar`)](https://www.linkedin.com/in/pratyush-kumar-8844a8a9/) · [X `@SarvamAI`](https://x.com/SarvamAI) · [Hugging Face (`sarvamai`)](https://huggingface.co/sarvamai) · [Web (`sarvam.ai`)](https://www.sarvam.ai/) | Co-founded `AI4Bharat` (`IIT Madras`) & `Sarvam AI`: compact voice-first models across `10+` Indian languages (`Sarvam-1`/`Bulbul`) runnable on frugal compute. |
-| `2` | **Prof. Mitesh M. Khapra (`AI4Bharat — IIT Madras`)** | `🛠️ Pragmatic Builder & Educator` | `Open Indic Datasets & Speech Recognition Architect` | Chennai, India (`IIT Madras`) | [X `@miteshk`](https://x.com/miteshk) · [GitHub (`AI4Bharat`)](https://github.com/AI4Bharat) · [Web (`ai4bharat.iitm.ac.in`)](https://ai4bharat.iitm.ac.in/) | Open-source `Bhashini` datasets, `IndicTrans2`, and `IndicWhisper` recording voices across hundreds of Indian districts. |
-| `3` | **Abhishek Thakur (`4x Kaggle Grandmaster`)** | `🛠️ Pragmatic Builder & Educator` | `World's First 4x Kaggle Grandmaster / Open-Source Builder` | India Roots / Hugging Face | [YouTube (`100k+` subs)](https://www.youtube.com/@abhishekkrthakur) · [X `@abhi1thakur`](https://x.com/abhi1thakur) · [LinkedIn](https://www.linkedin.com/in/abhishekkrthakur/) · [GitHub](https://github.com/abhishekkrthakur) | *Approaching (Almost) Any Machine Learning Problem*, `AutoTrain`, and zero-fluff competitive/tabular ML. |
+| `1` | **Dr. Pratyush Kumar & Vivek Raghavan (`Sarvam AI` & `AI4Bharat`)** | `🔓 Open-Weight & Sovereign Champion` | `Sovereign Indic Voice & Foundation Model Pioneers` | Bengaluru / Chennai, India | [LinkedIn (`Pratyush Kumar`)](https://www.linkedin.com/in/pratyush-kumar-a075a337/) · [X `@SarvamAI`](https://x.com/SarvamAI) · [Hugging Face (`sarvamai`)](https://huggingface.co/sarvamai) · [Web (`sarvam.ai`)](https://www.sarvam.ai/) | Co-founded `AI4Bharat` (`IIT Madras`) & `Sarvam AI`: compact voice-first models across `10+` Indian languages (`Sarvam-1`/`Bulbul`) runnable on frugal compute. |
+| `2` | **Prof. Mitesh M. Khapra (`AI4Bharat — IIT Madras`)** | `🛠️ Pragmatic Builder & Educator` | `Open Indic Datasets & Speech Recognition Architect` | Chennai, India (`IIT Madras`) | [GitHub (`AI4Bharat`)](https://github.com/AI4Bharat) · [Web (`ai4bharat.iitm.ac.in`)](https://ai4bharat.iitm.ac.in/) | Open-source `Bhashini` datasets, `IndicTrans2`, and `IndicWhisper` recording voices across hundreds of Indian districts. |
+| `3` | **Abhishek Thakur (`4x Kaggle Grandmaster`)** | `🛠️ Pragmatic Builder & Educator` | `World's First 4x Kaggle Grandmaster / Open-Source Builder` | India Roots / Hugging Face | [YouTube (`100k+` subs)](https://www.youtube.com/@abhishekkrthakur) · [X `@abhi1thakur`](https://x.com/abhi1thakur) · [LinkedIn](https://www.linkedin.com/in/abhi1thakur/) · [GitHub](https://github.com/abhishekkrthakur) | *Approaching (Almost) Any Machine Learning Problem*, `AutoTrain`, and zero-fluff competitive/tabular ML. |
 | `4` | **Nandan Nilekani (`EkStep` / `People+ai` / `DPI` Architect)** | `🛠️ Pragmatic Builder & Educator` | `Digital Public Infrastructure + Frugal AI Statesman` | Bengaluru, India | [X `@NandanNilekani`](https://x.com/NandanNilekani) · [Web (`peopleplus.ai`)](https://peopleplus.ai/) | Combining `Aadhaar` + `UPI` + `ONDC` + open voice `Bhashini` (`DPI + AI`) for population-scale agricultural, educational, and judicial access at `$0.001` per transaction. |
 | `5` | **Aravind Srinivas (`Perplexity` Founder — `IIT Madras` Alumnus)** | `🛠️ Pragmatic Builder & Educator` | `Citation-Grounded Answer Engine Pioneer` | Chennai Roots / San Francisco | [X `@AravSrinivas`](https://x.com/AravSrinivas) · [LinkedIn](https://www.linkedin.com/in/aravind-srinivas-16051987/) | Citation-first search synthesis (`Perplexity`) replacing unverified LLM chat with source-grounded answers. |
-| `6` | **Dr. Kalika Bali & Monojit Choudhury (`Microsoft Research India` / `Karya`)** | `🛠️ Pragmatic Builder & Educator` | `Code-Mixed Multilingual NLP & Ethical Data` | Bengaluru, India | [LinkedIn (`Kalika Bali`)](https://www.linkedin.com/in/kalika-bali-31156b7/) · [Web (`karya.in` — `Manu Chopra`)](https://karya.in/) | Hinglish/code-switching NLP and `Karya` (rural Indian speech data cooperative paying workers `20x` minimum wage + ongoing royalties!). |
-| `7` | **Prof. Sunita Sarawagi (`IIT Bombay`)** | `🛠️ Pragmatic Builder & Educator` | `Structured Information Extraction & Calibration Pioneer` | Mumbai, India (`IIT Bombay`) | [Web (`cse.iitb.ac.in/~sunita`)](https://www.cse.iitb.ac.in/~sunita/) · [Scholar (`30k+` citations)](https://scholar.google.com/citations?user=n1_tN6MAAAAJ) | Infosys Prize laureate in conditional random fields, structured table extraction, and neural calibration. |
-| `8` | **Qure.ai (`Prashant Warier`)** | `🛠️ Pragmatic Builder & Educator` | `Global Tuberculosis, Stroke & Chest X-Ray Triage AI` | Mumbai / Bengaluru, India | [LinkedIn (`Prashant Warier`)](https://www.linkedin.com/in/prashantwarier/) · [Web (`qure.ai`)](https://www.qure.ai/) | `qXR` & `qER` deployed across `90+` countries (`4,000+` sites), running offline on portable X-ray vans to screen millions for TB and head trauma. |
+| `6` | **Dr. Kalika Bali & Monojit Choudhury (`Microsoft Research India` / `Karya`)** | `🛠️ Pragmatic Builder & Educator` | `Code-Mixed Multilingual NLP & Ethical Data` | Bengaluru, India | [Microsoft Research](https://www.microsoft.com/en-us/research/people/kalikab/) · [Web (`karya.in` — `Manu Chopra`)](https://karya.in/) | Hinglish/code-switching NLP and `Karya` (rural Indian speech data cooperative paying workers `20x` minimum wage + ongoing royalties!). |
+| `7` | **Prof. Sunita Sarawagi (`IIT Bombay`)** | `🛠️ Pragmatic Builder & Educator` | `Structured Information Extraction & Calibration Pioneer` | Mumbai, India (`IIT Bombay`) | [Web (`cse.iitb.ac.in/~sunita`)](https://www.cse.iitb.ac.in/~sunita/) · [DBLP](https://dblp.org/pid/s/SunitaSarawagi.html) | Infosys Prize laureate in conditional random fields, structured table extraction, and neural calibration. |
+| `8` | **Qure.ai (`Prashant Warier`)** | `🛠️ Pragmatic Builder & Educator` | `Global Tuberculosis, Stroke & Chest X-Ray Triage AI` | Mumbai / Bengaluru, India | [LinkedIn (`Prashant Warier`)](https://www.linkedin.com/in/pwarier/) · [Web (`qure.ai`)](https://www.qure.ai/) | `qXR` & `qER` deployed across `90+` countries (`4,000+` sites), running offline on portable X-ray vans to screen millions for TB and head trauma. |
 | `9` | **Sridhar Vembu (`Zoho` — Rural R&D & Frugal Domain Models)** | `🛠️ Pragmatic Builder & Educator` | `Bootstrapped Enterprise Software + Domain SLM Champion` | Tenkasi, Tamil Nadu, India | [X `@svembu`](https://x.com/svembu) · [Web (`zoho.com/zia`)](https://www.zoho.com/zia/) | Training right-sized `7B–20B` domain models (`Zia`), compiler/math fundamentals, and rural Tamil Nadu engineering campuses with zero VC burn. |
 | `10` | **Krish Naik** | `🛠️ Pragmatic Builder & Educator` | `India's Largest Hands-On ML/GenAI YouTube Educator` | Bengaluru, India | [YouTube (`1.1M+` subs)](https://www.youtube.com/@krishnaik06) · [LinkedIn](https://www.linkedin.com/in/naikkrish/) · [GitHub](https://github.com/krishnaik06) | End-to-end Python, MLOps, RAG, and practical data-science engineering tutorials. |
 | `11` | **Composio (`Soham Ganatra` & `Karan Vaidya`) & Portkey (`Rohit Agarwal`)** | `🛠️ Pragmatic Builder & Educator` | `Agent Tool-Integration & AI Gateway Infrastructure` | Bengaluru, India / SF | [GitHub (`ComposioHQ`)](https://github.com/ComposioHQ/composio) · [GitHub (`Portkey-AI/gateway`)](https://github.com/Portkey-AI/gateway) | Deterministic auth/schema tool connectors (`Composio`) and fast open-source multi-LLM routing/guardrails (`Portkey`). |
-| `12` | **Prof. Balaraman Ravindran (`Wadhwani School of Data Science & AI — IIT Madras`)** | `🛠️ Pragmatic Builder & Educator` | `Reinforcement Learning & Network Science Leader` | Chennai, India | [LinkedIn](https://www.linkedin.com/in/balaraman-ravindran-4427027/) · [Web (`dsai.iitm.ac.in`)](https://dsai.iitm.ac.in/) | Hierarchical RL (`Options` co-pioneer with Andrew Barto!) and Responsible AI (`CeRAI`). |
+| `12` | **Prof. Balaraman Ravindran (`Wadhwani School of Data Science & AI — IIT Madras`)** | `🛠️ Pragmatic Builder & Educator` | `Reinforcement Learning & Network Science Leader` | Chennai, India | [IIT Madras CSE](https://www.cse.iitm.ac.in/~ravi/) | Hierarchical RL (`Options` co-pioneer with Andrew Barto!) and Responsible AI (`CeRAI`). |
 
 ---
 
@@ -53,7 +53,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Sovereign Indic Voice & Foundation Model Pioneers`
 - **Where They Are Based:** Bengaluru / Chennai, India
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Pratyush Kumar`)](https://www.linkedin.com/in/pratyush-kumar-8844a8a9/) · [X `@SarvamAI`](https://x.com/SarvamAI) · [Hugging Face (`sarvamai`)](https://huggingface.co/sarvamai) · [Web (`sarvam.ai`)](https://www.sarvam.ai/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Pratyush Kumar`)](https://www.linkedin.com/in/pratyush-kumar-a075a337/) · [X `@SarvamAI`](https://x.com/SarvamAI) · [Hugging Face (`sarvamai`)](https://huggingface.co/sarvamai) · [Web (`sarvam.ai`)](https://www.sarvam.ai/)
 - **What They Publish & Report About:** Co-founded `AI4Bharat` (`IIT Madras`) & `Sarvam AI`: compact voice-first models across `10+` Indian languages (`Sarvam-1`/`Bulbul`) runnable on frugal compute.
 - **Why They Are Important / Top Voice:** Proves voice-first compact Indic models serve `1.4B` citizens far better than English text-only giants.
 
@@ -61,7 +61,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Open Indic Datasets & Speech Recognition Architect`
 - **Where They Are Based:** Chennai, India (`IIT Madras`)
-- **Where to Follow (Platforms & Links):** [X `@miteshk`](https://x.com/miteshk) · [GitHub (`AI4Bharat`)](https://github.com/AI4Bharat) · [Web (`ai4bharat.iitm.ac.in`)](https://ai4bharat.iitm.ac.in/)
+- **Where to Follow (Platforms & Links):** [GitHub (`AI4Bharat`)](https://github.com/AI4Bharat) · [Web (`ai4bharat.iitm.ac.in`)](https://ai4bharat.iitm.ac.in/)
 - **What They Publish & Report About:** Open-source `Bhashini` datasets, `IndicTrans2`, and `IndicWhisper` recording voices across hundreds of Indian districts.
 - **Why They Are Important / Top Voice:** *TIME100 AI* honoree building digital linguistic public goods for 22 constitutional Indian languages.
 
@@ -69,7 +69,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `World's First 4x Kaggle Grandmaster / Open-Source Builder`
 - **Where They Are Based:** India Roots / Hugging Face
-- **Where to Follow (Platforms & Links):** [YouTube (`100k+` subs)](https://www.youtube.com/@abhishekkrthakur) · [X `@abhi1thakur`](https://x.com/abhi1thakur) · [LinkedIn](https://www.linkedin.com/in/abhishekkrthakur/) · [GitHub](https://github.com/abhishekkrthakur)
+- **Where to Follow (Platforms & Links):** [YouTube (`100k+` subs)](https://www.youtube.com/@abhishekkrthakur) · [X `@abhi1thakur`](https://x.com/abhi1thakur) · [LinkedIn](https://www.linkedin.com/in/abhi1thakur/) · [GitHub](https://github.com/abhishekkrthakur)
 - **What They Publish & Report About:** *Approaching (Almost) Any Machine Learning Problem*, `AutoTrain`, and zero-fluff competitive/tabular ML.
 - **Why They Are Important / Top Voice:** Inspired millions of Indian and global students to write real empirical validation pipelines.
 
@@ -93,7 +93,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Code-Mixed Multilingual NLP & Ethical Data`
 - **Where They Are Based:** Bengaluru, India
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Kalika Bali`)](https://www.linkedin.com/in/kalika-bali-31156b7/) · [Web (`karya.in` — `Manu Chopra`)](https://karya.in/)
+- **Where to Follow (Platforms & Links):** [Microsoft Research](https://www.microsoft.com/en-us/research/people/kalikab/) · [Web (`karya.in` — `Manu Chopra`)](https://karya.in/)
 - **What They Publish & Report About:** Hinglish/code-switching NLP and `Karya` (rural Indian speech data cooperative paying workers `20x` minimum wage + ongoing royalties!).
 - **Why They Are Important / Top Voice:** Turns rural data creation into dignified wealth creation rather than sweatshop labeling.
 
@@ -101,7 +101,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Structured Information Extraction & Calibration Pioneer`
 - **Where They Are Based:** Mumbai, India (`IIT Bombay`)
-- **Where to Follow (Platforms & Links):** [Web (`cse.iitb.ac.in/~sunita`)](https://www.cse.iitb.ac.in/~sunita/) · [Scholar (`30k+` citations)](https://scholar.google.com/citations?user=n1_tN6MAAAAJ)
+- **Where to Follow (Platforms & Links):** [Web (`cse.iitb.ac.in/~sunita`)](https://www.cse.iitb.ac.in/~sunita/) · [DBLP](https://dblp.org/pid/s/SunitaSarawagi.html)
 - **What They Publish & Report About:** Infosys Prize laureate in conditional random fields, structured table extraction, and neural calibration.
 - **Why They Are Important / Top Voice:** Anchor of `IIT Bombay`'s foundational ML & database school.
 
@@ -109,7 +109,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Global Tuberculosis, Stroke & Chest X-Ray Triage AI`
 - **Where They Are Based:** Mumbai / Bengaluru, India
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Prashant Warier`)](https://www.linkedin.com/in/prashantwarier/) · [Web (`qure.ai`)](https://www.qure.ai/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Prashant Warier`)](https://www.linkedin.com/in/pwarier/) · [Web (`qure.ai`)](https://www.qure.ai/)
 - **What They Publish & Report About:** `qXR` & `qER` deployed across `90+` countries (`4,000+` sites), running offline on portable X-ray vans to screen millions for TB and head trauma.
 - **Why They Are Important / Top Voice:** One of the highest-impact real-world clinical deployments on Earth.
 
@@ -141,6 +141,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Reinforcement Learning & Network Science Leader`
 - **Where They Are Based:** Chennai, India
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/balaraman-ravindran-4427027/) · [Web (`dsai.iitm.ac.in`)](https://dsai.iitm.ac.in/)
+- **Where to Follow (Platforms & Links):** [IIT Madras CSE](https://www.cse.iitm.ac.in/~ravi/)
 - **What They Publish & Report About:** Hierarchical RL (`Options` co-pioneer with Andrew Barto!) and Responsible AI (`CeRAI`).
 - **Why They Are Important / Top Voice:** Trained generations of India's reinforcement learning researchers.

@@ -32,14 +32,14 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Ethan Tu (`Taiwan AI Labs` & `PTT` Creator)** | `🔓 Open-Weight & Sovereign Champion` | `Open Sovereign & Medical AI Pioneer` | Taipei, Taiwan | [X `@ethantu`](https://x.com/ethantu) · [LinkedIn](https://www.linkedin.com/in/ethantu/) · [Web (`ailabs.tw`)](https://ailabs.tw/) | `FedGPT` on-premise sovereign Traditional Chinese LLM, clinical MRI/chest radiology AI, and anti-cognitive-warfare media forensics (`Infodemic`). |
+| `1` | **Ethan Tu (`Taiwan AI Labs` & `PTT` Creator)** | `🔓 Open-Weight & Sovereign Champion` | `Open Sovereign & Medical AI Pioneer` | Taipei, Taiwan | [Taiwan AI Labs](https://ailabs.tw) | `FedGPT` on-premise sovereign Traditional Chinese LLM, clinical MRI/chest radiology AI, and anti-cognitive-warfare media forensics (`Infodemic`). |
 | `2` | **Prof. Hung-yi Lee (`National Taiwan University — NTU`)** | `🛠️ Pragmatic Builder & Educator` | `Mandarin World's #1 University Deep-Learning & GenAI Lecturer` | Taipei, Taiwan (`NTU`) | [YouTube (`220k+` subs — full NTU ML/GenAI lectures!)](https://www.youtube.com/@HungyiLeeNTU) · [Web (`speech.ee.ntu.edu.tw/~hylee`)](https://speech.ee.ntu.edu.tw/~hylee/) | Self-supervised speech (`SUPERB` benchmark!) and legendary open-access Mandarin university lectures on LLMs & Agents. |
 | `3` | **Audrey Tang** | `⚖️ Safety, Security & Governance Critic` | `Plurality, Civic Democracy & Open-Source Governance Pioneer` | Taipei, Taiwan | [Bluesky](https://bsky.app/profile/audreyt.org) · [X `@audreyt`](https://x.com/audreyt) · [GitHub (`audreyt`)](https://github.com/audreyt) · [Web (`plurality.net`)](https://www.plurality.net/) | *Plurality* (with Glen Weyl), `Alignment Assemblies` civic deliberation AI, and offline edge democratic tooling. |
 | `4` | **MediaTek (`Rick Tsai` & `MediaTek Research` — `Breeze` LLM & `Dimensity` Edge NPU)** | `🛠️ Pragmatic Builder & Educator` | `On-Device Smartphone/Edge NPU Giant` | Hsinchu, Taiwan / Cambridge | [Hugging Face (`MediaTek-Research` — `Breeze`)](https://huggingface.co/MediaTek-Research) · [Web (`mediatek.com`)](https://www.mediatek.com/) | `APU` low-power NPUs inside `2B+/yr` edge/mobile/IoT chips, `NVIDIA GB10` (`DGX Spark`) CPU co-design, and open Traditional Chinese `Breeze` models! |
-| `5` | **Appier (`Dr. Chih-Han Yu` & `Prof. Hsuan-Tien Lin` Chief AI Scientist)** | `🛠️ Pragmatic Builder & Educator` | `Publicly Listed Enterprise Predictive AI Unicorn` | Taipei, Taiwan (`TSE: 4180`) | [LinkedIn (`Chih-Han Yu`)](https://www.linkedin.com/in/chihhanyu/) · [Web (`appier.com`)](https://www.appier.com/) | Harvard robotics PhD (`Yu`) + `NTU` Coursera ML legend (`Prof. Hsuan-Tien Lin` — multiple KDD Cup World Champion!) scaling profitable B2B AI across APAC. |
-| `6` | **Chien-Yao Wang & Dr. Hong-Yuan Mark Liao (`Academia Sinica IIS` — `YOLOv4` / `YOLOv7` / `YOLOv9`!)** | `🛠️ Pragmatic Builder & Educator` | `Creators of Modern Real-Time YOLO Edge Object Detection` | Taipei, Taiwan (`Academia Sinica`) | [GitHub (`WongKinYiu/yolov9` — `10k+` stars)](https://github.com/WongKinYiu/yolov9) · [Scholar (`Mark Liao` — `60k+` citations)](https://scholar.google.com/citations?user=p9-5uKAAAAAJ) | `CSPNet`, `YOLOv4`, `YOLOv7`, and `YOLOv9` (`PGI`) real-time object detection running at hundreds of FPS on tiny edge hardware! |
-| `7` | **Prof. Yun-Nung (Vivian) Chen (`MiuLab — NTU`)** | `🛠️ Pragmatic Builder & Educator` | `Conversational Dialogue & Reasoning Researcher` | Taipei, Taiwan (`NTU CSIE`) | [Web (`vivianchen.idv.tw`)](https://www.csie.ntu.edu.tw/~yvchen/) · [YouTube](https://www.youtube.com/@VivianNTUCSIE) | Spoken dialogue state tracking, tool-using agents, and faithfulness evaluation. |
-| `8` | **Yen-Ting Lin, PhD (`Taiwan-LLM` — `MiuLab NTU`)** | `🔓 Open-Weight & Sovereign Champion` | `Creator of Open Taiwan-LLM` | Taipei, Taiwan | [X `@ytlin_tw`](https://x.com/ytlin_tw) · [GitHub (`MiuLab/Taiwan-LLM`)](https://github.com/MiuLab/Taiwan-LLM) · [Hugging Face (`yentinglin`)](https://huggingface.co/yentinglin) | Open-weight `Llama-3-Taiwan` Traditional Chinese models downloaded hundreds of thousands of times. |
+| `5` | **Appier (`Dr. Chih-Han Yu` & `Prof. Hsuan-Tien Lin` Chief AI Scientist)** | `🛠️ Pragmatic Builder & Educator` | `Publicly Listed Enterprise Predictive AI Unicorn` | Taipei, Taiwan (`TSE: 4180`) | [Appier](https://www.appier.com) | Harvard robotics PhD (`Yu`) + `NTU` Coursera ML legend (`Prof. Hsuan-Tien Lin` — multiple KDD Cup World Champion!) scaling profitable B2B AI across APAC. |
+| `6` | **Chien-Yao Wang & Dr. Hong-Yuan Mark Liao (`Academia Sinica IIS` — `YOLOv4` / `YOLOv7` / `YOLOv9`!)** | `🛠️ Pragmatic Builder & Educator` | `Creators of Modern Real-Time YOLO Edge Object Detection` | Taipei, Taiwan (`Academia Sinica`) | [GitHub (`WongKinYiu/yolov9` — `10k+` stars)](https://github.com/WongKinYiu/yolov9) | `CSPNet`, `YOLOv4`, `YOLOv7`, and `YOLOv9` (`PGI`) real-time object detection running at hundreds of FPS on tiny edge hardware! |
+| `7` | **Prof. Yun-Nung (Vivian) Chen (`MiuLab — NTU`)** | `🛠️ Pragmatic Builder & Educator` | `Conversational Dialogue & Reasoning Researcher` | Taipei, Taiwan (`NTU CSIE`) | [Web (`vivianchen.idv.tw`)](https://www.csie.ntu.edu.tw/~yvchen/) · [YouTube](https://www.youtube.com/@YunNungVivianChen) | Spoken dialogue state tracking, tool-using agents, and faithfulness evaluation. |
+| `8` | **Yen-Ting Lin, PhD (`Taiwan-LLM` — `MiuLab NTU`)** | `🔓 Open-Weight & Sovereign Champion` | `Creator of Open Taiwan-LLM` | Taipei, Taiwan | [GitHub (`MiuLab/Taiwan-LLM`)](https://github.com/MiuLab/Taiwan-LLM) · [Hugging Face (`yentinglin`)](https://huggingface.co/yentinglin) | Open-weight `Llama-3-Taiwan` Traditional Chinese models downloaded hundreds of thousands of times. |
 | `9` | **Simon Liu (`Google Developer Expert AI Taiwan`)** | `🛠️ Pragmatic Builder & Educator` | `Taiwanese Agentic & Local-LLM Community Speaker` | Taipei, Taiwan | [LinkedIn (`Simon Liu`)](https://www.linkedin.com/in/simonliuyuwei/) · [Medium](https://simonliuyuwei.medium.com/) | Weekly Traditional Chinese tutorials on MCP servers, RAG, and multi-agent frameworks. |
 
 ---
@@ -50,7 +50,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Open Sovereign & Medical AI Pioneer`
 - **Where They Are Based:** Taipei, Taiwan
-- **Where to Follow (Platforms & Links):** [X `@ethantu`](https://x.com/ethantu) · [LinkedIn](https://www.linkedin.com/in/ethantu/) · [Web (`ailabs.tw`)](https://ailabs.tw/)
+- **Where to Follow (Platforms & Links):** [Taiwan AI Labs](https://ailabs.tw)
 - **What They Publish & Report About:** `FedGPT` on-premise sovereign Traditional Chinese LLM, clinical MRI/chest radiology AI, and anti-cognitive-warfare media forensics (`Infodemic`).
 - **Why They Are Important / Top Voice:** Founded Taiwan's historic `PTT` bulletin board and Asia's premier independent non-cloud sovereign AI lab.
 
@@ -82,7 +82,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Publicly Listed Enterprise Predictive AI Unicorn`
 - **Where They Are Based:** Taipei, Taiwan (`TSE: 4180`)
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Chih-Han Yu`)](https://www.linkedin.com/in/chihhanyu/) · [Web (`appier.com`)](https://www.appier.com/)
+- **Where to Follow (Platforms & Links):** [Appier](https://www.appier.com)
 - **What They Publish & Report About:** Harvard robotics PhD (`Yu`) + `NTU` Coursera ML legend (`Prof. Hsuan-Tien Lin` — multiple KDD Cup World Champion!) scaling profitable B2B AI across APAC.
 - **Why They Are Important / Top Voice:** Rare Taiwanese software-first AI unicorn trading profitably on the Tokyo Stock Exchange.
 
@@ -90,7 +90,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Creators of Modern Real-Time YOLO Edge Object Detection`
 - **Where They Are Based:** Taipei, Taiwan (`Academia Sinica`)
-- **Where to Follow (Platforms & Links):** [GitHub (`WongKinYiu/yolov9` — `10k+` stars)](https://github.com/WongKinYiu/yolov9) · [Scholar (`Mark Liao` — `60k+` citations)](https://scholar.google.com/citations?user=p9-5uKAAAAAJ)
+- **Where to Follow (Platforms & Links):** [GitHub (`WongKinYiu/yolov9` — `10k+` stars)](https://github.com/WongKinYiu/yolov9)
 - **What They Publish & Report About:** `CSPNet`, `YOLOv4`, `YOLOv7`, and `YOLOv9` (`PGI`) real-time object detection running at hundreds of FPS on tiny edge hardware!
 - **Why They Are Important / Top Voice:** Taiwan's `Academia Sinica` team wrote the exact `YOLO` vision backbones running in millions of cameras and robots worldwide!
 
@@ -98,7 +98,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Conversational Dialogue & Reasoning Researcher`
 - **Where They Are Based:** Taipei, Taiwan (`NTU CSIE`)
-- **Where to Follow (Platforms & Links):** [Web (`vivianchen.idv.tw`)](https://www.csie.ntu.edu.tw/~yvchen/) · [YouTube](https://www.youtube.com/@VivianNTUCSIE)
+- **Where to Follow (Platforms & Links):** [Web (`vivianchen.idv.tw`)](https://www.csie.ntu.edu.tw/~yvchen/) · [YouTube](https://www.youtube.com/@YunNungVivianChen)
 - **What They Publish & Report About:** Spoken dialogue state tracking, tool-using agents, and faithfulness evaluation.
 - **Why They Are Important / Top Voice:** Rising academic star training Taipei's top NLP engineers.
 
@@ -106,7 +106,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Creator of Open Taiwan-LLM`
 - **Where They Are Based:** Taipei, Taiwan
-- **Where to Follow (Platforms & Links):** [X `@ytlin_tw`](https://x.com/ytlin_tw) · [GitHub (`MiuLab/Taiwan-LLM`)](https://github.com/MiuLab/Taiwan-LLM) · [Hugging Face (`yentinglin`)](https://huggingface.co/yentinglin)
+- **Where to Follow (Platforms & Links):** [GitHub (`MiuLab/Taiwan-LLM`)](https://github.com/MiuLab/Taiwan-LLM) · [Hugging Face (`yentinglin`)](https://huggingface.co/yentinglin)
 - **What They Publish & Report About:** Open-weight `Llama-3-Taiwan` Traditional Chinese models downloaded hundreds of thousands of times.
 - **Why They Are Important / Top Voice:** Active open-source builder on X, GitHub & Hugging Face.
 

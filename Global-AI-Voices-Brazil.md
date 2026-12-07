@@ -32,17 +32,17 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Rodrigo Nogueira (`UNICAMP` / `Maritaca AI` — `Sabiá`)** | `🔓 Open-Weight & Sovereign Champion` | `Portuguese Sovereign LLM Founder / Professor` | Campinas, SP, Brazil | [LinkedIn](https://www.linkedin.com/in/rodrigo-nogueira-3a481529/) · [X `@rod_nogueira`](https://x.com/rod_nogueira) · [Web (`maritaca.ai`)](https://www.maritaca.ai/) | Pioneered neural document reranking (`monoBERT`/`monoT5`) and built `Sabiá` — Brazil's flagship Portuguese LLM family. |
-| `2` | **Cesar Gon (`CI&T` — `CI&T FLOW`)** | `🛠️ Pragmatic Builder & Educator` | `Enterprise AI Transformation Founder` | Campinas, SP / Global (`NYSE: CINT`) | [LinkedIn](https://www.linkedin.com/in/cesargon/) · [Web (`ciandt.com`)](https://ciandt.com/) | Scaling AI-augmented software engineering (`CI&T FLOW`) across `6,000+` engineers and global enterprises. |
-| `3` | **Prof. Fabio Cozman (`C4AI — USP`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Credal Networks & Probabilistic-Logical AI Director` | São Paulo, Brazil (`Universidade de São Paulo`) | [Web (`c4ai.inova.usp.br`)](https://c4ai.inova.usp.br/) · [Scholar](https://scholar.google.com/citations?user=6O9bQycAAAAJ) | Imprecise probabilities, Bayesian/credal logic (`AI 3.0`), and Director of USP's `Center for Artificial Intelligence (C4AI)`. |
-| `4` | **Prof. Anderson Rocha (`Recod.ai — UNICAMP`)** | `🛠️ Pragmatic Builder & Educator` | `Deepfake Forensics & Multimodal AI Pioneer` | Campinas, SP, Brazil | [LinkedIn](https://www.linkedin.com/in/anderson-rocha-unicamp/) · [Web (`recod.ic.unicamp.br`)](https://recod.ic.unicamp.br/) | Digital media forensics, synthetic deepfake detection, and medical pathology vision. |
-| `5` | **Dr. Edson Amaro Jr. (`Hospital Israelita Albert Einstein`)** | `🛠️ Pragmatic Builder & Educator` | `Clinical & Diagnostic AI Pioneer` | São Paulo, Brazil | [LinkedIn](https://www.linkedin.com/in/edson-amaro-jr-1001/) · [Web (`einstein.br`)](https://www.einstein.br/) | Validated hospital radiology, ICU sepsis prediction, and tropical-disease diagnostic AI across Brazilian healthcare (`SUS`). |
+| `1` | **Rodrigo Nogueira (`UNICAMP` / `Maritaca AI` — `Sabiá`)** | `🔓 Open-Weight & Sovereign Champion` | `Portuguese Sovereign LLM Founder / Professor` | Campinas, SP, Brazil | [Website](https://sites.google.com/site/rodrigofrassettonogueira/) · [Web (`maritaca.ai`)](https://www.maritaca.ai/) | Pioneered neural document reranking (`monoBERT`/`monoT5`) and built `Sabiá` — Brazil's flagship Portuguese LLM family. |
+| `2` | **Cesar Gon (`CI&T` — `CI&T FLOW`)** | `🛠️ Pragmatic Builder & Educator` | `Enterprise AI Transformation Founder` | Campinas, SP / Global (`NYSE: CINT`) | [Website](https://www.ciandt.com) · [Web (`ciandt.com`)](https://ciandt.com/) | Scaling AI-augmented software engineering (`CI&T FLOW`) across `6,000+` engineers and global enterprises. |
+| `3` | **Prof. Fabio Cozman (`C4AI — USP`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Credal Networks & Probabilistic-Logical AI Director` | São Paulo, Brazil (`Universidade de São Paulo`) | [Web (`c4ai.inova.usp.br`)](https://c4ai.inova.usp.br/) · [DBLP](https://dblp.org/pid/g/FabioGagliardiCozman.html) | Imprecise probabilities, Bayesian/credal logic (`AI 3.0`), and Director of USP's `Center for Artificial Intelligence (C4AI)`. |
+| `4` | **Prof. Anderson Rocha (`Recod.ai — UNICAMP`)** | `🛠️ Pragmatic Builder & Educator` | `Deepfake Forensics & Multimodal AI Pioneer` | Campinas, SP, Brazil | [Academic Page](https://www.ic.unicamp.br/~rocha/) · [Web (`recod.ic.unicamp.br`)](https://recod.ic.unicamp.br/) | Digital media forensics, synthetic deepfake detection, and medical pathology vision. |
+| `5` | **Dr. Edson Amaro Jr. (`Hospital Israelita Albert Einstein`)** | `🛠️ Pragmatic Builder & Educator` | `Clinical & Diagnostic AI Pioneer` | São Paulo, Brazil | [ORCID](https://orcid.org/0000-0002-5889-1382) · [Web (`einstein.br`)](https://www.einstein.br/) | Validated hospital radiology, ICU sepsis prediction, and tropical-disease diagnostic AI across Brazilian healthcare (`SUS`). |
 | `6` | **Filipe Deschamps** | `🔓 Open-Weight & Sovereign Champion` | `Brazilian Developer & AI Educator` | Brazil | [YouTube (`1M+` subs)](https://www.youtube.com/@FilipeDeschamps) · [GitHub (`filipedeschamps`)](https://github.com/filipedeschamps) · [TabNews](https://www.tabnews.com.br/) | Software architecture, open-source LLM workflows, and high-signal daily tech newsletter for Brazilian engineers. |
 | `7` | **Mario Filho (`Kaggle Grandmaster`)** | `🛠️ Pragmatic Builder & Educator` | `Applied Tabular & Forecasting ML Educator` | Brazil | [YouTube](https://www.youtube.com/@MarioFilhoML) · [LinkedIn](https://www.linkedin.com/in/mariofilho/) · [X `@mariofilhoml`](https://x.com/mariofilhoml) | Gradient boosting (`XGBoost`/`LightGBM`), time-series forecasting, and real-world business ML without LLM hype. |
-| `8` | **Prof. Virgílio Almeida (`UFMG` & Harvard Berkman Klein)** | `⚖️ Safety, Security & Governance Critic` | `Algorithmic Governance & Public Policy Leader` | Belo Horizonte, MG, Brazil | [Scholar](https://scholar.google.com/citations?user=5N6h05kAAAAJ) | National Brazilian AI regulation (`PL 2338`), digital platform accountability, and Global South sovereignty. |
-| `9` | **Tractian (`Igor Marinelli` & `Gabriel Lameirinhas`)** | `🛠️ Pragmatic Builder & Educator` | `Industrial IoT Sensor + Predictive Maintenance Unicorn` | São Paulo, Brazil / Atlanta | [LinkedIn (`Igor Marinelli`)](https://www.linkedin.com/in/igormarinelli/) · [Web (`tractian.com`)](https://tractian.com/) | Edge vibration/acoustic sensors + physics-informed fault diagnosis (`Smart Trac`) for heavy factory motors & machines. |
+| `8` | **Prof. Virgílio Almeida (`UFMG` & Harvard Berkman Klein)** | `⚖️ Safety, Security & Governance Critic` | `Algorithmic Governance & Public Policy Leader` | Belo Horizonte, MG, Brazil | [Scholar](https://scholar.google.com/citations?user=sPKpIPwAAAAJ) | National Brazilian AI regulation (`PL 2338`), digital platform accountability, and Global South sovereignty. |
+| `9` | **Tractian (`Igor Marinelli` & `Gabriel Lameirinhas`)** | `🛠️ Pragmatic Builder & Educator` | `Industrial IoT Sensor + Predictive Maintenance Unicorn` | São Paulo, Brazil / Atlanta | [LinkedIn (`Igor Marinelli`)](https://www.linkedin.com/in/igmarinelli/) · [Web (`tractian.com`)](https://tractian.com/) | Edge vibration/acoustic sensors + physics-informed fault diagnosis (`Smart Trac`) for heavy factory motors & machines. |
 | `10` | **Lucas Montano (`Canal Lucas Montano`)** | `🛠️ Pragmatic Builder & Educator` | `Brazilian Mobile/Edge & AI Engineer Creator` | Brazil / Netherlands | [YouTube (`400k+` subs)](https://www.youtube.com/@LucasMontano) · [X `@lucas_montano`](https://x.com/lucas_montano) · [GitHub (`lucasmontano`)](https://github.com/lucasmontano) | Hands-on coding experiments, on-device inference, and sober developer commentary in Portuguese. |
-| `11` | **Jayr Alencar Pereira, PhD (`Maritaca` / `UFCA` Brazilian Open NLP)** | `🛠️ Pragmatic Builder & Educator` | `Open Portuguese RAG & Evaluation Researcher` | Brazil | [LinkedIn](https://www.linkedin.com/in/jayr-alencar/) · [Hugging Face (`jayr-alencar`)](https://huggingface.co/) | Portuguese retrieval benchmarks and small language model efficiency. |
+| `11` | **Jayr Alencar Pereira, PhD (`Maritaca` / `UFCA` Brazilian Open NLP)** | `🛠️ Pragmatic Builder & Educator` | `Open Portuguese RAG & Evaluation Researcher` | Brazil | [Hugging Face (`maritaca-ai`)](https://huggingface.co/maritaca-ai) · [GitHub (`jayralencar`)](https://github.com/jayralencar) | Portuguese retrieval benchmarks and small language model efficiency. |
 
 ---
 
@@ -52,7 +52,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Portuguese Sovereign LLM Founder / Professor`
 - **Where They Are Based:** Campinas, SP, Brazil
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/rodrigo-nogueira-3a481529/) · [X `@rod_nogueira`](https://x.com/rod_nogueira) · [Web (`maritaca.ai`)](https://www.maritaca.ai/)
+- **Where to Follow (Platforms & Links):** [Website](https://sites.google.com/site/rodrigofrassettonogueira/) · [Web (`maritaca.ai`)](https://www.maritaca.ai/)
 - **What They Publish & Report About:** Pioneered neural document reranking (`monoBERT`/`monoT5`) and built `Sabiá` — Brazil's flagship Portuguese LLM family.
 - **Why They Are Important / Top Voice:** Proved domain-adapted Brazilian Portuguese models beat larger generic English models on Brazilian bar/medical exams at fraction of cost.
 
@@ -60,7 +60,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Enterprise AI Transformation Founder`
 - **Where They Are Based:** Campinas, SP / Global (`NYSE: CINT`)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/cesargon/) · [Web (`ciandt.com`)](https://ciandt.com/)
+- **Where to Follow (Platforms & Links):** [Website](https://www.ciandt.com) · [Web (`ciandt.com`)](https://ciandt.com/)
 - **What They Publish & Report About:** Scaling AI-augmented software engineering (`CI&T FLOW`) across `6,000+` engineers and global enterprises.
 - **Why They Are Important / Top Voice:** Leading Brazilian executive voice on measurable enterprise software productivity.
 
@@ -68,7 +68,7 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Credal Networks & Probabilistic-Logical AI Director`
 - **Where They Are Based:** São Paulo, Brazil (`Universidade de São Paulo`)
-- **Where to Follow (Platforms & Links):** [Web (`c4ai.inova.usp.br`)](https://c4ai.inova.usp.br/) · [Scholar](https://scholar.google.com/citations?user=6O9bQycAAAAJ)
+- **Where to Follow (Platforms & Links):** [Web (`c4ai.inova.usp.br`)](https://c4ai.inova.usp.br/) · [DBLP](https://dblp.org/pid/g/FabioGagliardiCozman.html)
 - **What They Publish & Report About:** Imprecise probabilities, Bayesian/credal logic (`AI 3.0`), and Director of USP's `Center for Artificial Intelligence (C4AI)`.
 - **Why They Are Important / Top Voice:** Brazil's foremost academic authority uniting formal uncertainty logic with Portuguese NLP & ocean/energy AI.
 
@@ -76,7 +76,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Deepfake Forensics & Multimodal AI Pioneer`
 - **Where They Are Based:** Campinas, SP, Brazil
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/anderson-rocha-unicamp/) · [Web (`recod.ic.unicamp.br`)](https://recod.ic.unicamp.br/)
+- **Where to Follow (Platforms & Links):** [Academic Page](https://www.ic.unicamp.br/~rocha/) · [Web (`recod.ic.unicamp.br`)](https://recod.ic.unicamp.br/)
 - **What They Publish & Report About:** Digital media forensics, synthetic deepfake detection, and medical pathology vision.
 - **Why They Are Important / Top Voice:** IEEE Fellow & former Microsoft Research Faculty Fellow leading forensic AI integrity in Latin America.
 
@@ -84,7 +84,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Clinical & Diagnostic AI Pioneer`
 - **Where They Are Based:** São Paulo, Brazil
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/edson-amaro-jr-1001/) · [Web (`einstein.br`)](https://www.einstein.br/)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0002-5889-1382) · [Web (`einstein.br`)](https://www.einstein.br/)
 - **What They Publish & Report About:** Validated hospital radiology, ICU sepsis prediction, and tropical-disease diagnostic AI across Brazilian healthcare (`SUS`).
 - **Why They Are Important / Top Voice:** Runs Latin America's premier clinical AI validation & hospital data-science center.
 
@@ -108,7 +108,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Algorithmic Governance & Public Policy Leader`
 - **Where They Are Based:** Belo Horizonte, MG, Brazil
-- **Where to Follow (Platforms & Links):** [Scholar](https://scholar.google.com/citations?user=5N6h05kAAAAJ)
+- **Where to Follow (Platforms & Links):** [Scholar](https://scholar.google.com/citations?user=sPKpIPwAAAAJ)
 - **What They Publish & Report About:** National Brazilian AI regulation (`PL 2338`), digital platform accountability, and Global South sovereignty.
 - **Why They Are Important / Top Voice:** Member of the Brazilian Academy of Sciences advising national AI legislation.
 
@@ -116,7 +116,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Industrial IoT Sensor + Predictive Maintenance Unicorn`
 - **Where They Are Based:** São Paulo, Brazil / Atlanta
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Igor Marinelli`)](https://www.linkedin.com/in/igormarinelli/) · [Web (`tractian.com`)](https://tractian.com/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Igor Marinelli`)](https://www.linkedin.com/in/igmarinelli/) · [Web (`tractian.com`)](https://tractian.com/)
 - **What They Publish & Report About:** Edge vibration/acoustic sensors + physics-informed fault diagnosis (`Smart Trac`) for heavy factory motors & machines.
 - **Why They Are Important / Top Voice:** Brazilian industrial-AI unicorn proving **sensor physics + deterministic fault models** win on factory floors!
 
@@ -132,6 +132,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Open Portuguese RAG & Evaluation Researcher`
 - **Where They Are Based:** Brazil
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/jayr-alencar/) · [Hugging Face (`jayr-alencar`)](https://huggingface.co/)
+- **Where to Follow (Platforms & Links):** [Hugging Face (`maritaca-ai`)](https://huggingface.co/maritaca-ai) · [GitHub (`jayralencar`)](https://github.com/jayralencar)
 - **What They Publish & Report About:** Portuguese retrieval benchmarks and small language model efficiency.
 - **Why They Are Important / Top Voice:** Active academic-practitioner voice on Brazilian LinkedIn.

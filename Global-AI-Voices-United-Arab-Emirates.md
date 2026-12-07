@@ -32,13 +32,13 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **H.E. Omar Sultan Al Olama** | `⚖️ Safety, Security & Governance Critic` | `World's First Minister of State for AI` | Dubai / Abu Dhabi, UAE | [X `@OmarSAlolama`](https://x.com/OmarSAlolama) · [LinkedIn](https://www.linkedin.com/in/omar-sultan-al-olama-88547814b/) · [Web (`ai.gov.ae`)](https://ai.gov.ae/) | National AI adoption (`73.3%` global #1), civil-service AIupskilling, agile regulatory sandboxes, and global compute diplomacy. |
-| `2` | **Faisal Al Bannai (`ATRC` / `AI71`) & Dr. Najwa Aaraj (`TII`)** | `🔓 Open-Weight & Sovereign Champion` | `Sovereign Open-Weight Falcon Architects` | Abu Dhabi, UAE (`TII`) | [Web (`tii.ae`)](https://www.tii.ae/) · [Hugging Face (`tiiuae` — `Falcon`)](https://huggingface.co/tiiuae) · [LinkedIn (`Dr. Najwa Aaraj`)](https://www.linkedin.com/in/najwa-aaraj-6585257/) | `Falcon` (`Falcon-40B/180B`, `Falcon-Mamba` SSM, `Falcon-3` compact laptop/CPU models!) under permissive open licenses. |
-| `3` | **Dr. Hakim Hacid (`TII` Chief Researcher AI)** | `🔓 Open-Weight & Sovereign Champion` | `Open Foundation & State-Space Model Leader` | Abu Dhabi, UAE | [LinkedIn](https://www.linkedin.com/in/hakimhacid/) · [Hugging Face (`tiiuae`)](https://huggingface.co/tiiuae) | `Falcon-Mamba-7B` (linear-memory non-Transformer SSM) and `RefinedWeb` clean dataset engineering. |
+| `1` | **H.E. Omar Sultan Al Olama** | `⚖️ Safety, Security & Governance Critic` | `World's First Minister of State for AI` | Dubai / Abu Dhabi, UAE | [X `@OmarSAlolama`](https://x.com/OmarSAlolama) · [LinkedIn](https://www.linkedin.com/in/omar-sultan-alolama-305b8366/) · [Web (`ai.gov.ae`)](https://ai.gov.ae/) | National AI adoption (`73.3%` global #1), civil-service AIupskilling, agile regulatory sandboxes, and global compute diplomacy. |
+| `2` | **Faisal Al Bannai (`ATRC` / `AI71`) & Dr. Najwa Aaraj (`TII`)** | `🔓 Open-Weight & Sovereign Champion` | `Sovereign Open-Weight Falcon Architects` | Abu Dhabi, UAE (`TII`) | [Web (`tii.ae`)](https://www.tii.ae/) · [Hugging Face (`tiiuae` — `Falcon`)](https://huggingface.co/tiiuae) · [TII Leadership (About Us)](https://www.tii.ae/about-us) | `Falcon` (`Falcon-40B/180B`, `Falcon-Mamba` SSM, `Falcon-3` compact laptop/CPU models!) under permissive open licenses. |
+| `3` | **Dr. Hakim Hacid (`TII` Chief Researcher AI)** | `🔓 Open-Weight & Sovereign Champion` | `Open Foundation & State-Space Model Leader` | Abu Dhabi, UAE | [Hugging Face (`tiiuae`)](https://huggingface.co/tiiuae) | `Falcon-Mamba-7B` (linear-memory non-Transformer SSM) and `RefinedWeb` clean dataset engineering. |
 | `4` | **Peng Xiao & G42 (`Core42` / `Inception` / `Khazna`)** | `🔓 Open-Weight & Sovereign Champion` | `Sovereign Cloud, Grid & Arabic AI Group` | Abu Dhabi, UAE | [LinkedIn (`G42`)](https://www.linkedin.com/company/g42ai/) · [Web (`g42.ai`)](https://www.g42.ai/) | `Jais` open Arabic LLMs (`Inception`), `Khazna` gigawatt data centers, and `Stargate UAE` clean-energy AI compute. |
-| `5` | **Prof. Eric Xing (`President, MBZUAI`)** | `🛠️ Pragmatic Builder & Educator` | `Distributed ML & Dedicated AI University President` | Masdar City, Abu Dhabi (`MBZUAI`) | [LinkedIn](https://www.linkedin.com/in/eric-xing-b516728/) · [X `@EricXing1`](https://x.com/EricXing1) · [Web (`mbzuai.ac.ae`)](https://mbzuai.ac.ae/) | World's first graduate-level research university dedicated 100% to AI (`MBZUAI`), `K2-65B` transparent open LLM, and `BioMap`. |
+| `5` | **Prof. Eric Xing (`President, MBZUAI`)** | `🛠️ Pragmatic Builder & Educator` | `Distributed ML & Dedicated AI University President` | Masdar City, Abu Dhabi (`MBZUAI`) | [LinkedIn](https://www.linkedin.com/in/eric-xing-b34a0b/) · [Web (`mbzuai.ac.ae`)](https://mbzuai.ac.ae/) | World's first graduate-level research university dedicated 100% to AI (`MBZUAI`), `K2-65B` transparent open LLM, and `BioMap`. |
 | `6` | **Prof. Timothy Baldwin (`MBZUAI` Provost)** | `🛠️ Pragmatic Builder & Educator` | `NLP & Multilingual Evaluation Leader` | Abu Dhabi, UAE | [Scholar (`35k+` citations)](https://scholar.google.com/citations?user=wjBD1dkAAAAJ) · [Web (`MBZUAI NLP`)](https://mbzuai.ac.ae/) | `Jais` & `Nanda` Hindi/Arabic open models, factuality detection, and former President of ACL. |
-| `7` | **Dr. Ebtesam Almazrouei (`AIE3` / UN AI Advisory)** | `🔓 Open-Weight & Sovereign Champion` | `Emirati Sovereign AI Leader` | Abu Dhabi, UAE | [LinkedIn](https://www.linkedin.com/in/ebtesam-almazrouei/) · [X `@EbtesamMazrouei`](https://x.com/EbtesamMazrouei) | Executive Director / Acting Chief AI Researcher during original `Falcon` launches and Chair of UN `AI for Good` Impact Initiative. |
+| `7` | **Dr. Ebtesam Almazrouei (`AIE3` / UN AI Advisory)** | `🔓 Open-Weight & Sovereign Champion` | `Emirati Sovereign AI Leader` | Abu Dhabi, UAE | [Web (`AIE3`)](https://aie3.ai/) · [UN AI Advisory Body](https://www.un.org/en/ai-advisory-body) | Executive Director / Acting Chief AI Researcher during original `Falcon` launches and Chair of UN `AI for Good` Impact Initiative. |
 | `8` | **Andrew Jackson / Ashish Koshy (`Inception` — `Jais`)** | `🛠️ Pragmatic Builder & Educator` | `Enterprise Arabic & Applied Agents` | Abu Dhabi, UAE | [Hugging Face (`inceptionai`)](https://huggingface.co/inceptionai) · [Web (`inceptionai.ai`)](https://www.inceptionai.ai/) | `Jais` (`13B`–`70B`) open Arabic-English foundation models serving `400M+` Arabic speakers. |
 | `9` | **Space42 (`Bayanat` + `Yahsat` — `Hasan Al Hosani`)** | `🔓 Open-Weight & Sovereign Champion` | `Geospatial Satellite & Autonomous Mobility AI` | Abu Dhabi, UAE | [Web (`space42.ai`)](https://space42.ai/) · [LinkedIn](https://www.linkedin.com/company/space42ai/) | Earth-observation SAR satellites + autonomous `TXAI` robo-taxi mapping in Abu Dhabi. |
 | `10` | **Presight AI (`Thomas Pramotedham`)** | `🛠️ Pragmatic Builder & Educator` | `Public-Sector, Smart-City & Grid Analytics` | Abu Dhabi, UAE | [Web (`presight.ai`)](https://www.presight.ai/) · [LinkedIn](https://www.linkedin.com/company/presight-ai/) | National grid, emergency response, and customs analytics deployed across MENA & Central Asia. |
@@ -52,7 +52,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `World's First Minister of State for AI`
 - **Where They Are Based:** Dubai / Abu Dhabi, UAE
-- **Where to Follow (Platforms & Links):** [X `@OmarSAlolama`](https://x.com/OmarSAlolama) · [LinkedIn](https://www.linkedin.com/in/omar-sultan-al-olama-88547814b/) · [Web (`ai.gov.ae`)](https://ai.gov.ae/)
+- **Where to Follow (Platforms & Links):** [X `@OmarSAlolama`](https://x.com/OmarSAlolama) · [LinkedIn](https://www.linkedin.com/in/omar-sultan-alolama-305b8366/) · [Web (`ai.gov.ae`)](https://ai.gov.ae/)
 - **What They Publish & Report About:** National AI adoption (`73.3%` global #1), civil-service AIupskilling, agile regulatory sandboxes, and global compute diplomacy.
 - **Why They Are Important / Top Voice:** Appointed in 2017 as the world's first dedicated AI Minister; turned UAE into the fastest-adopting AI workforce on Earth.
 
@@ -60,7 +60,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Sovereign Open-Weight Falcon Architects`
 - **Where They Are Based:** Abu Dhabi, UAE (`TII`)
-- **Where to Follow (Platforms & Links):** [Web (`tii.ae`)](https://www.tii.ae/) · [Hugging Face (`tiiuae` — `Falcon`)](https://huggingface.co/tiiuae) · [LinkedIn (`Dr. Najwa Aaraj`)](https://www.linkedin.com/in/najwa-aaraj-6585257/)
+- **Where to Follow (Platforms & Links):** [Web (`tii.ae`)](https://www.tii.ae/) · [Hugging Face (`tiiuae` — `Falcon`)](https://huggingface.co/tiiuae) · [TII Leadership (About Us)](https://www.tii.ae/about-us)
 - **What They Publish & Report About:** `Falcon` (`Falcon-40B/180B`, `Falcon-Mamba` SSM, `Falcon-3` compact laptop/CPU models!) under permissive open licenses.
 - **Why They Are Important / Top Voice:** Proved a Middle Eastern research institute could top the Hugging Face Open LLM Leaderboard.
 
@@ -68,7 +68,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Open Foundation & State-Space Model Leader`
 - **Where They Are Based:** Abu Dhabi, UAE
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/hakimhacid/) · [Hugging Face (`tiiuae`)](https://huggingface.co/tiiuae)
+- **Where to Follow (Platforms & Links):** [Hugging Face (`tiiuae`)](https://huggingface.co/tiiuae)
 - **What They Publish & Report About:** `Falcon-Mamba-7B` (linear-memory non-Transformer SSM) and `RefinedWeb` clean dataset engineering.
 - **Why They Are Important / Top Voice:** Technical architect driving TII's compact, efficient open-weight series.
 
@@ -84,7 +84,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Distributed ML & Dedicated AI University President`
 - **Where They Are Based:** Masdar City, Abu Dhabi (`MBZUAI`)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/eric-xing-b516728/) · [X `@EricXing1`](https://x.com/EricXing1) · [Web (`mbzuai.ac.ae`)](https://mbzuai.ac.ae/)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/eric-xing-b34a0b/) · [Web (`mbzuai.ac.ae`)](https://mbzuai.ac.ae/)
 - **What They Publish & Report About:** World's first graduate-level research university dedicated 100% to AI (`MBZUAI`), `K2-65B` transparent open LLM, and `BioMap`.
 - **Why They Are Important / Top Voice:** Built `MBZUAI` from zero into a top-20 global CS/AI research institution (`CSRankings`) in under five years.
 
@@ -100,7 +100,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Emirati Sovereign AI Leader`
 - **Where They Are Based:** Abu Dhabi, UAE
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/ebtesam-almazrouei/) · [X `@EbtesamMazrouei`](https://x.com/EbtesamMazrouei)
+- **Where to Follow (Platforms & Links):** [Web (`AIE3`)](https://aie3.ai/) · [UN AI Advisory Body](https://www.un.org/en/ai-advisory-body)
 - **What They Publish & Report About:** Executive Director / Acting Chief AI Researcher during original `Falcon` launches and Chair of UN `AI for Good` Impact Initiative.
 - **Why They Are Important / Top Voice:** Inspiring Emirati scientist voice on global multilateral AI stages.
 

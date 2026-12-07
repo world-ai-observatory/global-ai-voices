@@ -32,15 +32,15 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Jeremy Howard (`fast.ai` & `Answer.AI`)** | `🛠️ Pragmatic Builder & Educator` | `Practical Deep Learning Democratizer & Coding-Agent Builder` | Brisbane, Queensland, Australia | [X `@jeremyphoward`](https://x.com/jeremyphoward) · [Bluesky](https://bsky.app/profile/jeremy.fast.ai) · [GitHub (`AnswerDotAI`)](https://github.com/AnswerDotAI) · [Web (`fast.ai` / `answer.ai`)](https://www.answer.ai/) | Co-invented **`ULMFiT`** (2018 — universal language model fine-tuning that directly sparked the pretrain-finetune LLM paradigm!), `fast.ai`, `Solveit` human-amplifying coding (`P9 HAIR`!), and `ModernBERT`. |
+| `1` | **Jeremy Howard (`fast.ai` & `Answer.AI`)** | `🛠️ Pragmatic Builder & Educator` | `Practical Deep Learning Democratizer & Coding-Agent Builder` | Brisbane, Queensland, Australia | [X `@jeremyphoward`](https://x.com/jeremyphoward) · [Bluesky](https://bsky.app/profile/howard.fm) · [GitHub (`AnswerDotAI`)](https://github.com/AnswerDotAI) · [Web (`fast.ai` / `answer.ai`)](https://www.answer.ai/) | Co-invented **`ULMFiT`** (2018 — universal language model fine-tuning that directly sparked the pretrain-finetune LLM paradigm!), `fast.ai`, `Solveit` human-amplifying coding (`P9 HAIR`!), and `ModernBERT`. |
 | `2` | **Prof. Toby Walsh (`UNSW Sydney`)** | `⚖️ Safety, Security & Governance Critic` | `Symbolic Constraints, Combinatorial Optimization & Global AI Ethics Author` | Sydney, Australia (`UNSW AI Institute`) | [Bluesky](https://bsky.app/profile/twalsh.bsky.social) · [X `@TobyWalsh`](https://x.com/TobyWalsh) · [Web (`cse.unsw.edu.au/~tw`)](https://www.cse.unsw.edu.au/~tw/) | Constraint programming / SAT (`AI 3.0`), autonomous weapons treaties, and Chief Scientist of UNSW.ai. |
 | `3` | **Australian Institute for Machine Learning (`AIML — University of Adelaide`: `Prof. Simon Lucey` & `Prof. Anton van den Hengel`)** | `🛠️ Pragmatic Builder & Educator` | `3D Geometric Computer Vision Powerhouse` | Adelaide, South Australia (`Lot Fourteen`) | [LinkedIn (`AIML`)](https://www.linkedin.com/company/australian-institute-for-machine-learning/) · [Web (`adelaide.edu.au/aiml`)](https://www.adelaide.edu.au/aiml/) | Visual question answering (`VQA` co-pioneer `van den Hengel`), neural radiance/3D geometry (`Lucey`), and robotic agriculture/space vision. |
-| `4` | **Dr. Liming Zhu (`CSIRO Data61`)** | `⚖️ Safety, Security & Governance Critic` | `Software Engineering for Responsible & Agentic AI` | Sydney, Australia (`CSIRO`) | [LinkedIn](https://www.linkedin.com/in/limingzhu/) · [Scholar](https://scholar.google.com/citations?user=2yC6M8oAAAAJ) · [Web (`csiro.au/data61`)](https://www.csiro.au/en/about/people/business-units/data61) | Architectural design patterns for agentic AI safety, ISO/IEC AI engineering standards, and verifiable guardrails. |
-| `5` | **Peter van der Made (`BrainChip` — `Akida` Neuromorphic Silicon)** | `🛠️ Pragmatic Builder & Educator` | `Event-Based Spiking Neuromorphic Chip Inventor` | Perth, Western Australia (Origin) / Laguna Hills | [Web (`brainchip.com`)](https://brainchip.com/) · [LinkedIn (`BrainChip`)](https://www.linkedin.com/company/brainchip-inc/) | `Akida` digital spiking neuromorphic processor (`AI 4.0`) learning on-chip in milliwatts for space (`NASA`/CubeSats), audio, and industrial vibration. |
+| `4` | **Dr. Liming Zhu (`CSIRO Data61`)** | `⚖️ Safety, Security & Governance Critic` | `Software Engineering for Responsible & Agentic AI` | Sydney, Australia (`CSIRO`) | [LinkedIn](https://www.linkedin.com/in/liming-zhu-0b533a10/) · [Web (`csiro.au/data61`)](https://www.csiro.au/en/about/people/business-units/data61) | Architectural design patterns for agentic AI safety, ISO/IEC AI engineering standards, and verifiable guardrails. |
+| `5` | **Peter van der Made (`BrainChip` — `Akida` Neuromorphic Silicon)** | `🛠️ Pragmatic Builder & Educator` | `Event-Based Spiking Neuromorphic Chip Inventor` | Perth, Western Australia (Origin) / Laguna Hills | [Web (`brainchip.com`)](https://brainchip.com/) · [LinkedIn (`BrainChip`)](https://www.linkedin.com/company/brainchip) | `Akida` digital spiking neuromorphic processor (`AI 4.0`) learning on-chip in milliwatts for space (`NASA`/CubeSats), audio, and industrial vibration. |
 | `6` | **Melanie Perkins, Cliff Obrecht & Cameron Adams (`Canva` + `Leonardo.Ai` — `JJ Fiasson`)** | `🚀 AGI Believer / Scaling Maximalist` | `Design & Creative AI Ecosystem` | Sydney, Australia | [Web (`canva.com`)](https://www.canva.com/) · [Web (`leonardo.ai`)](https://leonardo.ai/) | `Canva Magic Studio` (`200M+` global users) combined with Sydney-founded `Leonardo.Ai` (`Phoenix` controllable creative diffusion). |
-| `7` | **Harrison.ai (`Dr. Aengus Tran` & `Dimitry Tran`)** | `🛠️ Pragmatic Builder & Educator` | `Clinical Radiology & IVF Pathology AI` | Sydney, Australia | [LinkedIn (`Aengus Tran`)](https://www.linkedin.com/in/aengustran/) · [Web (`harrison.ai`)](https://harrison.ai/) | `Annalise.ai` (`124`-finding chest X-ray & head CT clinical decision support used across UK NHS & APAC) and `OpenRad`. |
+| `7` | **Harrison.ai (`Dr. Aengus Tran` & `Dimitry Tran`)** | `🛠️ Pragmatic Builder & Educator` | `Clinical Radiology & IVF Pathology AI` | Sydney, Australia | [Harrison.ai Website](https://harrison.ai/) | `Annalise.ai` (`124`-finding chest X-ray & head CT clinical decision support used across UK NHS & APAC) and `OpenRad`. |
 | `8` | **Prof. Genevieve Bell (`ANU` — `3A Institute`)** | `⚖️ Safety, Security & Governance Critic` | `Cybernetics & Socio-Technical Systems` | Canberra, Australia (`Australian National University`) | [Web (`anu.edu.au`)](https://www.anu.edu.au/) | Reviving Norbert Wiener's **Cybernetics** (feedback loops of humans + machines + physical ecology). |
-| `9` | **Q-CTRL (`Prof. Michael J. Biercuk`)** | `🛠️ Pragmatic Builder & Educator` | `Deterministic Quantum + Physics Control AI (Ironstone Opal)` | Sydney, Australia (`University of Sydney` Spinout) | [LinkedIn (`Michael Biercuk`)](https://www.linkedin.com/in/michaelbiercuk/) · [Web (`q-ctrl.com`)](https://q-ctrl.com/) | AI-driven quantum error suppression and **GPS-free quantum magnetic navigation (`Ironstone Opal`)** for aircraft and maritime vessels! |
+| `9` | **Q-CTRL (`Prof. Michael J. Biercuk`)** | `🛠️ Pragmatic Builder & Educator` | `Deterministic Quantum + Physics Control AI (Ironstone Opal)` | Sydney, Australia (`University of Sydney` Spinout) | [University of Sydney Profile](https://profiles.sydney.edu.au/michael.biercuk) · [Web (`q-ctrl.com`)](https://q-ctrl.com/) | AI-driven quantum error suppression and **GPS-free quantum magnetic navigation (`Ironstone Opal`)** for aircraft and maritime vessels! |
 | `10` | **Distinguished Prof. Jie Lu AO (`AAII — UTS Sydney`)** | `🛠️ Pragmatic Builder & Educator` | `Transfer Learning & Decision Support Systems` | Sydney, Australia (`University of Technology Sydney`) | [Web (`uts.edu.au/aaii`)](https://www.uts.edu.au/research/australian-artificial-intelligence-institute) | Concept-drift adaptation, fuzzy/uncertain decision rules, and emergency logistics. |
 | `11` | **Daniel Bourke (`mrdbourke`)** | `🛠️ Pragmatic Builder & Educator` | `Hands-On PyTorch & Local Vision Creator` | Brisbane, Australia | [YouTube (`200k+` subs)](https://www.youtube.com/@mrdbourke) · [GitHub (`mrdbourke/pytorch-deep-learning` — `12k+` stars)](https://github.com/mrdbourke/pytorch-deep-learning) · [Web (`learnpatch` / `Nutrify`)](https://www.mrdbourke.com/) | Free comprehensive PyTorch textbook/repo and building on-device iOS CoreML food vision from scratch. |
 | `12` | **Sam Witteveen (`@sam_witteveen`)** | `🔓 Open-Weight & Sovereign Champion` | `Google Developer Expert ML & 300k+ YouTube AI Builder` | Melbourne / Singapore APAC | [YouTube (`Sam Witteveen`)](https://www.youtube.com/@samwitteveenai) · [X `@sam_witteveen`](https://x.com/sam_witteveen) · [GitHub](https://github.com/samwit) | Hands-on notebooks testing every new open-weight small model, local runtime, and agent architecture. |
@@ -54,7 +54,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Practical Deep Learning Democratizer & Coding-Agent Builder`
 - **Where They Are Based:** Brisbane, Queensland, Australia
-- **Where to Follow (Platforms & Links):** [X `@jeremyphoward`](https://x.com/jeremyphoward) · [Bluesky](https://bsky.app/profile/jeremy.fast.ai) · [GitHub (`AnswerDotAI`)](https://github.com/AnswerDotAI) · [Web (`fast.ai` / `answer.ai`)](https://www.answer.ai/)
+- **Where to Follow (Platforms & Links):** [X `@jeremyphoward`](https://x.com/jeremyphoward) · [Bluesky](https://bsky.app/profile/howard.fm) · [GitHub (`AnswerDotAI`)](https://github.com/AnswerDotAI) · [Web (`fast.ai` / `answer.ai`)](https://www.answer.ai/)
 - **What They Publish & Report About:** Co-invented **`ULMFiT`** (2018 — universal language model fine-tuning that directly sparked the pretrain-finetune LLM paradigm!), `fast.ai`, `Solveit` human-amplifying coding (`P9 HAIR`!), and `ModernBERT`.
 - **Why They Are Important / Top Voice:** Explicitly champions **Human-AI Reinforcement (`Solveit`)**: using AI in small iterative steps that make the human smarter, rather than deskilling vibe-coding!
 
@@ -78,7 +78,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Software Engineering for Responsible & Agentic AI`
 - **Where They Are Based:** Sydney, Australia (`CSIRO`)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/limingzhu/) · [Scholar](https://scholar.google.com/citations?user=2yC6M8oAAAAJ) · [Web (`csiro.au/data61`)](https://www.csiro.au/en/about/people/business-units/data61)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/liming-zhu-0b533a10/) · [Web (`csiro.au/data61`)](https://www.csiro.au/en/about/people/business-units/data61)
 - **What They Publish & Report About:** Architectural design patterns for agentic AI safety, ISO/IEC AI engineering standards, and verifiable guardrails.
 - **Why They Are Important / Top Voice:** Wrote the literal software-architecture pattern catalogs for safe enterprise AI engineering.
 
@@ -86,7 +86,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Event-Based Spiking Neuromorphic Chip Inventor`
 - **Where They Are Based:** Perth, Western Australia (Origin) / Laguna Hills
-- **Where to Follow (Platforms & Links):** [Web (`brainchip.com`)](https://brainchip.com/) · [LinkedIn (`BrainChip`)](https://www.linkedin.com/company/brainchip-inc/)
+- **Where to Follow (Platforms & Links):** [Web (`brainchip.com`)](https://brainchip.com/) · [LinkedIn (`BrainChip`)](https://www.linkedin.com/company/brainchip)
 - **What They Publish & Report About:** `Akida` digital spiking neuromorphic processor (`AI 4.0`) learning on-chip in milliwatts for space (`NASA`/CubeSats), audio, and industrial vibration.
 - **Why They Are Important / Top Voice:** Pioneered commercial event-based neuromorphic IP out of Western Australia.
 
@@ -102,7 +102,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Clinical Radiology & IVF Pathology AI`
 - **Where They Are Based:** Sydney, Australia
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Aengus Tran`)](https://www.linkedin.com/in/aengustran/) · [Web (`harrison.ai`)](https://harrison.ai/)
+- **Where to Follow (Platforms & Links):** [Harrison.ai Website](https://harrison.ai/)
 - **What They Publish & Report About:** `Annalise.ai` (`124`-finding chest X-ray & head CT clinical decision support used across UK NHS & APAC) and `OpenRad`.
 - **Why They Are Important / Top Voice:** Physician-founded Sydney medical AI unicorn contender.
 
@@ -118,7 +118,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Deterministic Quantum + Physics Control AI (Ironstone Opal)`
 - **Where They Are Based:** Sydney, Australia (`University of Sydney` Spinout)
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Michael Biercuk`)](https://www.linkedin.com/in/michaelbiercuk/) · [Web (`q-ctrl.com`)](https://q-ctrl.com/)
+- **Where to Follow (Platforms & Links):** [University of Sydney Profile](https://profiles.sydney.edu.au/michael.biercuk) · [Web (`q-ctrl.com`)](https://q-ctrl.com/)
 - **What They Publish & Report About:** AI-driven quantum error suppression and **GPS-free quantum magnetic navigation (`Ironstone Opal`)** for aircraft and maritime vessels!
 - **Why They Are Important / Top Voice:** Spectacular fusion of physics equations + deterministic control AI.
 

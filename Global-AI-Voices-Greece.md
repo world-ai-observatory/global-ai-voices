@@ -34,16 +34,16 @@
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
 | `1` | **Prof. Constantinos Daskalakis (`MIT` & `Archimedes Athens`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Game Theory, Equilibrium & ML Pioneer` | Athens, Greece / Cambridge, MA | [Web (`costis.org`)](https://people.csail.mit.edu/costis/) · [Web (`archimedesai.gr`)](https://archimedesai.gr/en/) | Complexity of Nash equilibria, multi-agent game-theoretic learning, and statistical robustness. |
 | `2` | **Prof. Christos Papadimitriou (`Columbia` & `Archimedes Athens`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Computational Complexity & Brain/AI Theorist` | Athens / New York | [Web (`Columbia`)](https://www.cs.columbia.edu/~christos/) | Algorithmic foundations, neural assemblies of language in the brain, and Greek computer science mentorship. |
-| `3` | **Ioannis Antonoglou (`AlphaGo` Co-Creator / `Reflection AI`)** | `🚀 AGI Believer / Scaling Maximalist` | `Reinforcement Learning & Autonomous Coding Pioneer` | Greece Roots / London & New York | [X `@ioannisant`](https://x.com/ioannisant) · [LinkedIn](https://www.linkedin.com/in/ioannis-antonoglou-13344329/) | Core architect of `AlphaGo`, `AlphaZero`, and `MuZero` (tree search + neural nets = `AI 3.0` classic!) and Co-founder of `Reflection AI`. |
+| `3` | **Ioannis Antonoglou (`AlphaGo` Co-Creator / `Reflection AI`)** | `🚀 AGI Believer / Scaling Maximalist` | `Reinforcement Learning & Autonomous Coding Pioneer` | Greece Roots / London & New York | [X `@real_ioannis`](https://x.com/real_ioannis) · [LinkedIn](https://www.linkedin.com/in/ioannis-alexandros-antonoglou-45393253/) | Core architect of `AlphaGo`, `AlphaZero`, and `MuZero` (tree search + neural nets = `AI 3.0` classic!) and Co-founder of `Reflection AI`. |
 | `4` | **Anastasis Germanidis (`Runway` Co-Founder)** | `🛠️ Pragmatic Builder & Educator` | `Generative Video Pioneer` | Greece Roots / New York | [X `@agermanidis`](https://x.com/agermanidis) · [Web (`runwayml.com`)](https://runwayml.com/) | `Gen-2`/`Gen-3` cinematic video models and creative AI editing suites. |
-| `5` | **Prof. Ion Androutsopoulos (`AUEB` & `Archimedes`)** | `🛠️ Pragmatic Builder & Educator` | `Greek & Legal/Biomedical NLP Leader` | Athens, Greece (`Athens University of Economics & Business`) | [Scholar](https://scholar.google.com/citations?user=2n2O5TwAAAAJ) · [Hugging Face (`nlpaueb`)](https://huggingface.co/nlpaueb) | `Legal-BERT` (downloaded millions of times globally!), `Greek-BERT`, and biomedical QA. |
+| `5` | **Prof. Ion Androutsopoulos (`AUEB` & `Archimedes`)** | `🛠️ Pragmatic Builder & Educator` | `Greek & Legal/Biomedical NLP Leader` | Athens, Greece (`Athens University of Economics & Business`) | [Hugging Face (`nlpaueb`)](https://huggingface.co/nlpaueb) | `Legal-BERT` (downloaded millions of times globally!), `Greek-BERT`, and biomedical QA. |
 | `6` | **DeepSea Technologies (`Konstantinos Kyriakopoulos` & `Roberto Coustas`)** | `🛠️ Pragmatic Builder & Educator` | `Maritime Fleet Routing & Fuel-Optimization AI` | Athens, Greece | [LinkedIn (`DeepSea`)](https://www.linkedin.com/company/deepsea-technologies/) · [Web (`deepsea.ai`)](https://www.deepsea.ai/) | Physics + ML vessel hull fouling and weather-routing optimization cutting shipping fuel burn (`Nabtesco` backed). |
-| `7` | **Causaly (`Yiannis Kiachopoulos`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Biomedical Causal Knowledge Graph Platform` | Athens R&D / London | [LinkedIn](https://www.linkedin.com/in/ykiachopoulos/) · [Web (`causaly.com`)](https://www.causaly.com/) | Extracting machine-readable cause-and-effect biological graphs from `35M+` biomedical papers for pharma R&D. |
-| `8` | **Omilia (`Dimitris Vassos`)** | `🔓 Open-Weight & Sovereign Champion` | `Conversational Banking & Voice Security AI` | Athens, Greece | [LinkedIn](https://www.linkedin.com/in/dvassos/) · [Web (`omilia.com`)](https://omilia.com/) | Zero-outsourced sovereign speech recognition, voice biometrics, and deterministic banking dialogue flows. |
-| `9` | **Augmenta / CNH Precision Ag (`Dimitri Evangelopoulos`)** | `🛠️ Pragmatic Builder & Educator` | `Edge Multispectral Agricultural Vision` | Volos / Athens, Greece | [LinkedIn (`Dimitri Evangelopoulos`)](https://www.linkedin.com/in/dimitri-evangelopoulos/) | Tractor-mounted real-time edge vision modulating fertilizer/pesticide spraying on the fly (`$110M` exit to CNH). |
+| `7` | **Causaly (`Yiannis Kiachopoulos`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Biomedical Causal Knowledge Graph Platform` | Athens R&D / London | [Causaly Official Website](https://www.causaly.com) | Extracting machine-readable cause-and-effect biological graphs from `35M+` biomedical papers for pharma R&D. |
+| `8` | **Omilia (`Dimitris Vassos`)** | `🔓 Open-Weight & Sovereign Champion` | `Conversational Banking & Voice Security AI` | Athens, Greece | [Omilia Official Website](https://omilia.com) | Zero-outsourced sovereign speech recognition, voice biometrics, and deterministic banking dialogue flows. |
+| `9` | **Augmenta / CNH Precision Ag (`Dimitri Evangelopoulos`)** | `🛠️ Pragmatic Builder & Educator` | `Edge Multispectral Agricultural Vision` | Volos / Athens, Greece | [CNH Official Website](https://www.cnh.com) | Tractor-mounted real-time edge vision modulating fertilizer/pesticide spraying on the fly (`$110M` exit to CNH). |
 | `10` | **Krikri (`ILSP / Athena RC` — Open Greek LLM)** | `🔓 Open-Weight & Sovereign Champion` | `Sovereign Greek Language Model Team` | Athens, Greece (`Athena Research Center`) | [Hugging Face (`ilsp`)](https://huggingface.co/ilsp) · [Web (`athenarc.gr`)](https://www.athenarc.gr/en) | `Meltemi` & `Krikri` open-weight Greek foundation models and cultural-heritage corpora. |
 | `11` | **Axelera / Plum / Workable (`Nikos Moraitakis` — Athens Engineering)** | `🛠️ Pragmatic Builder & Educator` | `HR & SMB Applied AI` | Athens, Greece | [LinkedIn](https://www.linkedin.com/in/moraitakis/) · [Web (`workable.com`)](https://www.workable.com/) | Structured talent-matching and SMB workflow automation engineered out of Athens. |
-| `12` | **Sergios Karagiannakos (`AI Summer`)** | `🛠️ Pragmatic Builder & Educator` | `Co-Founder of AI Summer Technical Blog` | Athens, Greece | [X `@sergioskar`](https://x.com/sergioskar) · [LinkedIn](https://www.linkedin.com/in/sergios-karagiannakos/) · [Web (`theaisummer.com`)](https://theaisummer.com/) | Deep-learning hardware acceleration, vision architectures, and tutorials read by `1M+` developers. |
+| `12` | **Sergios Karagiannakos (`AI Summer`)** | `🛠️ Pragmatic Builder & Educator` | `Co-Founder of AI Summer Technical Blog` | Athens, Greece | [X `@KarSergios`](https://x.com/KarSergios) · [AI Summer Official Website](https://theaisummer.com) | Deep-learning hardware acceleration, vision architectures, and tutorials read by `1M+` developers. |
 
 ---
 
@@ -69,7 +69,7 @@
 - **AI Worldview / Stance Camp:** `🚀 AGI Believer / Scaling Maximalist`
 - **Category / Role:** `Reinforcement Learning & Autonomous Coding Pioneer`
 - **Where They Are Based:** Greece Roots / London & New York
-- **Where to Follow (Platforms & Links):** [X `@ioannisant`](https://x.com/ioannisant) · [LinkedIn](https://www.linkedin.com/in/ioannis-antonoglou-13344329/)
+- **Where to Follow (Platforms & Links):** [X `@real_ioannis`](https://x.com/real_ioannis) · [LinkedIn](https://www.linkedin.com/in/ioannis-alexandros-antonoglou-45393253/)
 - **What They Publish & Report About:** Core architect of `AlphaGo`, `AlphaZero`, and `MuZero` (tree search + neural nets = `AI 3.0` classic!) and Co-founder of `Reflection AI`.
 - **Why They Are Important / Top Voice:** `NTUA` Athens alumnus who proved neural valuation + symbolic Monte Carlo Tree Search beats pure intuition.
 
@@ -85,7 +85,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Greek & Legal/Biomedical NLP Leader`
 - **Where They Are Based:** Athens, Greece (`Athens University of Economics & Business`)
-- **Where to Follow (Platforms & Links):** [Scholar](https://scholar.google.com/citations?user=2n2O5TwAAAAJ) · [Hugging Face (`nlpaueb`)](https://huggingface.co/nlpaueb)
+- **Where to Follow (Platforms & Links):** [Hugging Face (`nlpaueb`)](https://huggingface.co/nlpaueb)
 - **What They Publish & Report About:** `Legal-BERT` (downloaded millions of times globally!), `Greek-BERT`, and biomedical QA.
 - **Why They Are Important / Top Voice:** `nlpaueb/legal-bert-base-uncased` from Athens is one of the world's most-used legal NLP models.
 
@@ -101,7 +101,7 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Biomedical Causal Knowledge Graph Platform`
 - **Where They Are Based:** Athens R&D / London
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/ykiachopoulos/) · [Web (`causaly.com`)](https://www.causaly.com/)
+- **Where to Follow (Platforms & Links):** [Causaly Official Website](https://www.causaly.com)
 - **What They Publish & Report About:** Extracting machine-readable cause-and-effect biological graphs from `35M+` biomedical papers for pharma R&D.
 - **Why They Are Important / Top Voice:** Pure **Neuro-Symbolic Biomedical Knowledge Graph (`AI 3.0`)** engineered heavily in Athens!
 
@@ -109,7 +109,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Conversational Banking & Voice Security AI`
 - **Where They Are Based:** Athens, Greece
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/dvassos/) · [Web (`omilia.com`)](https://omilia.com/)
+- **Where to Follow (Platforms & Links):** [Omilia Official Website](https://omilia.com)
 - **What They Publish & Report About:** Zero-outsourced sovereign speech recognition, voice biometrics, and deterministic banking dialogue flows.
 - **Why They Are Important / Top Voice:** Bootstrapped in Athens to power major North American and European Tier-1 banks.
 
@@ -117,7 +117,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Edge Multispectral Agricultural Vision`
 - **Where They Are Based:** Volos / Athens, Greece
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Dimitri Evangelopoulos`)](https://www.linkedin.com/in/dimitri-evangelopoulos/)
+- **Where to Follow (Platforms & Links):** [CNH Official Website](https://www.cnh.com)
 - **What They Publish & Report About:** Tractor-mounted real-time edge vision modulating fertilizer/pesticide spraying on the fly (`$110M` exit to CNH).
 - **Why They Are Important / Top Voice:** Proved Greek hardware + edge computer vision scales globally without cloud connectivity.
 
@@ -141,6 +141,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Co-Founder of AI Summer Technical Blog`
 - **Where They Are Based:** Athens, Greece
-- **Where to Follow (Platforms & Links):** [X `@sergioskar`](https://x.com/sergioskar) · [LinkedIn](https://www.linkedin.com/in/sergios-karagiannakos/) · [Web (`theaisummer.com`)](https://theaisummer.com/)
+- **Where to Follow (Platforms & Links):** [X `@KarSergios`](https://x.com/KarSergios) · [AI Summer Official Website](https://theaisummer.com)
 - **What They Publish & Report About:** Deep-learning hardware acceleration, vision architectures, and tutorials read by `1M+` developers.
 - **Why They Are Important / Top Voice:** Active Greek AI writer and builder on LinkedIn & X.

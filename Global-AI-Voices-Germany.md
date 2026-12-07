@@ -32,25 +32,25 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Robin Rombach & Black Forest Labs** | `🔓 Open-Weight & Sovereign Champion` | `Frontier Visual AI` | Freiburg im Breisgau, Germany | [X `@bfl_ml`](https://x.com/bfl_ml) · [X `@robrombach`](https://x.com/robrombach) · [GitHub](https://github.com/black-forest-labs) · [Web (`bfl.ai`)](https://bfl.ai/) | Co-creator of `Stable Diffusion` (Latent Diffusion) and `FLUX` open/pro visual generation models. |
-| `2` | **Jan Oberhauser & n8n** | `🛠️ Pragmatic Builder & Educator` | `Workflow Orchestration` | Berlin, Germany | [LinkedIn](https://www.linkedin.com/in/janoberhauser/) · [X `@jan_oberhauser`](https://x.com/jan_oberhauser) · [GitHub (`n8n-io`)](https://github.com/n8n-io/n8n) · [Web (`n8n.io`)](https://n8n.io/) | Self-hostable visual AI agent orchestration, deterministic API/MCP tool chaining (`100k+` GitHub stars). |
+| `1` | **Robin Rombach & Black Forest Labs** | `🔓 Open-Weight & Sovereign Champion` | `Frontier Visual AI` | Freiburg im Breisgau, Germany | [X `@bfl_ai`](https://x.com/bfl_ai) · [X `@robrombach`](https://x.com/robrombach) · [GitHub](https://github.com/black-forest-labs) · [Web (`bfl.ai`)](https://bfl.ai/) | Co-creator of `Stable Diffusion` (Latent Diffusion) and `FLUX` open/pro visual generation models. |
+| `2` | **Jan Oberhauser & n8n** | `🛠️ Pragmatic Builder & Educator` | `Workflow Orchestration` | Berlin, Germany | [LinkedIn](https://www.linkedin.com/in/janoberhauser/) · [X `@JanOberhauser`](https://x.com/JanOberhauser) · [GitHub (`n8n-io`)](https://github.com/n8n-io/n8n) · [Web (`n8n.io`)](https://n8n.io/) | Self-hostable visual AI agent orchestration, deterministic API/MCP tool chaining (`100k+` GitHub stars). |
 | `3` | **Philipp Schmid** | `🛠️ Pragmatic Builder & Educator` | `Open-Source ML Engineer · LinkedIn Voice` | Germany | [LinkedIn](https://www.linkedin.com/in/philipp-schmid-a6a2bb196/) · [X `@_philschmid`](https://x.com/_philschmid) · [Blog (`philschmid.de`)](https://www.philschmid.de/) · [GitHub](https://github.com/philschmid) | Hands-on LLM deployment, post-training, agentic function-calling benchmarks, and production MLOps guides. |
-| `4` | **Prof. Dr. Frank Hutter & PriorLabs** | `🧠 Neuro-Symbolic / World-Model Realist` | `Tabular Foundation ML` | Freiburg im Breisgau, Germany | [LinkedIn](https://www.linkedin.com/in/frank-hutter-a7649641/) · [X `@fhutter`](https://x.com/fhutter) · [Web (`priorlabs.ai`)](https://priorlabs.ai/) · [GitHub](https://github.com/PriorLabs) | `TabPFN` (*Nature*-published Prior-Data Fitted Networks for zero-tuning structured tabular predictions) and AutoML. |
+| `4` | **Prof. Dr. Frank Hutter & PriorLabs** | `🧠 Neuro-Symbolic / World-Model Realist` | `Tabular Foundation ML` | Freiburg im Breisgau, Germany | [LinkedIn](https://www.linkedin.com/in/frank-hutter-9190b24b/) · [X `@FrankRHutter`](https://x.com/FrankRHutter) · [Web (`priorlabs.ai`)](https://priorlabs.ai/) · [GitHub](https://github.com/PriorLabs) | `TabPFN` (*Nature*-published Prior-Data Fitted Networks for zero-tuning structured tabular predictions) and AutoML. |
 | `5` | **Prof. Dr. Bernhard Schölkopf** | `🧠 Neuro-Symbolic / World-Model Realist` | `Foundational Causal ML Scientist` | Tübingen, Germany | [Web (`MPI-IS Tübingen`)](https://is.mpg.de/~bs) · [ELLIS](https://ellis.eu/) · [Google Scholar](https://scholar.google.com/citations?user=DZ-fHPgAAAAJ) | Causal representation learning, kernel methods (`SVMs`), physical causality vs. correlation, and `ELLIS`. |
-| `6` | **Timo Möller & deepset (`Haystack`)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source RAG / NLP Co-Founder` | Berlin, Germany | [LinkedIn](https://www.linkedin.com/in/timomoeller/) · [X `@timomoeller`](https://x.com/timomoeller) · [GitHub (`deepset-ai/haystack`)](https://github.com/deepset-ai/haystack) | Production compound AI pipelines, open-source `Haystack` framework, and enterprise NLP. |
-| `7` | **Prof. Dr. Kristian Kersting** | `🧠 Neuro-Symbolic / World-Model Realist` | `Neuro-Symbolic AI Professor` | Darmstadt, Germany (`TU Darmstadt` / `hessian.AI`) | [LinkedIn](https://www.linkedin.com/in/kristian-kersting-2523695/) · [X `@kkersting65`](https://x.com/kkersting65) · [Web (`AIML Lab`)](https://ml-research.github.io/) | `Third Wave of AI` (Neuro-Symbolic & Probabilistic Circuits), tractable reasoning, and `hessian.AI`. |
-| `8` | **Dr. Tim Frey (`iunera` / `YPipe`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Neuro-Symbolic Systems Architect & Author` | Walldorf, Germany | [LinkedIn](https://www.linkedin.com/in/dr-tim-frey/) · [X `@iuneracom`](https://x.com/iuneracom) · [Kraken Blog (`iunera.com`)](https://www.iunera.com/kraken/) · [Web (`ypipe.com`)](https://ypipe.com/) | Neuro-symbolic `AI 3.0` (`YPipe` local JVM/CPU engine), `BFCL V4` function-calling benchmarks, MCP security risks, and industrial compute economics. |
-| `9` | **Dr. Fabian Isensee (`nnU-Net`)** | `🛠️ Pragmatic Builder & Educator` | `Medical AI Researcher` | Heidelberg, Germany (`DKFZ` / `Helmholtz Imaging`) | [LinkedIn](https://www.linkedin.com/in/fabian-isensee-59b995175/) · [X `@FabianIsensee`](https://x.com/FabianIsensee) · [GitHub (`MIC-DKFZ/nnUNet`)](https://github.com/MIC-DKFZ/nnUNet) | Self-configuring 3D biomedical image segmentation (`nnU-Net`) and rigorous benchmarking in medical vision. |
+| `6` | **Timo Möller & deepset (`Haystack`)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source RAG / NLP Co-Founder` | Berlin, Germany | [GitHub](https://github.com/Timoeller) · [X `@deepset_ai`](https://x.com/deepset_ai) · [GitHub (`deepset-ai/haystack`)](https://github.com/deepset-ai/haystack) | Production compound AI pipelines, open-source `Haystack` framework, and enterprise NLP. |
+| `7` | **Prof. Dr. Kristian Kersting** | `🧠 Neuro-Symbolic / World-Model Realist` | `Neuro-Symbolic AI Professor` | Darmstadt, Germany (`TU Darmstadt` / `hessian.AI`) | [LinkedIn](https://www.linkedin.com/in/kerstingaiml/) · [Bluesky](https://bsky.app/profile/kerstingaiml.bsky.social) · [Web (`AIML Lab`)](https://ml-research.github.io/) | `Third Wave of AI` (Neuro-Symbolic & Probabilistic Circuits), tractable reasoning, and `hessian.AI`. |
+| `8` | **Dr. Tim Frey (`iunera` / `YPipe`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Neuro-Symbolic Systems Architect & Author` | Walldorf, Germany | [LinkedIn](https://www.linkedin.com/in/tim-frey/) · [X `@iuneracom`](https://x.com/iuneracom) · [Kraken Blog (`iunera.com`)](https://www.iunera.com/kraken/) · [Web (`ypipe.com`)](https://ypipe.com/) | Neuro-symbolic `AI 3.0` (`YPipe` local JVM/CPU engine), `BFCL V4` function-calling benchmarks, MCP security risks, and industrial compute economics. |
+| `9` | **Dr. Fabian Isensee (`nnU-Net`)** | `🛠️ Pragmatic Builder & Educator` | `Medical AI Researcher` | Heidelberg, Germany (`DKFZ` / `Helmholtz Imaging`) | [GitHub](https://github.com/FabianIsensee) · [GitHub (`MIC-DKFZ/nnUNet`)](https://github.com/MIC-DKFZ/nnUNet) | Self-configuring 3D biomedical image segmentation (`nnU-Net`) and rigorous benchmarking in medical vision. |
 | `10` | **Prof. Dr. Björn Ommer** | `🛠️ Pragmatic Builder & Educator` | `Computer Vision & Diffusion Researcher` | Munich, Germany (`LMU Munich` / `MCML`) | [Web (`CompVis LMU`)](https://ommer-lab.com/) · [GitHub (`CompVis`)](https://github.com/CompVis) | High-resolution latent diffusion synthesis and resource-efficient visual foundation models. |
-| `11` | **Cedric Mössner (`The Morpheus`)** | `🛠️ Pragmatic Builder & Educator` | `German AI & Security Educator` | Karlsruhe / Germany | [YouTube (`The Morpheus`)](https://www.youtube.com/@TheMorpheusVlogs) · [LinkedIn](https://www.linkedin.com/in/cedric-moessner/) · [X `@TheMorpheusTuts`](https://x.com/TheMorpheusTuts) | German-language technical breakdowns of AI papers, prompt/MCP security flaws, EU regulation, and local models. |
-| `12` | **Marius Hobbhahn (`Apollo Research`)** | `🚨 Doomer / X-Risk Hawk` | `AI Evaluation & Interpretability Founder` | Munich Roots / London | [X `@mariushobbhahn`](https://x.com/mariushobbhahn) · [LinkedIn](https://www.linkedin.com/in/marius-hobbhahn/) · [Web (`apolloresearch.ai`)](https://www.apolloresearch.ai/) | Deception/scheming evaluations in frontier agents and mechanistic interpretability. |
+| `11` | **Cedric Mössner (`The Morpheus`)** | `🛠️ Pragmatic Builder & Educator` | `German AI & Security Educator` | Karlsruhe / Germany | [YouTube (`The Morpheus`)](https://www.youtube.com/@TheMorpheusVlogs) · [Official Website](https://www.the-morpheus.de/) · [X `@TheMorpheusTuts`](https://x.com/TheMorpheusTuts) | German-language technical breakdowns of AI papers, prompt/MCP security flaws, EU regulation, and local models. |
+| `12` | **Marius Hobbhahn (`Apollo Research`)** | `🚨 Doomer / X-Risk Hawk` | `AI Evaluation & Interpretability Founder` | Munich Roots / London | [X `@mariushobbhahn`](https://x.com/mariushobbhahn) · [LinkedIn](https://www.linkedin.com/in/marius-hobbhahn-128927175/) · [Web (`apolloresearch.ai`)](https://www.apolloresearch.ai/) | Deception/scheming evaluations in frontier agents and mechanistic interpretability. |
 | `13` | **Jenia Jitsev (`LAION` & `JSC JUPITER`)** | `🔓 Open-Weight & Sovereign Champion` | `Open-Science & Exascale Researcher` | Jülich, Germany (`FZJ`) | [X `@JJitsev`](https://x.com/JJitsev) · [GitHub (`LAION-AI`)](https://github.com/LAION-AI) | Open multimodal scaling laws on `JUWELS` & `JUPITER` exascale supercomputers (`LAION` co-founder). |
-| `14` | **Sascha Heyer** | `🛠️ Pragmatic Builder & Educator` | `Applied GenAI Engineer & Technical Writer` | Germany | [LinkedIn](https://www.linkedin.com/in/saschaheyer/) · [Medium](https://saschaheyer.medium.com/) · [GitHub (`sascha-eyer`)](https://github.com/sascha-eyer) | Production RAG, multimodal agent patterns, and hands-on engineering benchmarks. |
-| `15` | **Roman Hölzl & RobCo** | `🛠️ Pragmatic Builder & Educator` | `Modular Industrial Robotics Founder` | Munich, Germany (`TUM` Spinout) | [LinkedIn](https://www.linkedin.com/in/romanhoelzl/) · [Web (`robco.de`)](https://www.robco.de/) | No-code physical AI and modular industrial robot arms (`RobCo`) for mid-sized manufacturers. |
-| `16` | **Flora Geske (`SUMM AI`)** | `🛠️ Pragmatic Builder & Educator` | `Accessible NLP Founder · LinkedIn Voice` | Munich, Germany | [LinkedIn](https://www.linkedin.com/in/flora-geske/) · [Web (`summ-ai.com`)](https://summ-ai.com/) | German *Leichte Sprache* (Plain Language) accessibility NLP and startup ecosystem commentary. |
+| `14` | **Sascha Heyer** | `🛠️ Pragmatic Builder & Educator` | `Applied GenAI Engineer & Technical Writer` | Germany | [LinkedIn](https://www.linkedin.com/in/saschaheyer/) · [Medium](https://saschaheyer.medium.com/) · [GitHub (`SaschaHeyer`)](https://github.com/SaschaHeyer) | Production RAG, multimodal agent patterns, and hands-on engineering benchmarks. |
+| `15` | **Roman Hölzl & RobCo** | `🛠️ Pragmatic Builder & Educator` | `Modular Industrial Robotics Founder` | Munich, Germany (`TUM` Spinout) | [RobCo Website](https://www.rob.co/) · [Web (`robco.de`)](https://www.robco.de/) | No-code physical AI and modular industrial robot arms (`RobCo`) for mid-sized manufacturers. |
+| `16` | **Flora Geske (`SUMM AI`)** | `🛠️ Pragmatic Builder & Educator` | `Accessible NLP Founder · LinkedIn Voice` | Munich, Germany | [SUMM AI Website](https://summ-ai.com/) | German *Leichte Sprache* (Plain Language) accessibility NLP and startup ecosystem commentary. |
 | `17` | **Rasmus Rothe, PhD (`Merantix`)** | `⚖️ Safety, Security & Governance Critic` | `AI Venture Builder & Ecosystem Convener` | Berlin, Germany | [LinkedIn](https://www.linkedin.com/in/rasmusrothe/) · [X `@rasmusrothe`](https://x.com/rasmusrothe) · [Web (`merantix.com`)](https://www.merantix.com/) | `Merantix AI Campus Berlin`, medical imaging spinouts, and European deep-tech capital reform. |
-| `18` | **Prof. Dr. Christian Mayr (`SpiNNaker2`)** | `🛠️ Pragmatic Builder & Educator` | `Neuromorphic AI 4.0 Hardware Pioneer` | Dresden, Germany (`TU Dresden`) | [LinkedIn](https://www.linkedin.com/in/christian-mayr-tud/) · [Web (`spinnaker2.ai`)](https://spinnaker2.ai/) | Event-based neuromorphic supercomputing (`SpiNNaker2`) for milliwatt edge and brain-inspired inference. |
-| `19` | **Prof. Dr. Thomas Metzinger (`JGU Mainz`)** | `🚨 Doomer / X-Risk Hawk` | `Cognitive Philosopher & Synthetic-Consciousness Moratorium Voice` | Mainz, Germany (`Johannes Gutenberg University`) | [JGU Mainz Profile](https://www.philosophie.fb05.uni-mainz.de/prof-dr-thomas-metzinger/) · [EU AI HLEG Ethics](https://digital-strategy.ec.europa.eu/en/policies/expert-group-ai) | Philosophy of mind, EU AI Ethics red lines, and calling for a global moratorium until 2050 on synthetic phenomenology / artificial suffering. |
+| `18` | **Prof. Dr. Christian Mayr (`SpiNNaker2`)** | `🛠️ Pragmatic Builder & Educator` | `Neuromorphic AI 4.0 Hardware Pioneer` | Dresden, Germany (`TU Dresden`) | [TU Dresden Chair Page](https://tu-dresden.de/ing/elektrotechnik/iee/hpsn) · [Web (`spinncloud.com`)](https://www.spinncloud.com/) | Event-based neuromorphic supercomputing (`SpiNNaker2`) for milliwatt edge and brain-inspired inference. |
+| `19` | **Prof. Dr. Thomas Metzinger (`JGU Mainz`)** | `🚨 Doomer / X-Risk Hawk` | `Cognitive Philosopher & Synthetic-Consciousness Moratorium Voice` | Mainz, Germany (`Johannes Gutenberg University`) | [EU AI HLEG Ethics](https://digital-strategy.ec.europa.eu/en/policies/expert-group-ai) | Philosophy of mind, EU AI Ethics red lines, and calling for a global moratorium until 2050 on synthetic phenomenology / artificial suffering. |
 | `20` | **Leopold Aschenbrenner (`Situational Awareness`)** | `🚀 AGI Believer / Scaling Maximalist` | `AGI Scaling Forecaster & Fund Founder` | German-Born / San Francisco | [Essay (`situational-awareness.ai`)](https://situational-awareness.ai/) · [X `@leopoldasch`](https://x.com/leopoldasch) | *Situational Awareness: The Decade Ahead*, `$1T` gigawatt GPU cluster projections, OOM compute-scaling laws, and rapid recursive AGI takeoff. |
 
 ---
@@ -61,7 +61,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Frontier Visual AI`
 - **Where They Are Based:** Freiburg im Breisgau, Germany
-- **Where to Follow (Platforms & Links):** [X `@bfl_ml`](https://x.com/bfl_ml) · [X `@robrombach`](https://x.com/robrombach) · [GitHub](https://github.com/black-forest-labs) · [Web (`bfl.ai`)](https://bfl.ai/)
+- **Where to Follow (Platforms & Links):** [X `@bfl_ai`](https://x.com/bfl_ai) · [X `@robrombach`](https://x.com/robrombach) · [GitHub](https://github.com/black-forest-labs) · [Web (`bfl.ai`)](https://bfl.ai/)
 - **What They Publish & Report About:** Co-creator of `Stable Diffusion` (Latent Diffusion) and `FLUX` open/pro visual generation models.
 - **Why They Are Important / Top Voice:** Set the global state of the art in open-weight image synthesis from Freiburg.
 
@@ -69,7 +69,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Workflow Orchestration`
 - **Where They Are Based:** Berlin, Germany
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/janoberhauser/) · [X `@jan_oberhauser`](https://x.com/jan_oberhauser) · [GitHub (`n8n-io`)](https://github.com/n8n-io/n8n) · [Web (`n8n.io`)](https://n8n.io/)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/janoberhauser/) · [X `@JanOberhauser`](https://x.com/JanOberhauser) · [GitHub (`n8n-io`)](https://github.com/n8n-io/n8n) · [Web (`n8n.io`)](https://n8n.io/)
 - **What They Publish & Report About:** Self-hostable visual AI agent orchestration, deterministic API/MCP tool chaining (`100k+` GitHub stars).
 - **Why They Are Important / Top Voice:** One of the world's top developer platforms for grounding AI agents in deterministic business workflows.
 
@@ -85,7 +85,7 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Tabular Foundation ML`
 - **Where They Are Based:** Freiburg im Breisgau, Germany
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/frank-hutter-a7649641/) · [X `@fhutter`](https://x.com/fhutter) · [Web (`priorlabs.ai`)](https://priorlabs.ai/) · [GitHub](https://github.com/PriorLabs)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/frank-hutter-9190b24b/) · [X `@FrankRHutter`](https://x.com/FrankRHutter) · [Web (`priorlabs.ai`)](https://priorlabs.ai/) · [GitHub](https://github.com/PriorLabs)
 - **What They Publish & Report About:** `TabPFN` (*Nature*-published Prior-Data Fitted Networks for zero-tuning structured tabular predictions) and AutoML.
 - **Why They Are Important / Top Voice:** Addresses structured enterprise spreadsheets and clinical tables where autoregressive LLMs struggle.
 
@@ -101,7 +101,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Open-Source RAG / NLP Co-Founder`
 - **Where They Are Based:** Berlin, Germany
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/timomoeller/) · [X `@timomoeller`](https://x.com/timomoeller) · [GitHub (`deepset-ai/haystack`)](https://github.com/deepset-ai/haystack)
+- **Where to Follow (Platforms & Links):** [GitHub](https://github.com/Timoeller) · [X `@deepset_ai`](https://x.com/deepset_ai) · [GitHub (`deepset-ai/haystack`)](https://github.com/deepset-ai/haystack)
 - **What They Publish & Report About:** Production compound AI pipelines, open-source `Haystack` framework, and enterprise NLP.
 - **Why They Are Important / Top Voice:** Co-founded Berlin's `deepset`, maintaining one of Europe's core open-source orchestration frameworks.
 
@@ -109,7 +109,7 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Neuro-Symbolic AI Professor`
 - **Where They Are Based:** Darmstadt, Germany (`TU Darmstadt` / `hessian.AI`)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/kristian-kersting-2523695/) · [X `@kkersting65`](https://x.com/kkersting65) · [Web (`AIML Lab`)](https://ml-research.github.io/)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/kerstingaiml/) · [Bluesky](https://bsky.app/profile/kerstingaiml.bsky.social) · [Web (`AIML Lab`)](https://ml-research.github.io/)
 - **What They Publish & Report About:** `Third Wave of AI` (Neuro-Symbolic & Probabilistic Circuits), tractable reasoning, and `hessian.AI`.
 - **Why They Are Important / Top Voice:** Co-Director of `hessian.AI` advancing hybrid symbolic-statistical machine learning.
 
@@ -117,7 +117,7 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Neuro-Symbolic Systems Architect & Author`
 - **Where They Are Based:** Walldorf, Germany
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/dr-tim-frey/) · [X `@iuneracom`](https://x.com/iuneracom) · [Kraken Blog (`iunera.com`)](https://www.iunera.com/kraken/) · [Web (`ypipe.com`)](https://ypipe.com/)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/tim-frey/) · [X `@iuneracom`](https://x.com/iuneracom) · [Kraken Blog (`iunera.com`)](https://www.iunera.com/kraken/) · [Web (`ypipe.com`)](https://ypipe.com/)
 - **What They Publish & Report About:** Neuro-symbolic `AI 3.0` (`YPipe` local JVM/CPU engine), `BFCL V4` function-calling benchmarks, MCP security risks, and industrial compute economics.
 - **Why They Are Important / Top Voice:** Publishes deep engineering critiques on why deterministic ontologies and local CPU/NPU execution outperform brute-force cloud LLM wrappers.
 
@@ -125,7 +125,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Medical AI Researcher`
 - **Where They Are Based:** Heidelberg, Germany (`DKFZ` / `Helmholtz Imaging`)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/fabian-isensee-59b995175/) · [X `@FabianIsensee`](https://x.com/FabianIsensee) · [GitHub (`MIC-DKFZ/nnUNet`)](https://github.com/MIC-DKFZ/nnUNet)
+- **Where to Follow (Platforms & Links):** [GitHub](https://github.com/FabianIsensee) · [GitHub (`MIC-DKFZ/nnUNet`)](https://github.com/MIC-DKFZ/nnUNet)
 - **What They Publish & Report About:** Self-configuring 3D biomedical image segmentation (`nnU-Net`) and rigorous benchmarking in medical vision.
 - **Why They Are Important / Top Voice:** Created `nnU-Net`, the global reference baseline in radiology and oncology segmentation.
 
@@ -141,7 +141,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `German AI & Security Educator`
 - **Where They Are Based:** Karlsruhe / Germany
-- **Where to Follow (Platforms & Links):** [YouTube (`The Morpheus`)](https://www.youtube.com/@TheMorpheusVlogs) · [LinkedIn](https://www.linkedin.com/in/cedric-moessner/) · [X `@TheMorpheusTuts`](https://x.com/TheMorpheusTuts)
+- **Where to Follow (Platforms & Links):** [YouTube (`The Morpheus`)](https://www.youtube.com/@TheMorpheusVlogs) · [Official Website](https://www.the-morpheus.de/) · [X `@TheMorpheusTuts`](https://x.com/TheMorpheusTuts)
 - **What They Publish & Report About:** German-language technical breakdowns of AI papers, prompt/MCP security flaws, EU regulation, and local models.
 - **Why They Are Important / Top Voice:** Leading DACH developer YouTube & LinkedIn channel translating AI research and security risks.
 
@@ -149,7 +149,7 @@
 - **AI Worldview / Stance Camp:** `🚨 Doomer / X-Risk Hawk`
 - **Category / Role:** `AI Evaluation & Interpretability Founder`
 - **Where They Are Based:** Munich Roots / London
-- **Where to Follow (Platforms & Links):** [X `@mariushobbhahn`](https://x.com/mariushobbhahn) · [LinkedIn](https://www.linkedin.com/in/marius-hobbhahn/) · [Web (`apolloresearch.ai`)](https://www.apolloresearch.ai/)
+- **Where to Follow (Platforms & Links):** [X `@mariushobbhahn`](https://x.com/mariushobbhahn) · [LinkedIn](https://www.linkedin.com/in/marius-hobbhahn-128927175/) · [Web (`apolloresearch.ai`)](https://www.apolloresearch.ai/)
 - **What They Publish & Report About:** Deception/scheming evaluations in frontier agents and mechanistic interpretability.
 - **Why They Are Important / Top Voice:** Tübingen-trained researcher active on X & LinkedIn on empirical model auditing.
 
@@ -165,7 +165,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Applied GenAI Engineer & Technical Writer`
 - **Where They Are Based:** Germany
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/saschaheyer/) · [Medium](https://saschaheyer.medium.com/) · [GitHub (`sascha-eyer`)](https://github.com/sascha-eyer)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/saschaheyer/) · [Medium](https://saschaheyer.medium.com/) · [GitHub (`SaschaHeyer`)](https://github.com/SaschaHeyer)
 - **What They Publish & Report About:** Production RAG, multimodal agent patterns, and hands-on engineering benchmarks.
 - **Why They Are Important / Top Voice:** Read by `60k+` engineers on LinkedIn for code-first applied AI tutorials.
 
@@ -173,7 +173,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Modular Industrial Robotics Founder`
 - **Where They Are Based:** Munich, Germany (`TUM` Spinout)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/romanhoelzl/) · [Web (`robco.de`)](https://www.robco.de/)
+- **Where to Follow (Platforms & Links):** [RobCo Website](https://www.rob.co/) · [Web (`robco.de`)](https://www.robco.de/)
 - **What They Publish & Report About:** No-code physical AI and modular industrial robot arms (`RobCo`) for mid-sized manufacturers.
 - **Why They Are Important / Top Voice:** Pairs German mechanical engineering with accessible physical-AI software for *Mittelstand* plants.
 
@@ -181,7 +181,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Accessible NLP Founder · LinkedIn Voice`
 - **Where They Are Based:** Munich, Germany
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/flora-geske/) · [Web (`summ-ai.com`)](https://summ-ai.com/)
+- **Where to Follow (Platforms & Links):** [SUMM AI Website](https://summ-ai.com/)
 - **What They Publish & Report About:** German *Leichte Sprache* (Plain Language) accessibility NLP and startup ecosystem commentary.
 - **Why They Are Important / Top Voice:** Active Munich founder voice on practical, compliant public-sector NLP.
 
@@ -197,7 +197,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Neuromorphic AI 4.0 Hardware Pioneer`
 - **Where They Are Based:** Dresden, Germany (`TU Dresden`)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/christian-mayr-tud/) · [Web (`spinnaker2.ai`)](https://spinnaker2.ai/)
+- **Where to Follow (Platforms & Links):** [TU Dresden Chair Page](https://tu-dresden.de/ing/elektrotechnik/iee/hpsn) · [Web (`spinncloud.com`)](https://www.spinncloud.com/)
 - **What They Publish & Report About:** Event-based neuromorphic supercomputing (`SpiNNaker2`) for milliwatt edge and brain-inspired inference.
 - **Why They Are Important / Top Voice:** Anchors `Silicon Saxony` (Dresden) in ultra-low-energy post-GPU hardware.
 
@@ -205,7 +205,7 @@
 - **AI Worldview / Stance Camp:** `🚨 Doomer / X-Risk Hawk`
 - **Category / Role:** `Cognitive Philosopher & Synthetic-Consciousness Moratorium Voice`
 - **Where They Are Based:** Mainz, Germany (`Johannes Gutenberg University`)
-- **Where to Follow (Platforms & Links):** [JGU Mainz Profile](https://www.philosophie.fb05.uni-mainz.de/prof-dr-thomas-metzinger/) · [EU AI HLEG Ethics](https://digital-strategy.ec.europa.eu/en/policies/expert-group-ai)
+- **Where to Follow (Platforms & Links):** [EU AI HLEG Ethics](https://digital-strategy.ec.europa.eu/en/policies/expert-group-ai)
 - **What They Publish & Report About:** Philosophy of mind, EU AI Ethics red lines, and calling for a global moratorium until 2050 on synthetic phenomenology / artificial suffering.
 - **Why They Are Important / Top Voice:** Germany's most prominent academic moratorium advocate warning against uncontrolled artificial consciousness and post-human risk.
 

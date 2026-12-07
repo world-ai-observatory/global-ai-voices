@@ -35,15 +35,15 @@
 | `1` | **Refik Anadol (`Refik Anadol Studio` / `DATALAND`)** | `🛠️ Pragmatic Builder & Educator` | `Global Generative Data-Sculpture Pioneer` | Istanbul Roots / Los Angeles | [X `@refikanadol`](https://x.com/refikanadol) · [LinkedIn](https://www.linkedin.com/in/refikanadol/) · [Web (`refikanadol.com`)](https://refikanadol.com/) | `Large Nature Model` ethically trained on museum/Smithsonian/rainforest archives (`MoMA`, Las Vegas `Sphere`, `DATALAND`). |
 | `2` | **Selçuk Bayraktar (`Baykar` / `T3 Foundation` / `CEZERİ` / `T3 AI`)** | `🛠️ Pragmatic Builder & Educator` | `Autonomous UAV Edge AI & TEKNOFEST Founder` | Istanbul, Turkey | [X `@Selcuk`](https://x.com/Selcuk) · [LinkedIn (`Baykar`)](https://www.linkedin.com/company/baykar/) · [Web (`teknofest.org`)](https://www.teknofest.org/en/) | MIT-trained autonomous flight control engineer; onboard sensor-fusion (`KIZILELMA`), open Turkish `T3 AI` LLM, and `1M+` youth `TEKNOFEST` robotics competitions. |
 | `3` | **Prof. Deniz Yuret (`KUIS AI — Koç University`)** | `🛠️ Pragmatic Builder & Educator` | `Turkish NLP & Deep Learning Framework Pioneer` | Istanbul, Turkey (`Koç University`) | [GitHub (`denizyuret/Knet.jl`)](https://github.com/denizyuret/Knet.jl) · [Web (`ai.ku.edu.tr`)](https://ai.ku.edu.tr/) | MIT AI Lab PhD; created `Knet` deep learning library and founding Director of `Koç University İş Bank AI Center (KUIS AI)`. |
-| `4` | **Prof. Gülşen Eryiğit (`ITU NLP Group`)** | `🛠️ Pragmatic Builder & Educator` | `Agglutinative Turkish Computational Linguistics` | Istanbul, Turkey (`Istanbul Technical University`) | [Web (`nlp.itu.edu.tr`)](https://nlp.itu.edu.tr/) · [Scholar](https://scholar.google.com/citations?user=a6S3c3wAAAAJ) | Morphological parsing for agglutinative Turkish (where naïve English subword tokenizers waste `2x–3x` tokens!), banking/industry NLP. |
+| `4` | **Prof. Gülşen Eryiğit (`ITU NLP Group`)** | `🛠️ Pragmatic Builder & Educator` | `Agglutinative Turkish Computational Linguistics` | Istanbul, Turkey (`Istanbul Technical University`) | [Web (`nlp.itu.edu.tr`)](https://nlp.itu.edu.tr/) | Morphological parsing for agglutinative Turkish (where naïve English subword tokenizers waste `2x–3x` tokens!), banking/industry NLP. |
 | `5` | **Prof. Sinan Kalkan & Prof. Erol Şahin (`METU — KOVAN Robotics Lab`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Embodied Affordances & Cognitive Robotics` | Ankara, Turkey (`ODTÜ / METU`) | [Web (`kovan.ceng.metu.edu.tr`)](https://kovan.ceng.metu.edu.tr/) · [Web (`romer.metu.edu.tr`)](https://romer.metu.edu.tr/) | Coined *Swarm Robotics* (`Erol Şahin`!) and researches neuro-symbolic concept/affordance grounding on physical robots. |
 | `6` | **Merve Noyan (`Hugging Face` Developer Advocate)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Multimodal & Vision-Language Voice` | Istanbul / Europe | [X `@mervenoyann`](https://x.com/mervenoyann) · [LinkedIn](https://www.linkedin.com/in/merve-noyan-28b1a113a/) · [GitHub (`merveenoyan`)](https://github.com/merveenoyan) | Open-source Vision-Language Models (`VLMs`), `smol-vision` compact edge multimodal tutorials, and open datasets. |
 | `7` | **fal.ai (`Burkay Gür` & `Görkem Yurtseven`)** | `🛠️ Pragmatic Builder & Educator` | `Ultra-Low-Latency Generative Media Inference Unicorn` | Turkish Founders (`Bilkent`/Coinbase/Amazon alumni) / SF & Istanbul | [X `@burkaygur`](https://x.com/burkaygur) · [X `@fal`](https://x.com/fal) · [GitHub (`fal-ai`)](https://github.com/fal-ai) · [Web (`fal.ai`)](https://fal.ai/) | Sub-second inference infrastructure powering `FLUX` (`Black Forest Labs`) and real-time diffusion/video developer APIs globally. |
-| `8` | **Insider (`Hande Çilingir`)** | `🛠️ Pragmatic Builder & Educator` | `Predictive Cross-Channel Enterprise AI Unicorn` | Istanbul, Turkey / Global | [LinkedIn (`Hande Çilingir`)](https://www.linkedin.com/in/handecilingir/) · [Web (`useinsider.com`)](https://useinsider.com/) | Customer journey prediction and automated e-commerce orchestration across `1,200+` global brands. |
+| `8` | **Insider (`Hande Çilingir`)** | `🛠️ Pragmatic Builder & Educator` | `Predictive Cross-Channel Enterprise AI Unicorn` | Istanbul, Turkey / Global | [LinkedIn (`Hande Çilingir`)](https://www.linkedin.com/in/hande-cilingir/) · [Web (`useinsider.com`)](https://useinsider.com/) | Customer journey prediction and automated e-commerce orchestration across `1,200+` global brands. |
 | `9` | **Codeway & Peak/Dream AI Engineering (`Istanbul Mobile/Vision Mafia`)** | `🛠️ Pragmatic Builder & Educator` | `High-Throughput Consumer Visual AI` | Istanbul, Turkey | [LinkedIn (`Codeway`)](https://www.linkedin.com/company/codewaystudios/) | Mobile-optimized diffusion, neural rendering, and `100M+` download consumer AI apps. |
 | `10` | **Halil Aksu (`Türkiye Yapay Zeka İnisiyatifi — TRAI`)** | `🛠️ Pragmatic Builder & Educator` | `Turkish Enterprise AI Ecosystem Convener` | Istanbul, Turkey | [LinkedIn](https://www.linkedin.com/in/halilaksu/) · [Web (`turkiye.ai`)](https://turkiye.ai/) | Quarterly Turkish AI Startup Maps (`350+` startups) and industrial `Koç`/`Sabancı` adoption summits. |
-| `11` | **VNGRS (`Kumru` Open Turkish LLM — `Deniz Oktar`)** | `🛠️ Pragmatic Builder & Educator` | `From-Scratch Turkish Pre-Trained LLM` | Istanbul, Turkey | [Hugging Face (`vngrs-ai`)](https://huggingface.co/vngrs-ai) · [Web (`vngrs.com`)](https://vngrs.com/) | Compact Turkish-native tokenizer + from-scratch `Kumru` LLM running efficiently on single GPUs. |
-| `12` | **Furkan Gözükara, PhD (`SECourses`)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Local Diffusion & Quantization Creator` | Turkey | [X `@GozukaraFurkan`](https://x.com/GozukaraFurkan) · [YouTube (`100k+` subs)](https://www.youtube.com/@SECourses) · [GitHub (`FurkanGozukara`)](https://github.com/FurkanGozukara) | Running `FLUX`, `LoRA` training, and quantized local models on consumer hardware. |
+| `11` | **VNGRS (`Kumru` Open Turkish LLM — `Deniz Oktar`)** | `🛠️ Pragmatic Builder & Educator` | `From-Scratch Turkish Pre-Trained LLM` | Istanbul, Turkey | [Hugging Face (`vngrs`)](https://huggingface.co/vngrs) · [Web (`vngrs.com`)](https://vngrs.com/) | Compact Turkish-native tokenizer + from-scratch `Kumru` LLM running efficiently on single GPUs. |
+| `12` | **Furkan Gözükara, PhD (`SECourses`)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Local Diffusion & Quantization Creator` | Turkey | [YouTube (`100k+` subs)](https://www.youtube.com/@SECourses) · [GitHub (`FurkanGozukara`)](https://github.com/FurkanGozukara) | Running `FLUX`, `LoRA` training, and quantized local models on consumer hardware. |
 
 ---
 
@@ -77,7 +77,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Agglutinative Turkish Computational Linguistics`
 - **Where They Are Based:** Istanbul, Turkey (`Istanbul Technical University`)
-- **Where to Follow (Platforms & Links):** [Web (`nlp.itu.edu.tr`)](https://nlp.itu.edu.tr/) · [Scholar](https://scholar.google.com/citations?user=a6S3c3wAAAAJ)
+- **Where to Follow (Platforms & Links):** [Web (`nlp.itu.edu.tr`)](https://nlp.itu.edu.tr/)
 - **What They Publish & Report About:** Morphological parsing for agglutinative Turkish (where naïve English subword tokenizers waste `2x–3x` tokens!), banking/industry NLP.
 - **Why They Are Important / Top Voice:** Demonstrates why morphologically rich languages need linguistically grounded tokenization.
 
@@ -109,7 +109,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Predictive Cross-Channel Enterprise AI Unicorn`
 - **Where They Are Based:** Istanbul, Turkey / Global
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Hande Çilingir`)](https://www.linkedin.com/in/handecilingir/) · [Web (`useinsider.com`)](https://useinsider.com/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Hande Çilingir`)](https://www.linkedin.com/in/hande-cilingir/) · [Web (`useinsider.com`)](https://useinsider.com/)
 - **What They Publish & Report About:** Customer journey prediction and automated e-commerce orchestration across `1,200+` global brands.
 - **Why They Are Important / Top Voice:** Turkey's first woman-led B2B SaaS/AI unicorn.
 
@@ -133,7 +133,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `From-Scratch Turkish Pre-Trained LLM`
 - **Where They Are Based:** Istanbul, Turkey
-- **Where to Follow (Platforms & Links):** [Hugging Face (`vngrs-ai`)](https://huggingface.co/vngrs-ai) · [Web (`vngrs.com`)](https://vngrs.com/)
+- **Where to Follow (Platforms & Links):** [Hugging Face (`vngrs`)](https://huggingface.co/vngrs) · [Web (`vngrs.com`)](https://vngrs.com/)
 - **What They Publish & Report About:** Compact Turkish-native tokenizer + from-scratch `Kumru` LLM running efficiently on single GPUs.
 - **Why They Are Important / Top Voice:** Proved clean language-specific tokenizers slash Turkish inference costs.
 
@@ -141,6 +141,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Open-Source Local Diffusion & Quantization Creator`
 - **Where They Are Based:** Turkey
-- **Where to Follow (Platforms & Links):** [X `@GozukaraFurkan`](https://x.com/GozukaraFurkan) · [YouTube (`100k+` subs)](https://www.youtube.com/@SECourses) · [GitHub (`FurkanGozukara`)](https://github.com/FurkanGozukara)
+- **Where to Follow (Platforms & Links):** [YouTube (`100k+` subs)](https://www.youtube.com/@SECourses) · [GitHub (`FurkanGozukara`)](https://github.com/FurkanGozukara)
 - **What They Publish & Report About:** Running `FLUX`, `LoRA` training, and quantized local models on consumer hardware.
 - **Why They Are Important / Top Voice:** Posts relentlessly on X, GitHub, and YouTube whenever open local AI tools drop.

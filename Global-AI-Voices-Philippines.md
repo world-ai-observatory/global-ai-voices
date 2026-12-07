@@ -32,15 +32,15 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Prof. Christopher Monterola (`Aboitiz School of Innovation, Technology & Entrepreneurship — AIM`)** | `🛠️ Pragmatic Builder & Educator` | `Complex Systems, Urban Mobility & Enterprise AI Pioneer` | Makati (Metro Manila), Philippines | [LinkedIn](https://www.linkedin.com/in/christophermonterola/) · [Web (`asite.aim.edu`)](https://asite.aim.edu/) | Head of the `ACCeSs@AIM` supercomputing/data lab, complex network physics, and co-author of the Philippines' National AI Roadmap. |
-| `2` | **Dr. Erika Fille Legara (`Aboitiz Data Innovation` / `AIM`)** | `⚖️ Safety, Security & Governance Critic` | `Architect of the Philippine National AI Strategy & Data Science Degrees` | Manila, Philippines / Singapore | [LinkedIn](https://www.linkedin.com/in/erikafille/) · [X `@eflegara`](https://x.com/eflegara) | Co-authored the original Philippine AI Roadmap (`DTI`) and built banking, power-grid (`AboitizPower`), and urban-transit ML. |
+| `1` | **Prof. Christopher Monterola (`Aboitiz School of Innovation, Technology & Entrepreneurship — AIM`)** | `🛠️ Pragmatic Builder & Educator` | `Complex Systems, Urban Mobility & Enterprise AI Pioneer` | Makati (Metro Manila), Philippines | [AIM Official](https://aim.edu) · [Web (`aim.edu`)](https://aim.edu/faculty-and-staff/christopher-p-monterola-phd/) | Head of the `ACCeSs@AIM` supercomputing/data lab, complex network physics, and co-author of the Philippines' National AI Roadmap. |
+| `2` | **Dr. Erika Fille Legara (`Aboitiz Data Innovation` / `AIM`)** | `⚖️ Safety, Security & Governance Critic` | `Architect of the Philippine National AI Strategy & Data Science Degrees` | Manila, Philippines / Singapore | [Personal Website](https://erikalegara.com) · [X `@eflegara`](https://x.com/eflegara) | Co-authored the original Philippine AI Roadmap (`DTI`) and built banking, power-grid (`AboitizPower`), and urban-transit ML. |
 | `3` | **Jan Christian Blaise Cruz, PhD (`Filipino/Tagalog NLP` — `RoBERTa-Tagalog` & `SEACrowd`)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Tagalog & Philippine Languages NLP Pioneer` | Manila Roots / Regional NLP | [GitHub (`jcblaisecruz02`)](https://github.com/jcblaisecruz02) · [Hugging Face (`jcblaise`)](https://huggingface.co/jcblaise) | Released the foundational open-source `Tagalog-RoBERTa` / `Electra` models, `WikiText-TL-39`, and Cebuano/Tagalog benchmarks. |
-| `4` | **Prof. Prospero Naval Jr. (`CVMIG — UP Diliman`)** | `🚀 AGI Believer / Scaling Maximalist` | `Marine Coral-Reef Vision, Retinal Screening & Healthcare AI` | Quezon City, Philippines (`University of the Philippines Diliman`) | [Web (`dcs.upd.edu.ph`)](https://dcs.upd.edu.ph/) · [Scholar](https://scholar.google.com/citations?user=05u6nBkAAAAJ) | Autonomous underwater coral-reef biodiversity vision (`Coral Triangle`), retinopathy of prematurity, and low-cost diagnostic imaging. |
-| `5` | **Senti AI (`Ralph Vincent Regalado`)** | `🛠️ Pragmatic Builder & Educator` | `Pioneer of Taglish / Regional Filipino Enterprise NLU` | Pasig (Metro Manila), Philippines | [LinkedIn (`Ralph Regalado`)](https://www.linkedin.com/in/ralphregalado/) · [Web (`senti.ai`)](https://senti.ai/) | `DLSU` NLP researcher (`Center for Language Technologies`) turned founder handling heavy English-Tagalog-Cebuano code-switching (`Taglish`) for Philippine banks & telcos. |
+| `4` | **Prof. Prospero Naval Jr. (`CVMIG — UP Diliman`)** | `🚀 AGI Believer / Scaling Maximalist` | `Marine Coral-Reef Vision, Retinal Screening & Healthcare AI` | Quezon City, Philippines (`University of the Philippines Diliman`) | [DBLP (`Prospero Naval`)](https://dblp.org/pid/67/6546.html) | Autonomous underwater coral-reef biodiversity vision (`Coral Triangle`), retinopathy of prematurity, and low-cost diagnostic imaging. |
+| `5` | **Senti AI (`Ralph Vincent Regalado`)** | `🛠️ Pragmatic Builder & Educator` | `Pioneer of Taglish / Regional Filipino Enterprise NLU` | Pasig (Metro Manila), Philippines | [LinkedIn (`Ralph Regalado`)](https://www.linkedin.com/in/ralphregalado/) · [Web (`kollab.com`)](https://www.kollab.com/) | `DLSU` NLP researcher (`Center for Language Technologies`) turned founder handling heavy English-Tagalog-Cebuano code-switching (`Taglish`) for Philippine banks & telcos. |
 | `6` | **Thinking Machines Data Science (`Stephanie Sy`)** | `🛠️ Pragmatic Builder & Educator` | `Geospatial, Climate & Enterprise Data Engineering` | Taguig (BGC, Metro Manila), Philippines | [LinkedIn (`Stephanie Sy`)](https://www.linkedin.com/in/stefsy/) · [Web (`thinkingmachin.es`)](https://thinkingmachin.es/) | High-resolution satellite poverty mapping (with Stanford/UNDP), clean-grid siting, and enterprise document pipelines across ASEAN. |
 | `7` | **Sprout Solutions (`Patrick Gentry` & `Alexandria Gentry`) & GCash (`Mynt` Risk/Credit `GScore` ML)** | `🛠️ Pragmatic Builder & Educator` | `Financial Inclusion & Philippine Labor-Law Automation` | Taguig (BGC), Philippines | [Web (`gcash.com`)](https://www.gcash.com/) · [Web (`sprout.ph`)](https://sprout.ph/) | `GScore` alternative credit underwriting for `80M+` Filipinos and deterministic Philippine labor/tax compliance automation. |
 | `8` | **Analytics & AI Association of the Philippines (`AAP` — `Michelle Alarcon` & `Dominic Ligot`)** | `⚖️ Safety, Security & Governance Critic` | `National Practitioner & Upskilling Coalition` | Metro Manila, Philippines | [LinkedIn (`Dominic Ligot`)](https://www.linkedin.com/in/docligot/) · [Web (`aap.ph`)](https://aap.ph/) | Data ethics, Philippine election/disaster analytics (`CirroLytix`), and SME AI workforce frameworks. |
-| `9` | **Bryan Giger & Lorenzo Ampil (`Dashlabs.ai`)** | `🛠️ Pragmatic Builder & Educator` | `YC-Backed Manila Healthcare Lab Automation Founders (Dashlabs.ai)` | Metro Manila, Philippines | [LinkedIn (`Bryan Giger`)](https://www.linkedin.com/in/bryangiger/) · [Web (`dashlabs.ai`)](https://www.dashlabs.ai/) | Automating diagnostic lab workflows across clinics and hospitals in the Philippines. |
+| `9` | **Bryan Giger & Lorenzo Ampil (`Dashlabs.ai`)** | `🛠️ Pragmatic Builder & Educator` | `YC-Backed Manila Healthcare Lab Automation Founders (Dashlabs.ai)` | Metro Manila, Philippines | [GitHub](https://github.com/gigerbytes) · [Web (`dashlabs.ai`)](https://www.dashlabs.ai/) | Automating diagnostic lab workflows across clinics and hospitals in the Philippines. |
 
 ---
 
@@ -50,7 +50,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Complex Systems, Urban Mobility & Enterprise AI Pioneer`
 - **Where They Are Based:** Makati (Metro Manila), Philippines
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/christophermonterola/) · [Web (`asite.aim.edu`)](https://asite.aim.edu/)
+- **Where to Follow (Platforms & Links):** [AIM Official](https://aim.edu) · [Web (`aim.edu`)](https://aim.edu/faculty-and-staff/christopher-p-monterola-phd/)
 - **What They Publish & Report About:** Head of the `ACCeSs@AIM` supercomputing/data lab, complex network physics, and co-author of the Philippines' National AI Roadmap.
 - **Why They Are Important / Top Voice:** Academician of the National Academy of Science & Technology (`NAST`) training Manila's top executive data scientists.
 
@@ -58,7 +58,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Architect of the Philippine National AI Strategy & Data Science Degrees`
 - **Where They Are Based:** Manila, Philippines / Singapore
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/erikafille/) · [X `@eflegara`](https://x.com/eflegara)
+- **Where to Follow (Platforms & Links):** [Personal Website](https://erikalegara.com) · [X `@eflegara`](https://x.com/eflegara)
 - **What They Publish & Report About:** Co-authored the original Philippine AI Roadmap (`DTI`) and built banking, power-grid (`AboitizPower`), and urban-transit ML.
 - **Why They Are Important / Top Voice:** Philippines' most prominent woman scientist in industrial data science and policy.
 
@@ -74,7 +74,7 @@
 - **AI Worldview / Stance Camp:** `🚀 AGI Believer / Scaling Maximalist`
 - **Category / Role:** `Marine Coral-Reef Vision, Retinal Screening & Healthcare AI`
 - **Where They Are Based:** Quezon City, Philippines (`University of the Philippines Diliman`)
-- **Where to Follow (Platforms & Links):** [Web (`dcs.upd.edu.ph`)](https://dcs.upd.edu.ph/) · [Scholar](https://scholar.google.com/citations?user=05u6nBkAAAAJ)
+- **Where to Follow (Platforms & Links):** [DBLP (`Prospero Naval`)](https://dblp.org/pid/67/6546.html)
 - **What They Publish & Report About:** Autonomous underwater coral-reef biodiversity vision (`Coral Triangle`), retinopathy of prematurity, and low-cost diagnostic imaging.
 - **Why They Are Important / Top Voice:** Trains `UP Diliman`'s finest computer-vision researchers on problems unique to island nations.
 
@@ -82,7 +82,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Pioneer of Taglish / Regional Filipino Enterprise NLU`
 - **Where They Are Based:** Pasig (Metro Manila), Philippines
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Ralph Regalado`)](https://www.linkedin.com/in/ralphregalado/) · [Web (`senti.ai`)](https://senti.ai/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Ralph Regalado`)](https://www.linkedin.com/in/ralphregalado/) · [Web (`kollab.com`)](https://www.kollab.com/)
 - **What They Publish & Report About:** `DLSU` NLP researcher (`Center for Language Technologies`) turned founder handling heavy English-Tagalog-Cebuano code-switching (`Taglish`) for Philippine banks & telcos.
 - **Why They Are Important / Top Voice:** First Google Developers Expert in Machine Learning in the Philippines.
 
@@ -114,6 +114,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `YC-Backed Manila Healthcare Lab Automation Founders (Dashlabs.ai)`
 - **Where They Are Based:** Metro Manila, Philippines
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Bryan Giger`)](https://www.linkedin.com/in/bryangiger/) · [Web (`dashlabs.ai`)](https://www.dashlabs.ai/)
+- **Where to Follow (Platforms & Links):** [GitHub](https://github.com/gigerbytes) · [Web (`dashlabs.ai`)](https://www.dashlabs.ai/)
 - **What They Publish & Report About:** Automating diagnostic lab workflows across clinics and hospitals in the Philippines.
 - **Why They Are Important / Top Voice:** Young Filipino YC founders active across Manila's developer & startup scene.

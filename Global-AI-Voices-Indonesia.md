@@ -33,16 +33,16 @@
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
 | `1` | **Vikram Sinha (`Indosat Ooredoo Hutchison`) & Patrick Walujo (`GoTo`) — `Sahabat-AI`** | `🔓 Open-Weight & Sovereign Champion` | `Sovereign 70B Open Bahasa Indonesia LLM Ecosystem` | Jakarta, Indonesia | [Hugging Face (`GoToCompany` / `Sahabat-AI`)](https://huggingface.co/Sahabat-AI) · [Web (`sahabat-ai.com`)](https://sahabat-ai.com/) | Open-weight `Sahabat-AI` mastering Bahasa Indonesia plus regional languages (`Javanese`, `Sundanese`, `Balinese`, `Batak`) backed by domestic `Lintasarta` GPU cloud. |
-| `2` | **Alham Fikri Aji, PhD (`MBZUAI` / `Monash Indonesia` — `IndoNLP` & `SEACrowd` Co-Founder)** | `🔓 Open-Weight & Sovereign Champion` | `Open Indonesian & Southeast Asian NLP Scientist` | Indonesia / Abu Dhabi | [X `@afikriaji`](https://x.com/afikriaji) · [GitHub (`IndoNLP` & `SEACrowd`)](https://github.com/SEACrowd) · [Scholar](https://scholar.google.com/citations?user=2yC6M8oAAAAJ) | Co-created `IndoNLU`, `NusaX` (`10` local Indonesian languages!), `Cendol` LLM, and **`SEACrowd`** (`1,000+` ASEAN language datasets!). |
+| `2` | **Alham Fikri Aji, PhD (`MBZUAI` / `Monash Indonesia` — `IndoNLP` & `SEACrowd` Co-Founder)** | `🔓 Open-Weight & Sovereign Champion` | `Open Indonesian & Southeast Asian NLP Scientist` | Indonesia / Abu Dhabi | [X `@alhamfikri`](https://x.com/alhamfikri) · [GitHub (`IndoNLP` & `SEACrowd`)](https://github.com/SEACrowd) | Co-created `IndoNLU`, `NusaX` (`10` local Indonesian languages!), `Cendol` LLM, and **`SEACrowd`** (`1,000+` ASEAN language datasets!). |
 | `3` | **Samuel Cahyawijaya, PhD & Genta Indra Winata, PhD (`IndoNLP` Co-Founders)** | `🛠️ Pragmatic Builder & Educator` | `Multilingual Code-Switching & Cultural Benchmark Pioneers` | Jakarta Roots / Global Open Science | [GitHub (`IndoNLP/indonlu`)](https://github.com/IndoNLP/indonlu) · [X `@gentaiscool`](https://x.com/gentaiscool) | `IndoBERT`, `NusaCrowd`, and `WorldCuisines` / cultural commonsense evaluation across global dialects. |
-| `4` | **Gita Wirjawan (`Endgame` Podcast)** | `⚖️ Safety, Security & Governance Critic` | `ASEAN Geopolitics, Education & Energy-for-AI Thought Leader` | Jakarta, Indonesia | [YouTube (`Gita Wirjawan` — `1M+` subs)](https://www.youtube.com/@GitaWirjawan) · [LinkedIn](https://www.linkedin.com/in/gitawirjawan/) · [X `@GWirjawan`](https://x.com/GWirjawan) | STEM numeracy urgency (workforce skill amplification), ASEAN clean-grid diplomacy (`Batam`/Borneo hydro-solar for compute), and deep-tech interviews. |
+| `4` | **Gita Wirjawan (`Endgame` Podcast)** | `⚖️ Safety, Security & Governance Critic` | `ASEAN Geopolitics, Education & Energy-for-AI Thought Leader` | Jakarta, Indonesia | [YouTube (`Gita Wirjawan` — `1M+` subs)](https://www.youtube.com/@GitaWirjawan) · [Endgame Official Website](https://endgame.id) · [X `@GWirjawan`](https://x.com/GWirjawan) | STEM numeracy urgency (workforce skill amplification), ASEAN clean-grid diplomacy (`Batam`/Borneo hydro-solar for compute), and deep-tech interviews. |
 | `5` | **Kata.ai (`Irzan Raditya`)** | `🛠️ Pragmatic Builder & Educator` | `Pioneer of Colloquial Bahasa ('Bahasa Gaul') Conversational AI` | Jakarta, Indonesia | [LinkedIn (`Irzan Raditya`)](https://www.linkedin.com/in/irzanraditya/) · [Web (`kata.ai`)](https://kata.ai/) | Handling heavily abbreviated, slang-rich Indonesian WhatsApp commerce & telco/banking support for `tens of millions` of users. |
-| `6` | **Nodeflux (`Meidy Fitranto` & `Faris Rahman`) & Feedloop AI** | `🛠️ Pragmatic Builder & Educator` | `Urban Vision & Enterprise GenAI Automation` | Jakarta, Indonesia | [LinkedIn (`Meidy Fitranto`)](https://www.linkedin.com/in/meidyfitranto/) · [Web (`feedloop.ai`)](https://feedloop.ai/) | First Indonesian member of NVIDIA Metropolis (flood water-level vision, traffic, KYC OCR) and enterprise workflow automation. |
-| `7` | **Prof. Ayu Purwarianti (`ITB Bandung` — `Center for AI` & `Prosa.ai`)** | `🛠️ Pragmatic Builder & Educator` | `Indonesian Speech & Text Analytics Pioneer` | Bandung, West Java, Indonesia (`Institut Teknologi Bandung`) | [LinkedIn](https://www.linkedin.com/in/ayu-purwarianti-4b887815/) · [Web (`prosa.ai`)](https://prosa.ai/) | Chair of `ITB` AI Research Center and Co-founder of `Prosa.ai` (Bahasa ASR, TTS, and anti-hoax detection). |
+| `6` | **Nodeflux (`Meidy Fitranto` & `Faris Rahman`) & Feedloop AI** | `🛠️ Pragmatic Builder & Educator` | `Urban Vision & Enterprise GenAI Automation` | Jakarta, Indonesia | [LinkedIn (`Meidy Fitranto`)](https://www.linkedin.com/in/meidy-fitranto-98919192/) · [Web (`feedloop.ai`)](https://feedloop.ai/) | First Indonesian member of NVIDIA Metropolis (flood water-level vision, traffic, KYC OCR) and enterprise workflow automation. |
+| `7` | **Prof. Ayu Purwarianti (`ITB Bandung` — `Center for AI` & `Prosa.ai`)** | `🛠️ Pragmatic Builder & Educator` | `Indonesian Speech & Text Analytics Pioneer` | Bandung, West Java, Indonesia (`Institut Teknologi Bandung`) | [LinkedIn](https://www.linkedin.com/in/ayu-purwarianti/) · [Web (`aicenter.itb.ac.id`)](https://aicenter.itb.ac.id/) | Chair of `ITB` AI Research Center and Co-founder of `Prosa.ai` (Bahasa ASR, TTS, and anti-hoax detection). |
 | `8` | **Jala Tech (`Liris Maduningtyas` & `Aryo Wiryawan`) & Koltiva** | `🛠️ Pragmatic Builder & Educator` | `Aquaculture IoT + Smallholder Traceability AI` | Yogyakarta / Jakarta, Indonesia | [Web (`jala.tech`)](https://jala.tech/) · [Web (`koltiva.com`)](https://www.koltiva.com/) | Water-quality edge sensors + predictive shrimp-disease/feeding ML across thousands of coastal ponds. |
 | `9` | **Mekari (`Suwandi Soh` — `Jurnal`/`Talenta` SME Accounting & Tax AI)** | `⚖️ Safety, Security & Governance Critic` | `Structured Indonesian SME Back-Office Automation` | Jakarta, Indonesia | [LinkedIn (`Suwandi Soh`)](https://www.linkedin.com/in/suwandisoh/) · [Web (`mekari.com`)](https://mekari.com/) | Indonesian tax/payroll compliance rules + automated invoice/expense extraction for tens of thousands of businesses. |
 | `10` | **Onno W. Purbo & Sandhika Galih (`Web Programming UNPAS` — `900k+` subs)** | `🛠️ Pragmatic Builder & Educator` | `Grassroots Open-Source & Coding Educators` | Bandung / Jakarta, Indonesia | [YouTube (`Web Programming UNPAS`)](https://www.youtube.com/@sandhikagalihWPU) | Free Bahasa Indonesia computer-science, rural mesh networking, and modern AI coding education. |
-| `11` | **Fajar Jaman (`Data Science Indonesia`)** | `🛠️ Pragmatic Builder & Educator` | `Grassroots Data Science Indonesia Community Leader` | Jakarta, Indonesia | [LinkedIn (`Fajar Jaman`)](https://www.linkedin.com/in/fajarjaman/) · [Web (`datascience.or.id`)](https://datascience.or.id/) | Indonesia's largest independent non-profit data/AI community (`15,000+` members across islands). |
+| `11` | **Fajar Jaman (`Data Science Indonesia`)** | `🛠️ Pragmatic Builder & Educator` | `Grassroots Data Science Indonesia Community Leader` | Jakarta, Indonesia | [Data Science Indonesia](https://datascience.or.id) | Indonesia's largest independent non-profit data/AI community (`15,000+` members across islands). |
 
 ---
 
@@ -60,7 +60,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Open Indonesian & Southeast Asian NLP Scientist`
 - **Where They Are Based:** Indonesia / Abu Dhabi
-- **Where to Follow (Platforms & Links):** [X `@afikriaji`](https://x.com/afikriaji) · [GitHub (`IndoNLP` & `SEACrowd`)](https://github.com/SEACrowd) · [Scholar](https://scholar.google.com/citations?user=2yC6M8oAAAAJ)
+- **Where to Follow (Platforms & Links):** [X `@alhamfikri`](https://x.com/alhamfikri) · [GitHub (`IndoNLP` & `SEACrowd`)](https://github.com/SEACrowd)
 - **What They Publish & Report About:** Co-created `IndoNLU`, `NusaX` (`10` local Indonesian languages!), `Cendol` LLM, and **`SEACrowd`** (`1,000+` ASEAN language datasets!).
 - **Why They Are Important / Top Voice:** Scientific backbone of open-source Indonesian & regional low-resource language benchmarks.
 
@@ -76,7 +76,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `ASEAN Geopolitics, Education & Energy-for-AI Thought Leader`
 - **Where They Are Based:** Jakarta, Indonesia
-- **Where to Follow (Platforms & Links):** [YouTube (`Gita Wirjawan` — `1M+` subs)](https://www.youtube.com/@GitaWirjawan) · [LinkedIn](https://www.linkedin.com/in/gitawirjawan/) · [X `@GWirjawan`](https://x.com/GWirjawan)
+- **Where to Follow (Platforms & Links):** [YouTube (`Gita Wirjawan` — `1M+` subs)](https://www.youtube.com/@GitaWirjawan) · [Endgame Official Website](https://endgame.id) · [X `@GWirjawan`](https://x.com/GWirjawan)
 - **What They Publish & Report About:** STEM numeracy urgency (workforce skill amplification), ASEAN clean-grid diplomacy (`Batam`/Borneo hydro-solar for compute), and deep-tech interviews.
 - **Why They Are Important / Top Voice:** Indonesia's premier long-form intellectual platform shaping policy and business elites across ASEAN.
 
@@ -92,7 +92,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Urban Vision & Enterprise GenAI Automation`
 - **Where They Are Based:** Jakarta, Indonesia
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Meidy Fitranto`)](https://www.linkedin.com/in/meidyfitranto/) · [Web (`feedloop.ai`)](https://feedloop.ai/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Meidy Fitranto`)](https://www.linkedin.com/in/meidy-fitranto-98919192/) · [Web (`feedloop.ai`)](https://feedloop.ai/)
 - **What They Publish & Report About:** First Indonesian member of NVIDIA Metropolis (flood water-level vision, traffic, KYC OCR) and enterprise workflow automation.
 - **Why They Are Important / Top Voice:** Pioneered domestic computer-vision hardware deployment across Indonesian municipalities.
 
@@ -100,7 +100,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Indonesian Speech & Text Analytics Pioneer`
 - **Where They Are Based:** Bandung, West Java, Indonesia (`Institut Teknologi Bandung`)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/ayu-purwarianti-4b887815/) · [Web (`prosa.ai`)](https://prosa.ai/)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/ayu-purwarianti/) · [Web (`aicenter.itb.ac.id`)](https://aicenter.itb.ac.id/)
 - **What They Publish & Report About:** Chair of `ITB` AI Research Center and Co-founder of `Prosa.ai` (Bahasa ASR, TTS, and anti-hoax detection).
 - **Why They Are Important / Top Voice:** `ITB Bandung` is Indonesia's historic engineering cradle.
 
@@ -132,6 +132,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Grassroots Data Science Indonesia Community Leader`
 - **Where They Are Based:** Jakarta, Indonesia
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Fajar Jaman`)](https://www.linkedin.com/in/fajarjaman/) · [Web (`datascience.or.id`)](https://datascience.or.id/)
+- **Where to Follow (Platforms & Links):** [Data Science Indonesia](https://datascience.or.id)
 - **What They Publish & Report About:** Indonesia's largest independent non-profit data/AI community (`15,000+` members across islands).
 - **Why They Are Important / Top Voice:** Actively shares open benchmarks and Indonesian community spotlights.

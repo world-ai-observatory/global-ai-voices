@@ -24,7 +24,7 @@
 | `🧠 Neuro-Symbolic / World-Model Realist` | **`1`** | **PatSnap** |
 | `🔓 Open-Weight & Sovereign Champion` | **`2`** | **Leslie Teo, PhD & Laurence Liew** · **Dr. Ayesha Khanna** |
 | `⚖️ Safety, Security & Governance Critic` | `0` | *Know a prominent `Singapore` voice in this camp? [Add via PR →](CONTRIBUTING.md)* |
-| `🛠️ Pragmatic Builder & Educator` | **`8`** | **Eugene Yan** · **Prof. Mohan Kankanhalli** · **Prof. Bo An & Prof. Ong Yew Soon** · **Prof. Shuicheng Yan** · **Sea AI Lab** · **Jan** · **Travis Tang** · **William Tjhi, PhD** |
+| `🛠️ Pragmatic Builder & Educator` | **`8`** | **Eugene Yan** · **Prof. Mohan Kankanhalli** · **Prof. Bo An & Prof. Ong Yew Soon** · **Prof. Shuicheng Yan** · **Sea AI Lab** · **Jan** · **Travis Tang & `Zane Lim`** · **William Tjhi, PhD** |
 
 ---
 
@@ -33,16 +33,16 @@
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
 | `1` | **Eugene Yan (`eugeneyan.com`)** | `🛠️ Pragmatic Builder & Educator` | `Applied RecSys, Eval & LLM Systems Practitioner` | Singapore / Seattle Roots | [Blog (`eugeneyan.com`)](https://eugeneyan.com/) · [X `@eugeneyan`](https://x.com/eugeneyan) · [LinkedIn](https://www.linkedin.com/in/eugeneyan/) · [GitHub](https://github.com/eugeneyan) | *What We Learned from a Year of Building with LLMs*, production evaluation harnesses, RecSys, and sober engineering. |
-| `2` | **Leslie Teo, PhD & Laurence Liew (`AI Singapore — SEA-LION`)** | `🔓 Open-Weight & Sovereign Champion` | `Architects of ASEAN Open-Weight SEA-LION & AI Apprenticeships` | Singapore (`AISG` / `NUS`) | [LinkedIn (`Laurence Liew`)](https://www.linkedin.com/in/laurenceliew/) · [LinkedIn (`Leslie Teo`)](https://www.linkedin.com/in/leslieteo/) · [Hugging Face (`aisingapore`)](https://huggingface.co/aisingapore) · [Web (`aisingapore.org`)](https://aisingapore.org/) | `SEA-LION` (`Southeast Asian Languages In One Network` across `11+` ASEAN languages) and `AI Apprenticeship Programme (AIAP)` training real Singaporean AI engineers. |
+| `2` | **Leslie Teo, PhD & Laurence Liew (`AI Singapore — SEA-LION`)** | `🔓 Open-Weight & Sovereign Champion` | `Architects of ASEAN Open-Weight SEA-LION & AI Apprenticeships` | Singapore (`AISG` / `NUS`) | [LinkedIn (`Laurence Liew`)](https://www.linkedin.com/in/laurenceliew/) · [AI Singapore Team](https://aisingapore.org/the-team/) · [Hugging Face (`aisingapore`)](https://huggingface.co/aisingapore) · [Web (`aisingapore.org`)](https://aisingapore.org/) | `SEA-LION` (`Southeast Asian Languages In One Network` across `11+` ASEAN languages) and `AI Apprenticeship Programme (AIAP)` training real Singaporean AI engineers. |
 | `3` | **Prof. Mohan Kankanhalli (`NUS AI Institute`)** | `🛠️ Pragmatic Builder & Educator` | `Multimodal Trust, Media Forensics & National Ecosystem Chair` | Singapore (`National University of Singapore`) | [Web (`comp.nus.edu.sg`)](https://www.comp.nus.edu.sg/~mohan/) · [Web (`ai.nus.edu.sg`)](https://ai.nus.edu.sg/) | Deepfake/synthetic-media provenance, privacy-preserving sensing, and Deputy Executive Chairman at `AI Singapore`. |
-| `4` | **Prof. Bo An & Prof. Ong Yew Soon (`NTU Singapore` / `A*STAR`)** | `🛠️ Pragmatic Builder & Educator` | `Game-Theoretic Multi-Agent AI & Evolutionary Optimization` | Singapore (`Nanyang Technological University`) | [Scholar (`Ong Yew Soon` — `45k+` citations)](https://scholar.google.com/citations?user=M69Q9a0AAAAJ) · [Scholar (`Bo An`)](https://scholar.google.com/citations?user=BMv2a6MAAAAJ) | Security games, physics-informed evolutionary optimization, and Chief AI Scientist at `A*STAR` (`Ong`). |
+| `4` | **Prof. Bo An & Prof. Ong Yew Soon (`NTU Singapore` / `A*STAR`)** | `🛠️ Pragmatic Builder & Educator` | `Game-Theoretic Multi-Agent AI & Evolutionary Optimization` | Singapore (`Nanyang Technological University`) | [DBLP (`Ong Yew Soon`)](https://dblp.org/pid/56/2627.html) · [DBLP (`Bo An`)](https://dblp.org/pid/42/6178-6) | Security games, physics-informed evolutionary optimization, and Chief AI Scientist at `A*STAR` (`Ong`). |
 | `5` | **Prof. Shuicheng Yan (`NUS` / `Skywork`)** | `🛠️ Pragmatic Builder & Educator` | `Computer Vision & Open Multimodal Scientist` | Singapore | [Scholar (`160k+` citations!)](https://scholar.google.com/citations?user=DNuiPHwAAAAJ) | `Network in Network` (`1x1` convolutions!), open vision-language models, and Singapore's deep vision lineage. |
-| `6` | **Sea AI Lab (`SAIL` — `Min Lin`)** | `🛠️ Pragmatic Builder & Educator` | `Ultra-Clean Training Algorithms (Zero-Bubble Pipeline, Dr. GRPO)` | Singapore | [GitHub (`sail-sg`)](https://github.com/sail-sg) · [X `@Sail_SG`](https://x.com/Sail_SG) | Invented `Network in Network` (`Min Lin`), `Zero-Bubble` pipeline parallelism (cited directly by DeepSeek!), and math/RL optimization fixes. |
+| `6` | **Sea AI Lab (`SAIL` — `Min Lin`)** | `🛠️ Pragmatic Builder & Educator` | `Ultra-Clean Training Algorithms (Zero-Bubble Pipeline, Dr. GRPO)` | Singapore | [GitHub (`sail-sg`)](https://github.com/sail-sg) · [X `@mavenlin`](https://x.com/mavenlin) | Invented `Network in Network` (`Min Lin`), `Zero-Bubble` pipeline parallelism (cited directly by DeepSeek!), and math/RL optimization fixes. |
 | `7` | **Dr. Ayesha Khanna (`Addo AI`)** | `🔓 Open-Weight & Sovereign Champion` | `Enterprise Data & Smart-Infrastructure Strategist` | Singapore | [LinkedIn](https://www.linkedin.com/in/ayeshakhanna/) · [Web (`addo.ai`)](https://www.addo.ai/) | Board-level enterprise data architecture, Asian smart-city logistics, and youth STEM charity `21C GIRLS`. |
 | `8` | **Jan (`Menlo Research` — `Homebrew` / `Jan.ai` Open-Source Local Desktop AI)** | `🛠️ Pragmatic Builder & Educator` | `100% Offline Local Laptop/CPU AI Platform` | Singapore / Distributed Southeast Asia | [GitHub (`janhq/jan` — `30k+` stars)](https://github.com/janhq/jan) · [Web (`jan.ai`)](https://jan.ai/) | Open-source offline desktop AI (`Jan` + `Cortex` C++ local inference engine) running quantized models locally with zero cloud telemetry! |
 | `9` | **PatSnap (`Jeffrey Tiong`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Global Patent & R&D Chemical/Engineering Knowledge Graph` | Singapore | [LinkedIn (`Jeffrey Tiong`)](https://www.linkedin.com/in/jeffreytiong/) · [Web (`patsnap.com`)](https://www.patsnap.com/) | Structured molecular + patent claim ontologies (`Hiro` life-science/materials AI) serving `12,000+` R&D teams. |
-| `10` | **Travis Tang (`@travistangvh`) & `Zane Lim`** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Data & LLM Practitioner` | Singapore | [LinkedIn (`Travis Tang` — `80k+` followers)](https://www.linkedin.com/in/travistang/) · [GitHub (`travistangvh`)](https://github.com/travistangvh) | Cheatsheets, open-source Python/LLM repos, and real-world enterprise analytics in Singapore. |
-| `11` | **William Tjhi, PhD (`AI Singapore` — `SEA-LION` Head of Applied Research)** | `🛠️ Pragmatic Builder & Educator` | `Open ASEAN LLM Scientist` | Singapore (`AI Singapore`) | [LinkedIn](https://www.linkedin.com/in/william-tjhi/) · [Hugging Face (`aisingapore`)](https://huggingface.co/aisingapore) | Tokenizer efficiency across Southeast Asian scripts and open benchmark evaluations. |
+| `10` | **Travis Tang & `Zane Lim`** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Data & LLM Practitioner` | Singapore | [LinkedIn (`Travis Tang` — `80k+` followers)](https://www.linkedin.com/in/travistang/) · [GitHub (`travistangvh`)](https://github.com/travistangvh) | Cheatsheets, open-source Python/LLM repos, and real-world enterprise analytics in Singapore. |
+| `11` | **William Tjhi, PhD (`AI Singapore` — `SEA-LION` Head of Applied Research)** | `🛠️ Pragmatic Builder & Educator` | `Open ASEAN LLM Scientist` | Singapore (`AI Singapore`) | [AI Singapore](https://aisingapore.org) · [Hugging Face (`aisingapore`)](https://huggingface.co/aisingapore) | Tokenizer efficiency across Southeast Asian scripts and open benchmark evaluations. |
 
 ---
 
@@ -60,7 +60,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Architects of ASEAN Open-Weight SEA-LION & AI Apprenticeships`
 - **Where They Are Based:** Singapore (`AISG` / `NUS`)
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Laurence Liew`)](https://www.linkedin.com/in/laurenceliew/) · [LinkedIn (`Leslie Teo`)](https://www.linkedin.com/in/leslieteo/) · [Hugging Face (`aisingapore`)](https://huggingface.co/aisingapore) · [Web (`aisingapore.org`)](https://aisingapore.org/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Laurence Liew`)](https://www.linkedin.com/in/laurenceliew/) · [AI Singapore Team](https://aisingapore.org/the-team/) · [Hugging Face (`aisingapore`)](https://huggingface.co/aisingapore) · [Web (`aisingapore.org`)](https://aisingapore.org/)
 - **What They Publish & Report About:** `SEA-LION` (`Southeast Asian Languages In One Network` across `11+` ASEAN languages) and `AI Apprenticeship Programme (AIAP)` training real Singaporean AI engineers.
 - **Why They Are Important / Top Voice:** `AIAP` is a global gold standard for converting local STEM talent into production ML systems engineers (`91.5%` `HAIR`!).
 
@@ -76,7 +76,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Game-Theoretic Multi-Agent AI & Evolutionary Optimization`
 - **Where They Are Based:** Singapore (`Nanyang Technological University`)
-- **Where to Follow (Platforms & Links):** [Scholar (`Ong Yew Soon` — `45k+` citations)](https://scholar.google.com/citations?user=M69Q9a0AAAAJ) · [Scholar (`Bo An`)](https://scholar.google.com/citations?user=BMv2a6MAAAAJ)
+- **Where to Follow (Platforms & Links):** [DBLP (`Ong Yew Soon`)](https://dblp.org/pid/56/2627.html) · [DBLP (`Bo An`)](https://dblp.org/pid/42/6178-6)
 - **What They Publish & Report About:** Security games, physics-informed evolutionary optimization, and Chief AI Scientist at `A*STAR` (`Ong`).
 - **Why They Are Important / Top Voice:** Powers `NTU`'s perennial top-5 global computer-science/AI citation ranking.
 
@@ -92,7 +92,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Ultra-Clean Training Algorithms (Zero-Bubble Pipeline, Dr. GRPO)`
 - **Where They Are Based:** Singapore
-- **Where to Follow (Platforms & Links):** [GitHub (`sail-sg`)](https://github.com/sail-sg) · [X `@Sail_SG`](https://x.com/Sail_SG)
+- **Where to Follow (Platforms & Links):** [GitHub (`sail-sg`)](https://github.com/sail-sg) · [X `@mavenlin`](https://x.com/mavenlin)
 - **What They Publish & Report About:** Invented `Network in Network` (`Min Lin`), `Zero-Bubble` pipeline parallelism (cited directly by DeepSeek!), and math/RL optimization fixes.
 - **Why They Are Important / Top Voice:** Pound-for-pound one of the sharpest fundamental ML systems labs in Asia.
 
@@ -120,7 +120,7 @@
 - **What They Publish & Report About:** Structured molecular + patent claim ontologies (`Hiro` life-science/materials AI) serving `12,000+` R&D teams.
 - **Why They Are Important / Top Voice:** Singapore deep-tech unicorn grounding AI in verified patent & chemical graphs.
 
-### 10. Travis Tang (`@travistangvh`) & `Zane Lim`
+### 10. Travis Tang & `Zane Lim`
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Open-Source Data & LLM Practitioner`
 - **Where They Are Based:** Singapore
@@ -132,6 +132,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Open ASEAN LLM Scientist`
 - **Where They Are Based:** Singapore (`AI Singapore`)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/william-tjhi/) · [Hugging Face (`aisingapore`)](https://huggingface.co/aisingapore)
+- **Where to Follow (Platforms & Links):** [AI Singapore](https://aisingapore.org) · [Hugging Face (`aisingapore`)](https://huggingface.co/aisingapore)
 - **What They Publish & Report About:** Tokenizer efficiency across Southeast Asian scripts and open benchmark evaluations.
 - **Why They Are Important / Top Voice:** Engages directly with regional ASEAN open-source contributors.

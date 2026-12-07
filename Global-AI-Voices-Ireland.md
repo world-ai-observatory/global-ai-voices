@@ -33,17 +33,17 @@
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
 | `1` | **Prof. Barry O'Sullivan (`UCC` / `Insight`)** | `⚖️ Safety, Security & Governance Critic` | `Constraint Programming & EU AI Policy Pioneer` | Cork, Ireland (`University College Cork`) | [LinkedIn](https://www.linkedin.com/in/barryosullivan/) · [X `@BarryOSullivan`](https://x.com/BarryOSullivan) | Constraint satisfaction/optimization (`AI 3.0` symbolic roots) and Vice-Chair of the original EU High-Level Expert Group on AI. |
-| `2` | **Dr. Abeba Birhane (`Trinity College Dublin` — `AI Accountability Lab`)** | `⚖️ Safety, Security & Governance Critic` | `Dataset Audit & Accountability Scientist` | Dublin, Ireland (`TCD`) | [Bluesky](https://bsky.app/profile/abebab.bsky.social) · [X `@Abebab`](https://x.com/Abebab) · [Web (`AI Accountability Lab`)](https://www.tcd.ie/) | Empirical audits of multimodal web-scraped datasets (`LAION`/`ImageNet` flaws) and relational AI ethics. |
+| `2` | **Dr. Abeba Birhane (`Trinity College Dublin` — `AI Accountability Lab`)** | `⚖️ Safety, Security & Governance Critic` | `Dataset Audit & Accountability Scientist` | Dublin, Ireland (`TCD`) | [Bluesky](https://bsky.app/profile/abeba.blacksky.app) · [Web (`AI Accountability Lab`)](https://www.tcd.ie/) | Empirical audits of multimodal web-scraped datasets (`LAION`/`ImageNet` flaws) and relational AI ethics. |
 | `3` | **Prof. John D. Kelleher (`ADAPT Centre` / `TCD`)** | `🛠️ Pragmatic Builder & Educator` | `NLP & ML Author / Lab Director` | Dublin, Ireland | [LinkedIn](https://www.linkedin.com/in/johndkelleher/) · [Web (`adaptcentre.ie`)](https://www.adaptcentre.ie/) | Author of *MIT Press* textbooks on Deep Learning & Data Science; Director of Ireland's flagship `ADAPT` SFI Centre. |
-| `4` | **Dr. Patricia Scanlon** | `🛠️ Pragmatic Builder & Educator` | `Ireland's First National AI Ambassador / SoapBox Founder` | Dublin, Ireland | [LinkedIn](https://www.linkedin.com/in/patriciascanlonsoapboxlabs/) · [X `@trishscanlon`](https://x.com/trishscanlon) | Child speech recognition (`SoapBox Labs`), zero-bias edge audio, and national Irish SME/public AI literacy. |
+| `4` | **Dr. Patricia Scanlon** | `🛠️ Pragmatic Builder & Educator` | `Ireland's First National AI Ambassador / SoapBox Founder` | Dublin, Ireland | [LinkedIn](https://www.linkedin.com/in/patricia-scanlon-phd/) · [X `@scanlonpatricia`](https://x.com/scanlonpatricia) | Child speech recognition (`SoapBox Labs`), zero-bias edge audio, and national Irish SME/public AI literacy. |
 | `5` | **Tines (`Eoin Hinchy` & `Thomas Kinsella`)** | `⚖️ Safety, Security & Governance Critic` | `Deterministic Security & Agent Orchestration Unicorn` | Dublin, Ireland | [LinkedIn (`Eoin Hinchy`)](https://www.linkedin.com/in/eoinhinchy/) · [Web (`tines.com`)](https://www.tines.com/) | Mission-critical security & enterprise workflow automation combining strict deterministic steps with controlled AI actions. |
-| `6` | **Intercom AI (`Fin` — `Fergal Reid`, VP of AI)** | `🛠️ Pragmatic Builder & Educator` | `Customer Service Agent Engineering` | Dublin, Ireland (R&D HQ) | [LinkedIn (`Fergal Reid`)](https://www.linkedin.com/in/fergalreid/) · [X `@fergal_reid`](https://x.com/fergal_reid) · [Blog](https://www.intercom.com/blog/ai/) | Production RAG accuracy benchmarks, hallucination suppression, and Dublin-engineered `Fin` AI resolution metrics. |
+| `6` | **Intercom AI (`Fin` — `Fergal Reid`, VP of AI)** | `🛠️ Pragmatic Builder & Educator` | `Customer Service Agent Engineering` | Dublin, Ireland (R&D HQ) | [LinkedIn (`Fergal Reid`)](https://www.linkedin.com/in/fergalreid/) · [X `@fergal_reid`](https://x.com/fergal_reid) · [Blog (`fin.ai`)](https://fin.ai/research) | Production RAG accuracy benchmarks, hallucination suppression, and Dublin-engineered `Fin` AI resolution metrics. |
 | `7` | **Manna Drone Delivery (`Bobby Healy`)** | `⚖️ Safety, Security & Governance Critic` | `Suburban Autonomous Aerial Logistics` | Dublin, Ireland | [X `@realbobbyhealy`](https://x.com/realbobbyhealy) · [LinkedIn](https://www.linkedin.com/in/bobbyhealy/) · [Web (`manna.aero`)](https://www.manna.aero/) | High-frequency autonomous last-mile delivery drones operating commercially over Irish/European suburbs. |
-| `8` | **Nuritas (`Dr. Nora Khaldi`)** | `🛠️ Pragmatic Builder & Educator` | `AI Peptide & Bio-Discovery Pioneer` | Dublin, Ireland | [LinkedIn](https://www.linkedin.com/in/norakhaldi/) · [Web (`nuritas.com`)](https://www.nuritas.com/) | Mathematically guided discovery of bioactive clinical/nutritional peptides from plants. |
-| `9` | **Voysis / Apple Siri Edge Audio Heritage (`Peter Cahill`)** | `🛠️ Pragmatic Builder & Educator` | `On-Device Edge Speech AI` | Dublin, Ireland | [LinkedIn](https://www.linkedin.com/in/petercahill/) | Ultra-compact `WaveNet`/neural speech compression running offline on mobile silicon. |
-| `10` | **Prof. Noel O'Connor (`Insight SFI Research Centre`)** | `🛠️ Pragmatic Builder & Educator` | `Computer Vision & Sensor Analytics` | Dublin, Ireland (`DCU`) | [Web (`insight-centre.org`)](https://www.insight-centre.org/) · [LinkedIn](https://www.linkedin.com/in/noel-o-connor-7825a74/) | Sports/clinical biomechanics, smart-grid sensor analytics, and multimodal indexing. |
-| `11` | **Shane Lynn, PhD (`EdgeTier`)** | `🛠️ Pragmatic Builder & Educator` | `Dublin Applied Customer-Ops AI Founder` | Dublin, Ireland | [LinkedIn (`Shane Lynn`)](https://www.linkedin.com/in/shanelynn/) · [X `@shane_a_lynn`](https://x.com/shane_a_lynn) · [Blog (`shanelynn.ie`)](https://www.shanelynn.ie/) | Real-time anomaly detection & multilingual support assistance (`EdgeTier`), plus widely read Python data blogs. |
-| `12` | **Luca Longo, PhD (`xAI Conference` Founder — Cork / Dublin)** | `🧠 Neuro-Symbolic / World-Model Realist` | `World Conference on Explainable AI Chair` | Cork / Dublin, Ireland | [LinkedIn](https://www.linkedin.com/in/lucalongo/) · [Web (`xaiworldconference.com`)](https://xaiworldconference.com/) | Defeasible argumentation + Explainable AI (`AI 3.0` formal reasoning) and chairing the global `xAI` conference. |
+| `8` | **Nuritas (`Dr. Nora Khaldi`)** | `🛠️ Pragmatic Builder & Educator` | `AI Peptide & Bio-Discovery Pioneer` | Dublin, Ireland | [Nuritas](https://www.nuritas.com) | Mathematically guided discovery of bioactive clinical/nutritional peptides from plants. |
+| `9` | **Voysis / Apple Siri Edge Audio Heritage (`Peter Cahill`)** | `🛠️ Pragmatic Builder & Educator` | `On-Device Edge Speech AI` | Dublin, Ireland | [Apple (Acquirer)](https://www.apple.com) | Ultra-compact `WaveNet`/neural speech compression running offline on mobile silicon. |
+| `10` | **Prof. Noel O'Connor (`Insight SFI Research Centre`)** | `🛠️ Pragmatic Builder & Educator` | `Computer Vision & Sensor Analytics` | Dublin, Ireland (`DCU`) | [Web (`insight-centre.org`)](https://www.insight-centre.org/) · [Insight Centre Profile](https://www.insight-centre.org/team/prof-noel-oconnor/) | Sports/clinical biomechanics, smart-grid sensor analytics, and multimodal indexing. |
+| `11` | **Shane Lynn, PhD (`EdgeTier`)** | `🛠️ Pragmatic Builder & Educator` | `Dublin Applied Customer-Ops AI Founder` | Dublin, Ireland | [LinkedIn (`Shane Lynn`)](https://www.linkedin.com/in/shanealynn/) · [X `@shane_a_lynn`](https://x.com/shane_a_lynn) · [Blog (`shanelynn.ie`)](https://www.shanelynn.ie/) | Real-time anomaly detection & multilingual support assistance (`EdgeTier`), plus widely read Python data blogs. |
+| `12` | **Luca Longo, PhD (`xAI Conference` Founder — Cork / Dublin)** | `🧠 Neuro-Symbolic / World-Model Realist` | `World Conference on Explainable AI Chair` | Cork / Dublin, Ireland | [LinkedIn](https://www.linkedin.com/in/drlucalongo/) · [Web (`xaiworldconference.com`)](https://xaiworldconference.com/) | Defeasible argumentation + Explainable AI (`AI 3.0` formal reasoning) and chairing the global `xAI` conference. |
 
 ---
 
@@ -61,7 +61,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Dataset Audit & Accountability Scientist`
 - **Where They Are Based:** Dublin, Ireland (`TCD`)
-- **Where to Follow (Platforms & Links):** [Bluesky](https://bsky.app/profile/abebab.bsky.social) · [X `@Abebab`](https://x.com/Abebab) · [Web (`AI Accountability Lab`)](https://www.tcd.ie/)
+- **Where to Follow (Platforms & Links):** [Bluesky](https://bsky.app/profile/abeba.blacksky.app) · [Web (`AI Accountability Lab`)](https://www.tcd.ie/)
 - **What They Publish & Report About:** Empirical audits of multimodal web-scraped datasets (`LAION`/`ImageNet` flaws) and relational AI ethics.
 - **Why They Are Important / Top Voice:** Named to *TIME100 Most Influential in AI*; founded the `AI Accountability Lab` at Trinity College Dublin.
 
@@ -77,7 +77,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Ireland's First National AI Ambassador / SoapBox Founder`
 - **Where They Are Based:** Dublin, Ireland
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/patriciascanlonsoapboxlabs/) · [X `@trishscanlon`](https://x.com/trishscanlon)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/patricia-scanlon-phd/) · [X `@scanlonpatricia`](https://x.com/scanlonpatricia)
 - **What They Publish & Report About:** Child speech recognition (`SoapBox Labs`), zero-bias edge audio, and national Irish SME/public AI literacy.
 - **Why They Are Important / Top Voice:** Built world-leading specialist speech technology in Dublin and advises Ireland's National AI Strategy.
 
@@ -93,7 +93,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Customer Service Agent Engineering`
 - **Where They Are Based:** Dublin, Ireland (R&D HQ)
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Fergal Reid`)](https://www.linkedin.com/in/fergalreid/) · [X `@fergal_reid`](https://x.com/fergal_reid) · [Blog](https://www.intercom.com/blog/ai/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Fergal Reid`)](https://www.linkedin.com/in/fergalreid/) · [X `@fergal_reid`](https://x.com/fergal_reid) · [Blog (`fin.ai`)](https://fin.ai/research)
 - **What They Publish & Report About:** Production RAG accuracy benchmarks, hallucination suppression, and Dublin-engineered `Fin` AI resolution metrics.
 - **Why They Are Important / Top Voice:** Shares transparent empirical engineering lessons from millions of live enterprise support conversations.
 
@@ -109,7 +109,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `AI Peptide & Bio-Discovery Pioneer`
 - **Where They Are Based:** Dublin, Ireland
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/norakhaldi/) · [Web (`nuritas.com`)](https://www.nuritas.com/)
+- **Where to Follow (Platforms & Links):** [Nuritas](https://www.nuritas.com)
 - **What They Publish & Report About:** Mathematically guided discovery of bioactive clinical/nutritional peptides from plants.
 - **Why They Are Important / Top Voice:** Mathematician-founded Dublin biotech proving narrow scientific AI creates patented physical products.
 
@@ -117,7 +117,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `On-Device Edge Speech AI`
 - **Where They Are Based:** Dublin, Ireland
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/petercahill/)
+- **Where to Follow (Platforms & Links):** [Apple (Acquirer)](https://www.apple.com)
 - **What They Publish & Report About:** Ultra-compact `WaveNet`/neural speech compression running offline on mobile silicon.
 - **Why They Are Important / Top Voice:** Sparked Dublin's concentration of low-footprint on-device audio ML engineers.
 
@@ -125,7 +125,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Computer Vision & Sensor Analytics`
 - **Where They Are Based:** Dublin, Ireland (`DCU`)
-- **Where to Follow (Platforms & Links):** [Web (`insight-centre.org`)](https://www.insight-centre.org/) · [LinkedIn](https://www.linkedin.com/in/noel-o-connor-7825a74/)
+- **Where to Follow (Platforms & Links):** [Web (`insight-centre.org`)](https://www.insight-centre.org/) · [Insight Centre Profile](https://www.insight-centre.org/team/prof-noel-oconnor/)
 - **What They Publish & Report About:** Sports/clinical biomechanics, smart-grid sensor analytics, and multimodal indexing.
 - **Why They Are Important / Top Voice:** CEO of `Insight`, Ireland's `450+` researcher data-analytics powerhouse.
 
@@ -133,7 +133,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Dublin Applied Customer-Ops AI Founder`
 - **Where They Are Based:** Dublin, Ireland
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Shane Lynn`)](https://www.linkedin.com/in/shanelynn/) · [X `@shane_a_lynn`](https://x.com/shane_a_lynn) · [Blog (`shanelynn.ie`)](https://www.shanelynn.ie/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Shane Lynn`)](https://www.linkedin.com/in/shanealynn/) · [X `@shane_a_lynn`](https://x.com/shane_a_lynn) · [Blog (`shanelynn.ie`)](https://www.shanelynn.ie/)
 - **What They Publish & Report About:** Real-time anomaly detection & multilingual support assistance (`EdgeTier`), plus widely read Python data blogs.
 - **Why They Are Important / Top Voice:** Active Dublin founder and technical blogger.
 
@@ -141,6 +141,6 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `World Conference on Explainable AI Chair`
 - **Where They Are Based:** Cork / Dublin, Ireland
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/lucalongo/) · [Web (`xaiworldconference.com`)](https://xaiworldconference.com/)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/drlucalongo/) · [Web (`xaiworldconference.com`)](https://xaiworldconference.com/)
 - **What They Publish & Report About:** Defeasible argumentation + Explainable AI (`AI 3.0` formal reasoning) and chairing the global `xAI` conference.
 - **Why They Are Important / Top Voice:** Directly aligned with Neuro-Symbolic explainability and active on LinkedIn.

@@ -32,12 +32,12 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Dr. Ahmed Elmagarmid (`QCRI — HBKU`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Founding Executive Director of QCRI` | Doha, Qatar (`Education City`) | [LinkedIn](https://www.linkedin.com/in/elmagarmid/) · [Web (`qcri.hbku.edu.qa`)](https://www.hbku.edu.qa/en/qcri) | National Arabic foundation models (`Fanar`), precision medicine (`Qatar Genome`), data cleaning (`HoloClean` symbolic+ML heritage!), and cyber resilience. |
+| `1` | **Dr. Ahmed Elmagarmid (`QCRI — HBKU`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Founding Executive Director of QCRI` | Doha, Qatar (`Education City`) | [HBKU Faculty Profile](https://www.hbku.edu.qa/en/staff/dr-ahmed-elmagarmid) · [Web (`qcri.hbku.edu.qa`)](https://www.hbku.edu.qa/en/qcri) | National Arabic foundation models (`Fanar`), precision medicine (`Qatar Genome`), data cleaning (`HoloClean` symbolic+ML heritage!), and cyber resilience. |
 | `2` | **Fanar Sovereign Arabic AI Team (`QCRI` — `Dr. Preslav Nakov` / `Dr. Firoj Alam` / `Dr. Kareem Darwish` alumni & `QCRI` ALT)** | `🔓 Open-Weight & Sovereign Champion` | `Factuality, Disinformation & Arabic LLM Leaders` | Doha, Qatar | [Web (`fanar.qa`)](https://www.fanar.qa/) · [Hugging Face (`QCRI`)](https://huggingface.co/QCRI) | `Fanar` multimodal Arabic-centric AI preserving Islamic, legal, and cultural accuracy alongside `AraBench` evaluation. |
-| `3` | **Dr. Sanjay Chawla (`QCRI` Research Director, Data Analytics)** | `🛠️ Pragmatic Builder & Educator` | `Physics-Informed ML & Optimization Scientist` | Doha, Qatar | [Scholar](https://scholar.google.com/citations?user=82k9uGsAAAAJ) · [Web (`QCRI`)](https://www.hbku.edu.qa/en/qcri) | Anomaly detection, sports analytics, physics-informed neural networks, and adversarial robustness. |
+| `3` | **Dr. Sanjay Chawla (`QCRI` Research Director, Data Analytics)** | `🛠️ Pragmatic Builder & Educator` | `Physics-Informed ML & Optimization Scientist` | Doha, Qatar | [DBLP](https://dblp.org/pid/22/5463.html) · [Web (`QCRI`)](https://www.hbku.edu.qa/en/qcri) | Anomaly detection, sports analytics, physics-informed neural networks, and adversarial robustness. |
 | `4` | **Dr. Ting Yu (`QCRI` / `MBZUAI`-MENA Cyber & Privacy AI)** | `🛠️ Pragmatic Builder & Educator` | `Privacy-Preserving & Security ML` | Doha, Qatar | [Web (`QCRI Cyber`)](https://www.hbku.edu.qa/en/qcri) | Differential privacy, secure data sharing, and automated cyber threat intelligence. |
 | `5` | **H.E. Mohammed bin Ali Al Mannai (`MCIT` — Qatar National AI Strategy & `QAI`)** | `⚖️ Safety, Security & Governance Critic` | `Sovereign Infrastructure & Policy` | Doha, Qatar | [Web (`mcit.gov.qa`)](https://www.mcit.gov.qa/en) | `QAR 9B` digital/AI investment incentives, sovereign cloud zones, and `Fanar` public rollout. |
-| `6` | **Firoj Alam, PhD (`QCRI` — Multimodal Disinformation & `LLMeBench`)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Benchmarking Lead at QCRI` | Doha, Qatar (`QCRI`) | [X `@firojalam`](https://x.com/firojalam) · [GitHub (`qcri/LLMeBench`)](https://github.com/qcri/LLMeBench) · [LinkedIn](https://www.linkedin.com/in/firojalam/) | Open-source `LLMeBench` zero/few-shot evaluation framework and crisis-response multimodal AI. |
+| `6` | **Firoj Alam, PhD (`QCRI` — Multimodal Disinformation & `LLMeBench`)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Benchmarking Lead at QCRI` | Doha, Qatar (`QCRI`) | [X `@firojalam04`](https://x.com/firojalam04) · [GitHub (`qcri/LLMeBench`)](https://github.com/qcri/LLMeBench) · [Personal Website](https://firojalam.one/) | Open-source `LLMeBench` zero/few-shot evaluation framework and crisis-response multimodal AI. |
 
 ---
 
@@ -47,7 +47,7 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Founding Executive Director of QCRI`
 - **Where They Are Based:** Doha, Qatar (`Education City`)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/elmagarmid/) · [Web (`qcri.hbku.edu.qa`)](https://www.hbku.edu.qa/en/qcri)
+- **Where to Follow (Platforms & Links):** [HBKU Faculty Profile](https://www.hbku.edu.qa/en/staff/dr-ahmed-elmagarmid) · [Web (`qcri.hbku.edu.qa`)](https://www.hbku.edu.qa/en/qcri)
 - **What They Publish & Report About:** National Arabic foundation models (`Fanar`), precision medicine (`Qatar Genome`), data cleaning (`HoloClean` symbolic+ML heritage!), and cyber resilience.
 - **Why They Are Important / Top Voice:** Former Purdue CS Chair & IEEE Fellow who built `QCRI` into the Arab world's premier computer-science research institute.
 
@@ -63,7 +63,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Physics-Informed ML & Optimization Scientist`
 - **Where They Are Based:** Doha, Qatar
-- **Where to Follow (Platforms & Links):** [Scholar](https://scholar.google.com/citations?user=82k9uGsAAAAJ) · [Web (`QCRI`)](https://www.hbku.edu.qa/en/qcri)
+- **Where to Follow (Platforms & Links):** [DBLP](https://dblp.org/pid/22/5463.html) · [Web (`QCRI`)](https://www.hbku.edu.qa/en/qcri)
 - **What They Publish & Report About:** Anomaly detection, sports analytics, physics-informed neural networks, and adversarial robustness.
 - **Why They Are Important / Top Voice:** Leads core ML methodology at `QCRI`.
 
@@ -87,6 +87,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Open-Source Benchmarking Lead at QCRI`
 - **Where They Are Based:** Doha, Qatar (`QCRI`)
-- **Where to Follow (Platforms & Links):** [X `@firojalam`](https://x.com/firojalam) · [GitHub (`qcri/LLMeBench`)](https://github.com/qcri/LLMeBench) · [LinkedIn](https://www.linkedin.com/in/firojalam/)
+- **Where to Follow (Platforms & Links):** [X `@firojalam04`](https://x.com/firojalam04) · [GitHub (`qcri/LLMeBench`)](https://github.com/qcri/LLMeBench) · [Personal Website](https://firojalam.one/)
 - **What They Publish & Report About:** Open-source `LLMeBench` zero/few-shot evaluation framework and crisis-response multimodal AI.
 - **Why They Are Important / Top Voice:** Actively maintains open GitHub benchmarks from Doha.

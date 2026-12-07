@@ -32,16 +32,16 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Dr. Golestan (Sally) Radwan** | `⚖️ Safety, Security & Governance Critic` | `Architect of Egypt's National AI Strategy & UNEP Chief Digital Officer` | Cairo, Egypt / Nairobi | [LinkedIn](https://www.linkedin.com/in/golestan-sally-radwan/) · [X `@GolestanRadwan`](https://x.com/GolestanRadwan) | Led Egypt's first National AI Strategy (`MCIT`), OECD/UNESCO AI governance, and environmental sustainability AI. |
-| `2` | **Prof. Aly Farag & Cairo/Alexandria Computer Vision School (`Prof. Marwan Torki` — `Alexandria U.`)** | `🛠️ Pragmatic Builder & Educator` | `Biomedical Vision & Arabic OCR Research` | Alexandria & Cairo, Egypt | [Web (`Alexandria CS`)](https://eng.alexu.edu.eg/) | Medical image reconstruction, historical Arabic manuscript OCR, and competitive programming (`ACPC`). |
-| `3` | **WideBot AI (`Mohamed Nabil`)** | `🛠️ Pragmatic Builder & Educator` | `Egyptian & Gulf Dialect Enterprise AI Platform` | Cairo, Egypt / Riyadh | [LinkedIn (`Mohamed Nabil`)](https://www.linkedin.com/in/mohamednabill/) · [Web (`widebot.net`)](https://widebot.net/) | `Aqeel` Arabic LLM + structured government/banking workflow bots serving millions of MENA users. |
-| `4` | **Intella (`Nour Taher` & `Omar Mansour`)** | `🛠️ Pragmatic Builder & Educator` | `Ultra-Accurate Arabic Dialect Speech-to-Text (Ziila)` | Cairo, Egypt / Riyadh | [LinkedIn (`Nour Taher`)](https://www.linkedin.com/in/nourtaher/) · [Web (`intella.ai`)](https://intella.ai/) | Outperforming global hyperscaler ASR on `25+` Egyptian, Levantine, North African, and Gulf Arabic dialects. |
-| `5` | **Rology (`Amr Abodraiaa` & `Moaaz Hossam`)** | `🛠️ Pragmatic Builder & Educator` | `AI-Assisted Teleradiology Network across Africa & MENA` | Cairo, Egypt / Nairobi | [LinkedIn (`Rology`)](https://www.linkedin.com/company/rology/) · [Web (`rology.health`)](https://rology.health/) | FDA-cleared AI radiology triage + smart matching with sub-specialist human radiologists (`P9 HAIR` clinical loop!). |
+| `1` | **Dr. Golestan (Sally) Radwan** | `⚖️ Safety, Security & Governance Critic` | `Architect of Egypt's National AI Strategy & UNEP Chief Digital Officer` | Cairo, Egypt / Nairobi | [Official Organization](https://www.unep.org) | Led Egypt's first National AI Strategy (`MCIT`), OECD/UNESCO AI governance, and environmental sustainability AI. |
+| `2` | **Prof. Aly Farag & Cairo/Alexandria Computer Vision School (`Prof. Marwan Torki` — `Alexandria U.`)** | `🛠️ Pragmatic Builder & Educator` | `Biomedical Vision & Arabic OCR Research` | Alexandria & Cairo, Egypt | [DBLP (`Marwan Torki`)](https://dblp.org/pid/98/8617) | Medical image reconstruction, historical Arabic manuscript OCR, and competitive programming (`ACPC`). |
+| `3` | **WideBot AI (`Mohamed Nabil`)** | `🛠️ Pragmatic Builder & Educator` | `Egyptian & Gulf Dialect Enterprise AI Platform` | Cairo, Egypt / Riyadh | [Official Website](https://widebot.net) | `Aqeel` Arabic LLM + structured government/banking workflow bots serving millions of MENA users. |
+| `4` | **Intella (`Nour Taher` & `Omar Mansour`)** | `🛠️ Pragmatic Builder & Educator` | `Ultra-Accurate Arabic Dialect Speech-to-Text (Ziila)` | Cairo, Egypt / Riyadh | [Official Website](https://intella.me/) · [Web (`intella.ai`)](https://intella.ai/) | Outperforming global hyperscaler ASR on `25+` Egyptian, Levantine, North African, and Gulf Arabic dialects. |
+| `5` | **Rology (`Amr Abodraiaa` & `Moaaz Hossam`)** | `🛠️ Pragmatic Builder & Educator` | `AI-Assisted Teleradiology Network across Africa & MENA` | Cairo, Egypt / Nairobi | [Web (`rology.ai`)](https://rology.ai/) | FDA-cleared AI radiology triage + smart matching with sub-specialist human radiologists (`P9 HAIR` clinical loop!). |
 | `6` | **Maged Saeed / `ArbML` (`Zaid Alyafeai` & Egyptian Open-Source Collaborators)** | `🛠️ Pragmatic Builder & Educator` | `Open Arabic NLP Datasets (Masader)` | Cairo / Regional Open Science | [GitHub (`arbml`)](https://github.com/arbml) · [Hugging Face (`arbml`)](https://huggingface.co/arbml) | `Masader` (`500+` cataloged open Arabic NLP datasets) and `Klaam` speech tools. |
-| `7` | **Instabug / Luciq (`Omar Gabr` & `Moataz Soliman`)** | `🛠️ Pragmatic Builder & Educator` | `Mobile Agentic Crash & Performance Diagnostics` | Cairo, Egypt / SF | [LinkedIn (`Omar Gabr`)](https://www.linkedin.com/in/omargabr/) · [Web (`instabug.com`)](https://www.instabug.com/) | On-device SDK running inside `3B+` smartphones worldwide with automated root-cause resolution. |
-| `8` | **Nile University (`CIS` — `Prof. Ahmed Sameh` & `Prof. Samhaa El-Beltagy`)** | `🛠️ Pragmatic Builder & Educator` | `Egyptian Dialect Sentiment & Ag-Vision` | Sheikh Zayed (Cairo), Egypt | [Scholar (`Samhaa El-Beltagy`)](https://scholar.google.com/citations?user=05u6nBkAAAAJ) | `NileULex` Egyptian Arabic lexicons and agricultural leaf-disease edge diagnostics (`NanoDiag`). |
-| `9` | **almentor / Bakr (`Hesham ElGezery` & `Hossam Hassan` Kaggle GM)** | `🛠️ Pragmatic Builder & Educator` | `Egyptian Kaggle Grandmasters & ML Educators` | Cairo, Egypt | [YouTube (`Abu Bakr Soliman` — Arabic ML/LLMs)](https://www.youtube.com/@bakr-soliman) · [LinkedIn (`Abu Bakr Soliman`)](https://www.linkedin.com/in/abubakr-soliman/) | Free, deeply technical Arabic courses on Transformers, RAG, `vLLM`, and agent engineering (`Bakr Soliman`). |
-| `10` | **Ibrahim Sobh, PhD (`Autonomous Vision & Deep RL Educator`)** | `🛠️ Pragmatic Builder & Educator` | `Egyptian Autonomous Driving & LLM Architect` | Cairo, Egypt | [LinkedIn (`50k+` followers)](https://www.linkedin.com/in/ibrahim-sobh-phd-8681757/) · [GitHub](https://github.com/IbrahimSobh) | End-to-end sensor fusion, reinforcement learning, and multi-agent architectures. |
+| `7` | **Instabug / Luciq (`Omar Gabr` & `Moataz Soliman`)** | `🛠️ Pragmatic Builder & Educator` | `Mobile Agentic Crash & Performance Diagnostics` | Cairo, Egypt / SF | [Web (`instabug.com`)](https://www.instabug.com/) | On-device SDK running inside `3B+` smartphones worldwide with automated root-cause resolution. |
+| `8` | **Nile University (`CIS` — `Prof. Ahmed Sameh` & `Prof. Samhaa El-Beltagy`)** | `🛠️ Pragmatic Builder & Educator` | `Egyptian Dialect Sentiment & Ag-Vision` | Sheikh Zayed (Cairo), Egypt | [GitHub (`SElBeltagy`)](https://github.com/SElBeltagy) | `NileULex` Egyptian Arabic lexicons and agricultural leaf-disease edge diagnostics (`NanoDiag`). |
+| `9` | **almentor / Bakr (`Hesham ElGezery` & `Hossam Hassan` Kaggle GM)** | `🛠️ Pragmatic Builder & Educator` | `Egyptian Kaggle Grandmasters & ML Educators` | Cairo, Egypt | [YouTube (`Abu Bakr Soliman` — Arabic ML/LLMs)](https://www.youtube.com/@bakrianoo) · [LinkedIn (`Abu Bakr Soliman`)](https://www.linkedin.com/in/bakrianoo/) | Free, deeply technical Arabic courses on Transformers, RAG, `vLLM`, and agent engineering (`Bakr Soliman`). |
+| `10` | **Ibrahim Sobh, PhD (`Autonomous Vision & Deep RL Educator`)** | `🛠️ Pragmatic Builder & Educator` | `Egyptian Autonomous Driving & LLM Architect` | Cairo, Egypt | [LinkedIn (`50k+` followers)](https://www.linkedin.com/in/ibrahim-sobh/) · [GitHub](https://github.com/IbrahimSobh) | End-to-end sensor fusion, reinforcement learning, and multi-agent architectures. |
 
 ---
 
@@ -51,7 +51,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Architect of Egypt's National AI Strategy & UNEP Chief Digital Officer`
 - **Where They Are Based:** Cairo, Egypt / Nairobi
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/golestan-sally-radwan/) · [X `@GolestanRadwan`](https://x.com/GolestanRadwan)
+- **Where to Follow (Platforms & Links):** [Official Organization](https://www.unep.org)
 - **What They Publish & Report About:** Led Egypt's first National AI Strategy (`MCIT`), OECD/UNESCO AI governance, and environmental sustainability AI.
 - **Why They Are Important / Top Voice:** Computer-science engineer who placed Egypt at the table of global AI standards bodies.
 
@@ -59,7 +59,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Biomedical Vision & Arabic OCR Research`
 - **Where They Are Based:** Alexandria & Cairo, Egypt
-- **Where to Follow (Platforms & Links):** [Web (`Alexandria CS`)](https://eng.alexu.edu.eg/)
+- **Where to Follow (Platforms & Links):** [DBLP (`Marwan Torki`)](https://dblp.org/pid/98/8617)
 - **What They Publish & Report About:** Medical image reconstruction, historical Arabic manuscript OCR, and competitive programming (`ACPC`).
 - **Why They Are Important / Top Voice:** `Alexandria` & `Cairo University` ICPC finalists feed top systems engineers across EMEA.
 
@@ -67,7 +67,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Egyptian & Gulf Dialect Enterprise AI Platform`
 - **Where They Are Based:** Cairo, Egypt / Riyadh
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Mohamed Nabil`)](https://www.linkedin.com/in/mohamednabill/) · [Web (`widebot.net`)](https://widebot.net/)
+- **Where to Follow (Platforms & Links):** [Official Website](https://widebot.net)
 - **What They Publish & Report About:** `Aqeel` Arabic LLM + structured government/banking workflow bots serving millions of MENA users.
 - **Why They Are Important / Top Voice:** Bootstrapped out of Cairo into a regional enterprise Arabic AI contender.
 
@@ -75,7 +75,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Ultra-Accurate Arabic Dialect Speech-to-Text (Ziila)`
 - **Where They Are Based:** Cairo, Egypt / Riyadh
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Nour Taher`)](https://www.linkedin.com/in/nourtaher/) · [Web (`intella.ai`)](https://intella.ai/)
+- **Where to Follow (Platforms & Links):** [Official Website](https://intella.me/) · [Web (`intella.ai`)](https://intella.ai/)
 - **What They Publish & Report About:** Outperforming global hyperscaler ASR on `25+` Egyptian, Levantine, North African, and Gulf Arabic dialects.
 - **Why They Are Important / Top Voice:** Proved focused Egyptian speech-engineering teams beat Big Tech on real spoken Arabic.
 
@@ -83,7 +83,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `AI-Assisted Teleradiology Network across Africa & MENA`
 - **Where They Are Based:** Cairo, Egypt / Nairobi
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Rology`)](https://www.linkedin.com/company/rology/) · [Web (`rology.health`)](https://rology.health/)
+- **Where to Follow (Platforms & Links):** [Web (`rology.ai`)](https://rology.ai/)
 - **What They Publish & Report About:** FDA-cleared AI radiology triage + smart matching with sub-specialist human radiologists (`P9 HAIR` clinical loop!).
 - **Why They Are Important / Top Voice:** Delivers rapid life-saving CT/MRI reads to underserved hospitals from Cairo to Kenya.
 
@@ -99,7 +99,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Mobile Agentic Crash & Performance Diagnostics`
 - **Where They Are Based:** Cairo, Egypt / SF
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Omar Gabr`)](https://www.linkedin.com/in/omargabr/) · [Web (`instabug.com`)](https://www.instabug.com/)
+- **Where to Follow (Platforms & Links):** [Web (`instabug.com`)](https://www.instabug.com/)
 - **What They Publish & Report About:** On-device SDK running inside `3B+` smartphones worldwide with automated root-cause resolution.
 - **Why They Are Important / Top Voice:** Flagship Cairo developer-tools export.
 
@@ -107,7 +107,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Egyptian Dialect Sentiment & Ag-Vision`
 - **Where They Are Based:** Sheikh Zayed (Cairo), Egypt
-- **Where to Follow (Platforms & Links):** [Scholar (`Samhaa El-Beltagy`)](https://scholar.google.com/citations?user=05u6nBkAAAAJ)
+- **Where to Follow (Platforms & Links):** [GitHub (`SElBeltagy`)](https://github.com/SElBeltagy)
 - **What They Publish & Report About:** `NileULex` Egyptian Arabic lexicons and agricultural leaf-disease edge diagnostics (`NanoDiag`).
 - **Why They Are Important / Top Voice:** Pioneered open Egyptian colloquial Arabic NLP resources.
 
@@ -115,7 +115,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Egyptian Kaggle Grandmasters & ML Educators`
 - **Where They Are Based:** Cairo, Egypt
-- **Where to Follow (Platforms & Links):** [YouTube (`Abu Bakr Soliman` — Arabic ML/LLMs)](https://www.youtube.com/@bakr-soliman) · [LinkedIn (`Abu Bakr Soliman`)](https://www.linkedin.com/in/abubakr-soliman/)
+- **Where to Follow (Platforms & Links):** [YouTube (`Abu Bakr Soliman` — Arabic ML/LLMs)](https://www.youtube.com/@bakrianoo) · [LinkedIn (`Abu Bakr Soliman`)](https://www.linkedin.com/in/bakrianoo/)
 - **What They Publish & Report About:** Free, deeply technical Arabic courses on Transformers, RAG, `vLLM`, and agent engineering (`Bakr Soliman`).
 - **Why They Are Important / Top Voice:** Trains tens of thousands of Arabic-speaking engineers in production LLM systems.
 
@@ -123,6 +123,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Egyptian Autonomous Driving & LLM Architect`
 - **Where They Are Based:** Cairo, Egypt
-- **Where to Follow (Platforms & Links):** [LinkedIn (`50k+` followers)](https://www.linkedin.com/in/ibrahim-sobh-phd-8681757/) · [GitHub](https://github.com/IbrahimSobh)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`50k+` followers)](https://www.linkedin.com/in/ibrahim-sobh/) · [GitHub](https://github.com/IbrahimSobh)
 - **What They Publish & Report About:** End-to-end sensor fusion, reinforcement learning, and multi-agent architectures.
 - **Why They Are Important / Top Voice:** Highly active LinkedIn technical educator in Cairo.

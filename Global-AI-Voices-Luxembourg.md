@@ -32,13 +32,13 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Prof. Björn Ottersten (`SnT — University of Luxembourg`)** | `🛠️ Pragmatic Builder & Educator` | `Reliable & Autonomous Systems Director` | Luxembourg City, Luxembourg | [LinkedIn](https://www.linkedin.com/in/bjorn-ottersten-832b093/) · [Web (`uni.lu/snt`)](https://www.uni.lu/snt-en/) | Satellite/6G signal processing, autonomous vehicle verification, and FinTech/RegTech reliability. |
-| `2` | **Prof. Yves Le Traon (`SnT`)** | `🛠️ Pragmatic Builder & Educator` | `AI-Driven Software Testing & Security` | Luxembourg | [Scholar](https://scholar.google.com/citations?user=2yC6M8oAAAAJ) | Adversarial ML robustness in banking fraud models and automated software repair. |
-| `3` | **DataThings (`François Fouquet`, PhD)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Temporal Graph + ML Digital Twins` | Luxembourg (`SnT` Spinout) | [LinkedIn](https://www.linkedin.com/in/fouquetfrancois/) · [Web (`datathings.com`)](https://www.datathings.com/) | `GreyCat` high-speed temporal knowledge graphs running smart-grid (`Creos`) and financial analytics on single servers. |
-| `4` | **EmailTree AI (`Casius Morea`)** | `🛠️ Pragmatic Builder & Educator` | `Enterprise Customer-Ops Automation` | Luxembourg | [LinkedIn (`EmailTree.ai`)](https://www.linkedin.com/company/emailtree-ai/) · [Web (`emailtree.ai`)](https://emailtree.ai/) | Structured ticket/document extraction and human-in-the-loop workflow routing for telecoms and banks. |
+| `1` | **Prof. Björn Ottersten (`SnT — University of Luxembourg`)** | `🛠️ Pragmatic Builder & Educator` | `Reliable & Autonomous Systems Director` | Luxembourg City, Luxembourg | [University of Luxembourg](https://www.uni.lu/snt-en/people/bjorn-ottersten/) · [Web (`uni.lu/snt`)](https://www.uni.lu/snt-en/) | Satellite/6G signal processing, autonomous vehicle verification, and FinTech/RegTech reliability. |
+| `2` | **Prof. Yves Le Traon (`SnT`)** | `🛠️ Pragmatic Builder & Educator` | `AI-Driven Software Testing & Security` | Luxembourg | [Scholar](https://scholar.google.com/citations?user=DmGlmNEAAAAJ) | Adversarial ML robustness in banking fraud models and automated software repair. |
+| `3` | **DataThings (`François Fouquet`, PhD)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Temporal Graph + ML Digital Twins` | Luxembourg (`SnT` Spinout) | [LinkedIn](https://www.linkedin.com/in/francois-fouquet/) · [Web (`datathings.com`)](https://www.datathings.com/) | `GreyCat` high-speed temporal knowledge graphs running smart-grid (`Creos`) and financial analytics on single servers. |
+| `4` | **EmailTree AI (`Casius Morea`)** | `🛠️ Pragmatic Builder & Educator` | `Enterprise Customer-Ops Automation` | Luxembourg | [LinkedIn (`EmailTree.ai`)](https://www.linkedin.com/company/emailtree/) · [Web (`emailtree.ai`)](https://emailtree.ai/) | Structured ticket/document extraction and human-in-the-loop workflow routing for telecoms and banks. |
 | `5` | ** Tetrao (`Christian Gillot`)** | `🛠️ Pragmatic Builder & Educator` | `Intelligent Financial Document Extraction` | Luxembourg | [LinkedIn (`Tetrao`)](https://www.linkedin.com/company/tetrao/) | Cognitive KYB/KYC fund-prospectus extraction for Luxembourg's `€5T+` investment-fund industry. |
-| `6` | **Pouyan Ziafati, PhD (`LuxAI` — `QTrobot`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Assistive & Autism Social Robotics Spinout` | Luxembourg (`SnT` Spinout) | [LinkedIn (`Pouyan Ziafati`)](https://www.linkedin.com/in/pouyan-ziafati/) · [Web (`luxai.com`)](https://luxai.com/) | Cognitive robotics PhD (`AI 3.0` symbolic robot programming!) building offline expressive therapy robots (`QTrobot`). |
-| `7` | **Misch Strotz (`LetzAI`)** | `🛠️ Pragmatic Builder & Educator` | `Founder of LetzAI Creative Platform` | Luxembourg City, Luxembourg | [LinkedIn (`Misch Strotz`)](https://www.linkedin.com/in/mischstrotz/) · [X `@mischstrotz`](https://x.com/mischstrotz) · [Web (`letz.ai`)](https://letz.ai/) | Community-trained generative models and vocal advocate for Luxembourg's indie AI startup scene. |
+| `6` | **Pouyan Ziafati, PhD (`LuxAI` — `QTrobot`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Assistive & Autism Social Robotics Spinout` | Luxembourg (`SnT` Spinout) | [LuxAI](https://luxai.com) | Cognitive robotics PhD (`AI 3.0` symbolic robot programming!) building offline expressive therapy robots (`QTrobot`). |
+| `7` | **Misch Strotz (`LetzAI`)** | `🛠️ Pragmatic Builder & Educator` | `Founder of LetzAI Creative Platform` | Luxembourg City, Luxembourg | [LinkedIn (`Misch Strotz`)](https://www.linkedin.com/in/misch-strotz/) · [Web (`letz.ai`)](https://letz.ai/) | Community-trained generative models and vocal advocate for Luxembourg's indie AI startup scene. |
 
 ---
 
@@ -48,7 +48,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Reliable & Autonomous Systems Director`
 - **Where They Are Based:** Luxembourg City, Luxembourg
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/bjorn-ottersten-832b093/) · [Web (`uni.lu/snt`)](https://www.uni.lu/snt-en/)
+- **Where to Follow (Platforms & Links):** [University of Luxembourg](https://www.uni.lu/snt-en/people/bjorn-ottersten/) · [Web (`uni.lu/snt`)](https://www.uni.lu/snt-en/)
 - **What They Publish & Report About:** Satellite/6G signal processing, autonomous vehicle verification, and FinTech/RegTech reliability.
 - **Why They Are Important / Top Voice:** Built `SnT` from scratch into a `500+` researcher powerhouse partnered directly with `70+` companies.
 
@@ -56,7 +56,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `AI-Driven Software Testing & Security`
 - **Where They Are Based:** Luxembourg
-- **Where to Follow (Platforms & Links):** [Scholar](https://scholar.google.com/citations?user=2yC6M8oAAAAJ)
+- **Where to Follow (Platforms & Links):** [Scholar](https://scholar.google.com/citations?user=DmGlmNEAAAAJ)
 - **What They Publish & Report About:** Adversarial ML robustness in banking fraud models and automated software repair.
 - **Why They Are Important / Top Voice:** Pioneered rigorous adversarial testing of financial ML models.
 
@@ -64,7 +64,7 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Temporal Graph + ML Digital Twins`
 - **Where They Are Based:** Luxembourg (`SnT` Spinout)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/fouquetfrancois/) · [Web (`datathings.com`)](https://www.datathings.com/)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/francois-fouquet/) · [Web (`datathings.com`)](https://www.datathings.com/)
 - **What They Publish & Report About:** `GreyCat` high-speed temporal knowledge graphs running smart-grid (`Creos`) and financial analytics on single servers.
 - **Why They Are Important / Top Voice:** Pure `AI 3.0` frugal engineering: massive graph + ML state on minimal CPU memory without cloud bloat!
 
@@ -72,7 +72,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Enterprise Customer-Ops Automation`
 - **Where They Are Based:** Luxembourg
-- **Where to Follow (Platforms & Links):** [LinkedIn (`EmailTree.ai`)](https://www.linkedin.com/company/emailtree-ai/) · [Web (`emailtree.ai`)](https://emailtree.ai/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`EmailTree.ai`)](https://www.linkedin.com/company/emailtree/) · [Web (`emailtree.ai`)](https://emailtree.ai/)
 - **What They Publish & Report About:** Structured ticket/document extraction and human-in-the-loop workflow routing for telecoms and banks.
 - **Why They Are Important / Top Voice:** Homegrown Luxembourgish enterprise automation scaleup.
 
@@ -88,7 +88,7 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Assistive & Autism Social Robotics Spinout`
 - **Where They Are Based:** Luxembourg (`SnT` Spinout)
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Pouyan Ziafati`)](https://www.linkedin.com/in/pouyan-ziafati/) · [Web (`luxai.com`)](https://luxai.com/)
+- **Where to Follow (Platforms & Links):** [LuxAI](https://luxai.com)
 - **What They Publish & Report About:** Cognitive robotics PhD (`AI 3.0` symbolic robot programming!) building offline expressive therapy robots (`QTrobot`).
 - **Why They Are Important / Top Voice:** Founder-led Luxembourg deep-tech spinout active on LinkedIn.
 
@@ -96,6 +96,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Founder of LetzAI Creative Platform`
 - **Where They Are Based:** Luxembourg City, Luxembourg
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Misch Strotz`)](https://www.linkedin.com/in/mischstrotz/) · [X `@mischstrotz`](https://x.com/mischstrotz) · [Web (`letz.ai`)](https://letz.ai/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Misch Strotz`)](https://www.linkedin.com/in/misch-strotz/) · [Web (`letz.ai`)](https://letz.ai/)
 - **What They Publish & Report About:** Community-trained generative models and vocal advocate for Luxembourg's indie AI startup scene.
 - **Why They Are Important / Top Voice:** Very active on LinkedIn & X amplifying Luxembourgish tech builders.

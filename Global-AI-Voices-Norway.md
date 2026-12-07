@@ -32,15 +32,15 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Bernt Øivind Børnich & 1X Technologies** | `🛠️ Pragmatic Builder & Educator` | `Humanoid Robotics Founder / Company` | Moss, Norway / Sunnyvale | [LinkedIn](https://www.linkedin.com/in/berntbornich/) · [X `@berntbornich`](https://x.com/berntbornich) · [Web (`1x.tech`)](https://www.1x.tech/) | Tendon-driven safe humanoid robots (`NEO`, `EVE`) combining compliant mechanics with embodied learning. |
-| `2` | **Morten Irgens & Klas Pettersen (`NORA.ai`)** | `⚖️ Safety, Security & Governance Critic` | `National AI Research Consortium` | Oslo, Norway | [Web (`nora.ai`)](https://www.nora.ai/) · [LinkedIn (`Klas Pettersen`)](https://www.linkedin.com/in/klaspettersen/) | Uniting Norwegian universities and `SINTEF` on trustworthy industrial, maritime, and health AI. |
+| `1` | **Bernt Øivind Børnich & 1X Technologies** | `🛠️ Pragmatic Builder & Educator` | `Humanoid Robotics Founder / Company` | Moss, Norway / Sunnyvale | [1X Technologies](https://www.1x.tech) · [X `@berntbornich`](https://x.com/berntbornich) | Tendon-driven safe humanoid robots (`NEO`, `EVE`) combining compliant mechanics with embodied learning. |
+| `2` | **Morten Irgens & Klas Pettersen (`NORA.ai`)** | `⚖️ Safety, Security & Governance Critic` | `National AI Research Consortium` | Oslo, Norway | [Web (`nora.ai`)](https://www.nora.ai/) · [Simula Profile](https://www.simula.no/people/klas-pettersen) | Uniting Norwegian universities and `SINTEF` on trustworthy industrial, maritime, and health AI. |
 | `3` | **Prof. Jon Atle Gulla (`NorwAI` / `NTNU`)** | `🔓 Open-Weight & Sovereign Champion` | `Sovereign Norwegian Language Models` | Trondheim, Norway (`NTNU`) | [Web (`ntnu.edu/norwai`)](https://www.ntnu.edu/norwai) · [Hugging Face (`NorwAI`)](https://huggingface.co/NorwAI) | `NorGPT` / `NorMistral` models trained with Norwegian media & National Library copyright agreements. |
-| `4` | **Cognite (`Girish Rishi` & `Dr. John Markus Lervik`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Industrial Data & Ontology Unicorn` | Oslo (Fornebu), Norway | [LinkedIn (`John Markus Lervik`)](https://www.linkedin.com/in/johnmarkuslervik/) · [Web (`cognite.com`)](https://www.cognite.com/) | `Cognite Data Fusion` contextualized industrial knowledge graphs (`OT`/`IT` digital twins) for deterministic energy & manufacturing AI. |
-| `5` | **Inga Strümke, PhD (`NTNU`)** | `🛠️ Pragmatic Builder & Educator` | `Explainable AI Physicist & Best-Selling Author` | Trondheim / Oslo, Norway | [LinkedIn](https://www.linkedin.com/in/inga-strumke/) · [Web (`NTNU`)](https://www.ntnu.edu/employees/inga.strumke) | Explainable AI, particle-physics ML, and award-winning book *Maskiner som tenker* (*Machines That Think*). |
-| `6` | **Boost.ai (`Lars Selsås`)** | `🛠️ Pragmatic Builder & Educator` | `Conversational Banking & Gov AI` | Sandnes, Norway | [LinkedIn](https://www.linkedin.com/in/larsselsaas/) · [Web (`boost.ai`)](https://www.boost.ai/) | Deterministic intent hierarchies + controlled generative responses for Nordic banks and municipalities. |
-| `7` | **Spacemaker / Forma (`Håvard Haukeland`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Generative Architectural Optimization` | Oslo, Norway | [LinkedIn](https://www.linkedin.com/in/havardhaukeland/) | Multi-objective constraint optimization (sunlight, wind, acoustics, density) for urban architecture. |
-| `8` | **Simen Eide & `Vespa.ai` (`Jon Bratseth` — Trondheim!)** | `🛠️ Pragmatic Builder & Educator` | `Creator of Vespa.ai Open-Source Search & Hybrid RAG Engine` | Trondheim, Norway | [X `@jonbratseth`](https://x.com/jonbratseth) · [LinkedIn](https://www.linkedin.com/in/jonbratseth/) · [GitHub (`vespa-engine/vespa`)](https://github.com/vespa-engine/vespa) | Java/C++ hybrid tensor + BM25 + structured metadata engine (`Vespa.ai`) processing billions of queries at sub-50ms latency! |
-| `9` | **Morten Goodwin (`CAIR — University of Agder`)** | `🛠️ Pragmatic Builder & Educator` | `Norwegian Public AI Communicator & Professor` | Grimstad / Oslo, Norway | [LinkedIn](https://www.linkedin.com/in/mortengoodwin/) · [X `@mortengoodwin`](https://x.com/mortengoodwin) | Compact ML, debunking AI myths, and Norway's most active LinkedIn AI professor. |
+| `4` | **Cognite (`Girish Rishi` & `Dr. John Markus Lervik`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Industrial Data & Ontology Unicorn` | Oslo (Fornebu), Norway | [Cognite Leadership](https://www.cognite.com/company/leadership) · [Web (`cognite.com`)](https://www.cognite.com/) | `Cognite Data Fusion` contextualized industrial knowledge graphs (`OT`/`IT` digital twins) for deterministic energy & manufacturing AI. |
+| `5` | **Inga Strümke, PhD (`NTNU`)** | `🛠️ Pragmatic Builder & Educator` | `Explainable AI Physicist & Best-Selling Author` | Trondheim / Oslo, Norway | [LinkedIn](https://www.linkedin.com/in/strumke/) · [Web (`NTNU`)](https://www.ntnu.edu/employees/inga.strumke) | Explainable AI, particle-physics ML, and award-winning book *Maskiner som tenker* (*Machines That Think*). |
+| `6` | **Boost.ai (`Lars Selsås`)** | `🛠️ Pragmatic Builder & Educator` | `Conversational Banking & Gov AI` | Sandnes, Norway | [Boost.ai Website](https://boost.ai) · [Web (`boost.ai`)](https://www.boost.ai/) | Deterministic intent hierarchies + controlled generative responses for Nordic banks and municipalities. |
+| `7` | **Spacemaker / Forma (`Håvard Haukeland`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Generative Architectural Optimization` | Oslo, Norway | [Autodesk Forma](https://www.autodesk.com/products/forma) | Multi-objective constraint optimization (sunlight, wind, acoustics, density) for urban architecture. |
+| `8` | **Simen Eide & `Vespa.ai` (`Jon Bratseth` — Trondheim!)** | `🛠️ Pragmatic Builder & Educator` | `Creator of Vespa.ai Open-Source Search & Hybrid RAG Engine` | Trondheim, Norway | [X `@jonbratseth`](https://x.com/jonbratseth) · [GitHub (Jon Bratseth)](https://github.com/bratseth) · [GitHub (`vespa-engine/vespa`)](https://github.com/vespa-engine/vespa) | Java/C++ hybrid tensor + BM25 + structured metadata engine (`Vespa.ai`) processing billions of queries at sub-50ms latency! |
+| `9` | **Morten Goodwin (`CAIR — University of Agder`)** | `🛠️ Pragmatic Builder & Educator` | `Norwegian Public AI Communicator & Professor` | Grimstad / Oslo, Norway | [X `@mortengoodwin`](https://x.com/mortengoodwin) | Compact ML, debunking AI myths, and Norway's most active LinkedIn AI professor. |
 
 ---
 
@@ -50,7 +50,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Humanoid Robotics Founder / Company`
 - **Where They Are Based:** Moss, Norway / Sunnyvale
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/berntbornich/) · [X `@berntbornich`](https://x.com/berntbornich) · [Web (`1x.tech`)](https://www.1x.tech/)
+- **Where to Follow (Platforms & Links):** [1X Technologies](https://www.1x.tech) · [X `@berntbornich`](https://x.com/berntbornich)
 - **What They Publish & Report About:** Tendon-driven safe humanoid robots (`NEO`, `EVE`) combining compliant mechanics with embodied learning.
 - **Why They Are Important / Top Voice:** Built out of Moss, Norway (originally `Halodi Robotics`) into one of the world's top humanoid robotics contenders.
 
@@ -58,7 +58,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `National AI Research Consortium`
 - **Where They Are Based:** Oslo, Norway
-- **Where to Follow (Platforms & Links):** [Web (`nora.ai`)](https://www.nora.ai/) · [LinkedIn (`Klas Pettersen`)](https://www.linkedin.com/in/klaspettersen/)
+- **Where to Follow (Platforms & Links):** [Web (`nora.ai`)](https://www.nora.ai/) · [Simula Profile](https://www.simula.no/people/klas-pettersen)
 - **What They Publish & Report About:** Uniting Norwegian universities and `SINTEF` on trustworthy industrial, maritime, and health AI.
 - **Why They Are Important / Top Voice:** Coordinates Norway's national research and `NORA.startup` incubator.
 
@@ -74,7 +74,7 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Industrial Data & Ontology Unicorn`
 - **Where They Are Based:** Oslo (Fornebu), Norway
-- **Where to Follow (Platforms & Links):** [LinkedIn (`John Markus Lervik`)](https://www.linkedin.com/in/johnmarkuslervik/) · [Web (`cognite.com`)](https://www.cognite.com/)
+- **Where to Follow (Platforms & Links):** [Cognite Leadership](https://www.cognite.com/company/leadership) · [Web (`cognite.com`)](https://www.cognite.com/)
 - **What They Publish & Report About:** `Cognite Data Fusion` contextualized industrial knowledge graphs (`OT`/`IT` digital twins) for deterministic energy & manufacturing AI.
 - **Why They Are Important / Top Voice:** Norway's industrial software unicorn proving contextualized asset graphs are prerequisite for reliable industrial AI.
 
@@ -82,7 +82,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Explainable AI Physicist & Best-Selling Author`
 - **Where They Are Based:** Trondheim / Oslo, Norway
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/inga-strumke/) · [Web (`NTNU`)](https://www.ntnu.edu/employees/inga.strumke)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/strumke/) · [Web (`NTNU`)](https://www.ntnu.edu/employees/inga.strumke)
 - **What They Publish & Report About:** Explainable AI, particle-physics ML, and award-winning book *Maskiner som tenker* (*Machines That Think*).
 - **Why They Are Important / Top Voice:** Norway's #1 public AI scientist shaping national debates on verification and regulation.
 
@@ -90,7 +90,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Conversational Banking & Gov AI`
 - **Where They Are Based:** Sandnes, Norway
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/larsselsaas/) · [Web (`boost.ai`)](https://www.boost.ai/)
+- **Where to Follow (Platforms & Links):** [Boost.ai Website](https://boost.ai) · [Web (`boost.ai`)](https://www.boost.ai/)
 - **What They Publish & Report About:** Deterministic intent hierarchies + controlled generative responses for Nordic banks and municipalities.
 - **Why They Are Important / Top Voice:** Scaled across hundreds of regulated financial institutions from Western Norway.
 
@@ -98,7 +98,7 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Generative Architectural Optimization`
 - **Where They Are Based:** Oslo, Norway
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/havardhaukeland/)
+- **Where to Follow (Platforms & Links):** [Autodesk Forma](https://www.autodesk.com/products/forma)
 - **What They Publish & Report About:** Multi-objective constraint optimization (sunlight, wind, acoustics, density) for urban architecture.
 - **Why They Are Important / Top Voice:** Classic Norwegian success of mathematical constraint + ML co-design.
 
@@ -106,7 +106,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Creator of Vespa.ai Open-Source Search & Hybrid RAG Engine`
 - **Where They Are Based:** Trondheim, Norway
-- **Where to Follow (Platforms & Links):** [X `@jonbratseth`](https://x.com/jonbratseth) · [LinkedIn](https://www.linkedin.com/in/jonbratseth/) · [GitHub (`vespa-engine/vespa`)](https://github.com/vespa-engine/vespa)
+- **Where to Follow (Platforms & Links):** [X `@jonbratseth`](https://x.com/jonbratseth) · [GitHub (Jon Bratseth)](https://github.com/bratseth) · [GitHub (`vespa-engine/vespa`)](https://github.com/vespa-engine/vespa)
 - **What They Publish & Report About:** Java/C++ hybrid tensor + BM25 + structured metadata engine (`Vespa.ai`) processing billions of queries at sub-50ms latency!
 - **Why They Are Important / Top Voice:** Trondheim engineering gem (`Java` + C++ core!) — Jon Bratseth posts daily insights on LinkedIn & X about hybrid structured retrieval.
 
@@ -114,6 +114,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Norwegian Public AI Communicator & Professor`
 - **Where They Are Based:** Grimstad / Oslo, Norway
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/mortengoodwin/) · [X `@mortengoodwin`](https://x.com/mortengoodwin)
+- **Where to Follow (Platforms & Links):** [X `@mortengoodwin`](https://x.com/mortengoodwin)
 - **What They Publish & Report About:** Compact ML, debunking AI myths, and Norway's most active LinkedIn AI professor.
 - **Why They Are Important / Top Voice:** Posts almost daily on LinkedIn to tens of thousands of Nordic tech readers.

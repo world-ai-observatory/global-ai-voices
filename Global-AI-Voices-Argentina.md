@@ -33,16 +33,16 @@
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
 | `1` | **Martín Migoya & Globant (`Enterprise AI Pods`)** | `🛠️ Pragmatic Builder & Educator` | `Global AI Software Engineering Founder` | Buenos Aires, Argentina (`NYSE: GLOB`) | [LinkedIn](https://www.linkedin.com/in/martinmigoya/) · [X `@migoya`](https://x.com/migoya) · [Web (`globant.com`)](https://www.globant.com/) | Agentic software development pods (`Augoor`, `MagnifAI` automated testing) across global Fortune 500 clients. |
-| `2` | **Santiago Valdarrama (`@svpino`)** | `🛠️ Pragmatic Builder & Educator` | `Practical ML Engineering Top Voice` | Argentina Roots / Florida | [X `@svpino`](https://x.com/svpino) · [LinkedIn](https://www.linkedin.com/in/santiagovalderrama/) · [YouTube (`Underfitted`)](https://www.youtube.com/@underfitted) | Production ML pipelines, debunking toy Jupyter notebooks, and hands-on engineering curricula. |
+| `2` | **Santiago Valdarrama (`@svpino`)** | `🛠️ Pragmatic Builder & Educator` | `Practical ML Engineering Top Voice` | Argentina Roots / Florida | [X `@svpino`](https://x.com/svpino) · [LinkedIn](https://www.linkedin.com/in/svpino/) · [YouTube (`Underfitted`)](https://www.youtube.com/@underfitted) | Production ML pipelines, debunking toy Jupyter notebooks, and hands-on engineering curricula. |
 | `3` | **Omar Sanseviero (`Hugging Face` Chief Llama Officer / LatAm Roots) & Pedro Cuenca** | `🔓 Open-Weight & Sovereign Champion` | `Open-Source Ecosystem Leaders` | LatAm / Spain / Zurich | [X `@osanseviero`](https://x.com/osanseviero) · [LinkedIn](https://www.linkedin.com/in/omarsanseviero/) | Open-weight model releases, Spanish-speaking ML community building (`SomosNLP`), and developer advocacy. |
-| `4` | **Prof. Diego Fernandez Slezak (`UBA` — `Instituto de Ciencias de la Computación`)** | `🔓 Open-Weight & Sovereign Champion` | `Clinical & Computational Psychiatry NLP` | Buenos Aires, Argentina (`UBA` / `CONICET`) | [Scholar](https://scholar.google.com/citations?user=N6u7a6wAAAAJ) · [Web (`dc.uba.ar`)](https://www.dc.uba.ar/) | Quantitative speech/text biomarkers in neurology and sovereign Argentine hospital data science. |
-| `5` | **Enzo Ferrante, PhD (`CONICET` / `UBA`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Fairness & Geometric Medical Imaging Researcher` | Santa Fe / Buenos Aires, Argentina | [X `@enzoferrante`](https://x.com/enzoferrante) · [Scholar](https://scholar.google.com/citations?user=Ar3fqaYAAAAJ) | Anatomical topological constraints in medical image segmentation (`AI 3.0` priors!) and demographic bias audits. |
-| `6` | **Luciana Benotti, PhD (`UNC Córdoba`)** | `⚖️ Safety, Security & Governance Critic` | `Grounded Dialogue & Latam-GPT Researcher` | Córdoba, Argentina (`FAMAF — UNC`) | [LinkedIn](https://www.linkedin.com/in/luciana-benotti/) · [Scholar](https://scholar.google.com/citations?user=wL7fE1MAAAAJ) | Clarification/grounding in natural language instructions and Latin American dataset representation. |
-| `7` | **Eugenio Pace & Matias Woloski (`Auth0` Founders -> `17Sigma` / Deep-Tech Angels)** | `🛠️ Pragmatic Builder & Educator` | `Developer Infrastructure & AI Investors` | Buenos Aires / Bellevue | [LinkedIn (`Matias Woloski`)](https://www.linkedin.com/in/matiaswoloski/) | Identity security for AI agents (`Auth for GenAI`) and backing early Argentine technical founders. |
-| `8` | **Bioceres / Kilimo (`Jairo Trad`)** | `🛠️ Pragmatic Builder & Educator` | `Precision Water & Ag-Biotech AI` | Córdoba, Argentina | [LinkedIn (`Jairo Trad`)](https://www.linkedin.com/in/jairotrad/) · [Web (`kilimoagtech.com`)](https://kilimoagtech.com/) | Satellite + soil-water physics balance verification cutting agricultural irrigation waste across the Americas. |
-| `9` | **Satellogic (`Emiliano Kargieman`)** | `🛠️ Pragmatic Builder & Educator` | `Sub-Meter Earth-Observation Satellite AI` | Buenos Aires / Bariloche (`INVAP` heritage) | [X `@ekargieman`](https://x.com/ekargieman) · [Web (`satellogic.com`)](https://satellogic.com/) | Vertically integrated nanosatellite constellations streaming daily planetary imagery for automated ML change detection. |
+| `4` | **Prof. Diego Fernandez Slezak (`UBA` — `Instituto de Ciencias de la Computación`)** | `🔓 Open-Weight & Sovereign Champion` | `Clinical & Computational Psychiatry NLP` | Buenos Aires, Argentina (`UBA` / `CONICET`) | [Web (`dc.uba.ar`)](https://www.dc.uba.ar/) | Quantitative speech/text biomarkers in neurology and sovereign Argentine hospital data science. |
+| `5` | **Enzo Ferrante, PhD (`CONICET` / `UBA`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Fairness & Geometric Medical Imaging Researcher` | Santa Fe / Buenos Aires, Argentina | [Web (`eferrante.github.io`)](https://eferrante.github.io/) · [GitHub (`eferrante`)](https://github.com/eferrante) | Anatomical topological constraints in medical image segmentation (`AI 3.0` priors!) and demographic bias audits. |
+| `6` | **Luciana Benotti, PhD (`UNC Córdoba`)** | `⚖️ Safety, Security & Governance Critic` | `Grounded Dialogue & Latam-GPT Researcher` | Córdoba, Argentina (`FAMAF — UNC`) | [LinkedIn](https://www.linkedin.com/in/lucianabenotti/) · [Scholar](https://scholar.google.com/citations?user=MHvcOG0AAAAJ) | Clarification/grounding in natural language instructions and Latin American dataset representation. |
+| `7` | **Eugenio Pace & Matias Woloski (`Auth0` Founders -> `17Sigma` / Deep-Tech Angels)** | `🛠️ Pragmatic Builder & Educator` | `Developer Infrastructure & AI Investors` | Buenos Aires / Bellevue | [17Sigma Official Website](https://17sigma.com) | Identity security for AI agents (`Auth for GenAI`) and backing early Argentine technical founders. |
+| `8` | **Bioceres / Kilimo (`Jairo Trad`)** | `🛠️ Pragmatic Builder & Educator` | `Precision Water & Ag-Biotech AI` | Córdoba, Argentina | [Kilimo Official Website](https://kilimo.com) · [Web (`kilimoagtech.com`)](https://kilimoagtech.com/) | Satellite + soil-water physics balance verification cutting agricultural irrigation waste across the Americas. |
+| `9` | **Satellogic (`Emiliano Kargieman`)** | `🛠️ Pragmatic Builder & Educator` | `Sub-Meter Earth-Observation Satellite AI` | Buenos Aires / Bariloche (`INVAP` heritage) | [X `@earlkman`](https://x.com/earlkman) · [Web (`satellogic.com`)](https://satellogic.com/) | Vertically integrated nanosatellite constellations streaming daily planetary imagery for automated ML change detection. |
 | `10` | **Juan Manuel Pérez (`pysentimiento` — `UBA`)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Spanish NLP Toolkit` | Buenos Aires, Argentina | [GitHub (`pysentimiento`)](https://github.com/pysentimiento/pysentimiento) | Widely downloaded open-source Rioplatense & pan-Hispanic NLP models (`RoBERTuito`). |
-| `11` | **Manuel González (`BettaTech`) & `Dot Dager`** | `🛠️ Pragmatic Builder & Educator` | `Algorithms & AI Software Creator` | Buenos Aires / Hispanic Ecosystem | [X `@svpino`](https://x.com/svpino) · [GitHub (`mercadolibre`)](https://github.com/mercadolibre) | Practical data structures, ML engineering career transitions, and open code. |
+| `11` | **Manuel González (`BettaTech`) & `Dot Dager`** | `🛠️ Pragmatic Builder & Educator` | `Algorithms & AI Software Creator` | Buenos Aires / Hispanic Ecosystem | [X `@bettatech`](https://x.com/bettatech) · [GitHub (`mercadolibre`)](https://github.com/mercadolibre) | Practical data structures, ML engineering career transitions, and open code. |
 
 ---
 
@@ -60,7 +60,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Practical ML Engineering Top Voice`
 - **Where They Are Based:** Argentina Roots / Florida
-- **Where to Follow (Platforms & Links):** [X `@svpino`](https://x.com/svpino) · [LinkedIn](https://www.linkedin.com/in/santiagovalderrama/) · [YouTube (`Underfitted`)](https://www.youtube.com/@underfitted)
+- **Where to Follow (Platforms & Links):** [X `@svpino`](https://x.com/svpino) · [LinkedIn](https://www.linkedin.com/in/svpino/) · [YouTube (`Underfitted`)](https://www.youtube.com/@underfitted)
 - **What They Publish & Report About:** Production ML pipelines, debunking toy Jupyter notebooks, and hands-on engineering curricula.
 - **Why They Are Important / Top Voice:** Followed by `400k+` developers across X and LinkedIn for brutally practical ML engineering lessons.
 
@@ -76,7 +76,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Clinical & Computational Psychiatry NLP`
 - **Where They Are Based:** Buenos Aires, Argentina (`UBA` / `CONICET`)
-- **Where to Follow (Platforms & Links):** [Scholar](https://scholar.google.com/citations?user=N6u7a6wAAAAJ) · [Web (`dc.uba.ar`)](https://www.dc.uba.ar/)
+- **Where to Follow (Platforms & Links):** [Web (`dc.uba.ar`)](https://www.dc.uba.ar/)
 - **What They Publish & Report About:** Quantitative speech/text biomarkers in neurology and sovereign Argentine hospital data science.
 - **Why They Are Important / Top Voice:** Represents the mathematical rigor of `Pabellón Cero + Infinito` at `UBA`.
 
@@ -84,7 +84,7 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Fairness & Geometric Medical Imaging Researcher`
 - **Where They Are Based:** Santa Fe / Buenos Aires, Argentina
-- **Where to Follow (Platforms & Links):** [X `@enzoferrante`](https://x.com/enzoferrante) · [Scholar](https://scholar.google.com/citations?user=Ar3fqaYAAAAJ)
+- **Where to Follow (Platforms & Links):** [Web (`eferrante.github.io`)](https://eferrante.github.io/) · [GitHub (`eferrante`)](https://github.com/eferrante)
 - **What They Publish & Report About:** Anatomical topological constraints in medical image segmentation (`AI 3.0` priors!) and demographic bias audits.
 - **Why They Are Important / Top Voice:** MICCAI board leader & co-organizer of `Khipu` Latin American AI Meeting.
 
@@ -92,7 +92,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Grounded Dialogue & Latam-GPT Researcher`
 - **Where They Are Based:** Córdoba, Argentina (`FAMAF — UNC`)
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/luciana-benotti/) · [Scholar](https://scholar.google.com/citations?user=wL7fE1MAAAAJ)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/lucianabenotti/) · [Scholar](https://scholar.google.com/citations?user=MHvcOG0AAAAJ)
 - **What They Publish & Report About:** Clarification/grounding in natural language instructions and Latin American dataset representation.
 - **Why They Are Important / Top Voice:** Anchors Córdoba's historic `FAMAF` computer science school in global ACL governance.
 
@@ -100,7 +100,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Developer Infrastructure & AI Investors`
 - **Where They Are Based:** Buenos Aires / Bellevue
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Matias Woloski`)](https://www.linkedin.com/in/matiaswoloski/)
+- **Where to Follow (Platforms & Links):** [17Sigma Official Website](https://17sigma.com)
 - **What They Publish & Report About:** Identity security for AI agents (`Auth for GenAI`) and backing early Argentine technical founders.
 - **Why They Are Important / Top Voice:** `$6.5B` `Auth0` exit recycling engineering mentorship across Buenos Aires.
 
@@ -108,7 +108,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Precision Water & Ag-Biotech AI`
 - **Where They Are Based:** Córdoba, Argentina
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Jairo Trad`)](https://www.linkedin.com/in/jairotrad/) · [Web (`kilimoagtech.com`)](https://kilimoagtech.com/)
+- **Where to Follow (Platforms & Links):** [Kilimo Official Website](https://kilimo.com) · [Web (`kilimoagtech.com`)](https://kilimoagtech.com/)
 - **What They Publish & Report About:** Satellite + soil-water physics balance verification cutting agricultural irrigation waste across the Americas.
 - **Why They Are Important / Top Voice:** Combines agronomic physics equations with ML across millions of hectares.
 
@@ -116,7 +116,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Sub-Meter Earth-Observation Satellite AI`
 - **Where They Are Based:** Buenos Aires / Bariloche (`INVAP` heritage)
-- **Where to Follow (Platforms & Links):** [X `@ekargieman`](https://x.com/ekargieman) · [Web (`satellogic.com`)](https://satellogic.com/)
+- **Where to Follow (Platforms & Links):** [X `@earlkman`](https://x.com/earlkman) · [Web (`satellogic.com`)](https://satellogic.com/)
 - **What They Publish & Report About:** Vertically integrated nanosatellite constellations streaming daily planetary imagery for automated ML change detection.
 - **Why They Are Important / Top Voice:** Proves Argentine physics (`INVAP`) + software ingenuity reaches orbit.
 
@@ -132,6 +132,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Algorithms & AI Software Creator`
 - **Where They Are Based:** Buenos Aires / Hispanic Ecosystem
-- **Where to Follow (Platforms & Links):** [X `@svpino`](https://x.com/svpino) · [GitHub (`mercadolibre`)](https://github.com/mercadolibre)
+- **Where to Follow (Platforms & Links):** [X `@bettatech`](https://x.com/bettatech) · [GitHub (`mercadolibre`)](https://github.com/mercadolibre)
 - **What They Publish & Report About:** Practical data structures, ML engineering career transitions, and open code.
 - **Why They Are Important / Top Voice:** Leading Spanish-language computer science and practical AI engineering communicators in Argentina.

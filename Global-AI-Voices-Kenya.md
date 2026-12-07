@@ -32,16 +32,16 @@
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Philip Thigo, MBS** | `⚖️ Safety, Security & Governance Critic` | `Kenya's Special Envoy on Technology & UN AI Advisory Member` | Nairobi, Kenya | [X `@pthigo`](https://x.com/pthigo) · [LinkedIn](https://www.linkedin.com/in/philipthigo/) | Global South compute equity, green geothermal AI corridors, and UN High-Level Advisory Body on AI. |
-| `2` | **Dr. Shikoh Gitau (`Qhala`)** | `⚖️ Safety, Security & Governance Critic` | `African Digital & Sovereign AI Innovation CEO` | Nairobi, Kenya | [X `@shikohgitau`](https://x.com/shikohgitau) · [LinkedIn](https://www.linkedin.com/in/shikohgitau/) · [Web (`qhala.com`)](https://qhala.com/) | `Qubit Hub`, African AI talent/policy readiness, and deploying applied AI in public health, agriculture, and banking. |
-| `3` | **Kathleen Siminyu (`Mozilla Common Voice` / `Masakhane`)** | `🛠️ Pragmatic Builder & Educator` | `Kiswahili & East African Open Voice AI Leader` | Nairobi, Kenya | [X `@siminyu_kat`](https://x.com/siminyu_kat) · [LinkedIn](https://www.linkedin.com/in/kathleensiminyu/) | Community-owned open speech datasets for Kiswahili, Luhya, Luo, and Kikuyu (`Common Voice` Kiswahili Fellowship). |
-| `4` | **Jacaranda Health (`PROMPTS` — `Nick Pearson`, `Sathy Rajasekharan`, `Jay Patel`)** | `🛠️ Pragmatic Builder & Educator` | `Maternal Triage SMS + Swahili Clinical AI` | Nairobi, Kenya | [LinkedIn (`Jacaranda Health`)](https://www.linkedin.com/company/jacaranda-health/) · [Web (`jacarandahealth.org`)](https://jacarandahealth.org/) | `PROMPTS` Swahili/English maternal SMS triage flagging preeclampsia/hemorrhage emergencies in minutes across `1,200+` public hospitals (`3M+` mothers!). |
-| `5` | **Prof. Ciira wa Maina (`DSAIL — Dedan Kimathi University of Technology`)** | `🛠️ Pragmatic Builder & Educator` | `Bioacoustic, Edge IoT & Conservation AI Pioneer` | Nyeri, Kenya (`DeKUT`) | [X `@ciiram`](https://x.com/ciiram) · [GitHub (`DSAIL-DeKUT`)](https://github.com/DeKUT-DSAIL) · [Web (`dsail.dkut.ac.ke`)](https://dsail.dkut.ac.ke/) | Solar Raspberry-Pi edge acoustic sensors monitoring ecosystems, water levels, and crop health across rural Kenya. |
-| `6` | **Apollo Agriculture (`Eli Pollak` & `Benjamin Njenga`)** | `🛠️ Pragmatic Builder & Educator` | `Satellite + Agronomic Smallholder Credit AI` | Nairobi, Kenya | [LinkedIn (`Benjamin Njenga`)](https://www.linkedin.com/in/benjamin-njenga/) · [Web (`apolloagriculture.com`)](https://www.apolloagriculture.com/) | Satellite field-boundary vision + soil/weather ML underwriting farm inputs for `350,000+` Kenyan smallholders. |
-| `7` | **Muthoni Wanyoike (`InstaDeep Nairobi` / `Nairobi Women in ML & DS`)** | `🛠️ Pragmatic Builder & Educator` | `East African ML Engineering Leader` | Nairobi, Kenya | [X `@muthoniwanyoike`](https://x.com/muthoniwanyoike) · [LinkedIn](https://www.linkedin.com/in/muthoniwanyoike/) | Co-founded one of the largest `WiMLDS` chapters globally (`Nairobi`) and scaled decision-making ML teams. |
+| `1` | **Philip Thigo, MBS** | `⚖️ Safety, Security & Governance Critic` | `Kenya's Special Envoy on Technology & UN AI Advisory Member` | Nairobi, Kenya | [X `@pthigo`](https://x.com/pthigo) · [WEF Profile](https://www.weforum.org/people/philip-thigo/) | Global South compute equity, green geothermal AI corridors, and UN High-Level Advisory Body on AI. |
+| `2` | **Dr. Shikoh Gitau (`Qhala`)** | `⚖️ Safety, Security & Governance Critic` | `African Digital & Sovereign AI Innovation CEO` | Nairobi, Kenya | [X `@DrShikoh`](https://x.com/DrShikoh) · [LinkedIn](https://www.linkedin.com/in/shikoh/) · [Web (`qhala.com`)](https://qhala.com/) | `Qubit Hub`, African AI talent/policy readiness, and deploying applied AI in public health, agriculture, and banking. |
+| `3` | **Kathleen Siminyu (`Mozilla Common Voice` / `Masakhane`)** | `🛠️ Pragmatic Builder & Educator` | `Kiswahili & East African Open Voice AI Leader` | Nairobi, Kenya | [X `@siminyu_kat`](https://x.com/siminyu_kat) · [LinkedIn](https://www.linkedin.com/in/kathleen-siminyu-7356b810/) | Community-owned open speech datasets for Kiswahili, Luhya, Luo, and Kikuyu (`Common Voice` Kiswahili Fellowship). |
+| `4` | **Jacaranda Health (`PROMPTS` — `Nick Pearson`, `Sathy Rajasekharan`, `Jay Patel`)** | `🛠️ Pragmatic Builder & Educator` | `Maternal Triage SMS + Swahili Clinical AI` | Nairobi, Kenya | [Web (`jacarandahealth.org`)](https://jacarandahealth.org/) | `PROMPTS` Swahili/English maternal SMS triage flagging preeclampsia/hemorrhage emergencies in minutes across `1,200+` public hospitals (`3M+` mothers!). |
+| `5` | **Prof. Ciira wa Maina (`DSAIL — Dedan Kimathi University of Technology`)** | `🛠️ Pragmatic Builder & Educator` | `Bioacoustic, Edge IoT & Conservation AI Pioneer` | Nyeri, Kenya (`DeKUT`) | [GitHub (`DSAIL-DeKUT`)](https://github.com/DeKUT-DSAIL) · [Web (`dekut-dsail.github.io`)](https://dekut-dsail.github.io/) | Solar Raspberry-Pi edge acoustic sensors monitoring ecosystems, water levels, and crop health across rural Kenya. |
+| `6` | **Apollo Agriculture (`Eli Pollak` & `Benjamin Njenga`)** | `🛠️ Pragmatic Builder & Educator` | `Satellite + Agronomic Smallholder Credit AI` | Nairobi, Kenya | [Apollo Agriculture](https://www.apolloagriculture.com) | Satellite field-boundary vision + soil/weather ML underwriting farm inputs for `350,000+` Kenyan smallholders. |
+| `7` | **Muthoni Wanyoike (`InstaDeep Nairobi` / `Nairobi Women in ML & DS`)** | `🛠️ Pragmatic Builder & Educator` | `East African ML Engineering Leader` | Nairobi, Kenya | [LinkedIn (`Muthoni Wanyoike`)](https://www.linkedin.com/in/muthoni-wanyoike/) · [Web (`WiMLDS`)](https://wimlds.org/) · [Web (`InstaDeep`)](https://www.instadeep.com/) | Co-founded one of the largest `WiMLDS` chapters globally (`Nairobi`) and scaled decision-making ML teams. |
 | `8` | **Amini (`Kate Kallot`)** | `🛠️ Pragmatic Builder & Educator` | `Environmental & Supply-Chain Satellite Data AI` | Nairobi, Kenya | [LinkedIn (`Kate Kallot`)](https://www.linkedin.com/in/katekallot/) · [X `@KateKallot`](https://x.com/KateKallot) · [Web (`amini.ai`)](https://www.amini.ai/) | Solving Africa's environmental/agricultural data scarcity for EU deforestation-regulation (`EUDR`) compliance and parametric crop insurance. |
 | `9` | **Darli / PlantVillage Kenya (`Brighton` / `Dream Team` Youth Ag-Scouts)** | `🛠️ Pragmatic Builder & Educator` | `Offline Smartphone Crop-Disease Edge Vision` | Western Kenya / Nairobi | [Web (`plantvillage.psu.edu`)](https://plantvillage.psu.edu/) | `Nuru` offline TensorFlow-Lite/ONNX edge phone vision diagnosing cassava mosaic & fall armyworm in the field with zero internet. |
-| `10` | **Caleb Wachira & `IndabaX Kenya` / `Brayan Kai` (`Kenya Data & ML Builders`)** | `🛠️ Pragmatic Builder & Educator` | `Grassroots Nairobi ML Hackathon & Open-Source Lead` | Nairobi, Kenya | [X `@IndabaXKenya`](https://x.com/IndabaXKenya) · [LinkedIn (`AI Kenya` — `Alfred Ongere`)](https://www.linkedin.com/in/alfredongere/) · [Web (`kenya.ai`)](https://kenya.ai/) | `Alfred Ongere` founded `AI Kenya` (`10,000+` East African practitioners on LinkedIn/events). |
+| `10` | **Caleb Wachira & `IndabaX Kenya` / `Brayan Kai` (`Kenya Data & ML Builders`)** | `🛠️ Pragmatic Builder & Educator` | `Grassroots Nairobi ML Hackathon & Open-Source Lead` | Nairobi, Kenya | [Web (`IndabaX Kenya`)](https://www.deeplearningindabaxkenya.com/) · [LinkedIn (`AI Kenya` — `Alfred Ongere`)](https://www.linkedin.com/in/alfred-ongere-2963b873/) · [Web (`kenya.ai`)](https://kenya.ai/) | `Alfred Ongere` founded `AI Kenya` (`10,000+` East African practitioners on LinkedIn/events). |
 
 ---
 
@@ -51,7 +51,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Kenya's Special Envoy on Technology & UN AI Advisory Member`
 - **Where They Are Based:** Nairobi, Kenya
-- **Where to Follow (Platforms & Links):** [X `@pthigo`](https://x.com/pthigo) · [LinkedIn](https://www.linkedin.com/in/philipthigo/)
+- **Where to Follow (Platforms & Links):** [X `@pthigo`](https://x.com/pthigo) · [WEF Profile](https://www.weforum.org/people/philip-thigo/)
 - **What They Publish & Report About:** Global South compute equity, green geothermal AI corridors, and UN High-Level Advisory Body on AI.
 - **Why They Are Important / Top Voice:** *TIME100 AI* honoree giving East Africa a decisive seat in global AI governance and green data-center diplomacy.
 
@@ -59,7 +59,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `African Digital & Sovereign AI Innovation CEO`
 - **Where They Are Based:** Nairobi, Kenya
-- **Where to Follow (Platforms & Links):** [X `@shikohgitau`](https://x.com/shikohgitau) · [LinkedIn](https://www.linkedin.com/in/shikohgitau/) · [Web (`qhala.com`)](https://qhala.com/)
+- **Where to Follow (Platforms & Links):** [X `@DrShikoh`](https://x.com/DrShikoh) · [LinkedIn](https://www.linkedin.com/in/shikoh/) · [Web (`qhala.com`)](https://qhala.com/)
 - **What They Publish & Report About:** `Qubit Hub`, African AI talent/policy readiness, and deploying applied AI in public health, agriculture, and banking.
 - **Why They Are Important / Top Voice:** First African winner of the Google Anita Borg Prize and driving force behind Nairobi's `AI Collective`.
 
@@ -67,7 +67,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Kiswahili & East African Open Voice AI Leader`
 - **Where They Are Based:** Nairobi, Kenya
-- **Where to Follow (Platforms & Links):** [X `@siminyu_kat`](https://x.com/siminyu_kat) · [LinkedIn](https://www.linkedin.com/in/kathleensiminyu/)
+- **Where to Follow (Platforms & Links):** [X `@siminyu_kat`](https://x.com/siminyu_kat) · [LinkedIn](https://www.linkedin.com/in/kathleen-siminyu-7356b810/)
 - **What They Publish & Report About:** Community-owned open speech datasets for Kiswahili, Luhya, Luo, and Kikuyu (`Common Voice` Kiswahili Fellowship).
 - **Why They Are Important / Top Voice:** Ensures `200M+` Kiswahili speakers own open, royalty-free speech recognition corpora.
 
@@ -75,7 +75,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Maternal Triage SMS + Swahili Clinical AI`
 - **Where They Are Based:** Nairobi, Kenya
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Jacaranda Health`)](https://www.linkedin.com/company/jacaranda-health/) · [Web (`jacarandahealth.org`)](https://jacarandahealth.org/)
+- **Where to Follow (Platforms & Links):** [Web (`jacarandahealth.org`)](https://jacarandahealth.org/)
 - **What They Publish & Report About:** `PROMPTS` Swahili/English maternal SMS triage flagging preeclampsia/hemorrhage emergencies in minutes across `1,200+` public hospitals (`3M+` mothers!).
 - **Why They Are Important / Top Voice:** Gold-standard **Human-in-the-Loop Clinical Triage (`HAIR`)**: AI prioritizes urgent danger signs on basic SMS phones for nurse helpdesks!
 
@@ -83,7 +83,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Bioacoustic, Edge IoT & Conservation AI Pioneer`
 - **Where They Are Based:** Nyeri, Kenya (`DeKUT`)
-- **Where to Follow (Platforms & Links):** [X `@ciiram`](https://x.com/ciiram) · [GitHub (`DSAIL-DeKUT`)](https://github.com/DeKUT-DSAIL) · [Web (`dsail.dkut.ac.ke`)](https://dsail.dkut.ac.ke/)
+- **Where to Follow (Platforms & Links):** [GitHub (`DSAIL-DeKUT`)](https://github.com/DeKUT-DSAIL) · [Web (`dekut-dsail.github.io`)](https://dekut-dsail.github.io/)
 - **What They Publish & Report About:** Solar Raspberry-Pi edge acoustic sensors monitoring ecosystems, water levels, and crop health across rural Kenya.
 - **Why They Are Important / Top Voice:** Trains hardware-plus-ML engineers building physical edge sensors inside Kenya.
 
@@ -91,7 +91,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Satellite + Agronomic Smallholder Credit AI`
 - **Where They Are Based:** Nairobi, Kenya
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Benjamin Njenga`)](https://www.linkedin.com/in/benjamin-njenga/) · [Web (`apolloagriculture.com`)](https://www.apolloagriculture.com/)
+- **Where to Follow (Platforms & Links):** [Apollo Agriculture](https://www.apolloagriculture.com)
 - **What They Publish & Report About:** Satellite field-boundary vision + soil/weather ML underwriting farm inputs for `350,000+` Kenyan smallholders.
 - **Why They Are Important / Top Voice:** Proves geospatial ML + mobile money (`M-Pesa`) unlocks real physical crop yield gains.
 
@@ -99,7 +99,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `East African ML Engineering Leader`
 - **Where They Are Based:** Nairobi, Kenya
-- **Where to Follow (Platforms & Links):** [X `@muthoniwanyoike`](https://x.com/muthoniwanyoike) · [LinkedIn](https://www.linkedin.com/in/muthoniwanyoike/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Muthoni Wanyoike`)](https://www.linkedin.com/in/muthoni-wanyoike/) · [Web (`WiMLDS`)](https://wimlds.org/) · [Web (`InstaDeep`)](https://www.instadeep.com/)
 - **What They Publish & Report About:** Co-founded one of the largest `WiMLDS` chapters globally (`Nairobi`) and scaled decision-making ML teams.
 - **Why They Are Important / Top Voice:** Pillar of Kenya's grassroots practitioner community.
 
@@ -123,6 +123,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Grassroots Nairobi ML Hackathon & Open-Source Lead`
 - **Where They Are Based:** Nairobi, Kenya
-- **Where to Follow (Platforms & Links):** [X `@IndabaXKenya`](https://x.com/IndabaXKenya) · [LinkedIn (`AI Kenya` — `Alfred Ongere`)](https://www.linkedin.com/in/alfredongere/) · [Web (`kenya.ai`)](https://kenya.ai/)
+- **Where to Follow (Platforms & Links):** [Web (`IndabaX Kenya`)](https://www.deeplearningindabaxkenya.com/) · [LinkedIn (`AI Kenya` — `Alfred Ongere`)](https://www.linkedin.com/in/alfred-ongere-2963b873/) · [Web (`kenya.ai`)](https://kenya.ai/)
 - **What They Publish & Report About:** `Alfred Ongere` founded `AI Kenya` (`10,000+` East African practitioners on LinkedIn/events).
 - **Why They Are Important / Top Voice:** Amplifies Nairobi developer spotlights directly across East Africa.

@@ -34,14 +34,14 @@
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
 | `1` | **SCB 10X (`Kasima Tharnpipitchai` & `Kunat Pipatanakul` — `Typhoon` Open Thai LLM)** | `🔓 Open-Weight & Sovereign Champion` | `Thai Open-Weight LLM & Multimodal Leaders` | Bangkok, Thailand | [Hugging Face (`scb10x` — `Typhoon`)](https://huggingface.co/scb10x) · [GitHub (`scb-10x`)](https://github.com/scb-10x) · [Web (`opentyphoon.ai`)](https://opentyphoon.ai/) | `Typhoon 2` Thai-English open weights, `Typhoon-OCR` Thai document parsing, and `Typhoon-Audio` real-time Thai speech! |
 | `2` | **Prof. Sarana Nutanong (`VISTEC` — Vidyasirimedhi Institute of Science & Technology)** | `🛠️ Pragmatic Builder & Educator` | `Elite Graduate AI & WangchanBERTa Research Hub` | Rayong (EEC), Thailand (`VISTEC`) | [Web (`vistec.ac.th`)](https://www.vistec.ac.th/) · [GitHub (`vistec-AI` / `airesearch-in-th`)](https://github.com/vistec-AI) | Originated `WangchanBERTa` Thai transformer models, geometric vision (`Prof. Supasorn Suwajanakorn`!), and EEG/robotics. |
-| `3` | **Assoc. Prof. Dr. Supasorn Suwajanakorn (`VISTEC`)** | `🛠️ Pragmatic Builder & Educator` | `*TIME100 AI* Synthetic-Media & 3D Vision Researcher` | Rayong / Bangkok, Thailand | [Web (`supasorn.com`)](https://www.supasorn.com/) · [Scholar](https://scholar.google.com/citations?user=LightywAAAAJ) | 3D facial/object reconstruction, ethical synthetic-video detection, and accessible sign-language vision. |
-| `4` | **Dr. Kobkrit Viriyayudhakorn (`iApp Technology` & `OpenThaiGPT` / `AIEAT`)** | `🔓 Open-Weight & Sovereign Champion` | `OpenThaiGPT Leader & Thai AI Entrepreneur President` | Bangkok / Pathum Thani, Thailand | [LinkedIn](https://www.linkedin.com/in/kobkrit/) · [Hugging Face (`openthaigpt`)](https://huggingface.co/openthaigpt) · [Web (`openthaigpt.aieat.or.th`)](https://openthaigpt.aieat.or.th/) | President of the `AI Entrepreneurs Association of Thailand (AIEAT)`, leading `OpenThaiGPT` on `NECTEC Lanta` supercomputer + Thai OCR/ASR (`iApp`). |
+| `3` | **Assoc. Prof. Dr. Supasorn Suwajanakorn (`VISTEC`)** | `🛠️ Pragmatic Builder & Educator` | `*TIME100 AI* Synthetic-Media & 3D Vision Researcher` | Rayong / Bangkok, Thailand | [Web (`supasorn.com`)](https://www.supasorn.com/) | 3D facial/object reconstruction, ethical synthetic-video detection, and accessible sign-language vision. |
+| `4` | **Dr. Kobkrit Viriyayudhakorn (`iApp Technology` & `OpenThaiGPT` / `AIEAT`)** | `🔓 Open-Weight & Sovereign Champion` | `OpenThaiGPT Leader & Thai AI Entrepreneur President` | Bangkok / Pathum Thani, Thailand | [Personal Website](https://kobkrit.com) · [Hugging Face (`openthaigpt`)](https://huggingface.co/openthaigpt) · [Web (`openthaigpt.aieat.or.th`)](https://openthaigpt.aieat.or.th/) | President of the `AI Entrepreneurs Association of Thailand (AIEAT)`, leading `OpenThaiGPT` on `NECTEC Lanta` supercomputer + Thai OCR/ASR (`iApp`). |
 | `5` | **Wannaphong Phatthiyaphaibun (`PyThaiNLP` Creator)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Thai NLP Maintainer` | Thailand | [GitHub (`PyThaiNLP/pythainlp` — `2.5k+` stars)](https://github.com/PyThaiNLP/pythainlp) · [Hugging Face (`pythainlp`)](https://huggingface.co/pythainlp) | Maintains `PyThaiNLP` — the `NLTK`/`spaCy` of the Thai language (`tokenization`, `transliteration`, `spellcheck`, `NER`). |
-| `6` | **Perceptra (`Supitchaya Phupisut` — `Inspectra CXR`)** | `🛠️ Pragmatic Builder & Educator` | `Hospital Chest X-Ray & TB Diagnostic AI` | Bangkok, Thailand | [LinkedIn (`Perceptra`)](https://www.linkedin.com/company/perceptra-co-ltd/) · [Web (`perceptra.tech`)](https://perceptra.tech/) | Trained on `1.5M+` Thai radiographs (`Siriraj Hospital` partnership) assisting physicians across `100+` Thai public & private hospitals. |
-| `7` | **Botnoi Group (`Dr. Winn Voravuthikunchai`)** | `🛠️ Pragmatic Builder & Educator` | `Thai Voice TTS & Conversational Enterprise Platform` | Bangkok, Thailand | [LinkedIn (`Winn Voravuthikunchai`)](https://www.linkedin.com/in/winn-voravuthikunchai/) · [Web (`botnoigroup.com`)](https://botnoigroup.com/) | `Botnoi Voice` natural Thai regional speech synthesis and `40,000+` member Botnoi data-science bootcamp community. |
+| `6` | **Perceptra (`Supitchaya Phupisut` — `Inspectra CXR`)** | `🛠️ Pragmatic Builder & Educator` | `Hospital Chest X-Ray & TB Diagnostic AI` | Bangkok, Thailand | [LinkedIn (`Perceptra`)](https://www.linkedin.com/company/perceptra/) · [Web (`perceptra.tech`)](https://perceptra.tech/) | Trained on `1.5M+` Thai radiographs (`Siriraj Hospital` partnership) assisting physicians across `100+` Thai public & private hospitals. |
+| `7` | **Botnoi Group (`Dr. Winn Voravuthikunchai`)** | `🛠️ Pragmatic Builder & Educator` | `Thai Voice TTS & Conversational Enterprise Platform` | Bangkok, Thailand | [Botnoi Group Official](https://botnoigroup.com) | `Botnoi Voice` natural Thai regional speech synthesis and `40,000+` member Botnoi data-science bootcamp community. |
 | `8` | **Sertis (`Tee Vachiramon`) & Amity (`Korawad Chearavanont`)** | `🛠️ Pragmatic Builder & Educator` | `Enterprise Retail, Energy & Agentic Workflows` | Bangkok, Thailand | [Web (`sertiscorp.com`)](https://www.sertiscorp.com/) · [Web (`amitysolutions.com`)](https://www.amitysolutions.com/) | Supply-chain demand forecasting for ASEAN retail/energy conglomerates (`CP`/`PTT` ecosystems). |
 | `9` | **Prof. Jackrit Suthakorn (`Mahidol BART LAB`) & `FIBO` (`KMUTT` — `Djitt Laowattana`)** | `🛠️ Pragmatic Builder & Educator` | `Surgical & Industrial Robotics Pioneers` | Bangkok, Thailand (`Mahidol` & `KMUTT`) | [Web (`fibo.kmutt.ac.th`)](https://fibo.kmutt.ac.th/) | `Institute of Field Robotics (FIBO)` at `KMUTT` training mechatronics engineers for Thailand's Eastern Seaboard automotive/electronics factories. |
-| `10` | **Charin Polpanumas (`PyThaiNLP` & `WangchanBERTa` Co-Creator)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Open-Source Thai ML & Causal Inference Engineer` | Bangkok, Thailand | [X `@cstorm125`](https://x.com/cstorm125) · [GitHub (`cstorm125`)](https://github.com/cstorm125) · [Blog](https://cstorm125.github.io/) | Co-created `WangchanBERTa`, tabular causal inference, and open-source Thai medical/e-commerce ML. |
+| `10` | **Charin Polpanumas (`PyThaiNLP` & `WangchanBERTa` Co-Creator)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Open-Source Thai ML & Causal Inference Engineer` | Bangkok, Thailand | [GitHub (`cstorm125`)](https://github.com/cstorm125) · [Blog](https://cstorm125.github.io/) | Co-created `WangchanBERTa`, tabular causal inference, and open-source Thai medical/e-commerce ML. |
 
 ---
 
@@ -67,7 +67,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `*TIME100 AI* Synthetic-Media & 3D Vision Researcher`
 - **Where They Are Based:** Rayong / Bangkok, Thailand
-- **Where to Follow (Platforms & Links):** [Web (`supasorn.com`)](https://www.supasorn.com/) · [Scholar](https://scholar.google.com/citations?user=LightywAAAAJ)
+- **Where to Follow (Platforms & Links):** [Web (`supasorn.com`)](https://www.supasorn.com/)
 - **What They Publish & Report About:** 3D facial/object reconstruction, ethical synthetic-video detection, and accessible sign-language vision.
 - **Why They Are Important / Top Voice:** Named to *TIME100 Most Influential People in AI* working directly from Thailand's `VISTEC`.
 
@@ -75,7 +75,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `OpenThaiGPT Leader & Thai AI Entrepreneur President`
 - **Where They Are Based:** Bangkok / Pathum Thani, Thailand
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/kobkrit/) · [Hugging Face (`openthaigpt`)](https://huggingface.co/openthaigpt) · [Web (`openthaigpt.aieat.or.th`)](https://openthaigpt.aieat.or.th/)
+- **Where to Follow (Platforms & Links):** [Personal Website](https://kobkrit.com) · [Hugging Face (`openthaigpt`)](https://huggingface.co/openthaigpt) · [Web (`openthaigpt.aieat.or.th`)](https://openthaigpt.aieat.or.th/)
 - **What They Publish & Report About:** President of the `AI Entrepreneurs Association of Thailand (AIEAT)`, leading `OpenThaiGPT` on `NECTEC Lanta` supercomputer + Thai OCR/ASR (`iApp`).
 - **Why They Are Important / Top Voice:** Central grassroots & startup voice uniting Thai academia, `NECTEC`, and private enterprises.
 
@@ -91,7 +91,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Hospital Chest X-Ray & TB Diagnostic AI`
 - **Where They Are Based:** Bangkok, Thailand
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Perceptra`)](https://www.linkedin.com/company/perceptra-co-ltd/) · [Web (`perceptra.tech`)](https://perceptra.tech/)
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Perceptra`)](https://www.linkedin.com/company/perceptra/) · [Web (`perceptra.tech`)](https://perceptra.tech/)
 - **What They Publish & Report About:** Trained on `1.5M+` Thai radiographs (`Siriraj Hospital` partnership) assisting physicians across `100+` Thai public & private hospitals.
 - **Why They Are Important / Top Voice:** High-trust clinical **Human-AI Reinforcement** built for Southeast Asian disease profiles.
 
@@ -99,7 +99,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Thai Voice TTS & Conversational Enterprise Platform`
 - **Where They Are Based:** Bangkok, Thailand
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Winn Voravuthikunchai`)](https://www.linkedin.com/in/winn-voravuthikunchai/) · [Web (`botnoigroup.com`)](https://botnoigroup.com/)
+- **Where to Follow (Platforms & Links):** [Botnoi Group Official](https://botnoigroup.com)
 - **What They Publish & Report About:** `Botnoi Voice` natural Thai regional speech synthesis and `40,000+` member Botnoi data-science bootcamp community.
 - **Why They Are Important / Top Voice:** Directly helps close Thailand's `80,000` AI specialist deficit through practical training.
 
@@ -123,6 +123,6 @@
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Open-Source Thai ML & Causal Inference Engineer`
 - **Where They Are Based:** Bangkok, Thailand
-- **Where to Follow (Platforms & Links):** [X `@cstorm125`](https://x.com/cstorm125) · [GitHub (`cstorm125`)](https://github.com/cstorm125) · [Blog](https://cstorm125.github.io/)
+- **Where to Follow (Platforms & Links):** [GitHub (`cstorm125`)](https://github.com/cstorm125) · [Blog](https://cstorm125.github.io/)
 - **What They Publish & Report About:** Co-created `WangchanBERTa`, tabular causal inference, and open-source Thai medical/e-commerce ML.
 - **Why They Are Important / Top Voice:** Active Thai open-source maintainer on GitHub & X.

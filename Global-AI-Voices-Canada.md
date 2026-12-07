@@ -36,13 +36,13 @@
 | `2` | **Prof. Yoshua Bengio (`Mila` / `LawZero`)** | `🚨 Doomer / X-Risk Hawk` | `Turing Laureate & Scientific Safety Architect` | Montreal, QC (`Université de Montréal`) | [LinkedIn](https://www.linkedin.com/in/yoshuabengio/) · [X `@Yoshua_Bengio`](https://x.com/Yoshua_Bengio) · [Web (`mila.quebec`)](https://mila.quebec/en/) | Neural attention (2014 Bahdanau-Cho-Bengio!), `GFlowNets` causal/molecular discovery, and non-agentic `Scientist AI`. |
 | `3` | **Prof. Richard S. Sutton (`University of Alberta` / `Amii` / `Keen`)** | `🚀 AGI Believer / Scaling Maximalist` | `2024 Turing Laureate — Father of Reinforcement Learning` | Edmonton, AB | [Web (`incompleteideas.net`)](http://incompleteideas.net/) · [Web (`amii.ca`)](https://www.amii.ca/) | Temporal-Difference (`TD`) learning, *The Bitter Lesson*, `Alberta Plan for AI` continual experiential `AI 4.0` learning. |
 | `4` | **Aidan Gomez, Nick Frosst & Ivan Zhang (`Cohere`)** | `🔓 Open-Weight & Sovereign Champion` | `Enterprise Sovereign LLM Founders` | Toronto, ON | [X `@aidangomez`](https://x.com/aidangomez) · [X `@nickfrosst`](https://x.com/nickfrosst) · [Web (`cohere.com`)](https://cohere.com/) · [Hugging Face (`CohereForAI` / `Aya`)](https://huggingface.co/CohereLabs) | Co-author of *Attention Is All You Need* (`Gomez`); enterprise on-prem/VPC RAG (`Command`, `Embed`, `Rerank`) & `101`-language open `Aya`. |
-| `5` | **Sara Hooker (`Cohere Labs`)** | `🛠️ Pragmatic Builder & Educator` | `Open Multilingual & Compression Research Leader` | Toronto / Montreal, Canada | [X `@sarahookr`](https://x.com/sarahookr) · [LinkedIn](https://www.linkedin.com/in/sara-hooker-79434b35/) · [Scholar](https://scholar.google.com/citations?user=2xy123sAAAAJ) | *The Hardware Lottery* essay, quantization side-effects, and leading `3,000+` global researchers in the open `Aya` project. |
-| `6` | **Jim Keller & Tenstorrent** | `🛠️ Pragmatic Builder & Educator` | `AI & RISC-V Silicon Legend` | Toronto, ON / Austin | [X `@jimkeller`](https://x.com/jimkeller) · [GitHub (`tenstorrent`)](https://github.com/tenstorrent) · [Web (`tenstorrent.com`)](https://tenstorrent.com/) | Open-source `TT-Metalium` software stack, `Wormhole`/`Blackhole` RISC-V AI accelerators without CUDA lock-in. |
-| `7` | **Raquel Urtasun (`Waabi` / `University of Toronto`)** | `⚖️ Safety, Security & Governance Critic` | `Physical-World Simulation & Autonomous Trucking Founder` | Toronto, ON | [X `@RaquelUrtasun`](https://x.com/RaquelUrtasun) · [LinkedIn](https://www.linkedin.com/in/raquel-urtasun-29269611b/) · [Web (`waabi.ai`)](https://waabi.ai/) | `Waabi World` closed-loop neural sensor simulator + interpretable safety-verified autonomous freight. |
-| `8` | **Joelle Pineau, PhD (`McGill` / `Mila`)** | `🔓 Open-Weight & Sovereign Champion` | `Reproducible ML & Open Science Pioneer` | Montreal, QC | [X `@jpineau1`](https://x.com/jpineau1) · [LinkedIn](https://www.linkedin.com/in/joelle-pineau-0a527788/) | Instituted the NeurIPS ML Reproducibility Checklist, medical RL, and led Meta FAIR (`Llama` open-weight era). |
+| `5` | **Sara Hooker (`Cohere Labs`)** | `🛠️ Pragmatic Builder & Educator` | `Open Multilingual & Compression Research Leader` | Toronto / Montreal, Canada | [X `@sarahookr`](https://x.com/sarahookr) · [LinkedIn](https://www.linkedin.com/in/sararosehooker/) · [Scholar](https://scholar.google.com/citations?user=2xy6h3sAAAAJ) | *The Hardware Lottery* essay, quantization side-effects, and leading `3,000+` global researchers in the open `Aya` project. |
+| `6` | **Jim Keller & Tenstorrent** | `🛠️ Pragmatic Builder & Educator` | `AI & RISC-V Silicon Legend` | Toronto, ON / Austin | [X `@jimkxa`](https://x.com/jimkxa) · [GitHub (`tenstorrent`)](https://github.com/tenstorrent) · [Web (`tenstorrent.com`)](https://tenstorrent.com/) | Open-source `TT-Metalium` software stack, `Wormhole`/`Blackhole` RISC-V AI accelerators without CUDA lock-in. |
+| `7` | **Raquel Urtasun (`Waabi` / `University of Toronto`)** | `⚖️ Safety, Security & Governance Critic` | `Physical-World Simulation & Autonomous Trucking Founder` | Toronto, ON | [X `@RaquelUrtasun`](https://x.com/RaquelUrtasun) · [LinkedIn](https://www.linkedin.com/in/raquel-urtasun-298400139/) · [Web (`waabi.ai`)](https://waabi.ai/) | `Waabi World` closed-loop neural sensor simulator + interpretable safety-verified autonomous freight. |
+| `8` | **Joelle Pineau, PhD (`McGill` / `Mila`)** | `🔓 Open-Weight & Sovereign Champion` | `Reproducible ML & Open Science Pioneer` | Montreal, QC | [X `@joellepineau`](https://x.com/joellepineau) · [LinkedIn](https://www.linkedin.com/in/joelle-pineau-371574141/) | Instituted the NeurIPS ML Reproducibility Checklist, medical RL, and led Meta FAIR (`Llama` open-weight era). |
 | `9` | ** Hugo Larochelle (`Mila` / Google DeepMind Montreal)** | `🛠️ Pragmatic Builder & Educator` | `Foundational Deep Learning Educator` | Montreal, QC | [X `@hugo_larochelle`](https://x.com/hugo_larochelle) · [YouTube](https://www.youtube.com/@hugolarochelle) | Zero-shot learning pioneer, co-founder of `W3` / neural nets courses that trained early deep learning researchers. |
-| `10` | **Sanctuary AI (`Geordie Rose` & `Suzanne Gildert`)** | `🚀 AGI Believer / Scaling Maximalist` | `Dexterous Tactile Humanoid Robotics` | Vancouver, BC | [Web (`sanctuary.ai`)](https://www.sanctuary.ai/) · [LinkedIn](https://www.linkedin.com/company/sanctuary-ai/) | `Phoenix` hydraulic fine-motor tactile hands tackling the `AI 4.0` dexterous manipulation bottleneck. |
-| `11` | **Sasha Luccioni, PhD (`Hugging Face` Climate Lead)** | `⚖️ Safety, Security & Governance Critic` | `AI Energy & Carbon Footprint Researcher` | Montreal, QC | [LinkedIn](https://www.linkedin.com/in/sashaluccioni/) · [Bluesky](https://bsky.app/profile/sashaluccioni.bsky.social) · [Web (`AI Energy Score`)](https://huggingface.co/spaces/AIEnergyScore/Leaderboard) | Empirical watt-hour measurements per query (`CodeCarbon`, `AI Energy Score`), proving task-specific small models use `30x` less energy than giant LLMs! |
+| `10` | **Sanctuary AI (`Geordie Rose` & `Suzanne Gildert`)** | `🚀 AGI Believer / Scaling Maximalist` | `Dexterous Tactile Humanoid Robotics` | Vancouver, BC | [Web (`sanctuary.ai`)](https://www.sanctuary.ai/) · [LinkedIn](https://www.linkedin.com/company/sanctuaryai) | `Phoenix` hydraulic fine-motor tactile hands tackling the `AI 4.0` dexterous manipulation bottleneck. |
+| `11` | **Sasha Luccioni, PhD (`Hugging Face` Climate Lead)** | `⚖️ Safety, Security & Governance Critic` | `AI Energy & Carbon Footprint Researcher` | Montreal, QC | [LinkedIn](https://www.linkedin.com/in/sashaluccioni/) · [Bluesky](https://bsky.app/profile/sashamtl.bsky.social) · [Web (`AI Energy Score`)](https://huggingface.co/spaces/AIEnergyScore/Leaderboard) | Empirical watt-hour measurements per query (`CodeCarbon`, `AI Energy Score`), proving task-specific small models use `30x` less energy than giant LLMs! |
 | `12` | **Graham Taylor (`University of Guelph` / `Vector`) & Pascal Poupart (`Waterloo`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Time-Series, Engineering & Symbolic-RL Researchers` | Ontario, Canada | [Web (`Vector`)](https://vectorinstitute.ai/) · [Web (`Waterloo AI Institute`)](https://uwaterloo.ca/artificial-intelligence-institute/) | Industrial time-series, spatio-temporal forecasting, and `Waterloo` co-op engineering pipelines. |
 
 ---
@@ -85,7 +85,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Open Multilingual & Compression Research Leader`
 - **Where They Are Based:** Toronto / Montreal, Canada
-- **Where to Follow (Platforms & Links):** [X `@sarahookr`](https://x.com/sarahookr) · [LinkedIn](https://www.linkedin.com/in/sara-hooker-79434b35/) · [Scholar](https://scholar.google.com/citations?user=2xy123sAAAAJ)
+- **Where to Follow (Platforms & Links):** [X `@sarahookr`](https://x.com/sarahookr) · [LinkedIn](https://www.linkedin.com/in/sararosehooker/) · [Scholar](https://scholar.google.com/citations?user=2xy6h3sAAAAJ)
 - **What They Publish & Report About:** *The Hardware Lottery* essay, quantization side-effects, and leading `3,000+` global researchers in the open `Aya` project.
 - **Why They Are Important / Top Voice:** Coined *The Hardware Lottery* — explaining why GPU architectures artificially biased AI toward brute-force matrices!
 
@@ -93,7 +93,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `AI & RISC-V Silicon Legend`
 - **Where They Are Based:** Toronto, ON / Austin
-- **Where to Follow (Platforms & Links):** [X `@jimkeller`](https://x.com/jimkeller) · [GitHub (`tenstorrent`)](https://github.com/tenstorrent) · [Web (`tenstorrent.com`)](https://tenstorrent.com/)
+- **Where to Follow (Platforms & Links):** [X `@jimkxa`](https://x.com/jimkxa) · [GitHub (`tenstorrent`)](https://github.com/tenstorrent) · [Web (`tenstorrent.com`)](https://tenstorrent.com/)
 - **What They Publish & Report About:** Open-source `TT-Metalium` software stack, `Wormhole`/`Blackhole` RISC-V AI accelerators without CUDA lock-in.
 - **Why They Are Important / Top Voice:** Legendary CPU architect (`Zen`, Apple `A4/A5`, Tesla HW3) building open non-NVIDIA AI silicon anchored in Toronto.
 
@@ -101,7 +101,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Physical-World Simulation & Autonomous Trucking Founder`
 - **Where They Are Based:** Toronto, ON
-- **Where to Follow (Platforms & Links):** [X `@RaquelUrtasun`](https://x.com/RaquelUrtasun) · [LinkedIn](https://www.linkedin.com/in/raquel-urtasun-29269611b/) · [Web (`waabi.ai`)](https://waabi.ai/)
+- **Where to Follow (Platforms & Links):** [X `@RaquelUrtasun`](https://x.com/RaquelUrtasun) · [LinkedIn](https://www.linkedin.com/in/raquel-urtasun-298400139/) · [Web (`waabi.ai`)](https://waabi.ai/)
 - **What They Publish & Report About:** `Waabi World` closed-loop neural sensor simulator + interpretable safety-verified autonomous freight.
 - **Why They Are Important / Top Voice:** Demonstrates provably verifiable autonomy with `1/10th` the brute-force road-testing capital.
 
@@ -109,7 +109,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Reproducible ML & Open Science Pioneer`
 - **Where They Are Based:** Montreal, QC
-- **Where to Follow (Platforms & Links):** [X `@jpineau1`](https://x.com/jpineau1) · [LinkedIn](https://www.linkedin.com/in/joelle-pineau-0a527788/)
+- **Where to Follow (Platforms & Links):** [X `@joellepineau`](https://x.com/joellepineau) · [LinkedIn](https://www.linkedin.com/in/joelle-pineau-371574141/)
 - **What They Publish & Report About:** Instituted the NeurIPS ML Reproducibility Checklist, medical RL, and led Meta FAIR (`Llama` open-weight era).
 - **Why They Are Important / Top Voice:** Single-handedly raised scientific reproducibility standards across global ML conferences.
 
@@ -125,7 +125,7 @@
 - **AI Worldview / Stance Camp:** `🚀 AGI Believer / Scaling Maximalist`
 - **Category / Role:** `Dexterous Tactile Humanoid Robotics`
 - **Where They Are Based:** Vancouver, BC
-- **Where to Follow (Platforms & Links):** [Web (`sanctuary.ai`)](https://www.sanctuary.ai/) · [LinkedIn](https://www.linkedin.com/company/sanctuary-ai/)
+- **Where to Follow (Platforms & Links):** [Web (`sanctuary.ai`)](https://www.sanctuary.ai/) · [LinkedIn](https://www.linkedin.com/company/sanctuaryai)
 - **What They Publish & Report About:** `Phoenix` hydraulic fine-motor tactile hands tackling the `AI 4.0` dexterous manipulation bottleneck.
 - **Why They Are Important / Top Voice:** Focuses directly on sub-millimeter tactile feedback where pure vision policies fail.
 
@@ -133,7 +133,7 @@
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `AI Energy & Carbon Footprint Researcher`
 - **Where They Are Based:** Montreal, QC
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/sashaluccioni/) · [Bluesky](https://bsky.app/profile/sashaluccioni.bsky.social) · [Web (`AI Energy Score`)](https://huggingface.co/spaces/AIEnergyScore/Leaderboard)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/sashaluccioni/) · [Bluesky](https://bsky.app/profile/sashamtl.bsky.social) · [Web (`AI Energy Score`)](https://huggingface.co/spaces/AIEnergyScore/Leaderboard)
 - **What They Publish & Report About:** Empirical watt-hour measurements per query (`CodeCarbon`, `AI Energy Score`), proving task-specific small models use `30x` less energy than giant LLMs!
 - **Why They Are Important / Top Voice:** Named to *TIME100 AI*; provides the exact energy telemetry justifying lean `AI 3.0` architectures.
 

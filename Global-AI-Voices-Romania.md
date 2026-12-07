@@ -33,17 +33,17 @@
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
 | `1` | **Daniel Dines & Marius Tîrcă (`UiPath`)** | `🛠️ Pragmatic Builder & Educator` | `Enterprise Agentic Automation Pioneers` | Bucharest, Romania / New York | [LinkedIn (`Daniel Dines`)](https://www.linkedin.com/in/danieldines/) · [X `@UiPath`](https://x.com/UiPath) · [Web (`uipath.com`)](https://www.uipath.com/) | Orchestrating deterministic enterprise RPA bots alongside controlled LLM/agentic document & UI workflows. |
-| `2` | **Prof. Radu Tudor Ionescu (`University of Bucharest`)** | `🔓 Open-Weight & Sovereign Champion` | `Computer Vision & Audio-Visual ML Scientist` | Bucharest, Romania | [Scholar](https://scholar.google.com/citations?user=f6dK04AAAAAJ) · [GitHub (`radudorionescu`)](https://github.com/radudorionescu) | Video anomaly detection, medical imaging, and low-resource Romanian NLP (`RoBERT` collaborations). |
+| `2` | **Prof. Radu Tudor Ionescu (`University of Bucharest`)** | `🔓 Open-Weight & Sovereign Champion` | `Computer Vision & Audio-Visual ML Scientist` | Bucharest, Romania | [Scholar](https://scholar.google.com/citations?user=qVbwC6QAAAAJ) · [GitHub (`raduionescu`)](https://github.com/raduionescu) | Video anomaly detection, medical imaging, and low-resource Romanian NLP (`RoBERT` collaborations). |
 | `3` | **Bitdefender AI & Threat Research (`Florin Talpeș` & `Mihaela Păun`)** | `⚖️ Safety, Security & Governance Critic` | `Cybersecurity ML Powerhouse` | Bucharest, Romania | [LinkedIn (`Bitdefender`)](https://www.linkedin.com/company/bitdefender/) · [Web (`bitdefender.com`)](https://www.bitdefender.com/) | Behavioral malware detection protecting `500M+` endpoints globally with low-footprint local ML. |
 | `4` | **DRUID AI (`Liviu Drăgan` — Legacy Tribute & `Andreea Plesea`)** | `🛠️ Pragmatic Builder & Educator` | `Enterprise Conversational Business Agents` | Bucharest, Romania | [LinkedIn (`DRUID AI`)](https://www.linkedin.com/company/druid-ai/) · [Web (`druidai.com`)](https://www.druidai.com/) | Structured ERP/CRM enterprise conversational workflows across banking, healthcare, and utilities. |
 | `5` | **FlowX.AI (`Ioan Iacob`)** | `🛠️ Pragmatic Builder & Educator` | `Enterprise Mission-Critical Workflow Modernization` | Bucharest, Romania | [LinkedIn](https://www.linkedin.com/in/ioaniacob/) · [Web (`flowx.ai`)](https://www.flowx.ai/) | AI-assisted deterministic modernization of core banking and insurance legacy stacks. |
 | `6` | **FintechOS (`Teodor Blidăruș`)** | `🛠️ Pragmatic Builder & Educator` | `AI-Augmented Financial Product Engine` | Bucharest, Romania / London | [LinkedIn](https://www.linkedin.com/in/teodorblidarus/) · [Web (`fintechos.com`)](https://fintechos.com/) | Low-code + rule-verified financial underwriting and onboarding workflows. |
 | `7` | **Mihai Dumitrescu (`OpenLLM-Ro`)** | `🔓 Open-Weight & Sovereign Champion` | `Open-Source Romanian Language Models` | Bucharest, Romania | [Hugging Face (`OpenLLM-Ro`)](https://huggingface.co/OpenLLM-Ro) · [GitHub (`OpenLLM-Ro`)](https://github.com/OpenLLM-Ro) | `RoLlama` / `RoMistral` open weights, Romanian instruction datasets, and local evaluation benchmarks. |
-| `8` | **Prof. Marius Leordeanu (`UPB` & Romanian Academy `IMAR`)** | `🛠️ Pragmatic Builder & Educator` | `Unsupervised Video & Drone Vision` | Bucharest, Romania (`Politehnica Bucharest`) | [Scholar](https://scholar.google.com/citations?user=2dd83p0AAAAJ) | Spectral graph matching and self-supervised multi-task drone perception. |
-| `9` | **Rayscape (`Ștefan Iarca`)** | `🛠️ Pragmatic Builder & Educator` | `Radiology CT/X-Ray Triage AI` | Timișoara / Bucharest, Romania | [LinkedIn](https://www.linkedin.com/in/stefan-iarca/) · [Web (`rayscape.ai`)](https://rayscape.ai/) | Pulmonary nodule & chest X-ray clinical triage deployed across `100+` CEE hospitals. |
-| `10` | **Veridion (`Florin Tufan`)** | `🛠️ Pragmatic Builder & Educator` | `Global Supplier & Company Intelligence AI` | Bucharest, Romania | [LinkedIn](https://www.linkedin.com/in/florintufan/) · [Web (`veridion.com`)](https://veridion.com/) | Weekly web-scale ML entity resolution across `100M+` global companies for procurement & insurance. |
+| `8` | **Prof. Marius Leordeanu (`UPB` & Romanian Academy `IMAR`)** | `🛠️ Pragmatic Builder & Educator` | `Unsupervised Video & Drone Vision` | Bucharest, Romania (`Politehnica Bucharest`) | [Scholar](https://scholar.google.com/citations?user=se9kni0AAAAJ) | Spectral graph matching and self-supervised multi-task drone perception. |
+| `9` | **Rayscape (`Ștefan Iarca`)** | `🛠️ Pragmatic Builder & Educator` | `Radiology CT/X-Ray Triage AI` | Timișoara / Bucharest, Romania | [LinkedIn](https://www.linkedin.com/in/stefan-iarca-75695264/) · [Web (`rayscape.ai`)](https://rayscape.ai/) | Pulmonary nodule & chest X-ray clinical triage deployed across `100+` CEE hospitals. |
+| `10` | **Veridion (`Florin Tufan`)** | `🛠️ Pragmatic Builder & Educator` | `Global Supplier & Company Intelligence AI` | Bucharest, Romania | [Veridion Official Website](https://veridion.com) | Weekly web-scale ML entity resolution across `100M+` global companies for procurement & insurance. |
 | `11` | **Cluj.AI & Transilvania IT Cluster (`Răzvan Florian` — `RIST`)** | `🛠️ Pragmatic Builder & Educator` | `Independent ML Research Institute` | Cluj-Napoca, Romania | [Web (`rist.ro`)](https://rist.ro/) · [Web (`eeml.eu`)](https://www.eeml.eu/) | Romanian Institute of Science and Technology (`RIST`) and co-organizing the Eastern European ML Summer School (`EEML`). |
-| `12` | **Razvan Pascanu & Doina Precup (`Romanian ML Diaspora` — `DeepMind` / `Mila`)** | `🛠️ Pragmatic Builder & Educator` | `Foundational RL & Deep Learning Scientists` | Romania Roots / London & Montreal (`EEML` Co-Founders) | [Scholar (`Razvan Pascanu`)](https://scholar.google.com/citations?user=f3P867kAAAAJ) · [Scholar (`Doina Precup`)](https://scholar.google.com/citations?user=j54H774AAAAJ) | Gradient clipping/vanishing gradients, continual learning, and temporal-abstraction `Options` in RL. |
+| `12` | **Razvan Pascanu & Doina Precup (`Romanian ML Diaspora` — `DeepMind` / `Mila`)** | `🛠️ Pragmatic Builder & Educator` | `Foundational RL & Deep Learning Scientists` | Romania Roots / London & Montreal (`EEML` Co-Founders) | [Scholar (`Razvan Pascanu`)](https://scholar.google.com/citations?user=eSPY8LwAAAAJ) | Gradient clipping/vanishing gradients, continual learning, and temporal-abstraction `Options` in RL. |
 
 ---
 
@@ -61,7 +61,7 @@
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Computer Vision & Audio-Visual ML Scientist`
 - **Where They Are Based:** Bucharest, Romania
-- **Where to Follow (Platforms & Links):** [Scholar](https://scholar.google.com/citations?user=f6dK04AAAAAJ) · [GitHub (`radudorionescu`)](https://github.com/radudorionescu)
+- **Where to Follow (Platforms & Links):** [Scholar](https://scholar.google.com/citations?user=qVbwC6QAAAAJ) · [GitHub (`raduionescu`)](https://github.com/raduionescu)
 - **What They Publish & Report About:** Video anomaly detection, medical imaging, and low-resource Romanian NLP (`RoBERT` collaborations).
 - **Why They Are Important / Top Voice:** One of Romania's highest-publishing CVPR/NeurIPS/ACL researchers training talent locally.
 
@@ -109,7 +109,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Unsupervised Video & Drone Vision`
 - **Where They Are Based:** Bucharest, Romania (`Politehnica Bucharest`)
-- **Where to Follow (Platforms & Links):** [Scholar](https://scholar.google.com/citations?user=2dd83p0AAAAJ)
+- **Where to Follow (Platforms & Links):** [Scholar](https://scholar.google.com/citations?user=se9kni0AAAAJ)
 - **What They Publish & Report About:** Spectral graph matching and self-supervised multi-task drone perception.
 - **Why They Are Important / Top Voice:** Bridges graph theory and real-time aerial vision in Bucharest.
 
@@ -117,7 +117,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Radiology CT/X-Ray Triage AI`
 - **Where They Are Based:** Timișoara / Bucharest, Romania
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/stefan-iarca/) · [Web (`rayscape.ai`)](https://rayscape.ai/)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/stefan-iarca-75695264/) · [Web (`rayscape.ai`)](https://rayscape.ai/)
 - **What They Publish & Report About:** Pulmonary nodule & chest X-ray clinical triage deployed across `100+` CEE hospitals.
 - **Why They Are Important / Top Voice:** Born in Timișoara (`XVision`), proving CEE medtech AI scales in clinical practice.
 
@@ -125,7 +125,7 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Global Supplier & Company Intelligence AI`
 - **Where They Are Based:** Bucharest, Romania
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/florintufan/) · [Web (`veridion.com`)](https://veridion.com/)
+- **Where to Follow (Platforms & Links):** [Veridion Official Website](https://veridion.com)
 - **What They Publish & Report About:** Weekly web-scale ML entity resolution across `100M+` global companies for procurement & insurance.
 - **Why They Are Important / Top Voice:** Demonstrates Bucharest's strength in large-scale data engineering.
 
@@ -141,6 +141,6 @@
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Foundational RL & Deep Learning Scientists`
 - **Where They Are Based:** Romania Roots / London & Montreal (`EEML` Co-Founders)
-- **Where to Follow (Platforms & Links):** [Scholar (`Razvan Pascanu`)](https://scholar.google.com/citations?user=f3P867kAAAAJ) · [Scholar (`Doina Precup`)](https://scholar.google.com/citations?user=j54H774AAAAJ)
+- **Where to Follow (Platforms & Links):** [Scholar (`Razvan Pascanu`)](https://scholar.google.com/citations?user=eSPY8LwAAAAJ)
 - **What They Publish & Report About:** Gradient clipping/vanishing gradients, continual learning, and temporal-abstraction `Options` in RL.
 - **Why They Are Important / Top Voice:** World-famous Romanian scientists who actively give back every year via `EEML`.
