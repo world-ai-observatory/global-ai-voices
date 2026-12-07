@@ -3,7 +3,6 @@
 Open, PR-extensible observatory directory of **`636+` verified AI builders, frontier & neuro-symbolic researchers, technical educators, startup founders, LinkedIn / X / Bluesky / YouTube AI influencers, Digital Nomads, and an empirical [AI Doomers & Hype Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md)**—organized country-by-country across **51 sovereign nations + the European Union (`EU-27`) + Global Nomads** *(and openly extensible to every nation on Earth via Pull Request)*.
 
 > **🧭 Explore, Search & Extend (`CC BY 4.0`):**
-> - **🌐 Searchable Web Directory (GitHub Pages):** [world-ai-observatory.github.io/global-ai-voices](https://world-ai-observatory.github.io/global-ai-voices/)
 > - **⚠️ NEW — AI Doomers, Hype Prophets & Audited Predictions Ledger (`2016–2026`):** [`AI-Doomers-Hype-and-Predictions-Ledger.md`](AI-Doomers-Hype-and-Predictions-Ledger.md) · [`CSV`](data/ai-predictions-ledger.csv) *(primary-source audit of bad doom visions, missed AGI/zero-coder deadlines, and vindicated neuro-symbolic forecasts)*.
 > - **📊 Machine-Readable Datasets:** [`data/global-ai-voices.csv`](data/global-ai-voices.csv) (`636` voices with `stance_category`) · [`data/ai-predictions-ledger.csv`](data/ai-predictions-ledger.csv) (`12` flagship audited forecasts).
 > - **🏛️ World AI Observatory Sister Repos:** [Global AI Nations Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard) · [Sovereign & On-Premise AI](https://github.com/world-ai-observatory/sovereign-and-onprem-ai) · [CPU & NPU Edge AI](https://github.com/world-ai-observatory/cpu-and-npu-edge-ai).
@@ -48,7 +47,7 @@ If you or your AI startup/lab are listed in any of the 53 files below, paste thi
 
 ## 🧭 NEW — Explore Voices by AI Worldview & Stance (`Doomers`, `AGI Believers`, `Neuro-Symbolic Realists` & `Builders`)
 
-Every voice in every country file is tagged across **6 Worldview Camps** — open **[`Global-AI-Voices-Stances-Doomers-Believers-Realists.md`](Global-AI-Voices-Stances-Doomers-Believers-Realists.md)** or the **[Interactive Web Stance Filter (`stances.html`)](https://world-ai-observatory.github.io/global-ai-voices/stances.html)** to see the top Doomers, AGI Believers, and Realists per country:
+Every voice in every country file is tagged across **6 Worldview Camps** — open **[`Global-AI-Voices-Stances-Doomers-Believers-Realists.md`](Global-AI-Voices-Stances-Doomers-Believers-Realists.md)** to see the top Doomers, AGI Believers, and Realists per country:
 
 | AI Worldview / Stance Camp | Global Count | Representative Voices |
 | :--- | :---: | :--- |

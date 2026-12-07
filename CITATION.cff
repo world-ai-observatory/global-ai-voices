@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: "World AI Observatory"
 repository-code: "https://github.com/world-ai-observatory/global-ai-voices"
-url: "https://world-ai-observatory.github.io/global-ai-voices/"
+url: "https://github.com/world-ai-observatory/global-ai-voices"
 license: CC-BY-4.0
 version: "2026.12"
 date-released: "2026-12-06"
