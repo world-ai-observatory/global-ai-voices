@@ -144,3 +144,14 @@ Every file intentionally pairs **2–3 national Foundational Pioneers** (foundat
 - 🛡️ **[Awesome Sovereign & On-Premise AI (`sovereign-and-onprem-ai`)](https://github.com/world-ai-observatory/sovereign-and-onprem-ai)** — Air-gapped, GDPR/EU-AI-Act ready, zero-telemetry AI platforms, models & orchestrators.
 - ⚡ **[Awesome CPU & NPU Edge AI (`cpu-and-npu-edge-ai`)](https://github.com/world-ai-observatory/cpu-and-npu-edge-ai)** — No-NVIDIA-tax laptop CPU, DirectML/OpenVINO/XDNA/CoreML NPU & sub-50W edge inference.
 - 📊 **[Global 51-Country + EU-27 AI Capability, `FAIRI` & Human-AI Reinforcement Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard)** — 9-axis spider charts, `METHODOLOGY.md`, and 52 `*-swot.md` risk dossiers.
+
+---
+
+## Selected Literature on AI Worldviews, Scaling Limits & Reasoning Paradigms
+
+- **[Chollet, F. (arXiv:1911.01547) — On the Measure of Intelligence (ARC-AGI)](https://arxiv.org/abs/1911.01547)** — Formalizing fluid skill-acquisition efficiency versus pre-trained memorization.
+- **[Kambhampati, S. et al. (ICML 2024) — LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks](https://arxiv.org/abs/2402.01817)** — Why reliable agentic planning couples neural proposal generators with sound symbolic verifiers.
+- **[LeCun, Y. (OpenReview, 2022) — A Path Towards Autonomous Machine Intelligence](https://openreview.net/forum?id=BZ5a1r-kVsf)** — Critique of pure autoregressive token prediction in favor of controllable world models.
+- **[Neural vs. Symbolic vs. Neuro-Symbolic AI: Comparative Paradigm Analysis](https://www.iunera.com/kraken/neuro-symbolic-ai/neural-vs-symbolic-vs-neuro-symbolic-ai/)** — Technical synthesis of statistical deep learning, classical logic engines, and hybrid verification.
+- **[Compute Economics, Frontier Scaling Traps & Sovereign Enterprise AI](https://www.iunera.com/kraken/enterprise-ai/great-ai-self-deception-when-llm-bubble-pops-gpu-cathedrals/)** — Evaluating frontier datacenter capex projections against local task-specific neuro-symbolic execution.
+- **[Deterministic Local Neuro-Symbolic Execution Reference (YPipe)](https://ypipe.com/)** — Open-weight local model orchestration with formal rule verification and scoped MCP tool governance.
