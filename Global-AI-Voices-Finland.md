@@ -1,6 +1,6 @@
 # Global AI Voices — Finland (`FI`) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Featured Finland](https://img.shields.io/badge/Global_AI_Voices-Finland_2027-10B981?style=flat-square&logo=github) · Top AI Researchers, Builders, Influencers & Labs
 
-[← `Global AI Voices` Master Directory](README.md) · [⚠️ AI Doomers & Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [➕ Submit a Pull Request to Add Yourself](CONTRIBUTING.md)
+[← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [➕ Submit a Pull Request to Add Yourself](CONTRIBUTING.md)
 
 > **📊 National AI Readiness & SWOT Context (`FI`):** Unified 2026 Score: **`56.1%`** (Rank `#16`) · Workforce Skill Multiplier: **`86.4%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fi-finland.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fi-finland-swot.md)
 
@@ -15,28 +15,42 @@
 
 ---
 
-## Curated Voices, Builders, Researchers & AI Startups — Finland (`12` Featured, Extensible via PR)
+## 🧭 AI Worldview & Stance Breakdown — Finland (`Doomers`, `Believers`, `Realists` & `Builders`)
 
-| # | Name / Lab | Role & Signal Tier | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About | Why Engineers & Reporters Follow Them |
+| AI Worldview / Stance Camp | Count | Featured Voices in This Camp |
+| :--- | :---: | :--- |
+| `🚨 Doomer / X-Risk Hawk` | `0` | *Know a prominent `Finland` voice in this camp? [Add via PR →](CONTRIBUTING.md)* |
+| `🚀 AGI Believer / Scaling Maximalist` | `0` | *Know a prominent `Finland` voice in this camp? [Add via PR →](CONTRIBUTING.md)* |
+| `🧠 Neuro-Symbolic / World-Model Realist` | **`1`** | **Prof. Aapo Hyvärinen** |
+| `🔓 Open-Weight & Sovereign Champion` | **`2`** | **Peter Sarlin, PhD** · **Sampo Pyysalo** |
+| `⚖️ Safety, Security & Governance Critic` | **`3`** | **Prof. Teemu Roos** · **Valohai** · **Saidot** |
+| `🛠️ Pragmatic Builder & Educator` | **`6`** | **Prof. Samuel Kaski** · **Speechly /igin & Nokia Bell Labs Finland** · **Miki Kuusi** · **Jörg Tiedemann** · **Antti Karjalainen** · **Ville Tuulos** |
+
+---
+
+## Curated Voices, Builders, Researchers & Stances — Finland (`12` Featured, Extensible via PR)
+
+| # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Peter Sarlin, PhD (`AMD Silo AI` / `PostScriptum`)** | `Nordic AI Founder & Compute Investor` | Helsinki / Turku, Finland | [LinkedIn](https://www.linkedin.com/in/petersarlin/) · [X `@petersarlin`](https://x.com/petersarlin) | Open European foundation models (`Poro`, `Viking`, `OpenEuroLLM`) and enterprise applied AI. | Co-founded `Silo AI` (Europe's largest `$665M` private AI lab exit to AMD) and reinvests across Nordic deep tech. |
-| `2` | **Prof. Samuel Kaski (`Aalto University` / `FCAI`)** | `Probabilistic & Collaborative AI Pioneer` | Espoo / Helsinki, Finland | [Web (`FCAI`)](https://fcai.fi/) · [LinkedIn](https://www.linkedin.com/in/samuel-kaski-5b4506/) | Bayesian user modeling, human-in-the-loop collaborative AI, and experimental design. | Director of the `Finnish Center for Artificial Intelligence (FCAI)`. |
-| `3` | **Prof. Teemu Roos (`University of Helsinki`)** | `Elements of AI Creator` | Helsinki, Finland | [X `@teemu_roos`](https://x.com/teemu_roos) · [Bluesky](https://bsky.app/profile/teemuroos.bsky.social) · [Web (`elementsofai.com`)](https://www.elementsofai.com/) | Public AI literacy (`Elements of AI` completed by `1.5M+` citizens globally) and trustworthy ML. | Single-handedly lifted Finland's national `P9` Human-AI Reinforcement literacy to global `#4`. |
-| `4` | **Sampo Pyysalo (`TurkuNLP`)** | `Open Multilingual LLM Scientist` | Turku, Finland (`University of Turku`) | [GitHub (`TurkuNLP`)](https://github.com/TurkuNLP) · [Web (`turkunlp.org`)](https://turkunlp.org/) | Training open-source `FinGPT`, `Poro`, and multilingual models on `LUMI` EuroHPC. | Proved non-English morphologically rich languages can train clean open models on public supercomputers. |
-| `5` | **Prof. Aapo Hyvärinen (`University of Helsinki`)** | `ICA & Causal Discovery Pioneer` | Helsinki, Finland | [Scholar (`75k+` citations)](https://scholar.google.com/citations?user=cd_c13kAAAAJ) | Independent Component Analysis (`FastICA`), score matching (mathematical ancestor of diffusion models!), and nonlinear causal representation. | Invented `Score Matching` (2005), the exact mathematical objective underlying modern image/video diffusion. |
-| `6` | **Valohai (`Eero Laaksonen`)** | `Enterprise MLOps Platform` | Turku / Helsinki, Finland | [LinkedIn](https://www.linkedin.com/in/eerolaaksonen/) · [Web (`valohai.com`)](https://valohai.com/) | Reproducible, versioned MLOps pipelines across hybrid on-prem and cloud hardware. | Powering deterministic ML lifecycle auditability for industrial European manufacturers. |
-| `7` | **Speechly /igin & Nokia Bell Labs Finland (`Harri Valpola`)** | `Unsupervised & Industrial Robotics AI` | Helsinki / Espoo, Finland | [LinkedIn (`Harri Valpola`)](https://www.linkedin.com/in/harrivalpola/) | Ladder networks, semi-supervised industrial robotics (`Curious AI` heritage), and 6G edge learning. | Longstanding Finnish tradition of data-efficient industrial learning. |
-| `8` | **Miki Kuusi (`Wolt` — Logistics Optimization AI)** | `Algorithmic Dispatch & Ecosystem Builder` | Helsinki, Finland | [LinkedIn](https://www.linkedin.com/in/mikikuusi/) | Real-time spatial routing optimization and `Slush` Nordic founder ecosystem. | Co-founded `Slush` and `Wolt`, seeding dozens of second-generation Helsinki AI founders. |
-| `9` | **Saidot (`Meeri Haataja`)** | `AI Governance & Registry Platform` | Espoo, Finland | [LinkedIn](https://www.linkedin.com/in/meerihaataja/) · [Web (`saidot.ai`)](https://www.saidot.ai/) | Public-sector algorithmic transparency registries (Helsinki & Amsterdam AI registers) and EU AI Act compliance. | Pioneered the municipal public AI register standard. |
-| `10` | **Jörg Tiedemann (`University of Helsinki` — `OPUS`)** | `Open Parallel Corpus Creator` | Helsinki, Finland | [GitHub (`Helsinki-NLP`)](https://github.com/Helsinki-NLP) · [Hugging Face (`Helsinki-NLP`)](https://huggingface.co/Helsinki-NLP) | `OPUS-MT` (`1,000+` open neural machine translation models on Hugging Face) and parallel corpora. | `Helsinki-NLP` models have been downloaded hundreds of millions of times for offline local translation. |
-| `11` | **Antti Karjalainen (`Robocorp` -> `Sema4.ai`)** | `Open-Source Enterprise Agent Founder` | Helsinki, Finland | [LinkedIn](https://www.linkedin.com/in/anttikarjalainen/) · [X `@anttikarjalaine`](https://x.com/anttikarjalaine) · [GitHub (`Sema4AI`)](https://github.com/Sema4AI) | Deterministic Python enterprise action servers (`Robot Framework` roots -> `Sema4.ai`) replacing brittle RPA. | Active Finnish founder voice on deterministic enterprise agents. |
-| `12` | **Ville Tuulos (`Outerbounds` — Creator of `Metaflow`)** | `Open-Source MLOps Author` | Helsinki Roots / Global | [X `@villetuulos`](https://x.com/villetuulos) · [LinkedIn](https://www.linkedin.com/in/villetuulos/) · [GitHub (`Netflix/metaflow`)](https://github.com/Netflix/metaflow) | Created `Metaflow` and wrote *Effective Data Science Infrastructure*. | Engages warmly with Nordic and open-source ML engineering lists. |
+| `1` | **Peter Sarlin, PhD (`AMD Silo AI` / `PostScriptum`)** | `🔓 Open-Weight & Sovereign Champion` | `Nordic AI Founder & Compute Investor` | Helsinki / Turku, Finland | [LinkedIn](https://www.linkedin.com/in/petersarlin/) · [X `@petersarlin`](https://x.com/petersarlin) | Open European foundation models (`Poro`, `Viking`, `OpenEuroLLM`) and enterprise applied AI. |
+| `2` | **Prof. Samuel Kaski (`Aalto University` / `FCAI`)** | `🛠️ Pragmatic Builder & Educator` | `Probabilistic & Collaborative AI Pioneer` | Espoo / Helsinki, Finland | [Web (`FCAI`)](https://fcai.fi/) · [LinkedIn](https://www.linkedin.com/in/samuel-kaski-5b4506/) | Bayesian user modeling, human-in-the-loop collaborative AI, and experimental design. |
+| `3` | **Prof. Teemu Roos (`University of Helsinki`)** | `⚖️ Safety, Security & Governance Critic` | `Elements of AI Creator` | Helsinki, Finland | [X `@teemu_roos`](https://x.com/teemu_roos) · [Bluesky](https://bsky.app/profile/teemuroos.bsky.social) · [Web (`elementsofai.com`)](https://www.elementsofai.com/) | Public AI literacy (`Elements of AI` completed by `1.5M+` citizens globally) and trustworthy ML. |
+| `4` | **Sampo Pyysalo (`TurkuNLP`)** | `🔓 Open-Weight & Sovereign Champion` | `Open Multilingual LLM Scientist` | Turku, Finland (`University of Turku`) | [GitHub (`TurkuNLP`)](https://github.com/TurkuNLP) · [Web (`turkunlp.org`)](https://turkunlp.org/) | Training open-source `FinGPT`, `Poro`, and multilingual models on `LUMI` EuroHPC. |
+| `5` | **Prof. Aapo Hyvärinen (`University of Helsinki`)** | `🧠 Neuro-Symbolic / World-Model Realist` | `ICA & Causal Discovery Pioneer` | Helsinki, Finland | [Scholar (`75k+` citations)](https://scholar.google.com/citations?user=cd_c13kAAAAJ) | Independent Component Analysis (`FastICA`), score matching (mathematical ancestor of diffusion models!), and nonlinear causal representation. |
+| `6` | **Valohai (`Eero Laaksonen`)** | `⚖️ Safety, Security & Governance Critic` | `Enterprise MLOps Platform` | Turku / Helsinki, Finland | [LinkedIn](https://www.linkedin.com/in/eerolaaksonen/) · [Web (`valohai.com`)](https://valohai.com/) | Reproducible, versioned MLOps pipelines across hybrid on-prem and cloud hardware. |
+| `7` | **Speechly /igin & Nokia Bell Labs Finland (`Harri Valpola`)** | `🛠️ Pragmatic Builder & Educator` | `Unsupervised & Industrial Robotics AI` | Helsinki / Espoo, Finland | [LinkedIn (`Harri Valpola`)](https://www.linkedin.com/in/harrivalpola/) | Ladder networks, semi-supervised industrial robotics (`Curious AI` heritage), and 6G edge learning. |
+| `8` | **Miki Kuusi (`Wolt` — Logistics Optimization AI)** | `🛠️ Pragmatic Builder & Educator` | `Algorithmic Dispatch & Ecosystem Builder` | Helsinki, Finland | [LinkedIn](https://www.linkedin.com/in/mikikuusi/) | Real-time spatial routing optimization and `Slush` Nordic founder ecosystem. |
+| `9` | **Saidot (`Meeri Haataja`)** | `⚖️ Safety, Security & Governance Critic` | `AI Governance & Registry Platform` | Espoo, Finland | [LinkedIn](https://www.linkedin.com/in/meerihaataja/) · [Web (`saidot.ai`)](https://www.saidot.ai/) | Public-sector algorithmic transparency registries (Helsinki & Amsterdam AI registers) and EU AI Act compliance. |
+| `10` | **Jörg Tiedemann (`University of Helsinki` — `OPUS`)** | `🛠️ Pragmatic Builder & Educator` | `Open Parallel Corpus Creator` | Helsinki, Finland | [GitHub (`Helsinki-NLP`)](https://github.com/Helsinki-NLP) · [Hugging Face (`Helsinki-NLP`)](https://huggingface.co/Helsinki-NLP) | `OPUS-MT` (`1,000+` open neural machine translation models on Hugging Face) and parallel corpora. |
+| `11` | **Antti Karjalainen (`Robocorp` -> `Sema4.ai`)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Enterprise Agent Founder` | Helsinki, Finland | [LinkedIn](https://www.linkedin.com/in/anttikarjalainen/) · [X `@anttikarjalaine`](https://x.com/anttikarjalaine) · [GitHub (`Sema4AI`)](https://github.com/Sema4AI) | Deterministic Python enterprise action servers (`Robot Framework` roots -> `Sema4.ai`) replacing brittle RPA. |
+| `12` | **Ville Tuulos (`Outerbounds` — Creator of `Metaflow`)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source MLOps Author` | Helsinki Roots / Global | [X `@villetuulos`](https://x.com/villetuulos) · [LinkedIn](https://www.linkedin.com/in/villetuulos/) · [GitHub (`Netflix/metaflow`)](https://github.com/Netflix/metaflow) | Created `Metaflow` and wrote *Effective Data Science Infrastructure*. |
 
 ---
 
 ## Detailed Profiles & Signal Guide (Finland)
 
 ### 1. Peter Sarlin, PhD (`AMD Silo AI` / `PostScriptum`)
+- **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Nordic AI Founder & Compute Investor`
 - **Where They Are Based:** Helsinki / Turku, Finland
 - **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/petersarlin/) · [X `@petersarlin`](https://x.com/petersarlin)
@@ -44,6 +58,7 @@
 - **Why They Are Important / Top Voice:** Co-founded `Silo AI` (Europe's largest `$665M` private AI lab exit to AMD) and reinvests across Nordic deep tech.
 
 ### 2. Prof. Samuel Kaski (`Aalto University` / `FCAI`)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Probabilistic & Collaborative AI Pioneer`
 - **Where They Are Based:** Espoo / Helsinki, Finland
 - **Where to Follow (Platforms & Links):** [Web (`FCAI`)](https://fcai.fi/) · [LinkedIn](https://www.linkedin.com/in/samuel-kaski-5b4506/)
@@ -51,6 +66,7 @@
 - **Why They Are Important / Top Voice:** Director of the `Finnish Center for Artificial Intelligence (FCAI)`.
 
 ### 3. Prof. Teemu Roos (`University of Helsinki`)
+- **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Elements of AI Creator`
 - **Where They Are Based:** Helsinki, Finland
 - **Where to Follow (Platforms & Links):** [X `@teemu_roos`](https://x.com/teemu_roos) · [Bluesky](https://bsky.app/profile/teemuroos.bsky.social) · [Web (`elementsofai.com`)](https://www.elementsofai.com/)
@@ -58,6 +74,7 @@
 - **Why They Are Important / Top Voice:** Single-handedly lifted Finland's national `P9` Human-AI Reinforcement literacy to global `#4`.
 
 ### 4. Sampo Pyysalo (`TurkuNLP`)
+- **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Open Multilingual LLM Scientist`
 - **Where They Are Based:** Turku, Finland (`University of Turku`)
 - **Where to Follow (Platforms & Links):** [GitHub (`TurkuNLP`)](https://github.com/TurkuNLP) · [Web (`turkunlp.org`)](https://turkunlp.org/)
@@ -65,6 +82,7 @@
 - **Why They Are Important / Top Voice:** Proved non-English morphologically rich languages can train clean open models on public supercomputers.
 
 ### 5. Prof. Aapo Hyvärinen (`University of Helsinki`)
+- **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `ICA & Causal Discovery Pioneer`
 - **Where They Are Based:** Helsinki, Finland
 - **Where to Follow (Platforms & Links):** [Scholar (`75k+` citations)](https://scholar.google.com/citations?user=cd_c13kAAAAJ)
@@ -72,6 +90,7 @@
 - **Why They Are Important / Top Voice:** Invented `Score Matching` (2005), the exact mathematical objective underlying modern image/video diffusion.
 
 ### 6. Valohai (`Eero Laaksonen`)
+- **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Enterprise MLOps Platform`
 - **Where They Are Based:** Turku / Helsinki, Finland
 - **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/eerolaaksonen/) · [Web (`valohai.com`)](https://valohai.com/)
@@ -79,6 +98,7 @@
 - **Why They Are Important / Top Voice:** Powering deterministic ML lifecycle auditability for industrial European manufacturers.
 
 ### 7. Speechly /igin & Nokia Bell Labs Finland (`Harri Valpola`)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Unsupervised & Industrial Robotics AI`
 - **Where They Are Based:** Helsinki / Espoo, Finland
 - **Where to Follow (Platforms & Links):** [LinkedIn (`Harri Valpola`)](https://www.linkedin.com/in/harrivalpola/)
@@ -86,6 +106,7 @@
 - **Why They Are Important / Top Voice:** Longstanding Finnish tradition of data-efficient industrial learning.
 
 ### 8. Miki Kuusi (`Wolt` — Logistics Optimization AI)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Algorithmic Dispatch & Ecosystem Builder`
 - **Where They Are Based:** Helsinki, Finland
 - **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/mikikuusi/)
@@ -93,6 +114,7 @@
 - **Why They Are Important / Top Voice:** Co-founded `Slush` and `Wolt`, seeding dozens of second-generation Helsinki AI founders.
 
 ### 9. Saidot (`Meeri Haataja`)
+- **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `AI Governance & Registry Platform`
 - **Where They Are Based:** Espoo, Finland
 - **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/meerihaataja/) · [Web (`saidot.ai`)](https://www.saidot.ai/)
@@ -100,6 +122,7 @@
 - **Why They Are Important / Top Voice:** Pioneered the municipal public AI register standard.
 
 ### 10. Jörg Tiedemann (`University of Helsinki` — `OPUS`)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Open Parallel Corpus Creator`
 - **Where They Are Based:** Helsinki, Finland
 - **Where to Follow (Platforms & Links):** [GitHub (`Helsinki-NLP`)](https://github.com/Helsinki-NLP) · [Hugging Face (`Helsinki-NLP`)](https://huggingface.co/Helsinki-NLP)
@@ -107,6 +130,7 @@
 - **Why They Are Important / Top Voice:** `Helsinki-NLP` models have been downloaded hundreds of millions of times for offline local translation.
 
 ### 11. Antti Karjalainen (`Robocorp` -> `Sema4.ai`)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Open-Source Enterprise Agent Founder`
 - **Where They Are Based:** Helsinki, Finland
 - **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/anttikarjalainen/) · [X `@anttikarjalaine`](https://x.com/anttikarjalaine) · [GitHub (`Sema4AI`)](https://github.com/Sema4AI)
@@ -114,32 +138,9 @@
 - **Why They Are Important / Top Voice:** Active Finnish founder voice on deterministic enterprise agents.
 
 ### 12. Ville Tuulos (`Outerbounds` — Creator of `Metaflow`)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Open-Source MLOps Author`
 - **Where They Are Based:** Helsinki Roots / Global
 - **Where to Follow (Platforms & Links):** [X `@villetuulos`](https://x.com/villetuulos) · [LinkedIn](https://www.linkedin.com/in/villetuulos/) · [GitHub (`Netflix/metaflow`)](https://github.com/Netflix/metaflow)
 - **What They Publish & Report About:** Created `Metaflow` and wrote *Effective Data Science Infrastructure*.
 - **Why They Are Important / Top Voice:** Engages warmly with Nordic and open-source ML engineering lists.
-
----
-
-## ➕ Submit a Pull Request to Join `Global-AI-Voices-Finland.md`
-
-1. Fork this repository and add your row + profile block to [`Global-AI-Voices-Finland.md`](Global-AI-Voices-Finland.md).
-2. Include active links (`X`, `LinkedIn`, `Bluesky`, `GitHub`, `Substack`, or lab site) and state clearly what real code, research, or product insights you publish.
-3. Once merged, grab the **Featured Badge** at the top of this page for your GitHub `README.md`!
-
-```markdown
-| `NEW` | **Your Name or AI Startup** | `Founder / Researcher / LinkedIn Top Voice / OSS Builder` | City, Finland | [LinkedIn](https://...) · [X](https://...) · [GitHub](https://...) | Concrete AI benchmarks, open-source tools, or engineering insights you publish. | Why builders and reporters follow your work. |
-```
-
----
-
-*Part of the open ecosystem with [Awesome Sovereign & On-Prem AI](https://github.com/world-ai-observatory/sovereign-and-onprem-ai), [Awesome CPU & NPU Edge AI](https://github.com/world-ai-observatory/cpu-and-npu-edge-ai), and the [Global AI Nations Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard) (CC BY 4.0 · Community Pull Requests Welcome).*
-
----
-
-## ⚠️ Local AI Forecasts, Doomers & 6-Category Country Extensions (`Finland`)
-
-To keep **Finland**'s directory comprehensive and empirically grounded, community Pull Requests are welcome across **all 6 Observatory Voice Tracks**:
-1. **🛠️ Open-Source Builders & Maintainers** · 2. **🔬 Frontier & Neuro-Symbolic Researchers** · 3. **🎓 Technical Educators & Communicators** · 4. **🚀 Sovereign Founders & Industrial Operators** · 5. **🏛️ Policy & Standards Architects** · 6. **⚠️ AI Doomers, Hype Prophets & Audited Predictions** *(local visions that proved remarkably prescient—or demonstrably wrong—documented with primary source URLs in [`AI-Doomers-Hype-and-Predictions-Ledger.md`](AI-Doomers-Hype-and-Predictions-Ledger.md))*.
-

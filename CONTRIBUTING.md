@@ -20,3 +20,6 @@ This repository is designed to cover **every country on Earth**!
 Want to document a famous **AI Doomer vision**, **missed AGI/automation hype deadline**, or **vindicated technical prediction** (globally or in your country)?
 1. Every entry MUST include: **(a) primary dated source URL**, **(b) accurate quote or core claim + target year**, and **(c) objective empirical outcome data** (zero personal insults—strictly factual accountability).
 2. Add the row to [`AI-Doomers-Hype-and-Predictions-Ledger.md`](AI-Doomers-Hype-and-Predictions-Ledger.md) and [`data/ai-predictions-ledger.csv`](data/ai-predictions-ledger.csv)!
+
+## Tagging AI Worldview / Stance (`stance_category`)
+When adding a voice—including a country's prominent **AI Doomers**, **AGI Believers**, **Neuro-Symbolic Realists**, **Open-Weight Champions**, **Safety/Governance Critics**, or **Pragmatic Builders**—specify one of the 6 canonical camps (`🚨 Doomer / X-Risk Hawk`, `🚀 AGI Believer / Scaling Maximalist`, `🧠 Neuro-Symbolic / World-Model Realist`, `🔓 Open-Weight & Sovereign Champion`, `⚖️ Safety, Security & Governance Critic`, or `🛠️ Pragmatic Builder & Educator`) with a primary link evidencing their published work or stance.
