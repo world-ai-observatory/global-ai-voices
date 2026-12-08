@@ -19,46 +19,119 @@
 
 | AI Worldview / Stance Camp | Count | Featured Voices in This Camp |
 | :--- | :---: | :--- |
-| `🚨 Doomer / X-Risk Hawk` | `0` | *Know a prominent `Malaysia` voice in this camp? [Add via PR →](CONTRIBUTING.md)* |
-| `🚀 AGI Believer / Scaling Maximalist` | **`1`** | **Dato' Chu Jenn Weng (`ViTrox`)** |
-| `🧠 Neuro-Symbolic / World-Model Realist` | **`2`** | **See Wai Hun (`JurisTech`)** · **Prof. Dr. Loo Chu Kiong (`Universiti Malaya`)** |
-| `🔓 Open-Weight & Sovereign Champion` | **`7`** | **Husein Zolkepli (`Mesolitica`)** · **Khalil Nooh (`Mesolitica`)** · **Foong Chee Mun (`YTL AI Labs` — `ILMU`)** · **Dato' Fong Swee Kiang (`SkyeChip`)** · **Dato' Pua Khein-Seng (`MaiStorage`)** · **Assoc. Prof. Dr. Norisma Idris (`Universiti Malaya`)** · **Warren Leow (`Pixlr` / `AITraining2U`)** |
-| `⚖️ Safety, Security & Governance Critic` | **`5`** | **Sam Majid (`NAIO Malaysia`)** · **Prof. Ir. Dr. Raphaël C.-W. Phan (`Monash Malaysia`)** · **Dr. Saat Shukri Embong & `MIMOS Berhad`** · **Pedro Uria-Recio (`CIMB`)** · **MDEC (`Malaysia Digital Economy Corporation`)** |
-| `🛠️ Pragmatic Builder & Educator` | **`12`** | **Pentamaster (`Penang Electro-Optical Inspection AI`)** · **Dato' Kamarul A Muhamed (`Aerodyne Group`)** · **Prof. Ir. Dr. Chan Chee Seng (`Universiti Malaya`)** · **Dr. Ts. Poo Kuan Hoong (`GDE AI`)** · **Leong Lai Fong (`GDE Cloud & ML`)** · **Dr. Lau Cher Han (`LEAD`)** · **Sharala Axryd (`CADS`)** · **Lim Chee How (`Tapway`)** · **Mark Koh (`SUPA` / `Chemin AI`)** · **Gerardo Salandra (`Respond.io`)** · **Khairul Anwar Mohamad Zaki (`Pandai`)** · **Developer Kaki (`80k+` Malaysian Dev Community)** |
+| `🚨 Doomer / X-Risk Hawk` | **`1`** | **AI Safety Malaysia (`aisafety.my`)** |
+| `🚀 AGI Believer / Scaling Maximalist` | **`5`** | **Wing K. Lee (`YTL Communications`)** · **Dato' Chu Jenn Weng (`ViTrox`)** · **Vishen Lakhiani (`Mindvalley`)** · **Alvin Foo (`KL AI Strategist`)** · **Khailee Ng (`500 Global`)** |
+| `🧠 Neuro-Symbolic / World-Model Realist` | **`14`** | **See Wai Hun (`JurisTech`)** · **John Lim (`JurisTech`)** · **Prof. Dr. Loo Chu Kiong (`Universiti Malaya`)** · **Assoc. Prof. Ts. Dr. Mohd Ibrahim Shapiai (`CAIRO UTM`)** · **Prof. Ts. Dr. Shahrul Azman Mohd Noah (`CAIT UKM`)** · **Prof. Graham Kendall (`MILA University`)** · **Prof. Tutut Herawan (`Universiti Malaya`)** · **Prof. Dr. Salwani Abdullah (`CAIT UKM`)** · **Prof. Dr. Siti Zaiton Mohd Hashim (`UTM`)** · **Prof. Ts. Dr. Ting Choo Yee (`MMU Cyberjaya`)** · **Prof. Ir. Dr. Tan Ai Hui (`MMU Cyberjaya`)** · **Assoc. Prof. Dr. Cheah Yu-N (`USM Penang`)** · **Prof. Dr. Salama A. Mostafa (`UTHM`)** · **Hadyan Pratama (`hpratama`)** |
+| `🔓 Open-Weight & Sovereign Champion` | **`14`** | **Husein Zolkepli (`Mesolitica`)** · **Khalil Nooh (`Mesolitica`)** · **Foong Chee Mun (`YTL AI Labs`)** · **Dato' Fong Swee Kiang (`SkyeChip`)** · **Dato' Pua Khein-Seng (`MaiStorage`)** · **Lim Han Wooi (`Oppstar`)** · **Yong Kai Ping (`SIDEC`)** · **Nurazam Malim (`Twistcode`)** · **Assoc. Prof. Dr. Norisma Idris (`Universiti Malaya`)** · **Warren Leow (`Pixlr` / `AITraining2U`)** · **Assoc. Prof. Dr. Nazlia Omar (`CAIT UKM`)** · **Dr. Sabrina Tiun (`CAIT UKM`)** · **Farhan Syah (`NodeDB` / `ML-Rust`)** · **Johnson Lai (`superoo7` / `Chromia`)** |
+| `⚖️ Safety, Security & Governance Critic` | **`13`** | **Sam Majid (`NAIO Malaysia`)** · **Prof. Ir. Dr. Raphaël C.-W. Phan (`Monash MY`)** · **Dr. Saat Shukri Embong (`MIMOS Berhad`)** · **Dato' Ts. Dr. Amirudin Abdul Wahab (`CSM`)** · **Adrian Marcellus (`MyDIGITAL`)** · **Harris Zainul (`ISIS Malaysia`)** · **Dr. Rachel Gong (`Khazanah Research Institute`)** · **Dr. Mohammad Ershadul Karim (`UM Law`)** · **Prof. Dr. KokSheik Wong (`Monash MY`)** · **Pedro Uria-Recio (`CIMB`)** · **Prof. Dr. Mira Kartiwi (`IIUM`)** · **Prof. Dr. Noor Zaman Jhanjhi (`Taylor's`)** · **Dr. Fairoza Amira Hamzah (`Women in AI MY`)** |
+| `🛠️ Pragmatic Builder & Educator` | **`53`** | **Chuah Choon Bin (`Pentamaster`)** · **Goon Koon Yin (`TT Vision`)** · **Greatech Technology (`Penang Automation`)** · **Dato' Kamarul A Muhamed (`Aerodyne`)** · **Prof. Ir. Dr. Chan Chee Seng (`UM CISIP`)** · **Dr. Sharlene Thiagarajah (`TM R&D`)** · **Prof. Ts. Dr. Mohd Naz'ri Mahrin (`FAI UTM`)** · **Prof. Dr. Siti Mariyam Shamsuddin (`UTM`)** · **Prof. Dato' Dr. Halimah Badioze Zaman (`IVI UKM`)** · **Assoc. Prof. Dr. Vishnu Monn Baskaran (`Monash MY`)** · **Prof. Dr. David Asirvatham (`DSA Malaysia`)** · **Dr. Ts. Poo Kuan Hoong (`GDE AI`)** · **Leong Lai Fong (`GDE Cloud & ML`)** · **Christine Tee (`GDE Vertex AI`)** · **Dr. Lau Cher Han (`LEAD`)** · **Sharala Axryd (`CADS`)** · **Lim Chee How (`Tapway`)** · **Mark Koh (`SUPA` / `Chemin AI`)** · *(+ `35` more below)* |
 
 ---
 
-## Curated Voices, Builders, Researchers & Stances — Malaysia (`27` Featured, Extensible via PR)
+## Curated Voices, Builders, Researchers & Stances — Malaysia (`100` Featured, Extensible via PR)
 
 | # | Name / Lab | AI Stance / Camp | Role & Track | Location / Hub | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `1` | **Husein Zolkepli (`Mesolitica` Co-Founder & CTO — `Malaya`, `Malaya-Speech` & `MaLLaM`)** | `🔓 Open-Weight & Sovereign Champion` | `Open-Source Bahasa Melayu NLP & Sovereign Malaysian LLM Architect` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/husein-zolkepli/) · [X `@mesolitica`](https://x.com/mesolitica) · [GitHub (`huseinzol05`)](https://github.com/huseinzol05) · [GitHub (`malaysia-ai`)](https://github.com/malaysia-ai) · [Hugging Face (`mesolitica`)](https://huggingface.co/mesolitica) · [Hugging Face (`malaysia-ai`)](https://huggingface.co/malaysia-ai) | Created open-source `Malaya`, `Malaya-Speech`, and **`MaLLaM`** (`Malaysian Large Language Model`) mastering *Manglish* code-switching, Jawi, `16+` regional dialects (`Sarawak`/`Sabah`/`Kelantan`), and Malaysian statutory corpora. |
-| `2` | **Khalil Nooh (`Mesolitica` Co-Founder & CEO — Sovereign Enterprise LLM Deployment)** | `🔓 Open-Weight & Sovereign Champion` | `Sovereign Malaysian On-Premise LLM Founder & LinkedIn Ecosystem Voice` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/khalilnooh/) · [X `@mesolitica`](https://x.com/mesolitica) · [GitHub (`mesolitica`)](https://github.com/mesolitica) · [Web (`mesolitica.com`)](https://mesolitica.com/) | Deploying sovereign, air-gapped Malaysian LLMs (`MaLLaM`) across ministries, GLCs, and regulated enterprises without foreign cloud data leakage. |
-| `3` | **Foong Chee Mun (`YTL AI Labs` CEO — `ILMU` Sovereign Multimodal LLM & Johor Green AI Park)** | `🔓 Open-Weight & Sovereign Champion` | `Sovereign Compute, `MalayMMLU` & Malaysian Multimodal LLM Builder` | Kuala Lumpur & Kulai (Johor), Malaysia | [LinkedIn (`Foong Chee Mun`)](https://www.linkedin.com/in/chee-mun-foong/) · [LinkedIn (`YTL AI Labs`)](https://www.linkedin.com/company/ytl-ai-labs/) · [GitHub (`MalayMMLU`)](https://github.com/UMxYTL-AI-Labs/MalayMMLU) · [YouTube (`@ilmuchat`)](https://www.youtube.com/@ilmuchat) · [Web (`ytlailabs.com`)](https://www.ytlailabs.com/) · [Web (`ilmu.ai`)](https://www.ilmu.ai/) | Homegrown Malaysian multimodal model **`ILMU`** (`ILMUchat`), open **`MalayMMLU`** benchmark (with `Universiti Malaya`), and `500 MW` solar-backed Johor green AI compute campus. |
-| `4` | **Sam Majid (`Shamsul Izhan Abdul Majid` — Founding CEO, `National AI Office — NAIO Malaysia`)** | `⚖️ Safety, Security & Governance Critic` | `Chief Executive of Malaysia's National AI Office (`Ministry of Digital`)` | Putrajaya / Kuala Lumpur, Malaysia | [LinkedIn (`NAIO Malaysia`)](https://www.linkedin.com/company/national-ai-office-malaysia/) · [X `@kemdigital_gov`](https://x.com/kemdigital_gov) · [Web (`ai.gov.my`)](https://ai.gov.my/) · [Web (`digital.gov.my`)](https://www.digital.gov.my/) | Executing Malaysia's `National AI Action Plan 2026–2030`, ASEAN AI governance guardrails, compute spillover mandates, and public-sector AI adoption. |
-| `5` | **Dato' Fong Swee Kiang (`SkyeChip` Founder & CEO — `MARS1000` Edge AI Silicon)** | `🔓 Open-Weight & Sovereign Champion` | `Indigenous Malaysian Edge AI Processor & `HBM`/UCIe ASIC Architect` | Bayan Lepas, Penang, Malaysia | [LinkedIn (`SkyeChip`)](https://www.linkedin.com/company/skyechip/) · [Web (`skyechip.com`)](https://skyechip.com/) | `MARS1000` (`7nm` edge AI ASIC), `HBM3`/UCIe chiplet interconnect IP, and Malaysia's first homegrown data-center/edge AI silicon designed by ex-Intel/Broadcom Penang veterans. |
-| `6` | **Dato' Pua Khein-Seng (`MaiStorage` Malaysia Founder & `Phison` CEO — `aiDAPTIV+`)** | `🔓 Open-Weight & Sovereign Champion` | `NAND-Offloaded Frugal On-Premise LLM Training & IC Design Pioneer` | Puchong, Selangor, Malaysia | [Web (`maistorage.com`)](https://www.maistorage.com/) | **`aiDAPTIV+`** NAND-flash KV-cache/tensor memory offload enabling universities, hospitals, and SMEs to fine-tune and run `70B+` on-premise LLMs on workstation hardware without `$200k` GPU racks. |
-| `7` | **Dato' Chu Jenn Weng (`ViTrox` Co-Founder & CEO — Penang 3D Semiconductor Vision)** | `🚀 AGI Believer / Scaling Maximalist` | `Global Automated Optical (`AOI`) & X-Ray (`AXI`) Chip-Packaging Vision Champion` | Batu Kawan / Bayan Lepas, Penang, Malaysia | [LinkedIn (`ViTrox`)](https://www.linkedin.com/company/vitrox/) · [Web (`vitrox.com`)](https://www.vitrox.com/) | Sub-micron 3D Automated Optical (`AOI`) and X-Ray (`AXI`) deep-learning defect inspection inside global AI server, GPU, and PCB manufacturing lines. |
-| `8` | **Pentamaster (`Chuah Choon Bin` — Penang Semiconductor & Photonics Test Vision AI)** | `🛠️ Pragmatic Builder & Educator` | `Automated Silicon-Photonics, MEMS & Smart-Factory Vision Systems` | Bayan Lepas, Penang, Malaysia | [LinkedIn (`Pentamaster`)](https://www.linkedin.com/company/pentamaster-corporation-berhad-official/) · [X `@PentamasterCorp`](https://x.com/PentamasterCorp) · [Web (`pentamaster.com`)](https://pentamaster.com/) | High-speed optical/vision inspection for AI data-center optical transceivers (`silicon photonics`), automotive SiC power modules, and automated factory lines. |
-| `9` | **See Wai Hun (`JurisTech` Co-Founder & CEO — Rule-Verified Banking Decisioning)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Hybrid Symbolic Rule-Engine + Predictive ML Banking Platform Founder` | Kuala Lumpur, Malaysia | [LinkedIn (`See Wai Hun`)](https://www.linkedin.com/in/wai-hun-see/) · [LinkedIn (`JurisTech`)](https://www.linkedin.com/company/juris-technologies/) · [X `@myjuristech`](https://x.com/myjuristech) · [Web (`juristech.net`)](https://juristech.net/) | Combining deterministic *Bank Negara Malaysia* and Shariah-compliant credit/recovery rule engines with predictive ML scoring and governed AI lending agents across Tier-1 banks. |
-| `10` | **Dato' Kamarul A Muhamed (`Aerodyne Group` Founder & CEO — Autonomous Drone Vision)** | `🛠️ Pragmatic Builder & Educator` | `World #1 Drone-Infrastructure Inspection & Geospatial Edge AI (`DT3`)` | Cyberjaya, Selangor, Malaysia | [LinkedIn (`Kamarul A Muhamed`)](https://www.linkedin.com/in/kamarula/) · [LinkedIn (`Aerodyne Group`)](https://www.linkedin.com/company/aerodyne-group/) · [X `@aerodynegroup`](https://x.com/aerodynegroup) · [Web (`aerodyne.group`)](https://aerodyne.group/) | Autonomous UAV swarms + edge computer vision (`vertikaliti`) inspecting high-voltage transmission towers, wind turbines, solar farms, and telecom masts across `45` countries. |
-| `11` | **Prof. Ir. Dr. Chan Chee Seng (`Universiti Malaya — CISIP`, `DeepIPR` & `ExDark`)** | `🛠️ Pragmatic Builder & Educator` | `Computer Vision, Diffusion Control & Neural IP Watermarking Professor` | Kuala Lumpur, Malaysia (`Universiti Malaya`) | [GitHub (`cs-chan`)](https://github.com/cs-chan) · [Google Scholar](https://scholar.google.com/citations?user=hKfga9oAAAAJ&hl=en) · [Web (`cs-chan.com`)](https://www.cs-chan.com/) · [Web (`umai.my`)](https://umai.my/) | Invented **`DeepIPR`** (passport-based neural-network copyright watermarking), **`ExDark`** low-light object detection benchmark, `InteractDiffusion` (`CVPR`), and fuzzy explainable vision. |
-| `12` | **Prof. Ir. Dr. Raphaël C.-W. Phan (`Monash University Malaysia` — Adversarial ML & Crypto)** | `⚖️ Safety, Security & Governance Critic` | `Adversarial Machine Learning, Malicious AI Defense & Cryptography Professor` | Subang Jaya, Selangor, Malaysia (`Monash University Malaysia`) | [LinkedIn](https://www.linkedin.com/in/raphael-phan-7b08795/) · [Google Scholar](https://scholar.google.com/citations?user=wR84XY1kACcC&hl=en) · [Web (`Monash Research`)](https://research.monash.edu/en/persons/raphael-phan/) | Adversarial attacks/defenses on deep networks, privacy-preserving ML, micro-expression subtle-motion vision, and cryptographic hash design (co-designer of NIST SHA-3 finalist **`BLAKE`**). |
-| `13` | **Prof. Dr. Loo Chu Kiong (`Universiti Malaya` — Continual Cognitive Robotics & XAI)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Lifelong Robotic Memory, Topological Neural Nets & Explainable Medical AI` | Kuala Lumpur, Malaysia (`Universiti Malaya`) | [Web (`UMExpert — ckloo`)](https://umexpert.um.edu.my/ckloo) · [Web (`umai.my`)](https://umai.my/) | Continual/lifelong episodic learning without catastrophic forgetting, quantum-inspired/fuzzy topological neural networks, and explainable clinical imaging. |
-| `14` | **Assoc. Prof. Dr. Norisma Idris (`Universiti Malaya` — Bahasa Melayu NLP & `MalayMMLU`)** | `🔓 Open-Weight & Sovereign Champion` | `Malay Computational Linguistics, VLM Alignment & Educational NLP Lead` | Kuala Lumpur, Malaysia (`Universiti Malaya`) | [GitHub (`MalayMMLU`)](https://github.com/UMxYTL-AI-Labs/MalayMMLU) · [Web (`UMExpert — norisma`)](https://umexpert.um.edu.my/norisma) · [Web (`umai.my`)](https://umai.my/) | Localized Bahasa Melayu LLM evaluation (`MalayMMLU` academic collaboration), automated essay/summary assessment, and clinical vision-language report generation. |
-| `15` | **Dr. Saat Shukri Embong & `MIMOS Berhad` (`National Applied AI & Semiconductor R&D`)** | `⚖️ Safety, Security & Governance Critic` | `National R&D Centre for AI Standards, Agritech Vision & Edge Semiconductors` | Technology Park Malaysia, Bukit Jalil, Kuala Lumpur | [LinkedIn (`MIMOS Berhad`)](https://www.linkedin.com/company/mimosmalaysia/) · [X `@mimosmalaysia`](https://x.com/mimosmalaysia) · [YouTube (`@mimosmalaysia`)](https://www.youtube.com/@mimosmalaysia) · [Web (`mimos.my`)](https://www.mimos.my/) | National ISO/IEC AI governance standards (`NSC 07/TC 17`), palm-oil/agritech machine vision, smart-chiller energy optimization, and semiconductor failure analysis. |
-| `16` | **Dr. Ts. Poo Kuan Hoong (`Google Developer Expert in AI` & `TF/DL Malaysia` Founder)** | `🛠️ Pragmatic Builder & Educator` | `Google Developer Expert (`AI/ML`), Healthcare Data Lead & Grassroots Community Pillar` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/kuanhoong/) · [X `@kuanhoong`](https://x.com/kuanhoong) · [GitHub (`kuanhoong`)](https://github.com/kuanhoong) · [YouTube (`@kuanhoong`)](https://www.youtube.com/@kuanhoong) · [Web (`kuanhoong.github.io`)](https://kuanhoong.github.io/) | Hands-on Gemini/Gemma & open-model deployment workshops, `TensorFlow & Deep Learning Malaysia`, `Malaysia R User Group`, and healthcare analytics engineering. |
-| `17` | **Leong Lai Fong (`Google Developer Expert in Cloud & ML` & `Malaysia ML Study Jam`)** | `🛠️ Pragmatic Builder & Educator` | `Production MLOps Engineer, `GDE` & Women Techmakers Ambassador` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/leong-lai-fong/) · [Web (`malaysiamlstudyjam.com`)](https://www.malaysiamlstudyjam.com/) | Production MLOps pipelines, `Malaysia ML / GenAI Study Jams`, evaluation harnesses, and hands-on developer bootcamps across `GDG Cloud Kuala Lumpur`. |
-| `18` | **Dr. Lau Cher Han (`LEAD` / `thelead.io` Founder & CEO — Malaysian Data & AI Educator)** | `🛠️ Pragmatic Builder & Educator` | `Applied Data Science Educator, `CoronaTracker` Creator & Tech Academy Founder` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/drhanlau/) · [GitHub (`drhanlau`)](https://github.com/drhanlau) · [GitHub (`theleadio`)](https://github.com/theleadio) · [Web (`thelead.io`)](https://thelead.io/) · [Web (`drlau.ai`)](https://drlau.ai/) | Practical enterprise AI engineering, Python data-science pipelines, SME automation playbooks, and corporate developer upskilling across Malaysia and Singapore. |
-| `19` | **Pedro Uria-Recio (`CIMB` Group Chief Data & AI Officer & *Humans + AI* Author)** | `⚖️ Safety, Security & Governance Critic` | `ASEAN Banking AI Governance, Fraud Defense & Human-AI Collaboration Voice` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/uriarecio/) · [Web (`humansplus.ai`)](https://humansplus.ai/) | Auditable banking AI deployment, algorithmic bias/risk controls under central-bank supervision, real-time scam defense, and human-AI workforce complementarity. |
-| `20` | **Sharala Axryd (`The Center of Applied Data Science — CADS` Founder & CEO)** | `🛠️ Pragmatic Builder & Educator` | `ASEAN Data Literacy & Workforce AI Skills-Intelligence Pioneer` | Kuala Lumpur, Malaysia | [Web (`cads.ai`)](https://cads.ai/) | Enterprise data/AI skills benchmarking (`CADS AI`), national workforce reskilling pathways, and closing ASEAN's applied analytics talent gap. |
-| `21` | **Lim Chee How (`Tapway` Founder & CEO — `SamurAI` Edge Computer Vision)** | `🛠️ Pragmatic Builder & Educator` | `Edge Video Analytics, Smart-Highway & Manufacturing Vision AI Founder` | Petaling Jaya / Kuala Lumpur, Malaysia | [LinkedIn (`Tapway`)](https://www.linkedin.com/company/tapway/) · [X `@TapwaySolutions`](https://x.com/TapwaySolutions) · [YouTube (`@TapwaySolutions`)](https://www.youtube.com/@TapwaySolutions) · [Web (`gotapway.com`)](https://gotapway.com/) | No-code edge vision appliances (`SamurAI`) turning existing factory, logistics, toll-highway (`ITMAX`), and retail CCTV feeds into real-time operational triggers. |
-| `22` | **Mark Koh (`SUPA` / `Chemin AI`, formerly `Supahands` — RLHF & Evaluation Studio)** | `🛠️ Pragmatic Builder & Educator` | `Multimodal RLHF, Domain Red-Teaming & Agent Evaluation Infrastructure Founder` | Kuala Lumpur, Malaysia | [LinkedIn (`SUPA`)](https://www.linkedin.com/company/supa-ai/) · [Hugging Face (`Chemin-AI`)](https://huggingface.co/Chemin-AI) · [GitHub (`Supahands`)](https://github.com/Supahands) · [Web (`supa.so`)](https://www.supa.so/) | Expert human-in-the-loop RLHF datasets, medical/financial reasoning benchmarks (`Chemin-AI`), and multimodal vision-language ground-truth pipelines. |
-| `23` | **Gerardo 'Jerry' Salandra (`Respond.io` Co-Founder & CEO — Conversational AI Scaleup)** | `🛠️ Pragmatic Builder & Educator` | `Omnichannel Conversational AI Agents & Enterprise Messaging Founder` | Kuala Lumpur, Malaysia | [LinkedIn (`Gerardo Salandra`)](https://www.linkedin.com/in/gerardosalandra/) · [LinkedIn (`Respond.io`)](https://www.linkedin.com/company/respondio/) · [X `@respond_io`](https://x.com/respond_io) · [YouTube (`@respondio`)](https://www.youtube.com/@respondio) · [Web (`respond.io`)](https://respond.io/) | Guardrailed WhatsApp/Telegram/omnichannel AI sales & support agents serving `10,000+` businesses in `80+` countries from its Kuala Lumpur engineering hub. |
-| `24` | **Khairul Anwar Mohamad Zaki (`Pandai` Co-Founder & CEO — Malaysian AI EdTech)** | `🛠️ Pragmatic Builder & Educator` | `Curriculum-Aligned K-12 AI Tutoring & Assessment Platform Founder` | Kuala Lumpur, Malaysia | [YouTube (`@pandai`)](https://www.youtube.com/@pandai) · [Web (`pandai.org`)](https://my.pandai.org/en/) | Adaptive Bahasa Melayu & English K-12 exam diagnostics, automated rubric grading, and curriculum-grounded student tutoring aligned with Malaysia's national syllabus. |
-| `25` | **Warren Leow (`Pixlr` Group CEO & `AITraining2U` — Creative & SME AI Builder)** | `🔓 Open-Weight & Sovereign Champion` | `Generative Visual SaaS Executive & Malaysian AI Ecosystem Connector` | Kuala Lumpur, Malaysia | [LinkedIn (`Warren Leow`)](https://www.linkedin.com/in/warren-leow-9409446/) · [X `@pixlr`](https://x.com/pixlr) · [Web (`pixlr.com`)](https://pixlr.com/) · [Web (`aitraining2u.com`)](https://www.aitraining2u.com/) | Browser-accessible generative image workflows (`Pixlr`), ASEAN B2B AI venture building (`Superseed`), former `MaGIC` startup acceleration, and Malaysian SME AI literacy. |
-| `26` | **Developer Kaki (`Malaysia's 80,000+ Software & AI Engineering Community`)** | `🛠️ Pragmatic Builder & Educator` | `Grassroots Malaysian Developer Community, AI Hackathons & Tech Career Hub` | Kuala Lumpur / Nationwide, Malaysia | [LinkedIn (`Developer Kaki`)](https://www.linkedin.com/company/developer-kaki/) · [Web (`developerkaki.my`)](https://developerkaki.my/) · [Web (`aimalaysiakaki.com`)](https://www.aimalaysiakaki.com/) | Practical AI engineering meetups, local salary/hiring transparency, `AI Malaysia Kaki` SME showcases, and peer code mentorship across `80,000+` Malaysian developers. |
-| `27` | **MDEC (`Malaysia Digital Economy Corporation` — National SME & Digital Hub AI Ecosystem)** | `⚖️ Safety, Security & Governance Critic` | `National Digital Economy Agency, `MD` Status & SME AI Adoption Catalyst` | Cyberjaya, Selangor, Malaysia | [X `@mymdec`](https://x.com/mymdec) · [Web (`mdec.my`)](https://www.mdec.my/) | Translating Malaysia's digital-economy incentives (`Malaysia Digital`) into SME manufacturing, Islamic fintech, and agtech AI adoption grants and governance toolkits. |
+| `1` | **Husein Zolkepli (`Mesolitica` Co-Founder & CTO — `Malaya`, `Malaya-Speech` & `MaLLaM`)** | `🔓 Open-Weight & Sovereign Champion` | `Open-Source Bahasa Melayu NLP & Sovereign Malaysian LLM Architect` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/husein-zolkepli/) · [X `@mesolitica`](https://x.com/mesolitica) · [GitHub (`huseinzol05`)](https://github.com/huseinzol05) · [GitHub (`malaysia-ai`)](https://github.com/malaysia-ai) · [Hugging Face (`mesolitica`)](https://huggingface.co/mesolitica) · [Hugging Face (`malaysia-ai`)](https://huggingface.co/malaysia-ai) | Created open-source `Malaya`, `Malaya-Speech`, and `MaLLaM` (`Malaysian Large Language Model`) mastering Manglish code-switching, Jawi, 16+ regional dialects (`Sarawak`/`Sabah`/`Kelantan`), and Malaysian statutory corpora. |
+| `2` | **Khalil Nooh (`Mesolitica` Co-Founder & CEO — Sovereign Enterprise LLM Deployment)** | `🔓 Open-Weight & Sovereign Champion` | `Sovereign Malaysian On-Premise LLM Founder & LinkedIn Ecosystem Voice` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/khalilnooh/) · [LinkedIn (`Mesolitica`)](https://www.linkedin.com/company/mesolitica/) · [X `@mesolitica`](https://x.com/mesolitica) · [GitHub (`mesolitica`)](https://github.com/mesolitica) · [Web (`mesolitica.com`)](https://mesolitica.com/) | Deploys sovereign, air-gapped Malaysian LLMs (`MaLLaM`) across ministries, GLCs, and regulated enterprises without foreign cloud data leakage. |
+| `3` | **Foong Chee Mun (`YTL AI Labs` CEO — `ILMU` Sovereign Multimodal LLM & Johor Green AI Park)** | `🔓 Open-Weight & Sovereign Champion` | `Sovereign Compute, `MalayMMLU` & Malaysian Multimodal LLM Builder` | Kuala Lumpur & Kulai (Johor), Malaysia | [LinkedIn](https://www.linkedin.com/in/chee-mun-foong/) · [LinkedIn (`YTL AI Labs`)](https://www.linkedin.com/company/ytl-ai-labs/) · [GitHub (`MalayMMLU`)](https://github.com/UMxYTL-AI-Labs/MalayMMLU) · [YouTube (`@ilmuchat`)](https://www.youtube.com/@ilmuchat) · [Web (`ytlailabs.com`)](https://www.ytlailabs.com/) · [Web (`ilmu.ai`)](https://www.ilmu.ai/) | Builds Malaysia's homegrown multimodal model `ILMU` (`ILMUchat`), the open `MalayMMLU` benchmark (with Universiti Malaya), and Johor's 500 MW solar-backed green AI compute campus. |
+| `4` | **Wing K. Lee (`YTL Communications` CEO — Sovereign NVIDIA AI Cloud & AI-First Telco Infrastructure)** | `🚀 AGI Believer / Scaling Maximalist` | `Sovereign GPU Supercomputing & AI-Native 5G Telecommunications Executive` | Kuala Lumpur & Kulai (Johor), Malaysia | [LinkedIn (`YTL AI Labs`)](https://www.linkedin.com/company/ytl-ai-labs/) · [Web (`ytlailabs.com`)](https://www.ytlailabs.com/) | Spearheads YTL's NVIDIA Blackwell/Hopper sovereign AI cloud cluster in Johor and AI-native 5G network automation across Yes 5G and Malaysian enterprise infrastructure. |
+| `5` | **Sam Majid (`Shamsul Izhan Abdul Majid` — Founding CEO, `National AI Office — NAIO Malaysia`)** | `⚖️ Safety, Security & Governance Critic` | `Chief Executive of Malaysia's National AI Office (`Ministry of Digital`)` | Putrajaya / Kuala Lumpur, Malaysia | [LinkedIn (`NAIO Malaysia`)](https://www.linkedin.com/company/national-ai-office-malaysia/) · [X `@kemdigital_gov`](https://x.com/kemdigital_gov) · [Web (`ai.gov.my`)](https://ai.gov.my/) · [Web (`digital.gov.my`)](https://www.digital.gov.my/) | Executes Malaysia's `National AI Action Plan 2026–2030`, `MY-AISafe` technical assurance, ASEAN AI governance guardrails, and public-sector AI adoption. |
+| `6` | **AI Safety Malaysia & Effective Altruism Malaysia (`aisafety.my` — Alignment & Existential-Risk Community)** | `🚨 Doomer / X-Risk Hawk` | `Grassroots Frontier AI Alignment, Technical Safety & Existential-Risk Network` | Kuala Lumpur, Malaysia | [Web (`aisafety.my`)](https://aisafety.my/) | Organizes Malaysian study cohorts, alignment reading groups, and technical governance discussions on frontier AI existential risks, loss-of-control scenarios, and model evaluations. |
+| `7` | **Dato' Fong Swee Kiang (`SkyeChip` Founder & CEO — `MARS1000` Edge AI Silicon)** | `🔓 Open-Weight & Sovereign Champion` | `Indigenous Malaysian Edge AI Processor & `HBM`/UCIe ASIC Architect` | Bayan Lepas, Penang, Malaysia | [LinkedIn (`SkyeChip`)](https://www.linkedin.com/company/skyechip/) · [Web (`skyechip.com`)](https://skyechip.com/) | Develops `MARS1000` (`7nm` edge AI ASIC), `HBM3`/UCIe chiplet interconnect IP, and Malaysia's first homegrown data-center/edge AI silicon designed by ex-Intel/Broadcom Penang veterans. |
+| `8` | **Dato' Pua Khein-Seng (`MaiStorage` Malaysia Founder & `Phison` CEO — `aiDAPTIV+`)** | `🔓 Open-Weight & Sovereign Champion` | `NAND-Offloaded Frugal On-Premise LLM Training & IC Design Pioneer` | Puchong, Selangor, Malaysia | [Web (`maistorage.com`)](https://www.maistorage.com/) | Pioneers `aiDAPTIV+` NAND-flash KV-cache/tensor memory offload enabling universities, hospitals, and SMEs to fine-tune and run 70B+ on-premise LLMs on workstation hardware. |
+| `9` | **Lim Han Wooi (`Oppstar Technology` Co-Founder & CTO — Penang Advanced-Node IC Design)** | `🔓 Open-Weight & Sovereign Champion` | `Sub-7nm/3nm Custom ASIC & AI Accelerator Physical Design Pioneer` | Bayan Lepas, Penang, Malaysia | [LinkedIn](https://www.linkedin.com/in/han-wooi-lim/) · [LinkedIn (`Oppstar`)](https://www.linkedin.com/company/oppstar-technology/) · [Web (`oppstar.com.my`)](https://www.oppstar.com.my/) | Leads advanced-node (`3nm`–`7nm`) front-to-back integrated circuit design for global AI accelerators, FPGAs, and high-speed SoCs from Penang. |
+| `10` | **Yong Kai Ping (`SIDEC` CEO — `Malaysia Semiconductor IC Design Park`)** | `🔓 Open-Weight & Sovereign Champion` | `Sovereign AI Silicon Cluster & Selangor Digital Innovation Architect` | Puchong / Cyberjaya, Selangor, Malaysia | [LinkedIn (`SIDEC`)](https://www.linkedin.com/company/sidecmy/) · [Web (`sidec.com.my`)](https://www.sidec.com.my/) · [Web (`myicpark.com`)](https://www.myicpark.com/) | Builds the Malaysia Semiconductor IC Design Parks in Puchong and Cyberjaya uniting Arm IP access, EDA toolchains, and local AI chip design startups. |
+| `11` | **Nurazam Malim (`Twistcode` Founder & CEO — Malaysian GPU Supercomputing & Parallel AI)** | `🔓 Open-Weight & Sovereign Champion` | `Indigenous High-Performance GPU Computing & Bioinformatics AI Pioneer` | Cyberjaya, Selangor, Malaysia | [Web (`twistcode.com`)](https://twistcode.com/) | Engineers ultra-fast CUDA/GPU parallel computing appliances, sovereign encryption workloads, and accelerated genomic/AI data processing out of Cyberjaya. |
+| `12` | **Dato' Chu Jenn Weng (`ViTrox` Co-Founder & CEO — Penang 3D Semiconductor Vision)** | `🚀 AGI Believer / Scaling Maximalist` | `Global Automated Optical (`AOI`) & X-Ray (`AXI`) Chip-Packaging Vision Champion` | Batu Kawan / Bayan Lepas, Penang, Malaysia | [LinkedIn (`ViTrox`)](https://www.linkedin.com/company/vitrox/) | Pioneers sub-micron 3D Automated Optical (`AOI`) and X-Ray (`AXI`) deep-learning defect inspection inside global AI server, GPU, and PCB manufacturing lines. |
+| `13` | **Pentamaster (`Chuah Choon Bin` — Penang Semiconductor & Photonics Test Vision AI)** | `🛠️ Pragmatic Builder & Educator` | `Automated Silicon-Photonics, MEMS & Smart-Factory Vision Systems` | Bayan Lepas, Penang, Malaysia | [LinkedIn (`Pentamaster`)](https://www.linkedin.com/company/pentamaster-corporation-berhad-official/) · [X `@PentamasterCorp`](https://x.com/PentamasterCorp) · [Web (`pentamaster.com`)](https://pentamaster.com/) | Delivers high-speed optical and machine-vision inspection for AI data-center optical transceivers (`silicon photonics`), automotive SiC power modules, and smart factories. |
+| `14` | **Goon Koon Yin (`TT Vision` Co-Founder & CEO — Penang Optoelectronics & Vision-Guided Robotics)** | `🛠️ Pragmatic Builder & Educator` | `Machine Vision Inspection & Vision-Guided Robotics Founder` | Bayan Lepas, Penang, Malaysia | [Web (`ttvision-tech.com`)](https://www.ttvision-tech.com/) | Develops deep-learning optical inspection and vision-guided robotic sorting equipment for LED, semiconductor, and solar-cell manufacturing lines. |
+| `15` | **Greatech Technology (`Penang Factory Automation & AI Hardware Production Systems`)** | `🛠️ Pragmatic Builder & Educator` | `Industrial Vision-Guided Robotics & AI Hardware Assembly Systems Builder` | Bayan Lepas / Batu Kawan, Penang, Malaysia | [Web (`greatech-group.com`)](https://greatech-group.com/) | Designs vision-guided factory automation lines manufacturing EV batteries, life-science devices, solar modules, and high-density AI server boards. |
+| `16` | **See Wai Hun (`JurisTech` Co-Founder & CEO — Rule-Verified Banking Decisioning)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Hybrid Symbolic Rule-Engine + Predictive ML Banking Platform Founder` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/wai-hun-see/) · [LinkedIn (`JurisTech`)](https://www.linkedin.com/company/juris-technologies/) · [X `@myjuristech`](https://x.com/myjuristech) · [Web (`juristech.net`)](https://juristech.net/) | Combines deterministic Bank Negara Malaysia and Shariah-compliant credit/recovery rule engines with predictive ML scoring and governed AI lending agents across Tier-1 banks. |
+| `17` | **John Lim (`JurisTech` Co-Founder & CTO — Neuro-Symbolic Credit & Decisioning Architecture)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Enterprise Symbolic Rules, Explainable AutoML & Governed Banking AI CTO` | Kuala Lumpur, Malaysia | [LinkedIn (`JurisTech`)](https://www.linkedin.com/company/juris-technologies/) · [Web (`juristech.net`)](https://juristech.net/) | Architects JurisTech's low-code decisioning engine uniting formal regulatory rule trees with explainable predictive models for credit origination and debt recovery. |
+| `18` | **Dato' Kamarul A Muhamed (`Aerodyne Group` Founder & CEO — Autonomous Drone Vision)** | `🛠️ Pragmatic Builder & Educator` | `World #1 Drone-Infrastructure Inspection & Geospatial Edge AI (`DT3`)` | Cyberjaya, Selangor, Malaysia | [LinkedIn](https://www.linkedin.com/in/kamarula/) · [LinkedIn (`Aerodyne Group`)](https://www.linkedin.com/company/aerodyne-group/) · [X `@aerodynegroup`](https://x.com/aerodynegroup) · [Web (`aerodyne.group`)](https://aerodyne.group/) | Deploys autonomous UAV swarms and edge computer vision (`vertikaliti`) inspecting high-voltage transmission towers, wind turbines, solar farms, and telecom masts across 45 countries. |
+| `19` | **Prof. Ir. Dr. Chan Chee Seng (`Universiti Malaya — CISIP`, `DeepIPR` & `ExDark`)** | `🛠️ Pragmatic Builder & Educator` | `Computer Vision, Diffusion Control & Neural IP Watermarking Professor` | Kuala Lumpur, Malaysia (`Universiti Malaya`) | [GitHub (`cs-chan`)](https://github.com/cs-chan) · [Google Scholar](https://scholar.google.com/citations?user=hKfga9oAAAAJ&hl=en) · [Web (`cs-chan.com`)](https://www.cs-chan.com/) | Invented `DeepIPR` (passport-based neural-network copyright watermarking), the `ExDark` low-light object detection benchmark, `InteractDiffusion` (`CVPR`), and fuzzy explainable vision. |
+| `20` | **Prof. Ir. Dr. Raphaël C.-W. Phan (`Monash University Malaysia` — Adversarial ML & Crypto)** | `⚖️ Safety, Security & Governance Critic` | `Adversarial Machine Learning, Malicious AI Defense & Cryptography Professor` | Subang Jaya, Selangor, Malaysia (`Monash University Malaysia`) | [LinkedIn](https://www.linkedin.com/in/raphael-phan-7b08795/) · [Google Scholar](https://scholar.google.com/citations?user=wR84XY1kACcC&hl=en) · [Web (`Monash Research`)](https://research.monash.edu/en/persons/raphael-phan/) | Researches adversarial attacks and defenses on deep networks, privacy-preserving ML, micro-expression vision, and cryptographic hash design (co-designer of NIST SHA-3 finalist `BLAKE`). |
+| `21` | **Prof. Dr. Loo Chu Kiong (`Universiti Malaya` — Continual Cognitive Robotics & XAI)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Lifelong Robotic Memory, Topological Neural Nets & Explainable Medical AI` | Kuala Lumpur, Malaysia (`Universiti Malaya`) | [ORCID](https://orcid.org/0000-0001-7867-2665) · [Web (`UMExpert`)](https://umexpert.um.edu.my/ckloo) · [Web (`umai.my`)](https://umai.my/) | Advances continual and lifelong episodic learning without catastrophic forgetting, quantum-inspired fuzzy topological neural networks, and explainable clinical imaging. |
+| `22` | **Assoc. Prof. Dr. Norisma Idris (`Universiti Malaya` — Bahasa Melayu NLP & `MalayMMLU`)** | `🔓 Open-Weight & Sovereign Champion` | `Malay Computational Linguistics, VLM Alignment & Educational NLP Lead` | Kuala Lumpur, Malaysia (`Universiti Malaya`) | [GitHub (`MalayMMLU`)](https://github.com/UMxYTL-AI-Labs/MalayMMLU) · [Web (`UMExpert`)](https://umexpert.um.edu.my/norisma) · [Web (`umai.my`)](https://umai.my/) | Leads localized Bahasa Melayu LLM evaluation (`MalayMMLU` academic collaboration), automated essay assessment, and clinical vision-language report generation. |
+| `23` | **Dr. Saat Shukri Embong & `MIMOS Berhad` (`National Applied AI & Semiconductor R&D`)** | `⚖️ Safety, Security & Governance Critic` | `National R&D Centre for AI Standards, Agritech Vision & Edge Semiconductors` | Bukit Jalil, Kuala Lumpur, Malaysia | [LinkedIn (`MIMOS Berhad`)](https://www.linkedin.com/company/mimosmalaysia/) · [X `@mimosmalaysia`](https://x.com/mimosmalaysia) · [YouTube (`@mimosmalaysia`)](https://www.youtube.com/@mimosmalaysia) · [Web (`mimos.my`)](https://www.mimos.my/) | Develops national ISO/IEC AI governance standards (`NSC 07/TC 17`), palm-oil agritech machine vision, smart-chiller energy optimization, and semiconductor failure analysis. |
+| `24` | **Dr. Sharlene Thiagarajah (`Telekom Malaysia R&D` CEO — Applied Telco, Smart-City & Optical AI)** | `🛠️ Pragmatic Builder & Educator` | `National Telecommunications AI, IoT Analytics & Smart-Helmet Vision R&D Leader` | Cyberjaya, Selangor, Malaysia | [LinkedIn (`TM R&D`)](https://www.linkedin.com/company/tm-research-development/) · [Web (`tmrnd.com.my`)](https://www.tmrnd.com.my/) | Commercializes predictive fiber-network anomaly detection, AI-powered workforce safety wearables, smart-water analytics, and urban traffic vision platforms at TM R&D. |
+| `25` | **Dato' Ts. Dr. Haji Amirudin Abdul Wahab (`CyberSecurity Malaysia` CEO — AI Cyber Defense)** | `⚖️ Safety, Security & Governance Critic` | `National Cybersecurity Agency Chief & AI Threat-Mitigation Policy Leader` | Cyberjaya, Selangor, Malaysia | [LinkedIn (`CyberSecurity Malaysia`)](https://www.linkedin.com/company/cybersecurity-malaysia/) | Directs national incident response, deepfake and AI-enabled scam forensics, cryptographic assurance, and AI security testing across Malaysian critical infrastructure. |
+| `26` | **Adrian Marcellus (`MyDIGITAL Corporation` CEO — National Digital Blueprint & AI Readiness)** | `⚖️ Safety, Security & Governance Critic` | `National Digital Transformation Architect & Public-Private AI Policy Catalyst` | Putrajaya / Kuala Lumpur, Malaysia | [LinkedIn (`MyDIGITAL`)](https://www.linkedin.com/company/mydigital-corporation/) · [Web (`mydigital.gov.my`)](https://www.mydigital.gov.my/) | Coordinates Malaysia's Digital Economy Blueprint, cloud-first public-sector modernization, national digital ID trust layers, and enterprise generative AI readiness. |
+| `27` | **Harris Zainul (`ISIS Malaysia` — Generative AI Disinformation & Platform Governance Researcher)** | `⚖️ Safety, Security & Governance Critic` | `Director of Research on Responsible Technology & Synthetic Media Governance` | Kuala Lumpur, Malaysia | [Web (`isis.org.my`)](https://www.isis.org.my/) | Publishes policy white papers on generative AI disinformation, deepfake election safeguards, content provenance, and risk-tiered ASEAN AI regulation. |
+| `28` | **Dr. Rachel Gong (`Khazanah Research Institute` — AI Governance, Labor & Digital Equity)** | `⚖️ Safety, Security & Governance Critic` | `Deputy Director of Research on Algorithmic Work & National Data/AI Policy` | Kuala Lumpur, Malaysia | [Web (`krinstitute.org`)](https://www.krinstitute.org/) | Investigates AI labor displacement, algorithmic gig-worker management, sovereign data governance, and equitable public-interest AI deployment in Malaysia. |
+| `29` | **Dr. Mohammad Ershadul Karim (`Universiti Malaya` — AI Liability, Privacy & Emerging Tech Law)** | `⚖️ Safety, Security & Governance Critic` | `Legal Scholar on AI Regulation, Personal Data Protection & Emerging Tech Governance` | Kuala Lumpur, Malaysia (`Universiti Malaya`) | [ORCID](https://orcid.org/0000-0003-4149-2171) · [Web (`UMExpert`)](https://umexpert.um.edu.my/ershadulkarim) | Analyzes statutory AI liability, Malaysian Personal Data Protection Act (`PDPA`) reform for automated decision-making, and ASEAN cyberlaw harmonization. |
+| `30` | **Prof. Ts. Dr. Mohd Naz'ri Mahrin (`UTM Faculty of Artificial Intelligence` Dean)** | `🛠️ Pragmatic Builder & Educator` | `Dean of Malaysia's First Dedicated Faculty of Artificial Intelligence (`UTM`)` | Kuala Lumpur / Johor Bahru, Malaysia (`UTM`) | [Web (`people.utm.my`)](https://people.utm.my/nazri/) | Leads national AI curriculum engineering, software quality assurance for intelligent systems, and industry-academia AI talent pipelines at UTM's Faculty of AI. |
+| `31` | **Assoc. Prof. Ts. Dr. Mohd Ibrahim Shapiai (`UTM CAIRO` Director — Small-Sample ML & Robotics)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Director of Centre for Artificial Intelligence & Robotics (`CAIRO UTM`)` | Kuala Lumpur, Malaysia (`Universiti Teknologi Malaysia`) | [ORCID](https://orcid.org/0000-0003-0594-8231) · [Web (`UTM Pure`)](https://pure.utm.my/researcher/md_ibrahim83) | Researches small-sample statistical learning, kernel-based system identification, brain-computer interfaces, and industrial autonomous robotics at UTM CAIRO. |
+| `32` | **Prof. Ts. Dr. Shahrul Azman Mohd Noah (`UKM CAIT` — Knowledge Graphs & Semantic Ontologies)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Semantic Web, Knowledge Graph Reasoning & Explainable Recommender Professor` | Bangi, Selangor, Malaysia (`Universiti Kebangsaan Malaysia`) | [ORCID](https://orcid.org/0000-0001-7683-4309) · [Web (`DBLP`)](https://dblp.org/pid/h/ShahrulAzmanNoah.html) | Builds formal domain ontologies, semantic information retrieval engines, and knowledge-graph-grounded explainable recommendation systems at UKM. |
+| `33` | **Prof. Graham Kendall (`MILA University` — Constraint Satisfaction, Hyper-Heuristics & Scheduling)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Automated Decision Optimization, Constraint Satisfaction & Hyper-Heuristics Pioneer` | Nilai, Negeri Sembilan / Kuala Lumpur, Malaysia | [ORCID](https://orcid.org/0000-0003-2006-5103) · [Web (`graham-kendall.com`)](http://www.graham-kendall.com) · [OpenAlex](https://openalex.org/A5074319022) | Pioneered hyper-heuristics, automated timetabling, constraint-satisfaction search, and computational game intelligence with over 18,500 citations. |
+| `34` | **Prof. Tutut Herawan (`Universiti Malaya` — Rough Set Theory, Soft Sets & Symbolic Data Mining)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Rough Sets, Granular Computing & Uncertainty Reasoning Scholar` | Kuala Lumpur, Malaysia (`Universiti Malaya`) | [ORCID](https://orcid.org/0000-0001-9262-9137) · [OpenAlex](https://openalex.org/A5084810449) | Advances rough-set theory, fuzzy-soft decision rules, and granular symbolic knowledge discovery over uncertain tabular datasets. |
+| `35` | **Prof. Dr. Salwani Abdullah (`Universiti Kebangsaan Malaysia` — Constraint Optimization & Scheduling AI)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Combinatorial Search, Constraint Satisfaction & Healthcare Scheduling Professor` | Bangi, Selangor, Malaysia (`Universiti Kebangsaan Malaysia`) | [ORCID](https://orcid.org/0000-0003-0037-841X) · [OpenAlex](https://openalex.org/A5100702092) | Designs constraint-satisfaction algorithms and metaheuristic solvers for hospital rostering, university timetabling, and feature selection. |
+| `36` | **Prof. Dr. Siti Mariyam Shamsuddin (`Universiti Teknologi Malaysia` — Soft Computing & Big Data Pioneer)** | `🛠️ Pragmatic Builder & Educator` | `Founding UTM Big Data Centre Leader & GPU Soft-Computing Professor` | Johor Bahru, Johor, Malaysia (`Universiti Teknologi Malaysia`) | [ORCID](https://orcid.org/0000-0002-0982-5629) · [OpenAlex](https://openalex.org/A5082730131) | Pioneered GPU-accelerated soft computing, geometric invariant pattern recognition, and swarm-optimized neural networks at UTM. |
+| `37` | **Prof. Dr. Siti Zaiton Mohd Hashim (`Universiti Teknologi Malaysia` — Fuzzy Logic & Bioinformatics AI)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Hybrid Neuro-Fuzzy Systems & Computational Biology Professor` | Johor Bahru, Johor, Malaysia (`Universiti Teknologi Malaysia`) | [ORCID](https://orcid.org/0000-0001-5122-7166) · [OpenAlex](https://openalex.org/A5108032935) | Combines fuzzy inference systems, hybrid evolutionary optimization, and interpretable machine learning for genomic sequence analysis and clinical diagnostics. |
+| `38` | **Prof. Dato' Dr. Halimah Badioze Zaman (`UKM Institute of Visual Informatics` — Visual & Multimodal AI)** | `🛠️ Pragmatic Builder & Educator` | `Founding Director of UKM Institute of Visual Informatics & Multimodal HCI Pioneer` | Bangi, Selangor, Malaysia (`Universiti Kebangsaan Malaysia`) | [ORCID](https://orcid.org/0000-0003-1553-3785) · [Web (`ivi.ukm.my`)](https://ivi.ukm.my/) | Researches visual informatics, affective human-computer interaction, augmented virtual environments, and multimodal assistive AI technologies. |
+| `39` | **Assoc. Prof. Dr. Vishnu Monn Baskaran (`Monash University Malaysia` — Computer Vision & Video Systems)** | `🛠️ Pragmatic Builder & Educator` | `Director of Advanced Computing Platform & Real-Time Computer Vision Scholar` | Subang Jaya, Selangor, Malaysia (`Monash University Malaysia`) | [ORCID](https://orcid.org/0000-0001-6809-5817) · [Web (`Monash Research`)](https://research.monash.edu/en/persons/vishnu-monn) | Develops real-time deep computer vision, medical image analysis, and GPU-accelerated video streaming architectures at Monash University Malaysia. |
+| `40` | **Prof. Dr. KokSheik Wong (`Monash University Malaysia` — Multimedia Forensics & AI Watermarking)** | `⚖️ Safety, Security & Governance Critic` | `Data Hiding, Deepfake Forensics & Encrypted-Domain Signal Processing Professor` | Subang Jaya, Selangor, Malaysia (`Monash University Malaysia`) | [ORCID](https://orcid.org/0000-0002-4893-2291) · [Web (`Monash Research`)](https://research.monash.edu/en/persons/kok-sheik-wong) | Researches reversible data hiding, neural model watermarking, encrypted-domain media processing, and multimedia authenticity verification. |
+| `41` | **Prof. Ts. Dr. Ting Choo Yee (`Multimedia University` — Bayesian Networks & Probabilistic Decision AI)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Bayesian Belief Networks, Causal Decision Modeling & Predictive Analytics Professor` | Cyberjaya, Selangor, Malaysia (`Multimedia University`) | [Web (`MMUExpert`)](https://mmuexpert.mmu.edu.my/cyting) | Models human decision-making and operational risk using dynamic Bayesian networks, probabilistic graphical models, and enterprise data analytics. |
+| `42` | **Prof. Ir. Dr. Tan Ai Hui (`Multimedia University` — Nonlinear System Identification & Intelligent Control)** | `🧠 Neuro-Symbolic / World-Model Realist` | `System Identification, Fault Diagnosis & Precision Mechatronic Control Professor` | Cyberjaya, Selangor, Malaysia (`Multimedia University`) | [Web (`MMUExpert`)](https://mmuexpert.mmu.edu.my/tan-ai-hui) | Develops mathematical system-identification models, intelligent fault classification, and precision motion-control algorithms for industrial hardware. |
+| `43` | **Prof. Dr. David Asirvatham (`Data Science Association Malaysia` President & `Taylor's University`)** | `🛠️ Pragmatic Builder & Educator` | `President of Persatuan Sains Data Malaysia & Academic Computing Dean` | Subang Jaya, Selangor, Malaysia | [Web (`datascience.org.my`)](https://datascience.org.my/) | Advances national data-science curriculum standards, generative AI higher-education integration, and industry analytics forums across Malaysia. |
+| `44` | **Dr. Ts. Poo Kuan Hoong (`Google Developer Expert in AI` & `AI/ML Malaysia` Founder)** | `🛠️ Pragmatic Builder & Educator` | `Google Developer Expert (`AI/ML`), Healthcare Data Lead & Grassroots Community Pillar` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/kuanhoong/) · [X `@kuanhoong`](https://x.com/kuanhoong) · [Bluesky](https://bsky.app/profile/kuanhoong.bsky.social) · [GitHub (`kuanhoong`)](https://github.com/kuanhoong) · [YouTube (`@kuanhoong`)](https://www.youtube.com/@kuanhoong) | Runs hands-on Gemini, Gemma, and open-model deployment workshops alongside `AI/ML Malaysia` (`TensorFlow & Deep Learning Malaysia`) and `Malaysia R User Group`. |
+| `45` | **Leong Lai Fong (`Google Developer Expert in Cloud & ML` & `Malaysia ML Study Jam`)** | `🛠️ Pragmatic Builder & Educator` | `Production MLOps Engineer, `GDE` & Women Techmakers Ambassador` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/leong-lai-fong/) · [Web (`malaysiamlstudyjam.com`)](https://www.malaysiamlstudyjam.com/) | Teaches production MLOps pipelines, `Malaysia ML / GenAI Study Jams`, evaluation harnesses, and hands-on developer bootcamps across `GDG Cloud Kuala Lumpur`. |
+| `46` | **Christine Tee (`Google Developer Expert in Cloud & Vertex AI` — Production RAG & GenAI)** | `🛠️ Pragmatic Builder & Educator` | `Google Developer Expert (`Cloud/AI`) & Enterprise Generative AI Architect` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/christinetee/) · [Web (`malaysiamlstudyjam.com`)](https://www.malaysiamlstudyjam.com/) | Leads technical workshops and architecture deep dives on enterprise RAG pipelines, multimodal agent orchestration, and Vertex AI deployment across Malaysian universities and GDGs. |
+| `47` | **Dr. Lau Cher Han (`LEAD` / `thelead.io` Founder & CEO — Malaysian Data & AI Educator)** | `🛠️ Pragmatic Builder & Educator` | `Applied Data Science Educator, `CoronaTracker` Creator & Tech Academy Founder` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/drhanlau/) · [GitHub (`drhanlau`)](https://github.com/drhanlau) · [GitHub (`theleadio`)](https://github.com/theleadio) · [Web (`thelead.io`)](https://thelead.io/) · [Web (`drlau.ai`)](https://drlau.ai/) | Publishes practical enterprise AI engineering tutorials, Python data-science pipelines, SME automation playbooks, and corporate developer upskilling programs. |
+| `48` | **Pedro Uria-Recio (`CIMB` Group Chief Data & AI Officer & *Humans + AI* Author)** | `⚖️ Safety, Security & Governance Critic` | `ASEAN Banking AI Governance, Fraud Defense & Human-AI Collaboration Voice` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/uriarecio/) · [Web (`humansplus.ai`)](https://humansplus.ai/) | Writes on auditable banking AI deployment, algorithmic bias/risk controls under central-bank supervision, real-time scam defense, and human-AI workforce complementarity. |
+| `49` | **Sharala Axryd (`The Center of Applied Data Science — CADS` Founder & CEO)** | `🛠️ Pragmatic Builder & Educator` | `ASEAN Data Literacy & Workforce AI Skills-Intelligence Pioneer` | Kuala Lumpur, Malaysia | [Web (`cads.ai`)](https://cads.ai/) | Delivers enterprise data and AI skills benchmarking (`CADS AI`), national workforce reskilling pathways, and applied analytics accreditation across ASEAN. |
+| `50` | **Lim Chee How (`Tapway` Founder & CEO — `SamurAI` Edge Computer Vision)** | `🛠️ Pragmatic Builder & Educator` | `Edge Video Analytics, Smart-Highway & Manufacturing Vision AI Founder` | Petaling Jaya / Kuala Lumpur, Malaysia | [LinkedIn (`Tapway`)](https://www.linkedin.com/company/tapway/) · [X `@TapwaySolutions`](https://x.com/TapwaySolutions) · [YouTube (`@TapwaySolutions`)](https://www.youtube.com/@TapwaySolutions) · [Web (`gotapway.com`)](https://gotapway.com/) | Builds no-code edge vision appliances (`SamurAI`) turning existing factory, logistics, toll-highway (`ITMAX`), and retail CCTV feeds into real-time operational triggers. |
+| `51` | **Mark Koh (`SUPA` / `Chemin AI`, formerly `Supahands` — RLHF & Evaluation Studio)** | `🛠️ Pragmatic Builder & Educator` | `Multimodal RLHF, Domain Red-Teaming & Agent Evaluation Infrastructure Founder` | Kuala Lumpur, Malaysia | [LinkedIn (`SUPA`)](https://www.linkedin.com/company/supa-ai/) · [Hugging Face (`Chemin-AI`)](https://huggingface.co/Chemin-AI) · [GitHub (`Supahands`)](https://github.com/Supahands) · [Web (`supa.so`)](https://www.supa.so/) | Produces expert human-in-the-loop RLHF datasets, medical and financial reasoning benchmarks (`Chemin-AI`), and multimodal vision-language ground-truth pipelines. |
+| `52` | **Gerardo 'Jerry' Salandra (`Respond.io` Co-Founder & CEO — Conversational AI Scaleup)** | `🛠️ Pragmatic Builder & Educator` | `Omnichannel Conversational AI Agents & Enterprise Messaging Founder` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/gerardosalandra/) · [LinkedIn (`Respond.io`)](https://www.linkedin.com/company/respondio/) · [X `@respond_io`](https://x.com/respond_io) · [YouTube (`@respondio`)](https://www.youtube.com/@respondio) · [Web (`respond.io`)](https://respond.io/) | Builds guardrailed WhatsApp, Telegram, and omnichannel AI sales and support agents serving 10,000+ businesses in 80+ countries from its Kuala Lumpur engineering hub. |
+| `53` | **Khairul Anwar Mohamad Zaki (`Pandai` Co-Founder & CEO — Malaysian AI EdTech)** | `🛠️ Pragmatic Builder & Educator` | `Curriculum-Aligned K-12 AI Tutoring & Assessment Platform Founder` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/khairulanwarzaki/) · [YouTube (`@pandai`)](https://www.youtube.com/@pandai) · [Web (`pandai.org`)](https://my.pandai.org/en/) | Delivers adaptive Bahasa Melayu and English K-12 exam diagnostics, automated rubric grading, and curriculum-grounded AI student tutoring across Malaysia. |
+| `54` | **Warren Leow (`Pixlr` Group CEO & `AITraining2U` — Creative & SME AI Builder)** | `🔓 Open-Weight & Sovereign Champion` | `Generative Visual SaaS Executive & Malaysian AI Ecosystem Connector` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/warren-leow-9409446/) · [X `@pixlr`](https://x.com/pixlr) · [Web (`pixlr.com`)](https://pixlr.com/) · [Web (`aitraining2u.com`)](https://www.aitraining2u.com/) | Scales browser-accessible generative image workflows (`Pixlr`), ASEAN B2B AI venture building (`Superseed`), and practical Malaysian SME AI literacy. |
+| `55` | **Azran Osman-Rani (`Naluri` Co-Founder & CEO — Behavioral & Chronic-Care Digital Health AI)** | `🛠️ Pragmatic Builder & Educator` | `Predictive Digital Therapeutics & Clinical Coaching AI Scaleup Founder` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/azranosmanrani/) · [LinkedIn (`Naluri`)](https://www.linkedin.com/company/naluri/) · [Web (`naluri.life`)](https://www.naluri.life/) | Combines clinical risk stratification, AI-augmented health coaching workflows, and longitudinal behavioral analytics for chronic-disease and mental-health care across ASEAN. |
+| `56` | **David Lim (`Wise AI` Founder & CEO — ASEAN Biometric eKYC & Liveness Computer Vision)** | `🛠️ Pragmatic Builder & Educator` | `Digital Identity Verification, Facial Biometrics & Anti-Spoofing Vision Founder` | Subang Jaya / Kuala Lumpur, Malaysia | [LinkedIn (`Wise AI`)](https://www.linkedin.com/company/wise-ai/) · [Web (`wiseai.tech`)](https://wiseai.tech/) | Engineers NIST-benchmarked ASEAN facial recognition, passive liveness anti-spoofing, and MyKad/ID OCR verification engines for banks, telcos, and government platforms. |
+| `57` | **Dr. Kev Lim (`Qmed Asia` Co-Founder & CEO — Clinical AI Scribes & Hospital Workflow Intelligence)** | `🛠️ Pragmatic Builder & Educator` | `Physician-Founder Building Ambient Clinical Documentation & Triage AI` | Kuala Lumpur, Malaysia | [Web (`qmed.asia`)](https://qmed.asia/) | Builds `Qmed Scribe` ambient multilingual clinical transcription, automated outpatient triage, and clinic digitization tools deployed across Malaysian healthcare facilities. |
+| `58` | **Jay Huang (`Pulsifi` Co-Founder & CEO — Psychometric & Organizational People-Data AI)** | `🛠️ Pragmatic Builder & Educator` | `Predictive Talent Intelligence & Organizational Psychology ML Founder` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/jay-huang/) · [LinkedIn (`Pulsifi`)](https://www.linkedin.com/company/pulsifi/) | Fuses industrial-organizational psychology frameworks with NLP competency extraction to predict candidate role fit and workforce development needs. |
+| `59` | **Sharma Lachu (`Accendo Technologies` Founder & CEO — `TalentPulse` Workforce Analytics AI)** | `🛠️ Pragmatic Builder & Educator` | `Enterprise Talent-Intelligence & Competency Modeling SaaS Founder` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/sharma-lachu/) · [Web (`accendotechnologies.com`)](https://accendotechnologies.com/) | Develops `TalentPulse` predictive succession planning, automated skills-gap intelligence, and AI-assisted recruitment assessments across Asia-Pacific enterprises. |
+| `60` | **Assoc. Prof. Dr. Yeong Che Fai (`DF Automation & Robotics` Co-Founder — Johor Industrial AMRs)** | `🛠️ Pragmatic Builder & Educator` | `Autonomous Mobile Robotics (`AMR`) Founder & UTM Mechatronics Academic` | Skudai, Johor, Malaysia | [LinkedIn (`DF Automation`)](https://www.linkedin.com/company/dfautomation/) · [Web (`dfautomation.com`)](https://www.dfautomation.com/) | Designs SLAM-navigated Autonomous Mobile Robots (`Zalpha`), fleet orchestration software (`DFleet`), and smart-factory intralogistics systems in Johor. |
+| `61` | **Md Razalee Ismail (`Meraque Group` Founder & CEO — Autonomous Plantation Robotics & Drones)** | `🛠️ Pragmatic Builder & Educator` | `Precision Palm-Oil Drone Spraying & Autonomous Ground Vehicle (`AGV`) Founder` | Subang / Cyberjaya, Selangor, Malaysia | [LinkedIn (`Meraque`)](https://www.linkedin.com/company/meraque/) · [Web (`meraque.com`)](https://meraque.com/) | Builds Malaysia's first hybrid autonomous ground vehicles (`RACE`) and AI-guided agricultural drone fleets for palm-oil plantations and telecom tower diagnostics. |
+| `62` | **Cheong Jin Xi (`Poladrone` / `Aonic` Founder & CEO — Precision AgTech Aerial Vision)** | `🛠️ Pragmatic Builder & Educator` | `Agricultural Drone Autonomy, Tree-Counting Computer Vision & Field Robotics Founder` | Cyberjaya / Subang Jaya, Selangor, Malaysia | [LinkedIn (`Poladrone`)](https://www.linkedin.com/company/poladrone/) · [Web (`poladrone.com`)](https://www.poladrone.com/) | Deploys `Oryctes` autonomous spot-spraying drones and `Airsight` computer-vision tree-health mapping across hundreds of thousands of hectares of ASEAN farmland. |
+| `63` | **Fong Wai Hong (`StoreHub` Co-Founder & Chieftain — SME Retail Analytics & AI Workflows)** | `🛠️ Pragmatic Builder & Educator` | `Omnichannel Retail SaaS Founder & Malaysian Engineering Culture Voice` | Kuala Lumpur, Malaysia | [Web (`waihongfong.com`)](https://waihongfong.com/) · [Web (`storehub.com`)](https://www.storehub.com/) | Embeds automated customer retention analytics, demand insights, and AI-assisted merchant operations into 17,000+ retail and F&B storefronts across Southeast Asia. |
+| `64` | **Wong Whei Meng (`Speedhome` Founder & CEO — Automated Tenant Risk & Property AI Agents)** | `🛠️ Pragmatic Builder & Educator` | `PropTech Founder Deploying AI Leasing Assistants & Credit-Risk Scoring` | Petaling Jaya / Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/wheimeng/) | Builds deposit-free rental underwriting models, automated fraud screening, and multilingual LLM leasing agents (`Homer AI`) for Malaysian landlords and tenants. |
+| `65` | **Vishen Lakhiani (`Mindvalley` Founder — Global EdTech Personalization & GenAI Transformation Voice)** | `🚀 AGI Believer / Scaling Maximalist` | `Kuala Lumpur Global EdTech Founder & AI Workforce Productivity Evangelist` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/vishen/) | Speaks and publishes globally from Kuala Lumpur on AI-personalized learning curricula, generative media pipelines, and radical AI-first organizational redesign. |
+| `66` | **Alvin Foo (`Venture Partner & Global AI Commentary Creator`)** | `🚀 AGI Believer / Scaling Maximalist` | `High-Reach AI Trend Strategist, Venture Advisor & Tech Creator` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/alvinfsc/) · [X `@alvinfoo`](https://x.com/alvinfoo) | Curates daily analyses on frontier robotics, autonomous vehicles, generative video, and Asia-Pacific enterprise AI disruption for hundreds of thousands of followers. |
+| `67` | **Khailee Ng (`500 Global` Managing Partner — `Malaysian.ai` Residency & Deep-Tech Venture Catalyst)** | `🚀 AGI Believer / Scaling Maximalist` | `Global Venture Capitalist Backing Malaysian & ASEAN AI-Native Founders` | Kuala Lumpur, Malaysia | [Web (`malaysian.ai`)](https://www.malaysian.ai/) | Invests in early-stage AI-native founders and initiated the `Malaysian.ai` Residency in Kuala Lumpur to turn local engineers into global AI product shippers. |
+| `68` | **Isaac Tan Heng Wai (`Malaysian.ai` Residency Co-Founder & `Kelas Sekejap` Voice AI Builder)** | `🛠️ Pragmatic Builder & Educator` | `AI Builder Residency Co-Founder & Conversational Language-Learning Founder` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/isaachwtan/) · [Web (`isaactanhw.xyz`)](https://isaactanhw.xyz/) · [Web (`malaysian.ai`)](https://www.malaysian.ai/) | Co-runs Kuala Lumpur's full-time `Malaysian.ai` builder residency and builds `Kelas Sekejap`, an AI spoken-English tutor tailored for Malaysian learners. |
+| `69` | **Ashvin Praveen (`Cleve` Co-Founder & CEO — Personal Knowledge & Generative Writing AI)** | `🛠️ Pragmatic Builder & Educator` | `Generative AI Startup Founder & `Malaysian.ai` Community Organizer` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/ashvinpraveen/) · [Web (`cleve.ai`)](https://cleve.ai/) | Builds `Cleve`, an Antler-backed personal AI workspace unifying notes, voice memos, and RAG context, while co-directing Malaysia's National AI Competition. |
+| `70` | **Jason Ng & Razeen Iqbal (`AI Kopitiam` Co-Founders — Enterprise Agentic Workflow Studio)** | `🛠️ Pragmatic Builder & Educator` | `Applied Agentic AI Engineering & Malaysian SME Automation Founders` | Kuala Lumpur, Malaysia | [Web (`aikopitiam.com`)](https://aikopitiam.com/) | Designs production RAG pipelines, tool-calling business agents, and candid technical breakdowns demystifying generative AI deployment for Malaysian enterprises. |
+| `71` | **DataMicron Systems (`Kuala Lumpur Autonomous Analytics & Enterprise Big-Data AI`)** | `🛠️ Pragmatic Builder & Educator` | `Indigenous Enterprise Data-Warehouse, BI & Predictive AutoML Vendor` | Kuala Lumpur, Malaysia | [Web (`datamicron.com`)](https://www.datamicron.com/) | Develops real-time big-data ingestion, automated predictive modeling, and visual intelligence suites for government ministries, telcos, and financial institutions. |
+| `72` | **Prof. Dr. Aida Mustapha (`Universiti Malaysia Pahang Al-Sultan Abdullah` — Dialogue Agents & NLP)** | `🛠️ Pragmatic Builder & Educator` | `Conversational Agents, Natural Language Processing & Applied Data Mining Professor` | Pekan / Kuantan, Pahang, Malaysia (`UMPSA`) | [LinkedIn](https://www.linkedin.com/in/aida-mustapha/) · [Google Scholar](https://scholar.google.com/citations?user=UK8jae8AAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-9077-4995) | Authors over 400 papers on conversational dialogue agents, Malay text classification, computational linguistics, and clinical predictive analytics. |
+| `73` | **Assoc. Prof. Dr. Nazlia Omar (`UKM CAIT` — Bahasa Melayu Question Answering & Sentiment NLP)** | `🔓 Open-Weight & Sovereign Champion` | `Malay Computational Linguistics, Automated Grading & Sentiment Analysis Scholar` | Bangi, Selangor, Malaysia (`Universiti Kebangsaan Malaysia`) | [ORCID](https://orcid.org/0000-0002-8173-8933) | Researches Bahasa Melayu syntactic parsing, automated Bloom's-taxonomy exam question classification, and multilingual sentiment mining at UKM CAIT. |
+| `74` | **Dr. Sabrina Tiun (`UKM CAIT` — Malay Speech Recognition & Computational Phonology)** | `🔓 Open-Weight & Sovereign Champion` | `Bahasa Melayu Speech Processing, Islamic Text NLP & Acoustic Modeling Researcher` | Bangi, Selangor, Malaysia (`Universiti Kebangsaan Malaysia`) | [ORCID](https://orcid.org/0000-0002-1134-973X) | Develops Malay speech synthesis and recognition corpora, Arabic/Quranic pronunciation verification, and code-switched social-media text normalization. |
+| `75` | **Assoc. Prof. Dr. Cheah Yu-N (`Universiti Sains Malaysia` — Healthcare Ontologies & Aspect-Based NLP)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Knowledge Engineering, Semantic Healthcare Systems & Opinion Mining Scholar` | George Town, Penang, Malaysia (`Universiti Sains Malaysia`) | [ORCID](https://orcid.org/0000-0002-3645-562X) | Combines clinical knowledge engineering, semantic ontologies, and aspect-based sentiment extraction at USM's School of Computer Sciences. |
+| `76` | **Prof. Dr. Putra Sumari (`Universiti Sains Malaysia` — Video Processing & Computer Vision)** | `🛠️ Pragmatic Builder & Educator` | `Multimedia Computing, Video Compression & Deep Visual Recognition Professor` | George Town, Penang, Malaysia (`Universiti Sains Malaysia`) | [ORCID](https://orcid.org/0000-0002-3112-9226) | Researches video coding, deep-learning object tracking, medical image classification, and content-based multimedia retrieval at USM. |
+| `77` | **Prof. Dr. Nor Ashidi Mat Isa (`Universiti Sains Malaysia` — Medical Image Segmentation & Neural Vision)** | `🛠️ Pragmatic Builder & Educator` | `Biomedical Image Enhancement, Histopathology Vision & Neural Diagnostics Professor` | Nibong Tebal, Penang, Malaysia (`Universiti Sains Malaysia`) | [ORCID](https://orcid.org/0000-0002-2675-4914) · [OpenAlex](https://openalex.org/A5077500785) | Leads USM's Imaging and Intelligent System Research Team (`ISRT`) developing contrast enhancement, cervical cell segmentation, and neural diagnostic classifiers. |
+| `78` | **Prof. Dr. M. Azlan Hussain (`Universiti Malaya` — Neural Process Control & Industrial AI)** | `🛠️ Pragmatic Builder & Educator` | `Neural Network Process Modeling, Fault Detection & Chemical Control Professor` | Kuala Lumpur, Malaysia (`Universiti Malaya`) | [Google Scholar](https://scholar.google.com/citations?user=UAzXmmEAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-8473-1529) · [OpenAlex](https://openalex.org/A5088868795) | Applies neural networks, hybrid mechanistic-ML estimators, and fuzzy predictive control to petrochemical, bioprocess, and energy reactors. |
+| `79` | **Assoc. Prof. Ts. Dr. Aznul Qalid Md Sabri (`Universiti Malaya` — Robotics & Action-Recognition Vision)** | `🛠️ Pragmatic Builder & Educator` | `Human-Robot Interaction, Gesture/Action Vision & Autonomous Systems Scholar` | Kuala Lumpur, Malaysia (`Universiti Malaya`) | [Web (`UMExpert`)](https://umexpert.um.edu.my/aznulqalid) | Researches visual human-action recognition, sign-language gesture translation, and assistive robotics within Universiti Malaya's Faculty of Computer Science. |
+| `80` | **Assoc. Prof. Dr. Liyana Mohd Shuib (`Universiti Malaya` — Adaptive Educational AI & Recommender Systems)** | `🛠️ Pragmatic Builder & Educator` | `Personalized Learning Analytics, Information Retrieval & Educational ML Scholar` | Kuala Lumpur, Malaysia (`Universiti Malaya`) | [ORCID](https://orcid.org/0000-0002-7907-0671) · [OpenAlex](https://openalex.org/A5010457539) | Designs learner-style adaptation engines, academic recommender algorithms, and sentiment-informed digital health and education platforms. |
+| `81` | **Prof. Dr. Azlan Mohd Zain (`Universiti Teknologi Malaysia` — Evolutionary AI & Smart Manufacturing)** | `🛠️ Pragmatic Builder & Educator` | `UTM Big Data Centre Leader & Metaheuristic Manufacturing Optimization Professor` | Johor Bahru, Johor, Malaysia (`Universiti Teknologi Malaysia`) | [ORCID](https://orcid.org/0000-0003-2004-3289) | Applies evolutionary computation, swarm intelligence, and predictive data mining to precision machining and Industry 4.0 production lines. |
+| `82` | **Prof. Ir. Dr. Teddy Surya Gunawan (`International Islamic University Malaysia` — Speech & Affective Audio AI)** | `🛠️ Pragmatic Builder & Educator` | `Speech Emotion Recognition, Audio Deep Learning & Embedded Edge Vision Professor` | Gombak, Selangor, Malaysia (`IIUM`) | [ORCID](https://orcid.org/0000-0003-3345-4669) | Researches speech enhancement, affective voice emotion classification, Quranic recitation signal processing, and Raspberry-Pi/edge computer vision. |
+| `83` | **Prof. Dr. Mira Kartiwi (`International Islamic University Malaysia` — Healthcare Data Privacy & Clinical ML)** | `⚖️ Safety, Security & Governance Critic` | `Health Informatics, Data Governance & Ethical Machine Learning Professor` | Gombak, Selangor, Malaysia (`IIUM`) | [ORCID](https://orcid.org/0000-0002-3686-3575) · [OpenAlex](https://openalex.org/A5065953146) | Studies clinical data mining, patient privacy protection, cybersecurity awareness, and responsible machine-learning adoption across healthcare and SMEs. |
+| `84` | **Assoc. Prof. Ir. Dr. Irraivan Elamvazuthi (`Universiti Teknologi PETRONAS` — Rehabilitation Robotics & Vision)** | `🛠️ Pragmatic Builder & Educator` | `Exoskeleton Robotics, Neuromuscular Signal ML & Medical Segmentation Scholar` | Seri Iskandar, Perak, Malaysia (`Universiti Teknologi PETRONAS`) | [ORCID](https://orcid.org/0000-0002-4721-9400) · [OpenAlex](https://openalex.org/A5070640241) | Develops EMG-driven robotic rehabilitation exoskeletons, 3D bone/organ medical image segmentation, and fuzzy-neural mechatronic controllers. |
+| `85` | **Assoc. Prof. Ts. Dr. Said Jadid Abdulkadir (`Universiti Teknologi PETRONAS` — Industrial Prognostics & Deep ML)** | `🛠️ Pragmatic Builder & Educator` | `Time-Series Deep Learning, Predictive Maintenance & Multimodal Healthcare ML Scholar` | Seri Iskandar, Perak, Malaysia (`Universiti Teknologi PETRONAS`) | [ORCID](https://orcid.org/0000-0003-0038-3702) · [OpenAlex](https://openalex.org/A5026473778) | Researches streaming time-series forecasting, offshore energy equipment fault prognostics, and recurrent/transformer architectures under concept drift. |
+| `86` | **Prof. Ir. Dr. Mohammad Hamiruce Marhaban (`Universiti Putra Malaysia` — Autonomous Ag-Robotics & Vision)** | `🛠️ Pragmatic Builder & Educator` | `Agricultural Robotics, Sensor-Fusion Localization & Intelligent Control Professor` | Serdang, Selangor, Malaysia (`Universiti Putra Malaysia`) | [ORCID](https://orcid.org/0000-0003-1524-1440) · [OpenAlex](https://openalex.org/A5076453382) | Researches autonomous vehicle visual navigation, agricultural crop/fruit grading vision, and fuzzy-logic robotic control at UPM. |
+| `87` | **Prof. Dr. Salama A. Mostafa (`Universiti Tun Hussein Onn Malaysia` — Adjustable-Autonomy Multi-Agent AI)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Autonomous Multi-Agent Systems, Situation Awareness & Healthcare ML Professor` | Batu Pahat, Johor, Malaysia (`UTHM`) | [Google Scholar](https://scholar.google.com/citations?user=iirdL6AAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-5348-502X) · [OpenAlex](https://openalex.org/A5016511172) | Formulates adjustable-autonomy multi-agent architectures, fuzzy situation-awareness controllers, and clinical diagnostic models with 9,100+ citations. |
+| `88` | **Prof. Dr. Anwar P.P. Abdul Majeed (`Sunway University` — Robotics, Biomechanics & Applied Deep Learning)** | `🛠️ Pragmatic Builder & Educator` | `Robotics Control, Rehabilitation Biomechanics & Transfer-Learning Vision Professor` | Subang Jaya, Selangor, Malaysia (`Sunway University`) | [ORCID](https://orcid.org/0000-0002-5334-5229) | Applies deep transfer learning, wearable IMU signal classification, and intelligent control to rehabilitation exoskeletons, sports analytics, and structural health monitoring. |
+| `89` | **Dr. Sathishkumar Veerappampalayam Easwaramoorthy (`Sunway University` — Urban Mobility & Healthcare ML)** | `🛠️ Pragmatic Builder & Educator` | `Predictive Urban Analytics, Smart Agriculture & Healthcare Data-Mining Scholar` | Subang Jaya, Selangor, Malaysia (`Sunway University`) | [LinkedIn](https://www.linkedin.com/in/sathishkumar-v-e/) · [X `@sathishkumar_ve`](https://x.com/sathishkumar_ve) · [Google Scholar](https://scholar.google.com/citations?user=GxaJR60AAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-8271-2022) | Develops spatiotemporal urban-mobility demand predictors, greenhouse energy-consumption models, and clinical diagnostic classifiers. |
+| `90` | **Prof. Dr. Noor Zaman Jhanjhi (`Taylor's University` — AI Cybersecurity & IoT Intrusion Detection)** | `⚖️ Safety, Security & Governance Critic` | `AI-Driven Cyber Threat Detection, Botnet Defense & Smart-City Security Professor` | Subang Jaya, Selangor, Malaysia (`Taylor's University`) | [ORCID](https://orcid.org/0000-0001-8317-1470) | Designs deep-learning intrusion-detection systems, ransomware behavioral classifiers, and federated security protocols for industrial IoT networks. |
+| `91` | **Prof. Dr. Yap Bee Wah (`UNITAR International University` — Statistical Machine Learning & Imbalanced Data)** | `🛠️ Pragmatic Builder & Educator` | `Computational Statistics, Class-Imbalance Learning & Predictive Analytics Professor` | Petaling Jaya, Selangor, Malaysia (`UNITAR`) | [ORCID](https://orcid.org/0000-0003-3415-2646) · [OpenAlex](https://openalex.org/A5069349533) | Specializes in imbalanced-dataset sampling theory, statistical validation of machine-learning classifiers, and healthcare/credit risk modeling. |
+| `92` | **Dickson Neoh (`dnth` — On-Premise Edge Computer Vision & Open-Source PyTorch Builder)** | `🛠️ Pragmatic Builder & Educator` | `Edge Vision AI Startup CTO & Prolific Technical Deep-Learning Blogger` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/dickson-neoh/) · [X `@dicksonneoh7`](https://x.com/dicksonneoh7) · [GitHub (`dnth`)](https://github.com/dnth) · [Google Scholar](https://scholar.google.com/citations?user=CBGCEskAAAAJ&hl=en) · [Web (`dicksonneoh.com`)](https://dicksonneoh.com/) | Writes widely read PyTorch/`timm`, ONNX/TensorRT edge quantization, and production computer-vision deployment guides while shipping on-prem industrial vision. |
+| `93` | **Dr. Fairoza Amira Binti Hamzah (`Women in AI Malaysia` Ambassador Lead & Lead AI Engineer)** | `⚖️ Safety, Security & Governance Critic` | `Enterprise AI Delivery Lead, Responsible AI Governance Speaker & `Women in AI` Chapter Head` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/fairoza-amira-binti-hamzah/) · [X `@DrFairoza`](https://x.com/DrFairoza) · [GitHub (`FairozaAmira`)](https://github.com/FairozaAmira) | Advocates structured enterprise AI governance, bias mitigation, MLOps delivery standards, and inclusive women-in-AI leadership across Malaysia and ASEAN. |
+| `94` | **Farhan Syah (`NodeDB` & `ML-Rust` Founder — Rust ML Infrastructure & Graph-Native AI Systems)** | `🔓 Open-Weight & Sovereign Champion` | `Open-Source Rust ML Systems Architect & Embedded Database Builder` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/farhansyah90/) · [X `@farhansyah90`](https://x.com/farhansyah90) · [GitHub (`farhan-syah`)](https://github.com/farhan-syah) · [Web (`nodedb.dev`)](https://nodedb.dev/) | Builds `NodeDB` and `ML-Rust` low-overhead systems infrastructure for local graph-vector persistence and memory-safe machine-learning inference. |
+| `95` | **Johnson Lai (`superoo7` — Head of Data & AI at `Chromia` & `evalengine` Verifiable AI Builder)** | `🔓 Open-Weight & Sovereign Champion` | `Verifiable Decentralized AI Evaluation & Data Infrastructure Lead` | Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/superoo7/) · [X `@superoo7`](https://x.com/superoo7) · [GitHub (`superoo7`)](https://github.com/superoo7) · [Hugging Face (`evalengine`)](https://huggingface.co/evalengine) · [Web (`superoo7.com`)](https://superoo7.com/) | Architects `evalengine` verifiable agent evaluation pipelines, relational data provenance layers, and open-weight LLM benchmarking tools. |
+| `96` | **Dr. Tan Wooi Haw (`wooihaw` — Embedded Edge AI, IoT Vision & Python Deep-Learning Educator)** | `🛠️ Pragmatic Builder & Educator` | `Embedded Systems, Edge Computer Vision & Open-Source Python ML Trainer` | Cyberjaya / Selangor, Malaysia | [LinkedIn](https://www.linkedin.com/in/wooi-haw-tan-21746594/) · [GitHub (`wooihaw`)](https://github.com/wooihaw) | Publishes open-source Jupyter notebooks and training labs on PyTorch computer vision, microcontroller/IoT edge ML, and local LLM application development. |
+| `97` | **Dr. Tengku Muhammad Hanis (`tengku-hanis` — Clinical Biostatistics & Medical Machine Learning)** | `🛠️ Pragmatic Builder & Educator` | `Epidemiological ML, Clinical Prediction Modeling & R/Python Open-Science Researcher` | Terengganu / Kelantan, Malaysia | [LinkedIn](https://www.linkedin.com/in/tengku-muhammad-hanis-9a7222144/) · [X `@tmhanis`](https://x.com/tmhanis) · [GitHub (`tengku-hanis`)](https://github.com/tengku-hanis) · [Google Scholar](https://scholar.google.com/citations?user=VV2bHQcAAAAJ&hl=en) · [Web (`tengkuhanis.netlify.app`)](https://tengkuhanis.netlify.app/) | Builds calibrated clinical risk-prediction models, public-health ML tutorials in `tidymodels`/Python, and reproducible Malaysian medical epidemiology workflows. |
+| `98` | **Sin Liang Lee (`LeeSinLiang` — Deep Learning Architectures & Applied AI Technical Writer)** | `🛠️ Pragmatic Builder & Educator` | `Deep Learning Engineer & From-Scratch Neural Architecture Educator` | Selangor, Malaysia | [LinkedIn](https://www.linkedin.com/in/sin-liang-lee/) · [GitHub (`LeeSinLiang`)](https://github.com/LeeSinLiang) · [Web (`sinlianglee.com`)](https://sinlianglee.com/) | Authors code-first deep-learning walkthroughs implementing CNNs, attention transformers, and data-science pipelines from scratch. |
+| `99` | **Hadyan Pratama (`hpratama` — Subsurface Geoscience & Energy Machine Learning Scientist)** | `🧠 Neuro-Symbolic / World-Model Realist` | `Physics-Informed Subsurface & Seismic Machine Learning Geoscientist` | Kuala Lumpur, Malaysia | [GitHub (`hpratama`)](https://github.com/hpratama) · [Google Scholar](https://scholar.google.com/citations?user=WGx_gDQAAAAJ&hl=en) · [Web (`hpratama.github.io`)](https://hpratama.github.io/) | Combines reservoir geophysics, domain physics constraints, and machine learning for subsurface characterization and carbon-storage/energy modeling in Kuala Lumpur. |
+| `100` | **Alex Tan Hong Pin (`alextanhongpin` — Distributed Systems Architecture & GenAI Patterns)** | `🛠️ Pragmatic Builder & Educator` | `Open-Source Go/Python Systems Architect & Generative AI Builder` | Kuala Lumpur, Malaysia | [GitHub (`alextanhongpin`)](https://github.com/alextanhongpin) · [Web (`alextanhongpin.github.io`)](http://alextanhongpin.github.io/) | Authors hundreds of clean-architecture repositories covering vector retrieval, RAG caching, resilient backend patterns, and generative AI engineering. |
 
 ---
 
@@ -69,213 +142,797 @@
 - **Category / Role:** `Open-Source Bahasa Melayu NLP & Sovereign Malaysian LLM Architect`
 - **Where They Are Based:** Kuala Lumpur, Malaysia
 - **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/husein-zolkepli/) · [X `@mesolitica`](https://x.com/mesolitica) · [GitHub (`huseinzol05`)](https://github.com/huseinzol05) · [GitHub (`malaysia-ai`)](https://github.com/malaysia-ai) · [Hugging Face (`mesolitica`)](https://huggingface.co/mesolitica) · [Hugging Face (`malaysia-ai`)](https://huggingface.co/malaysia-ai)
-- **What They Publish & Report About:** Created open-source `Malaya`, `Malaya-Speech`, and **`MaLLaM`** (`Malaysian Large Language Model`) mastering *Manglish* code-switching, Jawi, `16+` regional dialects (`Sarawak`/`Sabah`/`Kelantan`), and Malaysian statutory corpora.
+- **What They Publish & Report About:** Created open-source `Malaya`, `Malaya-Speech`, and `MaLLaM` (`Malaysian Large Language Model`) mastering Manglish code-switching, Jawi, 16+ regional dialects (`Sarawak`/`Sabah`/`Kelantan`), and Malaysian statutory corpora.
 - **Why They Are Important / Top Voice:** Prolific open-source builder whose GitHub and Hugging Face repositories single-handedly built Malaysia's grassroots open-weight NLP and speech stack.
 
 ### 2. Khalil Nooh (`Mesolitica` Co-Founder & CEO — Sovereign Enterprise LLM Deployment)
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Sovereign Malaysian On-Premise LLM Founder & LinkedIn Ecosystem Voice`
 - **Where They Are Based:** Kuala Lumpur, Malaysia
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/khalilnooh/) · [X `@mesolitica`](https://x.com/mesolitica) · [GitHub (`mesolitica`)](https://github.com/mesolitica) · [Web (`mesolitica.com`)](https://mesolitica.com/)
-- **What They Publish & Report About:** Deploying sovereign, air-gapped Malaysian LLMs (`MaLLaM`) across ministries, GLCs, and regulated enterprises without foreign cloud data leakage.
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/khalilnooh/) · [LinkedIn (`Mesolitica`)](https://www.linkedin.com/company/mesolitica/) · [X `@mesolitica`](https://x.com/mesolitica) · [GitHub (`mesolitica`)](https://github.com/mesolitica) · [Web (`mesolitica.com`)](https://mesolitica.com/)
+- **What They Publish & Report About:** Deploys sovereign, air-gapped Malaysian LLMs (`MaLLaM`) across ministries, GLCs, and regulated enterprises without foreign cloud data leakage.
 - **Why They Are Important / Top Voice:** One of Malaysia's sharpest daily LinkedIn voices advocating local engineering ownership and on-premise data sovereignty.
 
 ### 3. Foong Chee Mun (`YTL AI Labs` CEO — `ILMU` Sovereign Multimodal LLM & Johor Green AI Park)
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Sovereign Compute, `MalayMMLU` & Malaysian Multimodal LLM Builder`
 - **Where They Are Based:** Kuala Lumpur & Kulai (Johor), Malaysia
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Foong Chee Mun`)](https://www.linkedin.com/in/chee-mun-foong/) · [LinkedIn (`YTL AI Labs`)](https://www.linkedin.com/company/ytl-ai-labs/) · [GitHub (`MalayMMLU`)](https://github.com/UMxYTL-AI-Labs/MalayMMLU) · [YouTube (`@ilmuchat`)](https://www.youtube.com/@ilmuchat) · [Web (`ytlailabs.com`)](https://www.ytlailabs.com/) · [Web (`ilmu.ai`)](https://www.ilmu.ai/)
-- **What They Publish & Report About:** Homegrown Malaysian multimodal model **`ILMU`** (`ILMUchat`), open **`MalayMMLU`** benchmark (with `Universiti Malaya`), and `500 MW` solar-backed Johor green AI compute campus.
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/chee-mun-foong/) · [LinkedIn (`YTL AI Labs`)](https://www.linkedin.com/company/ytl-ai-labs/) · [GitHub (`MalayMMLU`)](https://github.com/UMxYTL-AI-Labs/MalayMMLU) · [YouTube (`@ilmuchat`)](https://www.youtube.com/@ilmuchat) · [Web (`ytlailabs.com`)](https://www.ytlailabs.com/) · [Web (`ilmu.ai`)](https://www.ilmu.ai/)
+- **What They Publish & Report About:** Builds Malaysia's homegrown multimodal model `ILMU` (`ILMUchat`), the open `MalayMMLU` benchmark (with Universiti Malaya), and Johor's 500 MW solar-backed green AI compute campus.
 - **Why They Are Important / Top Voice:** NYSE-listed fintech co-founder (`MoneyLion` ex-CTO) pairing domestic Malaysian power-grid ownership directly with indigenous LLM engineering.
 
-### 4. Sam Majid (`Shamsul Izhan Abdul Majid` — Founding CEO, `National AI Office — NAIO Malaysia`)
+### 4. Wing K. Lee (`YTL Communications` CEO — Sovereign NVIDIA AI Cloud & AI-First Telco Infrastructure)
+- **AI Worldview / Stance Camp:** `🚀 AGI Believer / Scaling Maximalist`
+- **Category / Role:** `Sovereign GPU Supercomputing & AI-Native 5G Telecommunications Executive`
+- **Where They Are Based:** Kuala Lumpur & Kulai (Johor), Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn (`YTL AI Labs`)](https://www.linkedin.com/company/ytl-ai-labs/) · [Web (`ytlailabs.com`)](https://www.ytlailabs.com/)
+- **What They Publish & Report About:** Spearheads YTL's NVIDIA Blackwell/Hopper sovereign AI cloud cluster in Johor and AI-native 5G network automation across Yes 5G and Malaysian enterprise infrastructure.
+- **Why They Are Important / Top Voice:** Architects the high-density GPU supercomputing and high-speed fiber backbone anchoring Malaysia's sovereign AI ambitions.
+
+### 5. Sam Majid (`Shamsul Izhan Abdul Majid` — Founding CEO, `National AI Office — NAIO Malaysia`)
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Chief Executive of Malaysia's National AI Office (`Ministry of Digital`)`
 - **Where They Are Based:** Putrajaya / Kuala Lumpur, Malaysia
 - **Where to Follow (Platforms & Links):** [LinkedIn (`NAIO Malaysia`)](https://www.linkedin.com/company/national-ai-office-malaysia/) · [X `@kemdigital_gov`](https://x.com/kemdigital_gov) · [Web (`ai.gov.my`)](https://ai.gov.my/) · [Web (`digital.gov.my`)](https://www.digital.gov.my/)
-- **What They Publish & Report About:** Executing Malaysia's `National AI Action Plan 2026–2030`, ASEAN AI governance guardrails, compute spillover mandates, and public-sector AI adoption.
+- **What They Publish & Report About:** Executes Malaysia's `National AI Action Plan 2026–2030`, `MY-AISafe` technical assurance, ASEAN AI governance guardrails, and public-sector AI adoption.
 - **Why They Are Important / Top Voice:** Former `MCMC` Chief Technology & Innovation Officer steering Malaysia from passive hyperscale data-center hosting to domestic AI capability.
 
-### 5. Dato' Fong Swee Kiang (`SkyeChip` Founder & CEO — `MARS1000` Edge AI Silicon)
+### 6. AI Safety Malaysia & Effective Altruism Malaysia (`aisafety.my` — Alignment & Existential-Risk Community)
+- **AI Worldview / Stance Camp:** `🚨 Doomer / X-Risk Hawk`
+- **Category / Role:** `Grassroots Frontier AI Alignment, Technical Safety & Existential-Risk Network`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [Web (`aisafety.my`)](https://aisafety.my/)
+- **What They Publish & Report About:** Organizes Malaysian study cohorts, alignment reading groups, and technical governance discussions on frontier AI existential risks, loss-of-control scenarios, and model evaluations.
+- **Why They Are Important / Top Voice:** Serves as Malaysia's primary independent community bridge connecting local engineers and policy thinkers with international frontier AI alignment research.
+
+### 7. Dato' Fong Swee Kiang (`SkyeChip` Founder & CEO — `MARS1000` Edge AI Silicon)
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Indigenous Malaysian Edge AI Processor & `HBM`/UCIe ASIC Architect`
 - **Where They Are Based:** Bayan Lepas, Penang, Malaysia
 - **Where to Follow (Platforms & Links):** [LinkedIn (`SkyeChip`)](https://www.linkedin.com/company/skyechip/) · [Web (`skyechip.com`)](https://skyechip.com/)
-- **What They Publish & Report About:** `MARS1000` (`7nm` edge AI ASIC), `HBM3`/UCIe chiplet interconnect IP, and Malaysia's first homegrown data-center/edge AI silicon designed by ex-Intel/Broadcom Penang veterans.
+- **What They Publish & Report About:** Develops `MARS1000` (`7nm` edge AI ASIC), `HBM3`/UCIe chiplet interconnect IP, and Malaysia's first homegrown data-center/edge AI silicon designed by ex-Intel/Broadcom Penang veterans.
 - **Why They Are Important / Top Voice:** Moves Penang up the global semiconductor value chain from back-end chip packaging (`OSAT`) to sovereign front-end AI processor architecture.
 
-### 6. Dato' Pua Khein-Seng (`MaiStorage` Malaysia Founder & `Phison` CEO — `aiDAPTIV+`)
+### 8. Dato' Pua Khein-Seng (`MaiStorage` Malaysia Founder & `Phison` CEO — `aiDAPTIV+`)
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `NAND-Offloaded Frugal On-Premise LLM Training & IC Design Pioneer`
 - **Where They Are Based:** Puchong, Selangor, Malaysia
 - **Where to Follow (Platforms & Links):** [Web (`maistorage.com`)](https://www.maistorage.com/)
-- **What They Publish & Report About:** **`aiDAPTIV+`** NAND-flash KV-cache/tensor memory offload enabling universities, hospitals, and SMEs to fine-tune and run `70B+` on-premise LLMs on workstation hardware without `$200k` GPU racks.
+- **What They Publish & Report About:** Pioneers `aiDAPTIV+` NAND-flash KV-cache/tensor memory offload enabling universities, hospitals, and SMEs to fine-tune and run 70B+ on-premise LLMs on workstation hardware.
 - **Why They Are Important / Top Voice:** Sekinchan-born inventor of the single-chip USB flash drive controller who returned to anchor Selangor's IC Design Park with `MaiStorage`.
 
-### 7. Dato' Chu Jenn Weng (`ViTrox` Co-Founder & CEO — Penang 3D Semiconductor Vision)
+### 9. Lim Han Wooi (`Oppstar Technology` Co-Founder & CTO — Penang Advanced-Node IC Design)
+- **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
+- **Category / Role:** `Sub-7nm/3nm Custom ASIC & AI Accelerator Physical Design Pioneer`
+- **Where They Are Based:** Bayan Lepas, Penang, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/han-wooi-lim/) · [LinkedIn (`Oppstar`)](https://www.linkedin.com/company/oppstar-technology/) · [Web (`oppstar.com.my`)](https://www.oppstar.com.my/)
+- **What They Publish & Report About:** Leads advanced-node (`3nm`–`7nm`) front-to-back integrated circuit design for global AI accelerators, FPGAs, and high-speed SoCs from Penang.
+- **Why They Are Important / Top Voice:** Co-built Southeast Asia's first publicly listed pure-play IC design house, training hundreds of Malaysian silicon architects for the global AI chip boom.
+
+### 10. Yong Kai Ping (`SIDEC` CEO — `Malaysia Semiconductor IC Design Park`)
+- **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
+- **Category / Role:** `Sovereign AI Silicon Cluster & Selangor Digital Innovation Architect`
+- **Where They Are Based:** Puchong / Cyberjaya, Selangor, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn (`SIDEC`)](https://www.linkedin.com/company/sidecmy/) · [Web (`sidec.com.my`)](https://www.sidec.com.my/) · [Web (`myicpark.com`)](https://www.myicpark.com/)
+- **What They Publish & Report About:** Builds the Malaysia Semiconductor IC Design Parks in Puchong and Cyberjaya uniting Arm IP access, EDA toolchains, and local AI chip design startups.
+- **Why They Are Important / Top Voice:** Operationalizes Malaysia's front-end AI silicon industrial policy by clustering domestic chip designers with global foundry and IP partners.
+
+### 11. Nurazam Malim (`Twistcode` Founder & CEO — Malaysian GPU Supercomputing & Parallel AI)
+- **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
+- **Category / Role:** `Indigenous High-Performance GPU Computing & Bioinformatics AI Pioneer`
+- **Where They Are Based:** Cyberjaya, Selangor, Malaysia
+- **Where to Follow (Platforms & Links):** [Web (`twistcode.com`)](https://twistcode.com/)
+- **What They Publish & Report About:** Engineers ultra-fast CUDA/GPU parallel computing appliances, sovereign encryption workloads, and accelerated genomic/AI data processing out of Cyberjaya.
+- **Why They Are Important / Top Voice:** Long-standing Malaysian HPC founder proving local engineers can build custom bare-metal GPU acceleration clusters for regulated industries.
+
+### 12. Dato' Chu Jenn Weng (`ViTrox` Co-Founder & CEO — Penang 3D Semiconductor Vision)
 - **AI Worldview / Stance Camp:** `🚀 AGI Believer / Scaling Maximalist`
 - **Category / Role:** `Global Automated Optical (`AOI`) & X-Ray (`AXI`) Chip-Packaging Vision Champion`
 - **Where They Are Based:** Batu Kawan / Bayan Lepas, Penang, Malaysia
-- **Where to Follow (Platforms & Links):** [LinkedIn (`ViTrox`)](https://www.linkedin.com/company/vitrox/) · [Web (`vitrox.com`)](https://www.vitrox.com/)
-- **What They Publish & Report About:** Sub-micron 3D Automated Optical (`AOI`) and X-Ray (`AXI`) deep-learning defect inspection inside global AI server, GPU, and PCB manufacturing lines.
+- **Where to Follow (Platforms & Links):** [LinkedIn (`ViTrox`)](https://www.linkedin.com/company/vitrox/)
+- **What They Publish & Report About:** Pioneers sub-micron 3D Automated Optical (`AOI`) and X-Ray (`AXI`) deep-learning defect inspection inside global AI server, GPU, and PCB manufacturing lines.
 - **Why They Are Important / Top Voice:** `USM`-trained engineer leading Penang's publicly listed machine-vision powerhouse inspecting the physical hardware behind global AI compute.
 
-### 8. Pentamaster (`Chuah Choon Bin` — Penang Semiconductor & Photonics Test Vision AI)
+### 13. Pentamaster (`Chuah Choon Bin` — Penang Semiconductor & Photonics Test Vision AI)
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Automated Silicon-Photonics, MEMS & Smart-Factory Vision Systems`
 - **Where They Are Based:** Bayan Lepas, Penang, Malaysia
 - **Where to Follow (Platforms & Links):** [LinkedIn (`Pentamaster`)](https://www.linkedin.com/company/pentamaster-corporation-berhad-official/) · [X `@PentamasterCorp`](https://x.com/PentamasterCorp) · [Web (`pentamaster.com`)](https://pentamaster.com/)
-- **What They Publish & Report About:** High-speed optical/vision inspection for AI data-center optical transceivers (`silicon photonics`), automotive SiC power modules, and automated factory lines.
+- **What They Publish & Report About:** Delivers high-speed optical and machine-vision inspection for AI data-center optical transceivers (`silicon photonics`), automotive SiC power modules, and smart factories.
 - **Why They Are Important / Top Voice:** Demonstrates Penang's deep industrial hardware-plus-vision engineering bench powering global AI optical interconnect manufacturing.
 
-### 9. See Wai Hun (`JurisTech` Co-Founder & CEO — Rule-Verified Banking Decisioning)
+### 14. Goon Koon Yin (`TT Vision` Co-Founder & CEO — Penang Optoelectronics & Vision-Guided Robotics)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Machine Vision Inspection & Vision-Guided Robotics Founder`
+- **Where They Are Based:** Bayan Lepas, Penang, Malaysia
+- **Where to Follow (Platforms & Links):** [Web (`ttvision-tech.com`)](https://www.ttvision-tech.com/)
+- **What They Publish & Report About:** Develops deep-learning optical inspection and vision-guided robotic sorting equipment for LED, semiconductor, and solar-cell manufacturing lines.
+- **Why They Are Important / Top Voice:** Reinforces Penang's global leadership in deploying real-time industrial computer vision across high-throughput electronics fabs.
+
+### 15. Greatech Technology (`Penang Factory Automation & AI Hardware Production Systems`)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Industrial Vision-Guided Robotics & AI Hardware Assembly Systems Builder`
+- **Where They Are Based:** Bayan Lepas / Batu Kawan, Penang, Malaysia
+- **Where to Follow (Platforms & Links):** [Web (`greatech-group.com`)](https://greatech-group.com/)
+- **What They Publish & Report About:** Designs vision-guided factory automation lines manufacturing EV batteries, life-science devices, solar modules, and high-density AI server boards.
+- **Why They Are Important / Top Voice:** Major Penang industrial robotics exporter translating machine vision and precision mechatronics into global high-tech manufacturing scale.
+
+### 16. See Wai Hun (`JurisTech` Co-Founder & CEO — Rule-Verified Banking Decisioning)
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Hybrid Symbolic Rule-Engine + Predictive ML Banking Platform Founder`
 - **Where They Are Based:** Kuala Lumpur, Malaysia
-- **Where to Follow (Platforms & Links):** [LinkedIn (`See Wai Hun`)](https://www.linkedin.com/in/wai-hun-see/) · [LinkedIn (`JurisTech`)](https://www.linkedin.com/company/juris-technologies/) · [X `@myjuristech`](https://x.com/myjuristech) · [Web (`juristech.net`)](https://juristech.net/)
-- **What They Publish & Report About:** Combining deterministic *Bank Negara Malaysia* and Shariah-compliant credit/recovery rule engines with predictive ML scoring and governed AI lending agents across Tier-1 banks.
-- **Why They Are Important / Top Voice:** Textbook production **Hybrid Symbolic Rules + Machine Learning (`AI 3.0`)** fintech architecture built and scaled out of Kuala Lumpur.
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/wai-hun-see/) · [LinkedIn (`JurisTech`)](https://www.linkedin.com/company/juris-technologies/) · [X `@myjuristech`](https://x.com/myjuristech) · [Web (`juristech.net`)](https://juristech.net/)
+- **What They Publish & Report About:** Combines deterministic Bank Negara Malaysia and Shariah-compliant credit/recovery rule engines with predictive ML scoring and governed AI lending agents across Tier-1 banks.
+- **Why They Are Important / Top Voice:** Textbook production Hybrid Symbolic Rules + Machine Learning (`AI 3.0`) fintech architecture built and scaled out of Kuala Lumpur.
 
-### 10. Dato' Kamarul A Muhamed (`Aerodyne Group` Founder & CEO — Autonomous Drone Vision)
+### 17. John Lim (`JurisTech` Co-Founder & CTO — Neuro-Symbolic Credit & Decisioning Architecture)
+- **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
+- **Category / Role:** `Enterprise Symbolic Rules, Explainable AutoML & Governed Banking AI CTO`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn (`JurisTech`)](https://www.linkedin.com/company/juris-technologies/) · [Web (`juristech.net`)](https://juristech.net/)
+- **What They Publish & Report About:** Architects JurisTech's low-code decisioning engine uniting formal regulatory rule trees with explainable predictive models for credit origination and debt recovery.
+- **Why They Are Important / Top Voice:** Demonstrates why mission-critical ASEAN banking requires auditable neuro-symbolic guardrails rather than unconstrained black-box LLMs.
+
+### 18. Dato' Kamarul A Muhamed (`Aerodyne Group` Founder & CEO — Autonomous Drone Vision)
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `World #1 Drone-Infrastructure Inspection & Geospatial Edge AI (`DT3`)`
 - **Where They Are Based:** Cyberjaya, Selangor, Malaysia
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Kamarul A Muhamed`)](https://www.linkedin.com/in/kamarula/) · [LinkedIn (`Aerodyne Group`)](https://www.linkedin.com/company/aerodyne-group/) · [X `@aerodynegroup`](https://x.com/aerodynegroup) · [Web (`aerodyne.group`)](https://aerodyne.group/)
-- **What They Publish & Report About:** Autonomous UAV swarms + edge computer vision (`vertikaliti`) inspecting high-voltage transmission towers, wind turbines, solar farms, and telecom masts across `45` countries.
-- **Why They Are Important / Top Voice:** Ranked #1 globally by *Drone Industry Insights*, proving Cyberjaya can export world-leading physical-infrastructure AI.
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/kamarula/) · [LinkedIn (`Aerodyne Group`)](https://www.linkedin.com/company/aerodyne-group/) · [X `@aerodynegroup`](https://x.com/aerodynegroup) · [Web (`aerodyne.group`)](https://aerodyne.group/)
+- **What They Publish & Report About:** Deploys autonomous UAV swarms and edge computer vision (`vertikaliti`) inspecting high-voltage transmission towers, wind turbines, solar farms, and telecom masts across 45 countries.
+- **Why They Are Important / Top Voice:** Ranked #1 globally by Drone Industry Insights, proving Cyberjaya can export world-leading physical-infrastructure AI.
 
-### 11. Prof. Ir. Dr. Chan Chee Seng (`Universiti Malaya — CISIP`, `DeepIPR` & `ExDark`)
+### 19. Prof. Ir. Dr. Chan Chee Seng (`Universiti Malaya — CISIP`, `DeepIPR` & `ExDark`)
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Computer Vision, Diffusion Control & Neural IP Watermarking Professor`
 - **Where They Are Based:** Kuala Lumpur, Malaysia (`Universiti Malaya`)
-- **Where to Follow (Platforms & Links):** [GitHub (`cs-chan`)](https://github.com/cs-chan) · [Google Scholar](https://scholar.google.com/citations?user=hKfga9oAAAAJ&hl=en) · [Web (`cs-chan.com`)](https://www.cs-chan.com/) · [Web (`umai.my`)](https://umai.my/)
-- **What They Publish & Report About:** Invented **`DeepIPR`** (passport-based neural-network copyright watermarking), **`ExDark`** low-light object detection benchmark, `InteractDiffusion` (`CVPR`), and fuzzy explainable vision.
-- **Why They Are Important / Top Voice:** Internationally cited `CVPR`/`NeurIPS` computer-vision scientist anchoring open reproducible vision research at `Universiti Malaya`.
+- **Where to Follow (Platforms & Links):** [GitHub (`cs-chan`)](https://github.com/cs-chan) · [Google Scholar](https://scholar.google.com/citations?user=hKfga9oAAAAJ&hl=en) · [Web (`cs-chan.com`)](https://www.cs-chan.com/)
+- **What They Publish & Report About:** Invented `DeepIPR` (passport-based neural-network copyright watermarking), the `ExDark` low-light object detection benchmark, `InteractDiffusion` (`CVPR`), and fuzzy explainable vision.
+- **Why They Are Important / Top Voice:** Internationally cited `CVPR`/`NeurIPS` computer-vision scientist anchoring open reproducible vision research at Universiti Malaya.
 
-### 12. Prof. Ir. Dr. Raphaël C.-W. Phan (`Monash University Malaysia` — Adversarial ML & Crypto)
+### 20. Prof. Ir. Dr. Raphaël C.-W. Phan (`Monash University Malaysia` — Adversarial ML & Crypto)
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `Adversarial Machine Learning, Malicious AI Defense & Cryptography Professor`
 - **Where They Are Based:** Subang Jaya, Selangor, Malaysia (`Monash University Malaysia`)
 - **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/raphael-phan-7b08795/) · [Google Scholar](https://scholar.google.com/citations?user=wR84XY1kACcC&hl=en) · [Web (`Monash Research`)](https://research.monash.edu/en/persons/raphael-phan/)
-- **What They Publish & Report About:** Adversarial attacks/defenses on deep networks, privacy-preserving ML, micro-expression subtle-motion vision, and cryptographic hash design (co-designer of NIST SHA-3 finalist **`BLAKE`**).
-- **Why They Are Important / Top Voice:** `11,000+`-cited security and AI scholar uniting formal cryptographic rigor with adversarial ML robustness in Malaysia.
+- **What They Publish & Report About:** Researches adversarial attacks and defenses on deep networks, privacy-preserving ML, micro-expression vision, and cryptographic hash design (co-designer of NIST SHA-3 finalist `BLAKE`).
+- **Why They Are Important / Top Voice:** 11,000+-cited security and AI scholar uniting formal cryptographic rigor with adversarial ML robustness in Malaysia.
 
-### 13. Prof. Dr. Loo Chu Kiong (`Universiti Malaya` — Continual Cognitive Robotics & XAI)
+### 21. Prof. Dr. Loo Chu Kiong (`Universiti Malaya` — Continual Cognitive Robotics & XAI)
 - **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
 - **Category / Role:** `Lifelong Robotic Memory, Topological Neural Nets & Explainable Medical AI`
 - **Where They Are Based:** Kuala Lumpur, Malaysia (`Universiti Malaya`)
-- **Where to Follow (Platforms & Links):** [Web (`UMExpert — ckloo`)](https://umexpert.um.edu.my/ckloo) · [Web (`umai.my`)](https://umai.my/)
-- **What They Publish & Report About:** Continual/lifelong episodic learning without catastrophic forgetting, quantum-inspired/fuzzy topological neural networks, and explainable clinical imaging.
-- **Why They Are Important / Top Voice:** Top Research Scientist Malaysia (`TRSM`) laureate advancing non-static, continual neuro-cognitive robotics at `UM`.
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0001-7867-2665) · [Web (`UMExpert`)](https://umexpert.um.edu.my/ckloo) · [Web (`umai.my`)](https://umai.my/)
+- **What They Publish & Report About:** Advances continual and lifelong episodic learning without catastrophic forgetting, quantum-inspired fuzzy topological neural networks, and explainable clinical imaging.
+- **Why They Are Important / Top Voice:** Top Research Scientist Malaysia (`TRSM`) laureate advancing non-static, continual neuro-cognitive robotics at Universiti Malaya.
 
-### 14. Assoc. Prof. Dr. Norisma Idris (`Universiti Malaya` — Bahasa Melayu NLP & `MalayMMLU`)
+### 22. Assoc. Prof. Dr. Norisma Idris (`Universiti Malaya` — Bahasa Melayu NLP & `MalayMMLU`)
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Malay Computational Linguistics, VLM Alignment & Educational NLP Lead`
 - **Where They Are Based:** Kuala Lumpur, Malaysia (`Universiti Malaya`)
-- **Where to Follow (Platforms & Links):** [GitHub (`MalayMMLU`)](https://github.com/UMxYTL-AI-Labs/MalayMMLU) · [Web (`UMExpert — norisma`)](https://umexpert.um.edu.my/norisma) · [Web (`umai.my`)](https://umai.my/)
-- **What They Publish & Report About:** Localized Bahasa Melayu LLM evaluation (`MalayMMLU` academic collaboration), automated essay/summary assessment, and clinical vision-language report generation.
-- **Why They Are Important / Top Voice:** Leads `Universiti Malaya`'s indigenous Malay NLP research pipeline and academic-industry benchmark collaborations.
+- **Where to Follow (Platforms & Links):** [GitHub (`MalayMMLU`)](https://github.com/UMxYTL-AI-Labs/MalayMMLU) · [Web (`UMExpert`)](https://umexpert.um.edu.my/norisma) · [Web (`umai.my`)](https://umai.my/)
+- **What They Publish & Report About:** Leads localized Bahasa Melayu LLM evaluation (`MalayMMLU` academic collaboration), automated essay assessment, and clinical vision-language report generation.
+- **Why They Are Important / Top Voice:** Anchors Universiti Malaya's indigenous Malay NLP research pipeline and academic-industry benchmark collaborations.
 
-### 15. Dr. Saat Shukri Embong & `MIMOS Berhad` (`National Applied AI & Semiconductor R&D`)
+### 23. Dr. Saat Shukri Embong & `MIMOS Berhad` (`National Applied AI & Semiconductor R&D`)
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `National R&D Centre for AI Standards, Agritech Vision & Edge Semiconductors`
-- **Where They Are Based:** Technology Park Malaysia, Bukit Jalil, Kuala Lumpur
+- **Where They Are Based:** Bukit Jalil, Kuala Lumpur, Malaysia
 - **Where to Follow (Platforms & Links):** [LinkedIn (`MIMOS Berhad`)](https://www.linkedin.com/company/mimosmalaysia/) · [X `@mimosmalaysia`](https://x.com/mimosmalaysia) · [YouTube (`@mimosmalaysia`)](https://www.youtube.com/@mimosmalaysia) · [Web (`mimos.my`)](https://www.mimos.my/)
-- **What They Publish & Report About:** National ISO/IEC AI governance standards (`NSC 07/TC 17`), palm-oil/agritech machine vision, smart-chiller energy optimization, and semiconductor failure analysis.
+- **What They Publish & Report About:** Develops national ISO/IEC AI governance standards (`NSC 07/TC 17`), palm-oil agritech machine vision, smart-chiller energy optimization, and semiconductor failure analysis.
 - **Why They Are Important / Top Voice:** Malaysia's national applied R&D institute under `MOSTI`, translating sovereign sensor, chip, and AI standards into public infrastructure.
 
-### 16. Dr. Ts. Poo Kuan Hoong (`Google Developer Expert in AI` & `TF/DL Malaysia` Founder)
+### 24. Dr. Sharlene Thiagarajah (`Telekom Malaysia R&D` CEO — Applied Telco, Smart-City & Optical AI)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `National Telecommunications AI, IoT Analytics & Smart-Helmet Vision R&D Leader`
+- **Where They Are Based:** Cyberjaya, Selangor, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn (`TM R&D`)](https://www.linkedin.com/company/tm-research-development/) · [Web (`tmrnd.com.my`)](https://www.tmrnd.com.my/)
+- **What They Publish & Report About:** Commercializes predictive fiber-network anomaly detection, AI-powered workforce safety wearables, smart-water analytics, and urban traffic vision platforms at TM R&D.
+- **Why They Are Important / Top Voice:** Transforms Malaysia's flagship telecommunications laboratory into a commercial deep-tech AI product exporter.
+
+### 25. Dato' Ts. Dr. Haji Amirudin Abdul Wahab (`CyberSecurity Malaysia` CEO — AI Cyber Defense)
+- **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
+- **Category / Role:** `National Cybersecurity Agency Chief & AI Threat-Mitigation Policy Leader`
+- **Where They Are Based:** Cyberjaya, Selangor, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn (`CyberSecurity Malaysia`)](https://www.linkedin.com/company/cybersecurity-malaysia/)
+- **What They Publish & Report About:** Directs national incident response, deepfake and AI-enabled scam forensics, cryptographic assurance, and AI security testing across Malaysian critical infrastructure.
+- **Why They Are Important / Top Voice:** Leads Malaysia's technical cyber-defense frontline countering adversarial AI, deepfake fraud, and automated infrastructure threats.
+
+### 26. Adrian Marcellus (`MyDIGITAL Corporation` CEO — National Digital Blueprint & AI Readiness)
+- **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
+- **Category / Role:** `National Digital Transformation Architect & Public-Private AI Policy Catalyst`
+- **Where They Are Based:** Putrajaya / Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn (`MyDIGITAL`)](https://www.linkedin.com/company/mydigital-corporation/) · [Web (`mydigital.gov.my`)](https://www.mydigital.gov.my/)
+- **What They Publish & Report About:** Coordinates Malaysia's Digital Economy Blueprint, cloud-first public-sector modernization, national digital ID trust layers, and enterprise generative AI readiness.
+- **Why They Are Important / Top Voice:** Incubated Malaysia's National AI Office framework and aligns hyperscale cloud investments with national economic governance.
+
+### 27. Harris Zainul (`ISIS Malaysia` — Generative AI Disinformation & Platform Governance Researcher)
+- **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
+- **Category / Role:** `Director of Research on Responsible Technology & Synthetic Media Governance`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [Web (`isis.org.my`)](https://www.isis.org.my/)
+- **What They Publish & Report About:** Publishes policy white papers on generative AI disinformation, deepfake election safeguards, content provenance, and risk-tiered ASEAN AI regulation.
+- **Why They Are Important / Top Voice:** Leading Malaysian think-tank voice shaping parliamentary and ministerial guardrails around synthetic media and democratic resilience.
+
+### 28. Dr. Rachel Gong (`Khazanah Research Institute` — AI Governance, Labor & Digital Equity)
+- **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
+- **Category / Role:** `Deputy Director of Research on Algorithmic Work & National Data/AI Policy`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [Web (`krinstitute.org`)](https://www.krinstitute.org/)
+- **What They Publish & Report About:** Investigates AI labor displacement, algorithmic gig-worker management, sovereign data governance, and equitable public-interest AI deployment in Malaysia.
+- **Why They Are Important / Top Voice:** Provides rigorous empirical socioeconomic evidence guiding Malaysia's sovereign wealth and national digital inclusion strategies.
+
+### 29. Dr. Mohammad Ershadul Karim (`Universiti Malaya` — AI Liability, Privacy & Emerging Tech Law)
+- **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
+- **Category / Role:** `Legal Scholar on AI Regulation, Personal Data Protection & Emerging Tech Governance`
+- **Where They Are Based:** Kuala Lumpur, Malaysia (`Universiti Malaya`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0003-4149-2171) · [Web (`UMExpert`)](https://umexpert.um.edu.my/ershadulkarim)
+- **What They Publish & Report About:** Analyzes statutory AI liability, Malaysian Personal Data Protection Act (`PDPA`) reform for automated decision-making, and ASEAN cyberlaw harmonization.
+- **Why They Are Important / Top Voice:** Bridges common-law jurisprudence and statutory privacy doctrine with Malaysia's emerging risk-based AI legislation.
+
+### 30. Prof. Ts. Dr. Mohd Naz'ri Mahrin (`UTM Faculty of Artificial Intelligence` Dean)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Dean of Malaysia's First Dedicated Faculty of Artificial Intelligence (`UTM`)`
+- **Where They Are Based:** Kuala Lumpur / Johor Bahru, Malaysia (`UTM`)
+- **Where to Follow (Platforms & Links):** [Web (`people.utm.my`)](https://people.utm.my/nazri/)
+- **What They Publish & Report About:** Leads national AI curriculum engineering, software quality assurance for intelligent systems, and industry-academia AI talent pipelines at UTM's Faculty of AI.
+- **Why They Are Important / Top Voice:** Heads Malaysia's flagship federally backed Faculty of Artificial Intelligence training the country's next generation of sovereign AI engineers.
+
+### 31. Assoc. Prof. Ts. Dr. Mohd Ibrahim Shapiai (`UTM CAIRO` Director — Small-Sample ML & Robotics)
+- **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
+- **Category / Role:** `Director of Centre for Artificial Intelligence & Robotics (`CAIRO UTM`)`
+- **Where They Are Based:** Kuala Lumpur, Malaysia (`Universiti Teknologi Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0003-0594-8231) · [Web (`UTM Pure`)](https://pure.utm.my/researcher/md_ibrahim83)
+- **What They Publish & Report About:** Researches small-sample statistical learning, kernel-based system identification, brain-computer interfaces, and industrial autonomous robotics at UTM CAIRO.
+- **Why They Are Important / Top Voice:** Directs Malaysia's oldest dedicated AI and robotics research center (`CAIRO`, est. 1997) uniting mathematical learning guarantees with physical automation.
+
+### 32. Prof. Ts. Dr. Shahrul Azman Mohd Noah (`UKM CAIT` — Knowledge Graphs & Semantic Ontologies)
+- **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
+- **Category / Role:** `Semantic Web, Knowledge Graph Reasoning & Explainable Recommender Professor`
+- **Where They Are Based:** Bangi, Selangor, Malaysia (`Universiti Kebangsaan Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0001-7683-4309) · [Web (`DBLP`)](https://dblp.org/pid/h/ShahrulAzmanNoah.html)
+- **What They Publish & Report About:** Builds formal domain ontologies, semantic information retrieval engines, and knowledge-graph-grounded explainable recommendation systems at UKM.
+- **Why They Are Important / Top Voice:** Malaysia's foremost academic authority on explicit semantic knowledge representation and ontology-grounded AI.
+
+### 33. Prof. Graham Kendall (`MILA University` — Constraint Satisfaction, Hyper-Heuristics & Scheduling)
+- **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
+- **Category / Role:** `Automated Decision Optimization, Constraint Satisfaction & Hyper-Heuristics Pioneer`
+- **Where They Are Based:** Nilai, Negeri Sembilan / Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0003-2006-5103) · [Web (`graham-kendall.com`)](http://www.graham-kendall.com) · [OpenAlex](https://openalex.org/A5074319022)
+- **What They Publish & Report About:** Pioneered hyper-heuristics, automated timetabling, constraint-satisfaction search, and computational game intelligence with over 18,500 citations.
+- **Why They Are Important / Top Voice:** Globally renowned optimization scientist shaping higher-education AI research leadership in Malaysia for over a decade.
+
+### 34. Prof. Tutut Herawan (`Universiti Malaya` — Rough Set Theory, Soft Sets & Symbolic Data Mining)
+- **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
+- **Category / Role:** `Rough Sets, Granular Computing & Uncertainty Reasoning Scholar`
+- **Where They Are Based:** Kuala Lumpur, Malaysia (`Universiti Malaya`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0001-9262-9137) · [OpenAlex](https://openalex.org/A5084810449)
+- **What They Publish & Report About:** Advances rough-set theory, fuzzy-soft decision rules, and granular symbolic knowledge discovery over uncertain tabular datasets.
+- **Why They Are Important / Top Voice:** Highly cited mathematical AI researcher advancing interpretable rule induction and uncertainty reasoning in Malaysia.
+
+### 35. Prof. Dr. Salwani Abdullah (`Universiti Kebangsaan Malaysia` — Constraint Optimization & Scheduling AI)
+- **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
+- **Category / Role:** `Combinatorial Search, Constraint Satisfaction & Healthcare Scheduling Professor`
+- **Where They Are Based:** Bangi, Selangor, Malaysia (`Universiti Kebangsaan Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0003-0037-841X) · [OpenAlex](https://openalex.org/A5100702092)
+- **What They Publish & Report About:** Designs constraint-satisfaction algorithms and metaheuristic solvers for hospital rostering, university timetabling, and feature selection.
+- **Why They Are Important / Top Voice:** Core pillar of UKM's Center for Artificial Intelligence Technology (`CAIT`) proving combinatorial reasoning solves complex public-sector operations.
+
+### 36. Prof. Dr. Siti Mariyam Shamsuddin (`Universiti Teknologi Malaysia` — Soft Computing & Big Data Pioneer)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Founding UTM Big Data Centre Leader & GPU Soft-Computing Professor`
+- **Where They Are Based:** Johor Bahru, Johor, Malaysia (`Universiti Teknologi Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0002-0982-5629) · [OpenAlex](https://openalex.org/A5082730131)
+- **What They Publish & Report About:** Pioneered GPU-accelerated soft computing, geometric invariant pattern recognition, and swarm-optimized neural networks at UTM.
+- **Why They Are Important / Top Voice:** Mentored an entire generation of Malaysian machine-learning professors while establishing Malaysia's earliest NVIDIA GPU Research Center at UTM.
+
+### 37. Prof. Dr. Siti Zaiton Mohd Hashim (`Universiti Teknologi Malaysia` — Fuzzy Logic & Bioinformatics AI)
+- **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
+- **Category / Role:** `Hybrid Neuro-Fuzzy Systems & Computational Biology Professor`
+- **Where They Are Based:** Johor Bahru, Johor, Malaysia (`Universiti Teknologi Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0001-5122-7166) · [OpenAlex](https://openalex.org/A5108032935)
+- **What They Publish & Report About:** Combines fuzzy inference systems, hybrid evolutionary optimization, and interpretable machine learning for genomic sequence analysis and clinical diagnostics.
+- **Why They Are Important / Top Voice:** Senior UTM soft-computing leader advancing rule-interpretable neuro-fuzzy architectures for biomedical discovery.
+
+### 38. Prof. Dato' Dr. Halimah Badioze Zaman (`UKM Institute of Visual Informatics` — Visual & Multimodal AI)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Founding Director of UKM Institute of Visual Informatics & Multimodal HCI Pioneer`
+- **Where They Are Based:** Bangi, Selangor, Malaysia (`Universiti Kebangsaan Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0003-1553-3785) · [Web (`ivi.ukm.my`)](https://ivi.ukm.my/)
+- **What They Publish & Report About:** Researches visual informatics, affective human-computer interaction, augmented virtual environments, and multimodal assistive AI technologies.
+- **Why They Are Important / Top Voice:** Academy of Sciences Malaysia Fellow who established visual computing and human-centered intelligent interfaces in Malaysian academia.
+
+### 39. Assoc. Prof. Dr. Vishnu Monn Baskaran (`Monash University Malaysia` — Computer Vision & Video Systems)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Director of Advanced Computing Platform & Real-Time Computer Vision Scholar`
+- **Where They Are Based:** Subang Jaya, Selangor, Malaysia (`Monash University Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0001-6809-5817) · [Web (`Monash Research`)](https://research.monash.edu/en/persons/vishnu-monn)
+- **What They Publish & Report About:** Develops real-time deep computer vision, medical image analysis, and GPU-accelerated video streaming architectures at Monash University Malaysia.
+- **Why They Are Important / Top Voice:** Leads Monash Malaysia's Advanced Computing Platform translating neural vision research into clinical and smart-city deployments.
+
+### 40. Prof. Dr. KokSheik Wong (`Monash University Malaysia` — Multimedia Forensics & AI Watermarking)
+- **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
+- **Category / Role:** `Data Hiding, Deepfake Forensics & Encrypted-Domain Signal Processing Professor`
+- **Where They Are Based:** Subang Jaya, Selangor, Malaysia (`Monash University Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0002-4893-2291) · [Web (`Monash Research`)](https://research.monash.edu/en/persons/kok-sheik-wong)
+- **What They Publish & Report About:** Researches reversible data hiding, neural model watermarking, encrypted-domain media processing, and multimedia authenticity verification.
+- **Why They Are Important / Top Voice:** Provides essential cryptographic watermarking and provenance defenses against synthetic media tampering in Southeast Asia.
+
+### 41. Prof. Ts. Dr. Ting Choo Yee (`Multimedia University` — Bayesian Networks & Probabilistic Decision AI)
+- **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
+- **Category / Role:** `Bayesian Belief Networks, Causal Decision Modeling & Predictive Analytics Professor`
+- **Where They Are Based:** Cyberjaya, Selangor, Malaysia (`Multimedia University`)
+- **Where to Follow (Platforms & Links):** [Web (`MMUExpert`)](https://mmuexpert.mmu.edu.my/cyting)
+- **What They Publish & Report About:** Models human decision-making and operational risk using dynamic Bayesian networks, probabilistic graphical models, and enterprise data analytics.
+- **Why They Are Important / Top Voice:** Champions structured probabilistic graphical reasoning and causal decision modeling at Cyberjaya's founding tech university (`MMU`).
+
+### 42. Prof. Ir. Dr. Tan Ai Hui (`Multimedia University` — Nonlinear System Identification & Intelligent Control)
+- **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
+- **Category / Role:** `System Identification, Fault Diagnosis & Precision Mechatronic Control Professor`
+- **Where They Are Based:** Cyberjaya, Selangor, Malaysia (`Multimedia University`)
+- **Where to Follow (Platforms & Links):** [Web (`MMUExpert`)](https://mmuexpert.mmu.edu.my/tan-ai-hui)
+- **What They Publish & Report About:** Develops mathematical system-identification models, intelligent fault classification, and precision motion-control algorithms for industrial hardware.
+- **Why They Are Important / Top Voice:** Grounds industrial machine intelligence in rigorous control theory and physical system dynamics.
+
+### 43. Prof. Dr. David Asirvatham (`Data Science Association Malaysia` President & `Taylor's University`)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `President of Persatuan Sains Data Malaysia & Academic Computing Dean`
+- **Where They Are Based:** Subang Jaya, Selangor, Malaysia
+- **Where to Follow (Platforms & Links):** [Web (`datascience.org.my`)](https://datascience.org.my/)
+- **What They Publish & Report About:** Advances national data-science curriculum standards, generative AI higher-education integration, and industry analytics forums across Malaysia.
+- **Why They Are Important / Top Voice:** Convenes Malaysian university deans and enterprise analytics leaders through the registered Data Science Association (`DSA`).
+
+### 44. Dr. Ts. Poo Kuan Hoong (`Google Developer Expert in AI` & `AI/ML Malaysia` Founder)
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Google Developer Expert (`AI/ML`), Healthcare Data Lead & Grassroots Community Pillar`
 - **Where They Are Based:** Kuala Lumpur, Malaysia
-- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/kuanhoong/) · [X `@kuanhoong`](https://x.com/kuanhoong) · [GitHub (`kuanhoong`)](https://github.com/kuanhoong) · [YouTube (`@kuanhoong`)](https://www.youtube.com/@kuanhoong) · [Web (`kuanhoong.github.io`)](https://kuanhoong.github.io/)
-- **What They Publish & Report About:** Hands-on Gemini/Gemma & open-model deployment workshops, `TensorFlow & Deep Learning Malaysia`, `Malaysia R User Group`, and healthcare analytics engineering.
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/kuanhoong/) · [X `@kuanhoong`](https://x.com/kuanhoong) · [Bluesky](https://bsky.app/profile/kuanhoong.bsky.social) · [GitHub (`kuanhoong`)](https://github.com/kuanhoong) · [YouTube (`@kuanhoong`)](https://www.youtube.com/@kuanhoong)
+- **What They Publish & Report About:** Runs hands-on Gemini, Gemma, and open-model deployment workshops alongside `AI/ML Malaysia` (`TensorFlow & Deep Learning Malaysia`) and `Malaysia R User Group`.
 - **Why They Are Important / Top Voice:** Malaysia's longest-running grassroots AI/ML meetup organizer (`GDE` & `AWS Community Builder`) mentoring thousands of local engineers.
 
-### 17. Leong Lai Fong (`Google Developer Expert in Cloud & ML` & `Malaysia ML Study Jam`)
+### 45. Leong Lai Fong (`Google Developer Expert in Cloud & ML` & `Malaysia ML Study Jam`)
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Production MLOps Engineer, `GDE` & Women Techmakers Ambassador`
 - **Where They Are Based:** Kuala Lumpur, Malaysia
 - **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/leong-lai-fong/) · [Web (`malaysiamlstudyjam.com`)](https://www.malaysiamlstudyjam.com/)
-- **What They Publish & Report About:** Production MLOps pipelines, `Malaysia ML / GenAI Study Jams`, evaluation harnesses, and hands-on developer bootcamps across `GDG Cloud Kuala Lumpur`.
+- **What They Publish & Report About:** Teaches production MLOps pipelines, `Malaysia ML / GenAI Study Jams`, evaluation harnesses, and hands-on developer bootcamps across `GDG Cloud Kuala Lumpur`.
 - **Why They Are Important / Top Voice:** Drives free, code-first machine learning study cohorts upskilling software engineers across Klang Valley and Penang.
 
-### 18. Dr. Lau Cher Han (`LEAD` / `thelead.io` Founder & CEO — Malaysian Data & AI Educator)
+### 46. Christine Tee (`Google Developer Expert in Cloud & Vertex AI` — Production RAG & GenAI)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Google Developer Expert (`Cloud/AI`) & Enterprise Generative AI Architect`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/christinetee/) · [Web (`malaysiamlstudyjam.com`)](https://www.malaysiamlstudyjam.com/)
+- **What They Publish & Report About:** Leads technical workshops and architecture deep dives on enterprise RAG pipelines, multimodal agent orchestration, and Vertex AI deployment across Malaysian universities and GDGs.
+- **Why They Are Important / Top Voice:** Active Malaysian Google Developer Expert translating cloud generative AI primitives into reproducible developer study jams.
+
+### 47. Dr. Lau Cher Han (`LEAD` / `thelead.io` Founder & CEO — Malaysian Data & AI Educator)
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Applied Data Science Educator, `CoronaTracker` Creator & Tech Academy Founder`
 - **Where They Are Based:** Kuala Lumpur, Malaysia
 - **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/drhanlau/) · [GitHub (`drhanlau`)](https://github.com/drhanlau) · [GitHub (`theleadio`)](https://github.com/theleadio) · [Web (`thelead.io`)](https://thelead.io/) · [Web (`drlau.ai`)](https://drlau.ai/)
-- **What They Publish & Report About:** Practical enterprise AI engineering, Python data-science pipelines, SME automation playbooks, and corporate developer upskilling across Malaysia and Singapore.
+- **What They Publish & Report About:** Publishes practical enterprise AI engineering tutorials, Python data-science pipelines, SME automation playbooks, and corporate developer upskilling programs.
 - **Why They Are Important / Top Voice:** QUT-trained data scientist who mobilized global open-data volunteers (`CoronaTracker`) and trained tens of thousands of Malaysian professionals.
 
-### 19. Pedro Uria-Recio (`CIMB` Group Chief Data & AI Officer & *Humans + AI* Author)
+### 48. Pedro Uria-Recio (`CIMB` Group Chief Data & AI Officer & *Humans + AI* Author)
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
 - **Category / Role:** `ASEAN Banking AI Governance, Fraud Defense & Human-AI Collaboration Voice`
 - **Where They Are Based:** Kuala Lumpur, Malaysia
 - **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/uriarecio/) · [Web (`humansplus.ai`)](https://humansplus.ai/)
-- **What They Publish & Report About:** Auditable banking AI deployment, algorithmic bias/risk controls under central-bank supervision, real-time scam defense, and human-AI workforce complementarity.
+- **What They Publish & Report About:** Writes on auditable banking AI deployment, algorithmic bias/risk controls under central-bank supervision, real-time scam defense, and human-AI workforce complementarity.
 - **Why They Are Important / Top Voice:** High-reach Kuala Lumpur LinkedIn voice sharing candid production ROI and governance lessons from one of ASEAN's largest banking groups.
 
-### 20. Sharala Axryd (`The Center of Applied Data Science — CADS` Founder & CEO)
+### 49. Sharala Axryd (`The Center of Applied Data Science — CADS` Founder & CEO)
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `ASEAN Data Literacy & Workforce AI Skills-Intelligence Pioneer`
 - **Where They Are Based:** Kuala Lumpur, Malaysia
 - **Where to Follow (Platforms & Links):** [Web (`cads.ai`)](https://cads.ai/)
-- **What They Publish & Report About:** Enterprise data/AI skills benchmarking (`CADS AI`), national workforce reskilling pathways, and closing ASEAN's applied analytics talent gap.
+- **What They Publish & Report About:** Delivers enterprise data and AI skills benchmarking (`CADS AI`), national workforce reskilling pathways, and applied analytics accreditation across ASEAN.
 - **Why They Are Important / Top Voice:** Founded ASEAN's earliest dedicated applied data-science accreditation and workforce-readiness platform in Kuala Lumpur (`2015`).
 
-### 21. Lim Chee How (`Tapway` Founder & CEO — `SamurAI` Edge Computer Vision)
+### 50. Lim Chee How (`Tapway` Founder & CEO — `SamurAI` Edge Computer Vision)
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Edge Video Analytics, Smart-Highway & Manufacturing Vision AI Founder`
 - **Where They Are Based:** Petaling Jaya / Kuala Lumpur, Malaysia
 - **Where to Follow (Platforms & Links):** [LinkedIn (`Tapway`)](https://www.linkedin.com/company/tapway/) · [X `@TapwaySolutions`](https://x.com/TapwaySolutions) · [YouTube (`@TapwaySolutions`)](https://www.youtube.com/@TapwaySolutions) · [Web (`gotapway.com`)](https://gotapway.com/)
-- **What They Publish & Report About:** No-code edge vision appliances (`SamurAI`) turning existing factory, logistics, toll-highway (`ITMAX`), and retail CCTV feeds into real-time operational triggers.
+- **What They Publish & Report About:** Builds no-code edge vision appliances (`SamurAI`) turning existing factory, logistics, toll-highway (`ITMAX`), and retail CCTV feeds into real-time operational triggers.
 - **Why They Are Important / Top Voice:** Proved Malaysian computer-vision startups can scale physical-world edge inference across manufacturing floors and municipal smart-city networks.
 
-### 22. Mark Koh (`SUPA` / `Chemin AI`, formerly `Supahands` — RLHF & Evaluation Studio)
+### 51. Mark Koh (`SUPA` / `Chemin AI`, formerly `Supahands` — RLHF & Evaluation Studio)
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Multimodal RLHF, Domain Red-Teaming & Agent Evaluation Infrastructure Founder`
 - **Where They Are Based:** Kuala Lumpur, Malaysia
 - **Where to Follow (Platforms & Links):** [LinkedIn (`SUPA`)](https://www.linkedin.com/company/supa-ai/) · [Hugging Face (`Chemin-AI`)](https://huggingface.co/Chemin-AI) · [GitHub (`Supahands`)](https://github.com/Supahands) · [Web (`supa.so`)](https://www.supa.so/)
-- **What They Publish & Report About:** Expert human-in-the-loop RLHF datasets, medical/financial reasoning benchmarks (`Chemin-AI`), and multimodal vision-language ground-truth pipelines.
+- **What They Publish & Report About:** Produces expert human-in-the-loop RLHF datasets, medical and financial reasoning benchmarks (`Chemin-AI`), and multimodal vision-language ground-truth pipelines.
 - **Why They Are Important / Top Voice:** Evolved Kuala Lumpur's pioneering `Supahands` data-labeling platform into specialized frontier-model evaluation and RLHF infrastructure.
 
-### 23. Gerardo 'Jerry' Salandra (`Respond.io` Co-Founder & CEO — Conversational AI Scaleup)
+### 52. Gerardo 'Jerry' Salandra (`Respond.io` Co-Founder & CEO — Conversational AI Scaleup)
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Omnichannel Conversational AI Agents & Enterprise Messaging Founder`
 - **Where They Are Based:** Kuala Lumpur, Malaysia
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Gerardo Salandra`)](https://www.linkedin.com/in/gerardosalandra/) · [LinkedIn (`Respond.io`)](https://www.linkedin.com/company/respondio/) · [X `@respond_io`](https://x.com/respond_io) · [YouTube (`@respondio`)](https://www.youtube.com/@respondio) · [Web (`respond.io`)](https://respond.io/)
-- **What They Publish & Report About:** Guardrailed WhatsApp/Telegram/omnichannel AI sales & support agents serving `10,000+` businesses in `80+` countries from its Kuala Lumpur engineering hub.
-- **Why They Are Important / Top Voice:** Endeavor Entrepreneur and former Chairman of the Artificial Intelligence Society of Hong Kong scaling one of KL's fastest-growing global B2B AI SaaS companies.
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/gerardosalandra/) · [LinkedIn (`Respond.io`)](https://www.linkedin.com/company/respondio/) · [X `@respond_io`](https://x.com/respond_io) · [YouTube (`@respondio`)](https://www.youtube.com/@respondio) · [Web (`respond.io`)](https://respond.io/)
+- **What They Publish & Report About:** Builds guardrailed WhatsApp, Telegram, and omnichannel AI sales and support agents serving 10,000+ businesses in 80+ countries from its Kuala Lumpur engineering hub.
+- **Why They Are Important / Top Voice:** Endeavor Entrepreneur scaling one of Kuala Lumpur's fastest-growing global B2B conversational AI SaaS companies.
 
-### 24. Khairul Anwar Mohamad Zaki (`Pandai` Co-Founder & CEO — Malaysian AI EdTech)
+### 53. Khairul Anwar Mohamad Zaki (`Pandai` Co-Founder & CEO — Malaysian AI EdTech)
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
 - **Category / Role:** `Curriculum-Aligned K-12 AI Tutoring & Assessment Platform Founder`
 - **Where They Are Based:** Kuala Lumpur, Malaysia
-- **Where to Follow (Platforms & Links):** [YouTube (`@pandai`)](https://www.youtube.com/@pandai) · [Web (`pandai.org`)](https://my.pandai.org/en/)
-- **What They Publish & Report About:** Adaptive Bahasa Melayu & English K-12 exam diagnostics, automated rubric grading, and curriculum-grounded student tutoring aligned with Malaysia's national syllabus.
-- **Why They Are Important / Top Voice:** YC-backed Malaysian EdTech team bringing personalized AI practice to hundreds of thousands of Malaysian school students.
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/khairulanwarzaki/) · [YouTube (`@pandai`)](https://www.youtube.com/@pandai) · [Web (`pandai.org`)](https://my.pandai.org/en/)
+- **What They Publish & Report About:** Delivers adaptive Bahasa Melayu and English K-12 exam diagnostics, automated rubric grading, and curriculum-grounded AI student tutoring across Malaysia.
+- **Why They Are Important / Top Voice:** Y Combinator-backed Malaysian EdTech founder bringing personalized AI practice to hundreds of thousands of Malaysian school students.
 
-### 25. Warren Leow (`Pixlr` Group CEO & `AITraining2U` — Creative & SME AI Builder)
+### 54. Warren Leow (`Pixlr` Group CEO & `AITraining2U` — Creative & SME AI Builder)
 - **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
 - **Category / Role:** `Generative Visual SaaS Executive & Malaysian AI Ecosystem Connector`
 - **Where They Are Based:** Kuala Lumpur, Malaysia
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Warren Leow`)](https://www.linkedin.com/in/warren-leow-9409446/) · [X `@pixlr`](https://x.com/pixlr) · [Web (`pixlr.com`)](https://pixlr.com/) · [Web (`aitraining2u.com`)](https://www.aitraining2u.com/)
-- **What They Publish & Report About:** Browser-accessible generative image workflows (`Pixlr`), ASEAN B2B AI venture building (`Superseed`), former `MaGIC` startup acceleration, and Malaysian SME AI literacy.
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/warren-leow-9409446/) · [X `@pixlr`](https://x.com/pixlr) · [Web (`pixlr.com`)](https://pixlr.com/) · [Web (`aitraining2u.com`)](https://www.aitraining2u.com/)
+- **What They Publish & Report About:** Scales browser-accessible generative image workflows (`Pixlr`), ASEAN B2B AI venture building (`Superseed`), and practical Malaysian SME AI literacy.
 - **Why They Are Important / Top Voice:** Vocal Kuala Lumpur founder-operator bridging global self-serve creative AI products with domestic Malaysian workforce upskilling.
 
-### 26. Developer Kaki (`Malaysia's 80,000+ Software & AI Engineering Community`)
+### 55. Azran Osman-Rani (`Naluri` Co-Founder & CEO — Behavioral & Chronic-Care Digital Health AI)
 - **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
-- **Category / Role:** `Grassroots Malaysian Developer Community, AI Hackathons & Tech Career Hub`
-- **Where They Are Based:** Kuala Lumpur / Nationwide, Malaysia
-- **Where to Follow (Platforms & Links):** [LinkedIn (`Developer Kaki`)](https://www.linkedin.com/company/developer-kaki/) · [Web (`developerkaki.my`)](https://developerkaki.my/) · [Web (`aimalaysiakaki.com`)](https://www.aimalaysiakaki.com/)
-- **What They Publish & Report About:** Practical AI engineering meetups, local salary/hiring transparency, `AI Malaysia Kaki` SME showcases, and peer code mentorship across `80,000+` Malaysian developers.
-- **Why They Are Important / Top Voice:** Malaysia's largest independent grassroots developer town square where local software engineers test and critique real AI tools.
+- **Category / Role:** `Predictive Digital Therapeutics & Clinical Coaching AI Scaleup Founder`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/azranosmanrani/) · [LinkedIn (`Naluri`)](https://www.linkedin.com/company/naluri/) · [Web (`naluri.life`)](https://www.naluri.life/)
+- **What They Publish & Report About:** Combines clinical risk stratification, AI-augmented health coaching workflows, and longitudinal behavioral analytics for chronic-disease and mental-health care across ASEAN.
+- **Why They Are Important / Top Voice:** High-profile Malaysian operator demonstrating how clinician-in-the-loop AI scales measurable healthcare outcomes across employers and insurers.
 
-### 27. MDEC (`Malaysia Digital Economy Corporation` — National SME & Digital Hub AI Ecosystem)
+### 56. David Lim (`Wise AI` Founder & CEO — ASEAN Biometric eKYC & Liveness Computer Vision)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Digital Identity Verification, Facial Biometrics & Anti-Spoofing Vision Founder`
+- **Where They Are Based:** Subang Jaya / Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Wise AI`)](https://www.linkedin.com/company/wise-ai/) · [Web (`wiseai.tech`)](https://wiseai.tech/)
+- **What They Publish & Report About:** Engineers NIST-benchmarked ASEAN facial recognition, passive liveness anti-spoofing, and MyKad/ID OCR verification engines for banks, telcos, and government platforms.
+- **Why They Are Important / Top Voice:** Homegrown Malaysian biometric computer-vision specialist defending Southeast Asian digital onboarding against presentation and deepfake attacks.
+
+### 57. Dr. Kev Lim (`Qmed Asia` Co-Founder & CEO — Clinical AI Scribes & Hospital Workflow Intelligence)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Physician-Founder Building Ambient Clinical Documentation & Triage AI`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [Web (`qmed.asia`)](https://qmed.asia/)
+- **What They Publish & Report About:** Builds `Qmed Scribe` ambient multilingual clinical transcription, automated outpatient triage, and clinic digitization tools deployed across Malaysian healthcare facilities.
+- **Why They Are Important / Top Voice:** Practicing Malaysian medical doctor translating multilingual Manglish/Malay clinical speech directly into structured electronic medical records.
+
+### 58. Jay Huang (`Pulsifi` Co-Founder & CEO — Psychometric & Organizational People-Data AI)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Predictive Talent Intelligence & Organizational Psychology ML Founder`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/jay-huang/) · [LinkedIn (`Pulsifi`)](https://www.linkedin.com/company/pulsifi/)
+- **What They Publish & Report About:** Fuses industrial-organizational psychology frameworks with NLP competency extraction to predict candidate role fit and workforce development needs.
+- **Why They Are Important / Top Voice:** Scaled a Malaysian HR-intelligence startup across multinational enterprises while emphasizing bias-audited psychometric modeling.
+
+### 59. Sharma Lachu (`Accendo Technologies` Founder & CEO — `TalentPulse` Workforce Analytics AI)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Enterprise Talent-Intelligence & Competency Modeling SaaS Founder`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/sharma-lachu/) · [Web (`accendotechnologies.com`)](https://accendotechnologies.com/)
+- **What They Publish & Report About:** Develops `TalentPulse` predictive succession planning, automated skills-gap intelligence, and AI-assisted recruitment assessments across Asia-Pacific enterprises.
+- **Why They Are Important / Top Voice:** Long-standing Kuala Lumpur B2B SaaS builder pioneering data-driven human-capital decisioning in ASEAN.
+
+### 60. Assoc. Prof. Dr. Yeong Che Fai (`DF Automation & Robotics` Co-Founder — Johor Industrial AMRs)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Autonomous Mobile Robotics (`AMR`) Founder & UTM Mechatronics Academic`
+- **Where They Are Based:** Skudai, Johor, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn (`DF Automation`)](https://www.linkedin.com/company/dfautomation/) · [Web (`dfautomation.com`)](https://www.dfautomation.com/)
+- **What They Publish & Report About:** Designs SLAM-navigated Autonomous Mobile Robots (`Zalpha`), fleet orchestration software (`DFleet`), and smart-factory intralogistics systems in Johor.
+- **Why They Are Important / Top Voice:** Model academic spin-out founder turning UTM robotics research into Malaysia's leading exported industrial AMR fleet.
+
+### 61. Md Razalee Ismail (`Meraque Group` Founder & CEO — Autonomous Plantation Robotics & Drones)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Precision Palm-Oil Drone Spraying & Autonomous Ground Vehicle (`AGV`) Founder`
+- **Where They Are Based:** Subang / Cyberjaya, Selangor, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Meraque`)](https://www.linkedin.com/company/meraque/) · [Web (`meraque.com`)](https://meraque.com/)
+- **What They Publish & Report About:** Builds Malaysia's first hybrid autonomous ground vehicles (`RACE`) and AI-guided agricultural drone fleets for palm-oil plantations and telecom tower diagnostics.
+- **Why They Are Important / Top Voice:** Tackles Malaysia's acute plantation labor bottlenecks with indigenous ruggedized field robotics and aerial computer vision.
+
+### 62. Cheong Jin Xi (`Poladrone` / `Aonic` Founder & CEO — Precision AgTech Aerial Vision)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Agricultural Drone Autonomy, Tree-Counting Computer Vision & Field Robotics Founder`
+- **Where They Are Based:** Cyberjaya / Subang Jaya, Selangor, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn (`Poladrone`)](https://www.linkedin.com/company/poladrone/) · [Web (`poladrone.com`)](https://www.poladrone.com/)
+- **What They Publish & Report About:** Deploys `Oryctes` autonomous spot-spraying drones and `Airsight` computer-vision tree-health mapping across hundreds of thousands of hectares of ASEAN farmland.
+- **Why They Are Important / Top Voice:** Scaled a Malaysian drone-analytics startup into an end-to-end industrial agritech hardware and geospatial AI ecosystem (`Aonic`).
+
+### 63. Fong Wai Hong (`StoreHub` Co-Founder & Chieftain — SME Retail Analytics & AI Workflows)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Omnichannel Retail SaaS Founder & Malaysian Engineering Culture Voice`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [Web (`waihongfong.com`)](https://waihongfong.com/) · [Web (`storehub.com`)](https://www.storehub.com/)
+- **What They Publish & Report About:** Embeds automated customer retention analytics, demand insights, and AI-assisted merchant operations into 17,000+ retail and F&B storefronts across Southeast Asia.
+- **Why They Are Important / Top Voice:** Outspoken Kuala Lumpur product builder sharing candid lessons on AI-augmented software engineering and SME digitization.
+
+### 64. Wong Whei Meng (`Speedhome` Founder & CEO — Automated Tenant Risk & Property AI Agents)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `PropTech Founder Deploying AI Leasing Assistants & Credit-Risk Scoring`
+- **Where They Are Based:** Petaling Jaya / Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/wheimeng/)
+- **What They Publish & Report About:** Builds deposit-free rental underwriting models, automated fraud screening, and multilingual LLM leasing agents (`Homer AI`) for Malaysian landlords and tenants.
+- **Why They Are Important / Top Voice:** Pioneered production LLM agent deployment and algorithmic underwriting in Malaysia's consumer residential property market.
+
+### 65. Vishen Lakhiani (`Mindvalley` Founder — Global EdTech Personalization & GenAI Transformation Voice)
+- **AI Worldview / Stance Camp:** `🚀 AGI Believer / Scaling Maximalist`
+- **Category / Role:** `Kuala Lumpur Global EdTech Founder & AI Workforce Productivity Evangelist`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/vishen/)
+- **What They Publish & Report About:** Speaks and publishes globally from Kuala Lumpur on AI-personalized learning curricula, generative media pipelines, and radical AI-first organizational redesign.
+- **Why They Are Important / Top Voice:** Commands one of the largest international audiences of any Kuala Lumpur tech founder, spotlighting Malaysia on global AI adoption stages.
+
+### 66. Alvin Foo (`Venture Partner & Global AI Commentary Creator`)
+- **AI Worldview / Stance Camp:** `🚀 AGI Believer / Scaling Maximalist`
+- **Category / Role:** `High-Reach AI Trend Strategist, Venture Advisor & Tech Creator`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/alvinfsc/) · [X `@alvinfoo`](https://x.com/alvinfoo)
+- **What They Publish & Report About:** Curates daily analyses on frontier robotics, autonomous vehicles, generative video, and Asia-Pacific enterprise AI disruption for hundreds of thousands of followers.
+- **Why They Are Important / Top Voice:** Consistently ranked among Malaysia's highest-reach cross-platform LinkedIn and X commentators on global AI acceleration.
+
+### 67. Khailee Ng (`500 Global` Managing Partner — `Malaysian.ai` Residency & Deep-Tech Venture Catalyst)
+- **AI Worldview / Stance Camp:** `🚀 AGI Believer / Scaling Maximalist`
+- **Category / Role:** `Global Venture Capitalist Backing Malaysian & ASEAN AI-Native Founders`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [Web (`malaysian.ai`)](https://www.malaysian.ai/)
+- **What They Publish & Report About:** Invests in early-stage AI-native founders and initiated the `Malaysian.ai` Residency in Kuala Lumpur to turn local engineers into global AI product shippers.
+- **Why They Are Important / Top Voice:** Malaysia's most internationally connected venture investor mobilizing seed capital and global mentorship for Kuala Lumpur AI builders.
+
+### 68. Isaac Tan Heng Wai (`Malaysian.ai` Residency Co-Founder & `Kelas Sekejap` Voice AI Builder)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `AI Builder Residency Co-Founder & Conversational Language-Learning Founder`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/isaachwtan/) · [Web (`isaactanhw.xyz`)](https://isaactanhw.xyz/) · [Web (`malaysian.ai`)](https://www.malaysian.ai/)
+- **What They Publish & Report About:** Co-runs Kuala Lumpur's full-time `Malaysian.ai` builder residency and builds `Kelas Sekejap`, an AI spoken-English tutor tailored for Malaysian learners.
+- **Why They Are Important / Top Voice:** Ex-`SUPA` product builder nurturing Malaysia's highest-density peer cohort of young agentic and LLM startup founders.
+
+### 69. Ashvin Praveen (`Cleve` Co-Founder & CEO — Personal Knowledge & Generative Writing AI)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Generative AI Startup Founder & `Malaysian.ai` Community Organizer`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/ashvinpraveen/) · [Web (`cleve.ai`)](https://cleve.ai/)
+- **What They Publish & Report About:** Builds `Cleve`, an Antler-backed personal AI workspace unifying notes, voice memos, and RAG context, while co-directing Malaysia's National AI Competition.
+- **Why They Are Important / Top Voice:** Represents Kuala Lumpur's new wave of globally shipping GenAI product founders rallying student and indie AI hackers.
+
+### 70. Jason Ng & Razeen Iqbal (`AI Kopitiam` Co-Founders — Enterprise Agentic Workflow Studio)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Applied Agentic AI Engineering & Malaysian SME Automation Founders`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [Web (`aikopitiam.com`)](https://aikopitiam.com/)
+- **What They Publish & Report About:** Designs production RAG pipelines, tool-calling business agents, and candid technical breakdowns demystifying generative AI deployment for Malaysian enterprises.
+- **Why They Are Important / Top Voice:** Bridges the gap between frontier agent frameworks and pragmatic day-one business integration in Malaysia.
+
+### 71. DataMicron Systems (`Kuala Lumpur Autonomous Analytics & Enterprise Big-Data AI`)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Indigenous Enterprise Data-Warehouse, BI & Predictive AutoML Vendor`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [Web (`datamicron.com`)](https://www.datamicron.com/)
+- **What They Publish & Report About:** Develops real-time big-data ingestion, automated predictive modeling, and visual intelligence suites for government ministries, telcos, and financial institutions.
+- **Why They Are Important / Top Voice:** Veteran Malaysian enterprise data-analytics software engineering firm recognized across ASEAN public and financial sectors.
+
+### 72. Prof. Dr. Aida Mustapha (`Universiti Malaysia Pahang Al-Sultan Abdullah` — Dialogue Agents & NLP)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Conversational Agents, Natural Language Processing & Applied Data Mining Professor`
+- **Where They Are Based:** Pekan / Kuantan, Pahang, Malaysia (`UMPSA`)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/aida-mustapha/) · [Google Scholar](https://scholar.google.com/citations?user=UK8jae8AAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-9077-4995)
+- **What They Publish & Report About:** Authors over 400 papers on conversational dialogue agents, Malay text classification, computational linguistics, and clinical predictive analytics.
+- **Why They Are Important / Top Voice:** Prolific East-Coast Peninsular Malaysia AI scholar advancing localized dialogue systems and multi-agent architectures.
+
+### 73. Assoc. Prof. Dr. Nazlia Omar (`UKM CAIT` — Bahasa Melayu Question Answering & Sentiment NLP)
+- **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
+- **Category / Role:** `Malay Computational Linguistics, Automated Grading & Sentiment Analysis Scholar`
+- **Where They Are Based:** Bangi, Selangor, Malaysia (`Universiti Kebangsaan Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0002-8173-8933)
+- **What They Publish & Report About:** Researches Bahasa Melayu syntactic parsing, automated Bloom's-taxonomy exam question classification, and multilingual sentiment mining at UKM CAIT.
+- **Why They Are Important / Top Voice:** Foundational academic contributor to Malay linguistic corpora, educational NLP, and low-resource question-answering benchmarks.
+
+### 74. Dr. Sabrina Tiun (`UKM CAIT` — Malay Speech Recognition & Computational Phonology)
+- **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
+- **Category / Role:** `Bahasa Melayu Speech Processing, Islamic Text NLP & Acoustic Modeling Researcher`
+- **Where They Are Based:** Bangi, Selangor, Malaysia (`Universiti Kebangsaan Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0002-1134-973X)
+- **What They Publish & Report About:** Develops Malay speech synthesis and recognition corpora, Arabic/Quranic pronunciation verification, and code-switched social-media text normalization.
+- **Why They Are Important / Top Voice:** Preserves and digitizes spoken Bahasa Melayu and regional phonetic nuances within academic speech-processing pipelines.
+
+### 75. Assoc. Prof. Dr. Cheah Yu-N (`Universiti Sains Malaysia` — Healthcare Ontologies & Aspect-Based NLP)
+- **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
+- **Category / Role:** `Knowledge Engineering, Semantic Healthcare Systems & Opinion Mining Scholar`
+- **Where They Are Based:** George Town, Penang, Malaysia (`Universiti Sains Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0002-3645-562X)
+- **What They Publish & Report About:** Combines clinical knowledge engineering, semantic ontologies, and aspect-based sentiment extraction at USM's School of Computer Sciences.
+- **Why They Are Important / Top Voice:** Connects Penang's computer-science research bench with structured medical knowledge graphs and hybrid rule-statistical NLP.
+
+### 76. Prof. Dr. Putra Sumari (`Universiti Sains Malaysia` — Video Processing & Computer Vision)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Multimedia Computing, Video Compression & Deep Visual Recognition Professor`
+- **Where They Are Based:** George Town, Penang, Malaysia (`Universiti Sains Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0002-3112-9226)
+- **What They Publish & Report About:** Researches video coding, deep-learning object tracking, medical image classification, and content-based multimedia retrieval at USM.
+- **Why They Are Important / Top Voice:** Senior Penang computer-vision academic training machine-vision researchers entering Northern Malaysia's semiconductor ecosystem.
+
+### 77. Prof. Dr. Nor Ashidi Mat Isa (`Universiti Sains Malaysia` — Medical Image Segmentation & Neural Vision)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Biomedical Image Enhancement, Histopathology Vision & Neural Diagnostics Professor`
+- **Where They Are Based:** Nibong Tebal, Penang, Malaysia (`Universiti Sains Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0002-2675-4914) · [OpenAlex](https://openalex.org/A5077500785)
+- **What They Publish & Report About:** Leads USM's Imaging and Intelligent System Research Team (`ISRT`) developing contrast enhancement, cervical cell segmentation, and neural diagnostic classifiers.
+- **Why They Are Important / Top Voice:** Nearly 10,000-cited Malaysian biomedical vision engineer translating signal-processing precision into automated pathology screening.
+
+### 78. Prof. Dr. M. Azlan Hussain (`Universiti Malaya` — Neural Process Control & Industrial AI)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Neural Network Process Modeling, Fault Detection & Chemical Control Professor`
+- **Where They Are Based:** Kuala Lumpur, Malaysia (`Universiti Malaya`)
+- **Where to Follow (Platforms & Links):** [Google Scholar](https://scholar.google.com/citations?user=UAzXmmEAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-8473-1529) · [OpenAlex](https://openalex.org/A5088868795)
+- **What They Publish & Report About:** Applies neural networks, hybrid mechanistic-ML estimators, and fuzzy predictive control to petrochemical, bioprocess, and energy reactors.
+- **Why They Are Important / Top Voice:** Pioneered physics-coupled neural process control across Malaysia's vital energy and chemical engineering industries.
+
+### 79. Assoc. Prof. Ts. Dr. Aznul Qalid Md Sabri (`Universiti Malaya` — Robotics & Action-Recognition Vision)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Human-Robot Interaction, Gesture/Action Vision & Autonomous Systems Scholar`
+- **Where They Are Based:** Kuala Lumpur, Malaysia (`Universiti Malaya`)
+- **Where to Follow (Platforms & Links):** [Web (`UMExpert`)](https://umexpert.um.edu.my/aznulqalid)
+- **What They Publish & Report About:** Researches visual human-action recognition, sign-language gesture translation, and assistive robotics within Universiti Malaya's Faculty of Computer Science.
+- **Why They Are Important / Top Voice:** Drives practical human-centered computer vision and robotics competitions across Malaysian university engineering teams.
+
+### 80. Assoc. Prof. Dr. Liyana Mohd Shuib (`Universiti Malaya` — Adaptive Educational AI & Recommender Systems)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Personalized Learning Analytics, Information Retrieval & Educational ML Scholar`
+- **Where They Are Based:** Kuala Lumpur, Malaysia (`Universiti Malaya`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0002-7907-0671) · [OpenAlex](https://openalex.org/A5010457539)
+- **What They Publish & Report About:** Designs learner-style adaptation engines, academic recommender algorithms, and sentiment-informed digital health and education platforms.
+- **Why They Are Important / Top Voice:** 8,000+-cited Universiti Malaya information-science leader shaping evidence-based AI personalization in Malaysian education.
+
+### 81. Prof. Dr. Azlan Mohd Zain (`Universiti Teknologi Malaysia` — Evolutionary AI & Smart Manufacturing)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `UTM Big Data Centre Leader & Metaheuristic Manufacturing Optimization Professor`
+- **Where They Are Based:** Johor Bahru, Johor, Malaysia (`Universiti Teknologi Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0003-2004-3289)
+- **What They Publish & Report About:** Applies evolutionary computation, swarm intelligence, and predictive data mining to precision machining and Industry 4.0 production lines.
+- **Why They Are Important / Top Voice:** Connects UTM's Big Data Centre algorithms directly with Johor's precision manufacturing and industrial engineering corridor.
+
+### 82. Prof. Ir. Dr. Teddy Surya Gunawan (`International Islamic University Malaysia` — Speech & Affective Audio AI)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Speech Emotion Recognition, Audio Deep Learning & Embedded Edge Vision Professor`
+- **Where They Are Based:** Gombak, Selangor, Malaysia (`IIUM`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0003-3345-4669)
+- **What They Publish & Report About:** Researches speech enhancement, affective voice emotion classification, Quranic recitation signal processing, and Raspberry-Pi/edge computer vision.
+- **Why They Are Important / Top Voice:** 6,200+-cited IIUM signal-processing professor anchoring multilingual audio and embedded AI engineering in Gombak.
+
+### 83. Prof. Dr. Mira Kartiwi (`International Islamic University Malaysia` — Healthcare Data Privacy & Clinical ML)
 - **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
-- **Category / Role:** `National Digital Economy Agency, `MD` Status & SME AI Adoption Catalyst`
-- **Where They Are Based:** Cyberjaya, Selangor, Malaysia
-- **Where to Follow (Platforms & Links):** [X `@mymdec`](https://x.com/mymdec) · [Web (`mdec.my`)](https://www.mdec.my/)
-- **What They Publish & Report About:** Translating Malaysia's digital-economy incentives (`Malaysia Digital`) into SME manufacturing, Islamic fintech, and agtech AI adoption grants and governance toolkits.
-- **Why They Are Important / Top Voice:** Historic institutional anchor of Cyberjaya (`MSC Malaysia` heritage) onboarding thousands of domestic Malaysian SMEs onto structured digital and AI workflows.
+- **Category / Role:** `Health Informatics, Data Governance & Ethical Machine Learning Professor`
+- **Where They Are Based:** Gombak, Selangor, Malaysia (`IIUM`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0002-3686-3575) · [OpenAlex](https://openalex.org/A5065953146)
+- **What They Publish & Report About:** Studies clinical data mining, patient privacy protection, cybersecurity awareness, and responsible machine-learning adoption across healthcare and SMEs.
+- **Why They Are Important / Top Voice:** Unites medical analytics with privacy-first information governance across Malaysia's academic health-informatics community.
+
+### 84. Assoc. Prof. Ir. Dr. Irraivan Elamvazuthi (`Universiti Teknologi PETRONAS` — Rehabilitation Robotics & Vision)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Exoskeleton Robotics, Neuromuscular Signal ML & Medical Segmentation Scholar`
+- **Where They Are Based:** Seri Iskandar, Perak, Malaysia (`Universiti Teknologi PETRONAS`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0002-4721-9400) · [OpenAlex](https://openalex.org/A5070640241)
+- **What They Publish & Report About:** Develops EMG-driven robotic rehabilitation exoskeletons, 3D bone/organ medical image segmentation, and fuzzy-neural mechatronic controllers.
+- **Why They Are Important / Top Voice:** 7,200+-cited Perak robotics scholar advancing assistive neuro-rehabilitation hardware and medical vision at UTP.
+
+### 85. Assoc. Prof. Ts. Dr. Said Jadid Abdulkadir (`Universiti Teknologi PETRONAS` — Industrial Prognostics & Deep ML)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Time-Series Deep Learning, Predictive Maintenance & Multimodal Healthcare ML Scholar`
+- **Where They Are Based:** Seri Iskandar, Perak, Malaysia (`Universiti Teknologi PETRONAS`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0003-0038-3702) · [OpenAlex](https://openalex.org/A5026473778)
+- **What They Publish & Report About:** Researches streaming time-series forecasting, offshore energy equipment fault prognostics, and recurrent/transformer architectures under concept drift.
+- **Why They Are Important / Top Voice:** Key UTP data-science researcher deploying predictive anomaly detection for Malaysia's energy and industrial assets.
+
+### 86. Prof. Ir. Dr. Mohammad Hamiruce Marhaban (`Universiti Putra Malaysia` — Autonomous Ag-Robotics & Vision)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Agricultural Robotics, Sensor-Fusion Localization & Intelligent Control Professor`
+- **Where They Are Based:** Serdang, Selangor, Malaysia (`Universiti Putra Malaysia`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0003-1524-1440) · [OpenAlex](https://openalex.org/A5076453382)
+- **What They Publish & Report About:** Researches autonomous vehicle visual navigation, agricultural crop/fruit grading vision, and fuzzy-logic robotic control at UPM.
+- **Why They Are Important / Top Voice:** Connects Malaysia's premier agricultural research university (`UPM`) with field-ready sensor fusion and robotics engineering.
+
+### 87. Prof. Dr. Salama A. Mostafa (`Universiti Tun Hussein Onn Malaysia` — Adjustable-Autonomy Multi-Agent AI)
+- **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
+- **Category / Role:** `Autonomous Multi-Agent Systems, Situation Awareness & Healthcare ML Professor`
+- **Where They Are Based:** Batu Pahat, Johor, Malaysia (`UTHM`)
+- **Where to Follow (Platforms & Links):** [Google Scholar](https://scholar.google.com/citations?user=iirdL6AAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-5348-502X) · [OpenAlex](https://openalex.org/A5016511172)
+- **What They Publish & Report About:** Formulates adjustable-autonomy multi-agent architectures, fuzzy situation-awareness controllers, and clinical diagnostic models with 9,100+ citations.
+- **Why They Are Important / Top Voice:** Advances bounded, human-supervised agent autonomy rather than unverified end-to-end agent execution.
+
+### 88. Prof. Dr. Anwar P.P. Abdul Majeed (`Sunway University` — Robotics, Biomechanics & Applied Deep Learning)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Robotics Control, Rehabilitation Biomechanics & Transfer-Learning Vision Professor`
+- **Where They Are Based:** Subang Jaya, Selangor, Malaysia (`Sunway University`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0002-5334-5229)
+- **What They Publish & Report About:** Applies deep transfer learning, wearable IMU signal classification, and intelligent control to rehabilitation exoskeletons, sports analytics, and structural health monitoring.
+- **Why They Are Important / Top Voice:** Prolific Malaysian robotics and applied-ML mentor leading cross-disciplinary engineering AI collaborations at Sunway University.
+
+### 89. Dr. Sathishkumar Veerappampalayam Easwaramoorthy (`Sunway University` — Urban Mobility & Healthcare ML)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Predictive Urban Analytics, Smart Agriculture & Healthcare Data-Mining Scholar`
+- **Where They Are Based:** Subang Jaya, Selangor, Malaysia (`Sunway University`)
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/sathishkumar-v-e/) · [X `@sathishkumar_ve`](https://x.com/sathishkumar_ve) · [Google Scholar](https://scholar.google.com/citations?user=GxaJR60AAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-8271-2022)
+- **What They Publish & Report About:** Develops spatiotemporal urban-mobility demand predictors, greenhouse energy-consumption models, and clinical diagnostic classifiers.
+- **Why They Are Important / Top Voice:** Highly cited Sunway University computing researcher publishing open datasets and reproducible smart-city prediction benchmarks.
+
+### 90. Prof. Dr. Noor Zaman Jhanjhi (`Taylor's University` — AI Cybersecurity & IoT Intrusion Detection)
+- **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
+- **Category / Role:** `AI-Driven Cyber Threat Detection, Botnet Defense & Smart-City Security Professor`
+- **Where They Are Based:** Subang Jaya, Selangor, Malaysia (`Taylor's University`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0001-8317-1470)
+- **What They Publish & Report About:** Designs deep-learning intrusion-detection systems, ransomware behavioral classifiers, and federated security protocols for industrial IoT networks.
+- **Why They Are Important / Top Voice:** Leads high-output cybersecurity-meets-ML research defending connected infrastructure from automated network exploits.
+
+### 91. Prof. Dr. Yap Bee Wah (`UNITAR International University` — Statistical Machine Learning & Imbalanced Data)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Computational Statistics, Class-Imbalance Learning & Predictive Analytics Professor`
+- **Where They Are Based:** Petaling Jaya, Selangor, Malaysia (`UNITAR`)
+- **Where to Follow (Platforms & Links):** [ORCID](https://orcid.org/0000-0003-3415-2646) · [OpenAlex](https://openalex.org/A5069349533)
+- **What They Publish & Report About:** Specializes in imbalanced-dataset sampling theory, statistical validation of machine-learning classifiers, and healthcare/credit risk modeling.
+- **Why They Are Important / Top Voice:** Instills rigorous statistical hypothesis testing and sampling hygiene across Malaysia's applied data-science community.
+
+### 92. Dickson Neoh (`dnth` — On-Premise Edge Computer Vision & Open-Source PyTorch Builder)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Edge Vision AI Startup CTO & Prolific Technical Deep-Learning Blogger`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/dickson-neoh/) · [X `@dicksonneoh7`](https://x.com/dicksonneoh7) · [GitHub (`dnth`)](https://github.com/dnth) · [Google Scholar](https://scholar.google.com/citations?user=CBGCEskAAAAJ&hl=en) · [Web (`dicksonneoh.com`)](https://dicksonneoh.com/)
+- **What They Publish & Report About:** Writes widely read PyTorch/`timm`, ONNX/TensorRT edge quantization, and production computer-vision deployment guides while shipping on-prem industrial vision.
+- **Why They Are Important / Top Voice:** One of Malaysia's highest-signal open-source ML engineers whose technical blogs on `timm` and edge inference are read worldwide.
+
+### 93. Dr. Fairoza Amira Binti Hamzah (`Women in AI Malaysia` Ambassador Lead & Lead AI Engineer)
+- **AI Worldview / Stance Camp:** `⚖️ Safety, Security & Governance Critic`
+- **Category / Role:** `Enterprise AI Delivery Lead, Responsible AI Governance Speaker & `Women in AI` Chapter Head`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/fairoza-amira-binti-hamzah/) · [X `@DrFairoza`](https://x.com/DrFairoza) · [GitHub (`FairozaAmira`)](https://github.com/FairozaAmira)
+- **What They Publish & Report About:** Advocates structured enterprise AI governance, bias mitigation, MLOps delivery standards, and inclusive women-in-AI leadership across Malaysia and ASEAN.
+- **Why They Are Important / Top Voice:** Spearheads the Malaysian chapter of `Women in AI` while leading real-world industrial AI governance and delivery.
+
+### 94. Farhan Syah (`NodeDB` & `ML-Rust` Founder — Rust ML Infrastructure & Graph-Native AI Systems)
+- **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
+- **Category / Role:** `Open-Source Rust ML Systems Architect & Embedded Database Builder`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/farhansyah90/) · [X `@farhansyah90`](https://x.com/farhansyah90) · [GitHub (`farhan-syah`)](https://github.com/farhan-syah) · [Web (`nodedb.dev`)](https://nodedb.dev/)
+- **What They Publish & Report About:** Builds `NodeDB` and `ML-Rust` low-overhead systems infrastructure for local graph-vector persistence and memory-safe machine-learning inference.
+- **Why They Are Important / Top Voice:** Rare Malaysian systems-level open-source builder writing bare-metal Rust infrastructure for local and edge AI.
+
+### 95. Johnson Lai (`superoo7` — Head of Data & AI at `Chromia` & `evalengine` Verifiable AI Builder)
+- **AI Worldview / Stance Camp:** `🔓 Open-Weight & Sovereign Champion`
+- **Category / Role:** `Verifiable Decentralized AI Evaluation & Data Infrastructure Lead`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/superoo7/) · [X `@superoo7`](https://x.com/superoo7) · [GitHub (`superoo7`)](https://github.com/superoo7) · [Hugging Face (`evalengine`)](https://huggingface.co/evalengine) · [Web (`superoo7.com`)](https://superoo7.com/)
+- **What They Publish & Report About:** Architects `evalengine` verifiable agent evaluation pipelines, relational data provenance layers, and open-weight LLM benchmarking tools.
+- **Why They Are Important / Top Voice:** Prominent Malaysian open-source engineer tackling cryptographic provenance and reproducible evaluation for autonomous AI agents.
+
+### 96. Dr. Tan Wooi Haw (`wooihaw` — Embedded Edge AI, IoT Vision & Python Deep-Learning Educator)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Embedded Systems, Edge Computer Vision & Open-Source Python ML Trainer`
+- **Where They Are Based:** Cyberjaya / Selangor, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/wooi-haw-tan-21746594/) · [GitHub (`wooihaw`)](https://github.com/wooihaw)
+- **What They Publish & Report About:** Publishes open-source Jupyter notebooks and training labs on PyTorch computer vision, microcontroller/IoT edge ML, and local LLM application development.
+- **Why They Are Important / Top Voice:** Trusted technical trainer and open-notebook author upskilling Malaysian electronics and software engineers in practical edge AI.
+
+### 97. Dr. Tengku Muhammad Hanis (`tengku-hanis` — Clinical Biostatistics & Medical Machine Learning)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Epidemiological ML, Clinical Prediction Modeling & R/Python Open-Science Researcher`
+- **Where They Are Based:** Terengganu / Kelantan, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/tengku-muhammad-hanis-9a7222144/) · [X `@tmhanis`](https://x.com/tmhanis) · [GitHub (`tengku-hanis`)](https://github.com/tengku-hanis) · [Google Scholar](https://scholar.google.com/citations?user=VV2bHQcAAAAJ&hl=en) · [Web (`tengkuhanis.netlify.app`)](https://tengkuhanis.netlify.app/)
+- **What They Publish & Report About:** Builds calibrated clinical risk-prediction models, public-health ML tutorials in `tidymodels`/Python, and reproducible Malaysian medical epidemiology workflows.
+- **Why They Are Important / Top Voice:** Leading East-Coast Malaysian voice teaching clinicians and medical researchers statistically sound machine-learning validation.
+
+### 98. Sin Liang Lee (`LeeSinLiang` — Deep Learning Architectures & Applied AI Technical Writer)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Deep Learning Engineer & From-Scratch Neural Architecture Educator`
+- **Where They Are Based:** Selangor, Malaysia
+- **Where to Follow (Platforms & Links):** [LinkedIn](https://www.linkedin.com/in/sin-liang-lee/) · [GitHub (`LeeSinLiang`)](https://github.com/LeeSinLiang) · [Web (`sinlianglee.com`)](https://sinlianglee.com/)
+- **What They Publish & Report About:** Authors code-first deep-learning walkthroughs implementing CNNs, attention transformers, and data-science pipelines from scratch.
+- **Why They Are Important / Top Voice:** Popular Selangor practitioner making foundational neural-network internals clear and reproducible for engineers.
+
+### 99. Hadyan Pratama (`hpratama` — Subsurface Geoscience & Energy Machine Learning Scientist)
+- **AI Worldview / Stance Camp:** `🧠 Neuro-Symbolic / World-Model Realist`
+- **Category / Role:** `Physics-Informed Subsurface & Seismic Machine Learning Geoscientist`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [GitHub (`hpratama`)](https://github.com/hpratama) · [Google Scholar](https://scholar.google.com/citations?user=WGx_gDQAAAAJ&hl=en) · [Web (`hpratama.github.io`)](https://hpratama.github.io/)
+- **What They Publish & Report About:** Combines reservoir geophysics, domain physics constraints, and machine learning for subsurface characterization and carbon-storage/energy modeling in Kuala Lumpur.
+- **Why They Are Important / Top Voice:** Exemplifies Malaysia's specialized energy-sector AI talent marrying physical geoscience equations with neural inference.
+
+### 100. Alex Tan Hong Pin (`alextanhongpin` — Distributed Systems Architecture & GenAI Patterns)
+- **AI Worldview / Stance Camp:** `🛠️ Pragmatic Builder & Educator`
+- **Category / Role:** `Open-Source Go/Python Systems Architect & Generative AI Builder`
+- **Where They Are Based:** Kuala Lumpur, Malaysia
+- **Where to Follow (Platforms & Links):** [GitHub (`alextanhongpin`)](https://github.com/alextanhongpin) · [Web (`alextanhongpin.github.io`)](http://alextanhongpin.github.io/)
+- **What They Publish & Report About:** Authors hundreds of clean-architecture repositories covering vector retrieval, RAG caching, resilient backend patterns, and generative AI engineering.
+- **Why They Are Important / Top Voice:** Widely followed Malaysian open-source software architect bringing production backend engineering discipline to GenAI systems.
