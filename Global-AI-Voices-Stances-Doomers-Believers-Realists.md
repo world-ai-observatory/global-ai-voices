@@ -1,21 +1,21 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`1792` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`1881` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`1792` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`1881` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`1792` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`1881` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
 | **`🚨 Doomer / X-Risk Hawk`** | **`33`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`71`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`254`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`275`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`231`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`928`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`77`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`273`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`292`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`245`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`961`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
@@ -63,7 +63,7 @@ Every one of the **`1792` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-believer"></a>
-## 🚀 AGI Believer / Scaling Maximalist (`71` Voices Across `28` Countries/Groups)
+## 🚀 AGI Believer / Scaling Maximalist (`77` Voices Across `29` Countries/Groups)
 
 > *Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration.*
 
@@ -80,6 +80,12 @@ Every one of the **`1792` curated AI voices** across all `53` country and Nomad 
 | [`CN`](Global-AI-Voices-China.md) | **Peng Zhihui (`稚晖君`) & AgiBot (`智元机器人` — `Lingxi` & `AgiBot World`)** | `Full-Stack Humanoid Hardware & Embodied VLA Dataset Pioneer` | Builds mass-manufactured humanoid robots (`Expedition` and `Lingxi X1`), open `AimRT` robotics middleware, and the million-trajectory `AgiBot World` Vision-Language-Action dataset. | [China](Global-AI-Voices-China.md) |
 | [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Dr. Jürgen Schmidhuber** | `LSTM & Modern Deep Learning Pioneer` | `LSTM` recurrent networks, meta-learning, artificial curiosity, and historical foundations of deep learning. | [Switzerland](Global-AI-Voices-Switzerland.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Ilya Sutskever (`Safe Superintelligence Inc. — SSI`)** | `Co-Inventor of AlexNet, Seq2Seq & SSI Founder` | Single-focus research into provably safe superintelligence with major Tel Aviv research lab. | [Israel](Global-AI-Voices-Israel.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Peng Xiao (`G42` — Group Chief Executive Officer)** | `Hyperscale AI Compute Grid & Enterprise AI Leader` | Gigawatt-scale AI compute grids, `Stargate UAE` supercomputing clusters, national intelligence clouds, and cross-border AI alliances. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Ahmed Yahia Al Idrissi (`MGX` — Managing Director & CEO)** | `Global AI Infrastructure & Semiconductor Investor` | Frontier AI compute financing, global data-center power infrastructure, AI semiconductor supply chains, and foundation-model capital deployment. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **`Khazna Data Centers` (`Hassan Alnaqbi`, Chief Executive Officer)** | `Gigawatt Hyperscale AI Data Center Infrastructure` | Liquid-cooled high-density AI data center clusters, clean-energy hyperscale compute campuses, and MENA digital backbone expansion. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Alex Kipman (`Analog` — Founder & CEO, Physical & Edge Intelligence)** | `Spatial Computing & Physical Intelligence Pioneer` | Physical intelligence, edge sensor-fusion computing, adaptive spatial interfaces, and ambient smart-city twins backed by `G42`. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Khalfan Belhoul (`Dubai Future Foundation` — Chief Executive Officer)** | `Foresight, Robotics & Generative AI Sandbox Leader` | Dubai's Universal Blueprint for Artificial Intelligence, `Dubai Future Labs` robotics R&D, and global foresight reports via `Dubai Future Forum`. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **`XPANCEO` (`Roman Axelrod` & `Dr. Valentyn S. Volkov`, CTO — AI Smart Contact Lenses)** | `Deep-Tech Nanophotonics & Wearable XR/AI Unicorn` | 2D materials, nanophotonics, neural biosensing, and ultra-compact spatial AI optics inside next-generation smart contact lenses. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
 | [`CA`](Global-AI-Voices-Canada.md) | **Prof. Richard S. Sutton (`University of Alberta` / `Amii` / `Keen`)** | `2024 Turing Laureate — Father of Reinforcement Learning` | Temporal-Difference (`TD`) learning, *The Bitter Lesson*, `Alberta Plan for AI` continual experiential `AI 4.0` learning. | [Canada](Global-AI-Voices-Canada.md) |
 | [`CA`](Global-AI-Voices-Canada.md) | **Sanctuary AI (`Geordie Rose` & `Suzanne Gildert`)** | `Dexterous Tactile Humanoid Robotics` | `Phoenix` hydraulic fine-motor tactile hands tackling the `AI 4.0` dexterous manipulation bottleneck. | [Canada](Global-AI-Voices-Canada.md) |
 | [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Honglak Lee (`LG AI Research` CSAI — Deep RL & Multimodal Representation)** | `Chief Scientist of AI at LG AI Research & Foundations of Deep Learning Pioneer` | Hierarchical feature representation learning, large-scale agentic reinforcement learning, and frontier reasoning scaling in `EXAONE` models. | [South Korea](Global-AI-Voices-South-Korea.md) |
@@ -144,11 +150,11 @@ Every one of the **`1792` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`254` Voices Across `40` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`273` Voices Across `41` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`129` of `254`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`135` of `273`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -167,6 +173,12 @@ Every one of the **`1792` curated AI voices** across all `53` country and Nomad 
 | [`EU27`](Global-AI-Voices-European-Union.md) | **CLAIRE (Confederation of Laboratories for AI Research in Europe — Holger Hoos)** | `Hybrid AI Research Network` | Human-centered & hybrid Neuro-Symbolic AI (`AI 3.0`), formal verification, and mission-driven European AI. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Prof. Amnon Shashua (`Mobileye` / `AI21 Labs` / `AAI`)** | `Autonomous Driving & Formal Safety (RSS) Pioneer` | **Responsibility-Sensitive Safety (`RSS` — mathematical symbolic safety envelope over neural ADAS vision!)**, `Jamba`, and `Artificial-intelligence Mentored` scientific reasoning (`AAI`). | [Israel](Global-AI-Voices-Israel.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Prof. Yoav Shoham & Ori Goshen (`AI21 Labs`)** | `Hybrid Jamba Mamba-Transformer & Reliable Agent Founders` | Pioneered production hybrid State-Space + Transformer open models (`Jamba` `256K` context) and `Maestro` constraint-validated enterprise execution. | [Israel](Global-AI-Voices-Israel.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Dr. Georges Aoude (`Derq` — Co-Founder & CEO, V2X & Traffic Safety Vision AI)** | `Edge Computer Vision & Connected Mobility Safety Founder` | Real-time edge computer vision, sensor fusion, and V2X behavioral prediction algorithms preventing intersection collisions for smart cities. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Prof. Sami Haddadin (`MBZUAI` — Vice President for Research & Professor of Robotics)** | `Tactile Embodied AI & Safe Human-Robot Interaction Pioneer` | Tactile robot intelligence, physical control theory, safe human-robot collision mechanics, and embodied world-model learning. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Prof. Ian Reid (`MBZUAI` — Department Chair of Computer Vision)** | `Visual SLAM, Spatial World Models & Robotic Vision Leader` | Real-time visual SLAM, 3D scene geometry, active robotic perception, and grounded spatial representations for embodied agents. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Prof. Kun Zhang (`MBZUAI` — Center for Integrative AI Director & Professor of ML)** | `Causal Discovery, Causal Representation & World-Model Pioneer` | Causal discovery from observational and non-stationary data, latent causal representation learning, and causal world models beyond correlation. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Prof. Jin Tian (`MBZUAI` — Professor of Machine Learning, Causal Reasoning)** | `Structural Causal Models & Probabilistic Graphical Theorist` | Causal effect identification, counterfactual inference, Bayesian networks, and causal abstractions of deep neural networks. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Prof. Mingming Gong (`MBZUAI` — Associate Professor of Machine Learning)** | `Causal Structure Learning & Domain Generalization Researcher` | Causal domain adaptation, out-of-distribution robustness, physics-informed generative modeling, and transferable representations. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
 | [`CA`](Global-AI-Voices-Canada.md) | **Graham Taylor (`University of Guelph` / `Vector`) & Pascal Poupart (`Waterloo`)** | `Time-Series, Engineering & Symbolic-RL Researchers` | Industrial time-series, spatio-temporal forecasting, and `Waterloo` co-op engineering pipelines. | [Canada](Global-AI-Voices-Canada.md) |
 | [`FI`](Global-AI-Voices-Finland.md) | **Prof. Aapo Hyvärinen (`University of Helsinki`)** | `ICA & Causal Discovery Pioneer` | Independent Component Analysis (`FastICA`), score matching (mathematical ancestor of diffusion models!), and nonlinear causal representation. | [Finland](Global-AI-Voices-Finland.md) |
 | [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Kwangkeun Yi (`Seoul National University` `ROPAS` — Abstract Interpretation & Formal Verification)** | `Pioneer of Static Program Analysis, Abstract Interpretation & Verified Software` | Sound static program analysis, abstract interpretation, mathematical verification of mission-critical C/system software, and data-driven static analyzers. | [South Korea](Global-AI-Voices-South-Korea.md) |
@@ -285,11 +297,11 @@ Every one of the **`1792` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`275` Voices Across `44` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`292` Voices Across `44` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`134` of `275`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`135` of `292`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -308,11 +320,12 @@ Every one of the **`1792` curated AI voices** across all `53` country and Nomad 
 | [`EU27`](Global-AI-Voices-European-Union.md) | **OpenEuroLLM Consortium (Jan Hajič & Peter Sarlin)** | `Open Multilingual Initiative` | Transparent, open-weight foundation models across all 24 official EU languages trained on EuroHPC. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
 | [`EU27`](Global-AI-Voices-European-Union.md) | **Maxime Labonne, PhD** | `Open-Weight LLM Author` | `LLM Course` (`45k+` stars), model merging, quantization, and local post-training. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Lightricks (`Zeev Farbman` — `LTX-Video` Open Weights)** | `Open-Source Real-Time Video AI Lab` | Released `LTX-Video` — real-time faster-than-playback open-weight DiT video generation. | [Israel](Global-AI-Voices-Israel.md) |
-| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Faisal Al Bannai (`ATRC` / `AI71`) & Dr. Najwa Aaraj (`TII`)** | `Sovereign Open-Weight Falcon Architects` | `Falcon` (`Falcon-40B/180B`, `Falcon-Mamba` SSM, `Falcon-3` compact laptop/CPU models!) under permissive open licenses. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
-| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Dr. Hakim Hacid (`TII` Chief Researcher AI)** | `Open Foundation & State-Space Model Leader` | `Falcon-Mamba-7B` (linear-memory non-Transformer SSM) and `RefinedWeb` clean dataset engineering. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
-| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Peng Xiao & G42 (`Core42` / `Inception` / `Khazna`)** | `Sovereign Cloud, Grid & Arabic AI Group` | `Jais` open Arabic LLMs (`Inception`), `Khazna` gigawatt data centers, and `Stargate UAE` clean-energy AI compute. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
-| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Dr. Ebtesam Almazrouei (`AIE3` / UN AI Advisory)** | `Emirati Sovereign AI Leader` | Executive Director / Acting Chief AI Researcher during original `Falcon` launches and Chair of UN `AI for Good` Impact Initiative. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
-| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Space42 (`Bayanat` + `Yahsat` — `Hasan Al Hosani`)** | `Geospatial Satellite & Autonomous Mobility AI` | Earth-observation SAR satellites + autonomous `TXAI` robo-taxi mapping in Abu Dhabi. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **H.E. Faisal Al Bannai (`Advanced Technology Research Council` & `AI71`)** | `Sovereign Open-Weight Falcon & R&D Architect` | Sovereign R&D strategy, permissive open-weight `Falcon` foundation models, and enterprise commercialization through `ATRC` and `AI71`. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Dr. Najwa Aaraj (`Technology Innovation Institute` — Chief Executive Officer)** | `Applied AI, Post-Quantum Cryptography & Sovereign R&D CEO` | Post-quantum cryptography, autonomous robotics, quantum computing, and scaling the open-weight `Falcon` foundation model family at `TII`. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Dr. Hakim Hacid (`Technology Innovation Institute` — Chief Researcher, AI & Digital Science)** | `Open Foundation & State-Space Model Leader` | `Falcon-Mamba-7B` state-space architectures, `Falcon-3` compact edge models, hybrid attention-SSM designs, and clean web dataset curation. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Prof. Eric Xing (`Mohamed bin Zayed University of Artificial Intelligence` — President)** | `Distributed ML Pioneer & AI University President` | Distributed machine learning systems, `LLM360` (`K2-65B` & `Amber`) fully transparent open-source LLMs, and AI-driven biological foundation models. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Prof. Timothy Baldwin (`MBZUAI` — Provost & Professor of NLP)** | `Multilingual NLP & Open Foundation Model Leader` | Co-development of `Jais` Arabic and `Nanda` Hindi open-weight LLMs, multilingual evaluation benchmarks, and factuality detection. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Dr. Ebtesam Almazrouei (`AIE3` & UN `AI for Good` Impact Initiative)** | `Emirati Sovereign AI Scientist & Multilateral Leader` | Sovereign open-weight foundation models, public-finance AI adoption in Abu Dhabi, and global AI governance for sustainable development. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
 | [`CA`](Global-AI-Voices-Canada.md) | **Aidan Gomez, Nick Frosst & Ivan Zhang (`Cohere`)** | `Enterprise Sovereign LLM Founders` | Co-author of *Attention Is All You Need* (`Gomez`); enterprise on-prem/VPC RAG (`Command`, `Embed`, `Rerank`) & `101`-language open `Aya`. | [Canada](Global-AI-Voices-Canada.md) |
 | [`CA`](Global-AI-Voices-Canada.md) | **Joelle Pineau, PhD (`McGill` / `Mila`)** | `Reproducible ML & Open Science Pioneer` | Instituted the NeurIPS ML Reproducibility Checklist, medical RL, and led Meta FAIR (`Llama` open-weight era). | [Canada](Global-AI-Voices-Canada.md) |
 | [`FI`](Global-AI-Voices-Finland.md) | **Peter Sarlin, PhD (`AMD Silo AI` / `PostScriptum`)** | `Nordic AI Founder & Compute Investor` | Open European foundation models (`Poro`, `Viking`, `OpenEuroLLM`) and enterprise applied AI. | [Finland](Global-AI-Voices-Finland.md) |
@@ -431,11 +444,11 @@ Every one of the **`1792` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`231` Voices Across `45` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`245` Voices Across `45` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`146` of `231`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`151` of `245`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -459,7 +472,12 @@ Every one of the **`1792` curated AI voices** across all `53` country and Nomad 
 | [`EU27`](Global-AI-Voices-European-Union.md) | **Robin Wauters (`Tech.eu`)** | `European Tech & AI Chronicler` | European AI funding rounds, M&A exits, deep-tech spinouts, and Brussels policy realities. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
 | [`EU27`](Global-AI-Voices-European-Union.md) | **Maria Sukhareva, PhD** | `Enterprise NLP & EU AI Act Critic` | Candid enterprise lessons on LLM hallucinations, EU AI Act realities, and deterministic NLP baselines. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Prof. Shai Shalev-Shwartz (`HUJI` / `Mobileye` CTO)** | `Statistical Learning Theory Giant` | Co-author of the classic *Understanding Machine Learning* textbook, online convex optimization, and formal autonomous vehicle safety. | [Israel](Global-AI-Voices-Israel.md) |
-| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **H.E. Omar Sultan Al Olama** | `World's First Minister of State for AI` | National AI adoption (`73.3%` global #1), civil-service AIupskilling, agile regulatory sandboxes, and global compute diplomacy. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **H.E. Omar Sultan Al Olama (UAE Minister of State for Artificial Intelligence)** | `World's First Minister of State for AI` | National AI adoption policy, civil-service generative AI upskilling, agile regulatory sandboxes, and global compute diplomacy. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **H.E. Younus Al Nasser (`Dubai Data & Statistics Establishment`, `Digital Dubai` — CEO)** | `Citywide Open Data & Ethical AI Toolkit Architect` | `Dubai Pulse` urban data lake, municipal AI ethics self-assessment toolkits, synthetic data governance, and smart-city interoperability. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Dr. Tuka Alhanai (`NYU Abu Dhabi` — Computer Engineering & UN Scientific Panel on AI)** | `Emirati Multimodal Health AI & Global Governance Scientist` | Speech and physiological biomarker machine learning, cognitive health diagnostics, and international scientific risk assessment of frontier AI. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Dr. Hoda Al Khzaimi (`NYU Abu Dhabi` — Center for Cyber Security & `EMARATSEC` Director)** | `Cryptanalysis, AI Hardware Security & Policy Researcher` | Cryptanalytic primitives, hardware/software security for autonomous and aerospace AI systems, and sovereign cyber-AI supply chain resilience. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **`AI Safety UAE` (`Wes Ezzeddine` & `Naiyarah Hussain` — Technical Alignment & Auditing)** | `National AI Alignment, Red-Teaming & Governance Community` | Frontier LLM red-teaming, technical AI alignment fellowships, ISO 42001 auditing practices, and systemic AI risk mitigation in the Gulf. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **`Abu Dhabi Centre for Intelligent Future` (`CIF` at `MBZUAI` — WEF `C4IR` Network)** | `AI Governance, Climate AI & Policy Think Tank` | Multilateral AI governance frameworks, energy-efficient AI sustainability policies, and World Economic Forum Fourth Industrial Revolution standards. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
 | [`CA`](Global-AI-Voices-Canada.md) | **Raquel Urtasun (`Waabi` / `University of Toronto`)** | `Physical-World Simulation & Autonomous Trucking Founder` | `Waabi World` closed-loop neural sensor simulator + interpretable safety-verified autonomous freight. | [Canada](Global-AI-Voices-Canada.md) |
 | [`CA`](Global-AI-Voices-Canada.md) | **Sasha Luccioni, PhD (`Hugging Face` Climate Lead)** | `AI Energy & Carbon Footprint Researcher` | Empirical watt-hour measurements per query (`CodeCarbon`, `AI Energy Score`), proving task-specific small models use `30x` less energy than giant LLMs! | [Canada](Global-AI-Voices-Canada.md) |
 | [`FI`](Global-AI-Voices-Finland.md) | **Prof. Teemu Roos (`University of Helsinki`)** | `Elements of AI Creator` | Public AI literacy (`Elements of AI` completed by `1.5M+` citizens globally) and trustworthy ML. | [Finland](Global-AI-Voices-Finland.md) |
@@ -589,11 +607,11 @@ Every one of the **`1792` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`928` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`961` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `928` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `961` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -609,8 +627,8 @@ Every one of the **`1792` curated AI voices** across all `53` country and Nomad 
 | [`EU27`](Global-AI-Voices-European-Union.md) | **Daniel van Strien (`Hugging Face`)** | `Open Datasets & Local VLM Librarian` | Small OCR/document vision models, `GLiNER` structured extraction tutorials, and open cultural datasets. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Prof. Yoav Goldberg (`Bar-Ilan University` & `AI2`)** | `NLP Scientist & Rigorous Critic` | Author of *Neural Network Methods in NLP*, syntactic probing, and sharp technical critiques of unverified LLM evaluation claims. | [Israel](Global-AI-Voices-Israel.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Omer Levy (`Tel Aviv University`) & Jonathan Berant (`TAU`)** | `Question Answering & Efficient Attention Pioneers` | `ALiBi` positional biases, semantic parsing over knowledge bases, and compositional reasoning benchmarks. | [Israel](Global-AI-Voices-Israel.md) |
-| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Prof. Eric Xing (`President, MBZUAI`)** | `Distributed ML & Dedicated AI University President` | World's first graduate-level research university dedicated 100% to AI (`MBZUAI`), `K2-65B` transparent open LLM, and `BioMap`. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
-| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **Prof. Timothy Baldwin (`MBZUAI` Provost)** | `NLP & Multilingual Evaluation Leader` | `Jais` & `Nanda` Hindi/Arabic open models, factuality detection, and former President of ACL. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **`Presight AI` (`Thomas Pramotedham`, Chief Executive Officer)** | `Public-Sector, Smart-City & Grid AI Analytics` | National energy grid optimization, emergency response analytics, enterprise GenAI suites, and smart-city platforms across MENA and Central Asia. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
+| [`AE`](Global-AI-Voices-United-Arab-Emirates.md) | **`AIQ` (`ADNOC` + `Presight` Energy AI — `Magzhan Kenesbai`)** | `Autonomous Energy & Industrial AI Platform` | `ENERGYai` autonomous agentic workflows for seismic reservoir modeling, predictive drilling maintenance, and industrial emissions monitoring. | [United Arab Emirates (UAE)](Global-AI-Voices-United-Arab-Emirates.md) |
 | [`CA`](Global-AI-Voices-Canada.md) | **Sara Hooker (`Cohere Labs`)** | `Open Multilingual & Compression Research Leader` | *The Hardware Lottery* essay, quantization side-effects, and leading `3,000+` global researchers in the open `Aya` project. | [Canada](Global-AI-Voices-Canada.md) |
 | [`CA`](Global-AI-Voices-Canada.md) | **Jim Keller & Tenstorrent** | `AI & RISC-V Silicon Legend` | Open-source `TT-Metalium` software stack, `Wormhole`/`Blackhole` RISC-V AI accelerators without CUDA lock-in. | [Canada](Global-AI-Voices-Canada.md) |
 | [`FI`](Global-AI-Voices-Finland.md) | **Prof. Samuel Kaski (`Aalto University` / `FCAI`)** | `Probabilistic & Collaborative AI Pioneer` | Bayesian user modeling, human-in-the-loop collaborative AI, and experimental design. | [Finland](Global-AI-Voices-Finland.md) |
