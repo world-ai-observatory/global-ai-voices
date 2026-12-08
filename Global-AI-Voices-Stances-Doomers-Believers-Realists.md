@@ -1,21 +1,21 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`4862` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`4952` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`4862` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`4952` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`4862` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`4952` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
 | **`🚨 Doomer / X-Risk Hawk`** | **`60`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`148`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`1011`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`699`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`600`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`2344`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`149`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`1039`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`708`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`606`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`2390`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
@@ -90,11 +90,11 @@ Every one of the **`4862` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-believer"></a>
-## 🚀 AGI Believer / Scaling Maximalist (`148` Voices Across `48` Countries/Groups)
+## 🚀 AGI Believer / Scaling Maximalist (`149` Voices Across `48` Countries/Groups)
 
 > *Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration.*
 
-> *Showing up to `6` flagship `believer` voices per country (`143` of `148`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `believer` voices per country (`144` of `149`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -233,7 +233,8 @@ Every one of the **`4862` curated AI voices** across all `53` country and Nomad 
 | [`PH`](Global-AI-Voices-Philippines.md) | **Abien Fred Agarap (`De La Salle University` — Deep Learning & `GRU-SVM`)** | `Highly Cited Deep Learning & Neural Architecture Researcher` | Authored foundational, widely cited papers on rectified linear units (`ReLU`), `GRU-SVM` hybrid neural classifiers, and deep learning for intrusion and healthcare detection. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Daniel Stanley Tan (`Asian Institute of Management` — Generative Vision & Deep Learning)** | `Generative Models, Image Synthesis & Computer Vision Scientist` | Publishes on generative image synthesis, self-supervised representation learning, and medical computer vision in top international venues. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Darwin Bautista (`UP Diliman` — `PARSeq` Permuted Autoregressive Scene Text Recognition)** | `Computer Vision & Scene-Text Transformer Researcher` | First-authored `PARSeq` (*ECCV*), one of the world's most widely adopted open-source scene text recognition (`OCR`) transformer architectures. | [Philippines](Global-AI-Voices-Philippines.md) |
-| [`CO`](Global-AI-Voices-Colombia.md) | **Prof. Fabio González (`UNAL — Universidad Nacional de Colombia`)** | `Multimodal Representation & Medical Imaging` | Multimodal histopathology + clinical text fusion and open Colombian computer science education. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Prof. Fabio Augusto González (`MindLab — Universidad Nacional de Colombia`)** | `Multimodal Representation & Medical Imaging` | Multimodal histopathology and clinical text fusion, radiomics, and open Colombian computer science education. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Freddy Vega (`Platzi` Co-Founder & CEO)** | `LatAm Tech & AI Education Leader` | AI literacy, software engineering education, and technology entrepreneurship for millions of Spanish-speaking learners. | [Colombia](Global-AI-Voices-Colombia.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Velents AI (`Mohamed Gaber` — Arabic Autonomous Enterprise Digital Workers)** | `Arabic-First Autonomous Enterprise AI Agents Platform` | Builds full-stack Arabic-native autonomous AI agents (`Agent.sa`) handling voice interviews, customer operations, and enterprise workflow execution. | [Egypt](Global-AI-Voices-Egypt.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Botit (Cairo Conversational AI Shopping & Local Commerce Agent)** | `Bilingual Egyptian Arabic/English AI Shopping Concierge` | Runs an automated conversational commerce agent understanding colloquial Egyptian Arabic, Franco-Arabic (Arabizi), and English consumer intent. | [Egypt](Global-AI-Voices-Egypt.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **InfiniLink (Cairo Optical Interconnect Silicon Chips for AI Data Centers)** | `Silicon Photonics & High-Speed AI Cluster Connectivity Semiconductor Startup` | Designs ultra-low-power optical transceiver integrated circuits (iPronics/SerDes/photonics) to break bandwidth bottlenecks inside hyperscale AI training clusters. | [Egypt](Global-AI-Voices-Egypt.md) |
@@ -245,11 +246,11 @@ Every one of the **`4862` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`1011` Voices Across `50` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`1039` Voices Across `51` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`293` of `1011`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`299` of `1039`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -528,6 +529,12 @@ Every one of the **`4862` curated AI voices** across all `53` country and Nomad 
 | [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Ethel Ong (`De La Salle University` — Commonsense Ontologies & `ORSEN`)** | `Knowledge Representation, Semantic Ontologies & Conversational AI Professor` | Combines commonsense knowledge graphs, semantic ontologies, and symbolic planning with NLP to power storytelling and mental-health dialogue agents (`ORSEN`). | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Proceso L. Fernandez Jr. (`Ateneo de Manila University` — Graph & Algorithmic AI)** | `Head of `Ateneo` Algorithms & Computing Applications Lab` | Researches graph-based link prediction, combinatorial optimization, heuristic search, and algorithmic machine learning at `Ateneo DISCS`. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Jan Michael C. Yap (`UP Diliman DCS` — Causal Inference & Biological Networks)** | `Causal Inference & Computational Systems Biology Professor` | Develops regression-based causal discovery algorithms and structured network inference models for genomics and biological systems. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **FLAG Research Lab (`Universidad de los Andes` — `Prof. Nicolás Cardozo`)** | `Formal Verification, Languages & AI Lab` | Formal verification of distributed systems, programming languages, theorem proving, and adaptive intelligent systems. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Prof. José Aguilar (`Universidad EAFIT`)** | `Semantic Web, Ontologies & Autonomous Systems` | Semantic Web ontologies, autonomous learning cycles, multi-agent systems, and metaheuristic optimization. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Prof. Henry Carrillo (`Pontificia Universidad Javeriana`)** | `Active SLAM, Robotics & Edge AI` | Robotics localization, active SLAM, reinforcement learning in robotics, computer vision, and edge analytics. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Prof. Andrés L. Medaglia (`COPA — Universidad de los Andes`)** | `Operations Research & Combinatorial Optimization` | Vehicle routing optimization, metaheuristics, scheduling algorithms, and decision analytics for logistics. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Prof. Luis Fernando Grisales-Noreña (`Universidad del Valle`)** | `Smart-Grid & Microgrid Optimization AI` | Metaheuristic optimization and intelligent control for electric power systems and renewable microgrids. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Prof. Juan Carlos Guzmán (`Universidad de los Andes`)** | `Healthcare AI & Fuzzy Control Systems` | Artificial intelligence in healthcare, fuzzy logic, and intelligent control systems. | [Colombia](Global-AI-Voices-Colombia.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Mendel.ai (`Dr. Karim Galil` — Clinical Reasoning & Neuro-Symbolic Oncology AI)** | `Clinical NLP, Hypercube Medical Reasoning & Real-World Evidence AI` | Combines clinical hypergraph reasoning with domain-grounded language models to eliminate hallucinations when extracting longitudinal oncology records. | [Egypt](Global-AI-Voices-Egypt.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Dr. Hesham Eraqi (Autonomous Driving AI Scientist — ex-`Valeo Cairo` & `AUC`)** | `Autonomous Driving Perception, Uncertainty Estimation & Safety-Critical ML Scientist` | Researches driver distraction detection, LiDAR/camera trajectory prediction, and reliable uncertainty-aware perception for autonomous vehicles. | [Egypt](Global-AI-Voices-Egypt.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Dr. Mohamed Omar (`TheOmarLab` — Interpretable Computational Oncology & Biomedical ML)** | `Physician-Scientist & Interpretable Cancer Machine Learning Lab Director` | Develops mechanistically interpretable machine learning (`k-top scoring pairs`), multi-omics cancer biomarker models, and open biomedical R/Python packages. | [Egypt](Global-AI-Voices-Egypt.md) |
@@ -550,11 +557,11 @@ Every one of the **`4862` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`699` Voices Across `51` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`708` Voices Across `52` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`294` of `699`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`300` of `708`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -834,6 +841,12 @@ Every one of the **`4862` curated AI voices** across all `53` country and Nomad 
 | [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Charibeth Ko Cheng (`De La Salle University CeLT` & `Senti AI`)** | `Head of `DLSU` Center for Language Technologies & Regional Filipino NLP Pioneer` | Leads research on Filipino speech recognition, regional Philippine language corpora, clinical/public-health text mining, and low-resource machine translation at `DLSU`. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Rachel Edita O. Roxas (`UP Los Baños` / `DLSU` — Philippine Computational Linguistics)** | `Foundational Pioneer of Philippine Computational Linguistics & Machine Translation` | Pioneered rule-based and statistical machine translation, morphological analyzers, and parallel speech/text corpora across Tagalog, Cebuano, Ilocano, and Hiligaynon. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Franz A. de Leon & DOST-ASTI (`ASTI-ALaM`, `DIMER` & `SkAI-Pinas`)** | `Director of `DOST-ASTI` & National Sovereign AI Infrastructure Lead` | Directs the Philippines' national `COARE` HPC facility, the `ASTI-ALaM` automated labeling and sovereign LLM effort, and the `DIMER` decentralized public AI model repository. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **David Cardozo (`Google Developer Expert — ML` & `Docker Captain`)** | `MLOps, JAX/Flax & Mechanistic Interpretability` | MLOps with Vertex AI and Kubeflow, JAX/Flax, containerization, and mechanistic interpretability of LLMs. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Adonai Vera (`TensorFlow Colombia` & `Voxel51`)** | `Computer Vision, VLMs & Edge AI GDE` | Computer vision, Vision-Language Models (VLMs), agentic AI, edge deployment, and open-source RAG tools. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Latam-GPT Colombia Academic Consortium (`Uniandes` & `Javeriana`)** | `Sovereign Open-Weight Latin American LLM` | Open-source Latin American LLM trained on regional legal, educational, and cultural corpora with Colombian university partners. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Prof. Raúl Ramos-Pollán (`Universidad de Antioquia`)** | `Remote-Sensing AI & Open Deep Learning Education` | Remote-sensing image classification, Earth observation deep learning, and open-access ML courses in Spanish. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Prof. Rubén Manrique (`Universidad de los Andes` — NLP & `Latam-GPT`)** | `Spanish NLP, Legal LLMs & Semantic Web` | Spanish NLP, Colombian legal LLM benchmarks, knowledge graphs, and Latam-GPT academic collaboration. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **John Arévalo (`Broad Institute` — Former `AI Fund Colombia`)** | `ML for Biology & Representation Learning` | Machine learning for cellular biology, biomedical imaging, and open scientific ML tools. | [Colombia](Global-AI-Voices-Colombia.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **WideBot AI (`Mohamed Nabil` — `Aqeel` Enterprise Arabic LLM)** | `Egyptian & Gulf Dialect Enterprise Generative AI Platform` | Develops the sovereign `Aqeel` Arabic LLM and dialect-aware conversational AI workflows serving government and banking institutions across MENA. | [Egypt](Global-AI-Voices-Egypt.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Maged Saeed & `ArbML` (`Masader` Open Arabic NLP & Speech Collective)** | `Open-Source Arabic NLP Datasets & Speech Tooling Maintainers` | Co-maintains `Masader` (cataloging 500+ open Arabic NLP datasets), `Klaam` speech recognition tools, and Arabic poetic/morphological libraries (`Qawafi`, `Bohour`). | [Egypt](Global-AI-Voices-Egypt.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Prof. Samhaa El-Beltagy (`Newgiza University` / `NileULex` & `AraVec`)** | `Pioneer of Egyptian Colloquial Arabic NLP, Dean of IT at NGU & Co-Founder of AIM Technologies` | Created `AraVec` Arabic word embeddings, `NileULex` Egyptian dialect sentiment lexicons, and precision agriculture leaf-disease edge vision (`NanoDiag`). | [Egypt](Global-AI-Voices-Egypt.md) |
@@ -856,11 +869,11 @@ Every one of the **`4862` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`600` Voices Across `52` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`606` Voices Across `53` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`294` of `600`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`300` of `606`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -1140,6 +1153,12 @@ Every one of the **`4862` curated AI voices** across all `53` country and Nomad 
 | [`PH`](Global-AI-Voices-Philippines.md) | **Atty. Edsel F. Tupaz (`Gorriceta` / `Tech For Good Institute` — AI Law & Data Governance)** | `Philippine AI Regulation, Privacy & Cybersecurity Law Authority` | Publishes comparative legal analyses on Philippine congressional AI bills, ASEAN AI governance frameworks, and `National Privacy Commission` automated-decision rules. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Peter Sy (`University of the Philippines` — AI Ethics & Institutional Governance)** | `UP Vice President for Digital Transformation & National AI Policy Adviser` | Co-authored the University of the Philippines Principles for Responsible and Trustworthy AI and advises national agencies on public-health ethics and digital accountability. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Ma. Regina Justina E. Estuar (`Ateneo ACCCR` & `FASSSTER` Epidemiological AI)** | `Public-Health Informatics, Disaster Analytics & Responsible AI Professor` | Led the `FASSSTER` disease-surveillance platform and researches health-data governance, social-media disaster mining, and responsible public-sector ML at `Ateneo`. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Prof. Juan David Gutiérrez (`Universidad de los Andes`)** | `Public-Sector Algorithmic Transparency & AI Law` | Algorithmic transparency in the public sector, AI in courts, GPAI governance, and UNESCO AI Rule of Law. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Armando Guio Español (`Berkman Klein Center` & `Colombia AI Policy`)** | `National AI Strategy & Regulatory Sandbox Architect` | National AI strategies, Colombia's AI Ethics Framework, and regulatory sandboxes for AI across Latin America. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Carolina Botero Cabrera (`Fundación Karisma`)** | `Digital Rights & AI Human-Rights Advocate` | Human rights in AI policy, data protection, text-and-data-mining copyright reform, and algorithmic accountability. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Fundación Karisma (`K-Lab Privacy & AI Accountability`)** | `Civil Society AI Oversight & Privacy Lab` | Public-interest audits of government automated decision-making, biometric surveillance, and AI ethics in Colombia. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **C4IR Colombia (`Centre for the Fourth Industrial Revolution`)** | `Public-Private AI Governance & GovTech Hub` | Agile AI governance pilots, smart-city AI deployment, and GovTech frameworks affiliated with the World Economic Forum. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Santiago García Arango (`AWS Solutions Architect`)** | `DevSecOps & Secure Agentic AI Architect` | DevSecOps, cloud security guardrails, and production agentic AI infrastructure with CDK and Terraform. | [Colombia](Global-AI-Voices-Colombia.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Dr. Golestan (Sally) Radwan (`MCIT National AI Strategy` & `UNEP`)** | `Architect of Egypt's National AI Strategy & UNEP Chief Digital Officer` | Led the design and execution of Egypt's first National AI Strategy at MCIT alongside OECD/UNESCO AI governance frameworks and environmental sustainability AI. | [Egypt](Global-AI-Voices-Egypt.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Cyshield (Cairo AI-Augmented Cyber Defense & Threat Intelligence Lab)** | `Cybersecurity, Digital Forensics & AI Anomaly Detection Firm` | Develops automated SOC threat-hunting analytics, telecom fraud/anomaly detection ML, and organizes major regional CTF security competitions. | [Egypt](Global-AI-Voices-Egypt.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **National Council for Artificial Intelligence (`NCAI Egypt` — `ai.gov.eg`)** | `National AI Governance, Ethics Charter & Strategy Coordinating Body` | Publishes Egypt's National AI Strategy (2025–2030), the Egyptian Charter for Responsible AI, and public-sector AI procurement guidelines. | [Egypt](Global-AI-Voices-Egypt.md) |
@@ -1162,11 +1181,11 @@ Every one of the **`4862` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`2344` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`2390` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `2344` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `2390` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -1269,7 +1288,7 @@ Every one of the **`4862` curated AI voices** across all `53` country and Nomad 
 | [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Christopher Monterola (`Aboitiz School of Innovation, Technology & Entrepreneurship — AIM`)** | `Complex Systems, Urban Mobility & Enterprise AI Pioneer` | Heads the `ACCeSs@AIM` supercomputing and data science laboratory, researching complex network physics, urban transit optimization, and co-authoring the Philippines' National AI Strategy Roadmap. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Elmer P. Dadios (`De La Salle University` — `NAST` Intelligent Systems & Robotics)** | `National Pioneer of Neural Networks, Fuzzy Control & Robotics` | Publishes extensively on neural network architectures, fuzzy logic controllers, smart agriculture vision, and intelligent robotics with over 600 scientific papers. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`CO`](Global-AI-Voices-Colombia.md) | **Prof. Pablo Arbeláez (`CinfonIA — Universidad de los Andes`)** | `Biomedical Vision & Segmentation Pioneer` | Co-author of `BSDS500` contour/region segmentation (`UC Berkeley` PhD/postdoc with Jitendra Malik) and surgical/pathology AI. | [Colombia](Global-AI-Voices-Colombia.md) |
-| [`CO`](Global-AI-Voices-Colombia.md) | **Simón Borrero & Sebastián Mejía (`Rappi` & `Tako`)** | `Real-Time Dispatch & Administrative Automation Founders` | Real-time spatial routing across 9 LatAm nations (`Rappi`) and automated Latin American payroll/compliance agents (`Tako`). | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`CO`](Global-AI-Voices-Colombia.md) | **Simón Borrero (`Rappi`)** | `Real-Time Dispatch & Logistics AI Founder` | Real-time spatial routing, demand forecasting, and logistics optimization across nine Latin American nations at Rappi. | [Colombia](Global-AI-Voices-Colombia.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Prof. Marwan Torki (`Alexandria University` Computer & Systems Engineering)** | `Computer Vision, Arabic OCR & Deep Learning Professor` | Publishes research on medical image reconstruction, historical Arabic manuscript OCR, multimodal deep learning, and mentors ACPC/ICPC finalists. | [Egypt](Global-AI-Voices-Egypt.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Intella (`Nour Taher` & `Omar Mansour` — `Ziila` Dialectal Arabic Speech AI)** | `Ultra-Accurate Arabic Dialect Speech-to-Text & Voice Intelligence` | Builds enterprise Arabic ASR and voice analytics (`Ziila`) outperforming global hyperscaler models across 25+ Egyptian, Levantine, North African, and Gulf dialects. | [Egypt](Global-AI-Voices-Egypt.md) |
 | [`KE`](Global-AI-Voices-Kenya.md) | **Prof. Ciira wa Maina (`DSAIL — Dedan Kimathi University of Technology`)** | `Bioacoustic, Edge IoT & Conservation AI Pioneer` | Solar-powered Raspberry Pi edge acoustic sensors, wildlife conservation ML, hydrological telemetry, and low-resource speech processing in rural Kenya. | [Kenya](Global-AI-Voices-Kenya.md) |
