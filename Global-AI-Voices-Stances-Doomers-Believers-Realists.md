@@ -1,26 +1,26 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`4249` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`4331` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`4249` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`4331` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`4249` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`4331` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
-| **`🚨 Doomer / X-Risk Hawk`** | **`57`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`135`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`819`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`622`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`538`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`2078`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🚨 Doomer / X-Risk Hawk`** | **`59`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`144`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`853`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`631`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`549`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`2095`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
 <a id="camp-doomer"></a>
-## 🚨 Doomer / X-Risk Hawk (`57` Voices Across `31` Countries/Groups)
+## 🚨 Doomer / X-Risk Hawk (`59` Voices Across `31` Countries/Groups)
 
 > *Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps.*
 
@@ -59,8 +59,10 @@ Every one of the **`4249` curated AI voices** across all `53` country and Nomad 
 | [`AU`](Global-AI-Voices-Australia.md) | **AI Safety ANZ (Australian & New Zealand Technical AI Safety Network)** | `Regional Technical Alignment, Evaluations & Governance Research Hub` | Coordinates technical AI alignment fellowships, frontier model evaluation workshops, and governance research across Australian and New Zealand universities. | [Australia](Global-AI-Voices-Australia.md) |
 | [`FR`](Global-AI-Voices-France.md) | **Charbel-Raphaël Segerie & `CeSIA` (`Centre pour la Sécurité de l'IA`)** | `Director, French Center for AI Safety` | Catastrophic and existential AI risks, deceptive alignment evaluations, ENS Ulm AI safety courses, and EU Code of Practice frontier red lines. | [France](Global-AI-Voices-France.md) |
 | [`FR`](Global-AI-Voices-France.md) | **ML4Good (`AI Safety Bootcamps`)** | `European AI Safety Technical Upskilling Initiative` | Intensive technical bootcamps in mechanistic interpretability, alignment, and catastrophic AI risk mitigation. | [France](Global-AI-Voices-France.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Stuart Russell (`Human Compatible` / UK Reith Lecturer)** | `Foundational AI Textbook Author & Existential-Risk Voice` | *Artificial Intelligence: A Modern Approach*, *Human Compatible*, provably beneficial AI, and existential loss-of-control warnings from fixed-objective AGI. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Connor Leahy (`Conjecture`)** | `Existential-Risk Campaigner & Conjecture CEO` | High-`P(doom)` existential risk warnings, international frontier compute caps, bounded cognitive emulation, and UK/EU parliamentary safety briefings. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Stuart Russell (`Human Compatible` / UK Reith Lecturer)** | `Foundational AI Textbook Author & Existential-Risk Voice` | Artificial Intelligence: A Modern Approach, Human Compatible, provably beneficial AI, and existential loss-of-control warnings. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Connor Leahy (`Conjecture`)** | `CEO, Conjecture & Existential-Risk Campaigner` | High-P(doom) existential risk warnings, international frontier compute caps, bounded cognitive emulation, and parliamentary briefings. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Dr. Toby Ord (`University of Oxford` — Author of *The Precipice*)** | `Senior Research Fellow & Existential-Risk Philosopher` | Existential risk from unaligned artificial intelligence, global catastrophic risk governance, and longtermist ethics. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Nick Bostrom (`Macrostrategy Research Initiative` / Author of *Superintelligence*)** | `Philosopher & Foundational AI X-Risk Theorist` | Superintelligence control problems, instrumental convergence, orthogonality thesis, and post-AGI civilization. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
 | [`EE`](Global-AI-Voices-Estonia.md) | **Jaan Tallinn (`Metaplanet`, `CSER` & `Future of Life Institute`)** | `Skype Co-Founder & Global AI Existential Safety Philanthropist` | Existential AI alignment risk, frontier governance, and early-stage investments in DeepMind, Anthropic, Cambridge CSER, and the Future of Life Institute. | [Estonia](Global-AI-Voices-Estonia.md) |
 | [`EE`](Global-AI-Voices-Estonia.md) | **Roland Pihlakas (`Independent AI Safety & Alignment Architect`)** | `Independent AI Safety & Multi-Objective Alignment Researcher` | AI safety gridworlds, multi-objective alignment, bounded agency, self-preservation hazards, and safe interruptibility benchmarks. | [Estonia](Global-AI-Voices-Estonia.md) |
 | [`AT`](Global-AI-Voices-Austria.md) | **Philip Popien (`DeepVoltaire`)** | `Staff ML Engineer & Effective Altruism AI Safety Voice` | Computer vision production systems, machine learning engineering, and Effective Altruism / AI existential risk perspectives. | [Austria](Global-AI-Voices-Austria.md) |
@@ -87,9 +89,11 @@ Every one of the **`4249` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-believer"></a>
-## 🚀 AGI Believer / Scaling Maximalist (`135` Voices Across `45` Countries/Groups)
+## 🚀 AGI Believer / Scaling Maximalist (`144` Voices Across `45` Countries/Groups)
 
 > *Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration.*
+
+> *Showing up to `6` flagship `believer` voices per country (`139` of `144`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -155,8 +159,12 @@ Every one of the **`4249` curated AI voices** across all `53` country and Nomad 
 | [`AU`](Global-AI-Voices-Australia.md) | **Dr. Tom Oxley (`Synchron` — Melbourne-Born Endovascular Brain-Computer Interface)** | `Neurologist & CEO Decoding Motor Intent via Minimally Invasive BCI AI` | Invented the Stentrode endovascular neural interface at the University of Melbourne, pairing blood-vessel neuro-sensors with neural decoding and generative AI. | [Australia](Global-AI-Voices-Australia.md) |
 | [`FR`](Global-AI-Voices-France.md) | **Laurent Sifre (`H Company`)** | `Co-Founder & Scientific Council Lead, H Company` | Action-oriented foundation models, autonomous computer-use agents, and reinforcement learning heritage (`AlphaGo`, `AlphaFold`). | [France](Global-AI-Voices-France.md) |
 | [`FR`](Global-AI-Voices-France.md) | **Charles Kantor (`H Company`)** | `Co-Founder, H Company` | Autonomous multi-step AI agents, frontier foundation models, and European deep-tech entrepreneurship. | [France](Global-AI-Voices-France.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Sir Demis Hassabis** | `Nobel Laureate / CEO Google DeepMind` | `AlphaFold`, `AlphaGeometry` neuro-symbolic math, `Gemini`, and scientific discovery. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Shane Legg** | `Chief AGI Scientist, Google DeepMind` | Formal definitions of machine intelligence, AGI timelines, and frontier evaluation safety. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Sir Demis Hassabis (`Google DeepMind` & `Isomorphic Labs`)** | `Nobel Laureate / Co-Founder & CEO, Google DeepMind` | AlphaFold protein structure prediction, AlphaGeometry neuro-symbolic math, Gemini multimodal models, and AI for scientific discovery. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Shane Legg (`Google DeepMind`)** | `Co-Founder & Chief AGI Scientist, Google DeepMind` | Formal definitions of universal machine intelligence, AGI timelines, and frontier evaluation safety. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Mustafa Suleyman (`Microsoft AI` / Co-Founder of `DeepMind`)** | `CEO of Microsoft AI & DeepMind Co-Founder` | Personal AI companions, AI containment (The Coming Wave), and consumer-scale foundation model deployment. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Max Jaderberg (`Isomorphic Labs`)** | `President & Ex-Chief AI Officer, Isomorphic Labs` | AI-driven drug design, AlphaFold 3 molecular modeling, and generative digital biology. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Isomorphic Labs (`Digital Biology AI`)** | `AI-First Drug Discovery Lab (Alphabet)` | AlphaFold 3, rational drug design with foundation models, and computational structural biology. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Oriol Vinyals (`Google DeepMind`)** | `VP of Research & Gemini Co-Lead, Google DeepMind` | Sequence-to-sequence learning, knowledge distillation, AlphaStar, and frontier multimodal Gemini models. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
 | [`EE`](Global-AI-Voices-Estonia.md) | **Taavet Hinrikus (`Plural` Co-Founder & `Wise` Co-Founder)** | `Unicorn Co-Founder & European Frontier AI Venture Partner` | Scaling European frontier AI models, autonomous defense systems, biotech foundation models, and high-conviction deep-tech company building. | [Estonia](Global-AI-Voices-Estonia.md) |
 | [`EE`](Global-AI-Voices-Estonia.md) | **Mait Müntel, PhD (`Lingvist` Co-Founder & CEO)** | `CERN Higgs-Boson Physicist & Cognitive AI Learning Founder` | Statistical corpus analysis, mathematical memory-decay modeling, and adaptive machine learning algorithms that accelerate human language mastery. | [Estonia](Global-AI-Voices-Estonia.md) |
 | [`EE`](Global-AI-Voices-Estonia.md) | **Taavi Madiberk (`Skeleton Technologies` Co-Founder & CEO)** | `AI Data-Center Power Infrastructure & Materials Deep-Tech Founder` | Curved-graphene supercapacitors smoothing massive millisecond GPU power spikes inside hyperscale AI training data centers and defense systems. | [Estonia](Global-AI-Voices-Estonia.md) |
@@ -232,11 +240,11 @@ Every one of the **`4249` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`819` Voices Across `49` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`853` Voices Across `49` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`258` of `819`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`262` of `853`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -347,8 +355,12 @@ Every one of the **`4249` curated AI voices** across all `53` country and Nomad 
 | [`FR`](Global-AI-Voices-France.md) | **Stanislas Polu (`Dust` — `dust.tt`)** | `Co-Founder & CTO, Enterprise Agent Platform` | Formal theorem proving (`Lean` at OpenAI) and open-source enterprise knowledge agents (`Dust`). | [France](Global-AI-Voices-France.md) |
 | [`FR`](Global-AI-Voices-France.md) | **Rémi Louf (`dottxt` — `Outlines`)** | `Co-Founder, Structured & Deterministic Generation` | `Outlines` finite-state machine constrained JSON, regex, and grammar decoding guaranteeing valid symbolic structure from LLMs. | [France](Global-AI-Voices-France.md) |
 | [`FR`](Global-AI-Voices-France.md) | **François Chollet (`Keras` / `ARC Prize`)** | `Creator of Keras & Generalization Benchmark Architect` | Program synthesis, test-time adaptation, `ARC-AGI` fluid intelligence benchmarks, and why pure LLM memorization is not AGI. | [France](Global-AI-Voices-France.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Michael Bronstein** | `Geometric Deep Learning Pioneer` | Graph Neural Networks (`GNNs`), Geometric Deep Learning, molecular/protein design, and mathematical structure in ML. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Marta Kwiatkowska** | `Formal Verification of Neural Systems` | Probabilistic model checking (`PRISM`) and mathematical safety verification for autonomous & neural-symbolic systems. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Michael Bronstein (`University of Oxford` / `AITHYRA`)** | `DeepMind Professor of AI & Geometric Deep Learning Pioneer` | Graph Neural Networks (GNNs), Geometric Deep Learning, molecular and protein design, and mathematical structure in ML. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Marta Kwiatkowska (`University of Oxford`)** | `Professor of Computing Systems & Formal Verification Pioneer` | Probabilistic model checking (PRISM) and mathematical safety verification for autonomous and neural-symbolic systems. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Zoubin Ghahramani (`University of Cambridge` / `Google DeepMind`)** | `VP of Research, Google DeepMind & Professor of Information Engineering` | Probabilistic machine learning, Bayesian nonparametrics, Gaussian processes, and foundation model research. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Christopher M. Bishop (`Microsoft Research AI for Science` / `Edinburgh`)** | `Microsoft Technical Fellow & Director, MSR AI for Science` | Pattern Recognition and Machine Learning, Deep Learning Foundations, and AI for scientific discovery. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Philip H. S. Torr (`University of Oxford` — `Torr Vision Group`)** | `Professor of Engineering Science & Computer Vision Pioneer` | Computer vision, adversarial robustness, multimodal reasoning, and AI safety for visual perception. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Andrew Zisserman (`University of Oxford` — `Visual Geometry Group`)** | `Professor of Computer Vision Engineering` | Visual Geometry Group (VGG) architectures, self-supervised video understanding, and 3D computer vision. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
 | [`IE`](Global-AI-Voices-Ireland.md) | **Luca Longo, PhD (`xAI Conference` Founder — Cork / Dublin)** | `World Conference on Explainable AI Chair` | Defeasible argumentation + Explainable AI (`AI 3.0` formal reasoning) and chairing the global `xAI` conference. | [Ireland](Global-AI-Voices-Ireland.md) |
 | [`EE`](Global-AI-Voices-Estonia.md) | **Kaspar Korjus (`Pactum AI` Co-Founder & Former e-Residency Director)** | `Autonomous Negotiation AI Co-Founder & Chief Commercial Architect` | Constrained game-theoretic and symbolic negotiation agents autonomously executing enterprise supplier contracts for Fortune 500 procurement teams. | [Estonia](Global-AI-Voices-Estonia.md) |
 | [`EE`](Global-AI-Voices-Estonia.md) | **Martin Rand (`Pactum AI` Co-Founder & CEO)** | `Enterprise Autonomous Negotiation CEO` | Scaling autonomous enterprise negotiation agents with verifiable Pareto-optimal commercial guardrails across Walmart, Maersk, and global supply chains. | [Estonia](Global-AI-Voices-Estonia.md) |
@@ -502,11 +514,11 @@ Every one of the **`4249` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`622` Voices Across `50` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`631` Voices Across `50` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`262` of `622`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`266` of `631`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -618,8 +630,12 @@ Every one of the **`4249` curated AI voices** across all `53` country and Nomad 
 | [`FR`](Global-AI-Voices-France.md) | **Kyutai (`Patrick Pérez`, `Édouard Grave`, `Neil Zeghidour`)** | `Non-Profit Open-Science AI Research Lab` | Real-time full-duplex speech-to-speech (`Moshi`), `Hibiki` simultaneous translation, and 100% open weights and code. | [France](Global-AI-Voices-France.md) |
 | [`FR`](Global-AI-Voices-France.md) | **Alexandre Défossez (`Gradium` / `Kyutai`)** | `Co-Founder & Chief Science Officer, Gradium` | Neural audio codecs (`EnCodec`, `Mimi`), full-duplex voice models (`Moshi`), and ultra-low-latency audio AI. | [France](Global-AI-Voices-France.md) |
 | [`FR`](Global-AI-Voices-France.md) | **Loubna Ben Allal (`Hugging Face` — `SmolLM`)** | `Research Engineer, On-Device Small Language Models` | `SmolLM2` (`135M–1.7B`) on-device models, `StarCoder`, and open pretraining dataset curation (`Cosmopedia`, `FineWeb-Edu`). | [France](Global-AI-Voices-France.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Nathan Benaich (`State of AI Report` / `Air Street Capital`)** | `AI Investor / Benchmark Author` | Annual *State of AI Report* (`200+` technical slides), sovereign compute geopolitics, bio-AI, and defense tech. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Josh Payne & Nscale** | `Sovereign AI Cloud Founder / Company` | Vertically integrated green European/UK GPU cloud infrastructure (`€1.7B+` buildout). | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Nathan Benaich (`State of AI Report` / `Air Street Capital`)** | `AI Investor & Annual Benchmark Author` | Annual State of AI Report (200+ technical slides), sovereign compute geopolitics, bio-AI, and defense tech. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Josh Payne & Nscale (`Sovereign AI Cloud`)** | `Sovereign AI Cloud Founder & Infrastructure Company` | Vertically integrated green European and UK GPU cloud infrastructure and sovereign AI compute buildout. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **The Alan Turing Institute (`UK National Institute for Data Science & AI`)** | `National Institute for Data Science & Artificial Intelligence` | Sovereign AI research, public-sector AI assurance, open-source data science tools, and national AI strategy. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **i.AI (`UK Government Incubator for AI`)** | `Public-Sector Open-Source AI Engineering Team` | Open-source public-sector AI tools (Redbox, Consult, Parlex) and transparent government LLM deployments. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Stability AI (`Open-Weight Generative AI`)** | `Open-Weight Multimodal Generative AI Lab` | Stable Diffusion open-weight image, video, audio, and 3D generative foundation models. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Daniel van Strien (`Hugging Face`)** | `Machine Learning Librarian, Hugging Face` | Open datasets, document AI, vision-language models, and dataset curation standards on Hugging Face. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
 | [`EE`](Global-AI-Voices-Estonia.md) | **Sten Tamkivi (`Plural` Partner)** | `Founder-Turned-Deep-Tech & Sovereign AI Investor` | European technological sovereignty, frontier AI infrastructure, defense deep tech, and Estonia's national AI Leap educational initiative. | [Estonia](Global-AI-Voices-Estonia.md) |
 | [`EE`](Global-AI-Voices-Estonia.md) | **Bürokratt (`Information System Authority — RIA` Open Government AI)** | `Open-Source National Interoperable Public-Service AI Network` | 100% open-source microservices, RAG pipelines, Estonian speech interfaces, and conversational routing across Estonian ministries and state portals. | [Estonia](Global-AI-Voices-Estonia.md) |
 | [`EE`](Global-AI-Voices-Estonia.md) | **Prof. Mark Fišel (`University of Tartu` — Chair of Natural Language Processing)** | `Professor of Natural Language Processing & Finno-Ugric LLM Leader` | Neural machine translation (Neurotõlge), low-resource Finno-Ugric speech synthesis, and continued pre-training of open LLMs for Estonian. | [Estonia](Global-AI-Voices-Estonia.md) |
@@ -776,11 +792,11 @@ Every one of the **`4249` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`538` Voices Across `52` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`549` Voices Across `52` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`273` of `538`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`275` of `549`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -892,10 +908,12 @@ Every one of the **`4249` curated AI voices** across all `53` country and Nomad 
 | [`FR`](Global-AI-Voices-France.md) | **Laurence Devillers (`CNRS` / `Sorbonne Université`)** | `Professor of AI Ethics & Affective Robotics` | Affective computing, human-robot interaction, emotional manipulation by conversational AI, and national AI ethics governance. | [France](Global-AI-Voices-France.md) |
 | [`FR`](Global-AI-Voices-France.md) | **Raja Chatila (`CNRS` / `Sorbonne Université`)** | `Emeritus Professor of Robotics & AI Ethics` | Autonomous robotics, SLAM, trustworthy AI governance, and IEEE/EU ethical standards for autonomous systems. | [France](Global-AI-Voices-France.md) |
 | [`FR`](Global-AI-Voices-France.md) | **Lucas Dixon (`ENS - PSL` / `Google Research Paris`)** | `AI Safety, Automated Reasoning & Toxicity Evaluation Scientist` | Content moderation ML (`Perspective API`), formal theorem proving, and safe human-AI conversation systems. | [France](Global-AI-Voices-France.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Hannah Fry** | `Mathematician / Public AI Broadcaster` | Algorithmic accountability (*Hello World*), mathematical literacy, and BBC/Bloomberg deep dives into AI systems. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Neil Lawrence** | `Machine Learning Systems Professor` | Gaussian processes, data readiness, *The Atomic Human*, and African/global ML capacity (`Deep Learning Indaba` supporter). | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Matt Clifford (`Entrepreneur First` / `ARIA`)** | `AI Policy & Venture Builder (Entrepreneur First)` | UK AI Opportunities Action Plan, sovereign `Isambard-AI` compute zones, and European founder talent investing (`EF`). | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Ed Newton-Rex (`Fairly Trained`)** | `AI Copyright & Audio Pioneer` | Generative music (`Jukedeck`), creator licensing ethics, and training-data copyright standards. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Hannah Fry (`University of Cambridge`)** | `Mathematician & Public AI Broadcaster` | Algorithmic accountability (Hello World), mathematical literacy, and BBC/Bloomberg deep dives into AI systems. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Prof. Neil Lawrence (`University of Cambridge`)** | `DeepMind Professor of Machine Learning` | Gaussian processes, data readiness, The Atomic Human, and global ML capacity building. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Matt Clifford (`Entrepreneur First` / `ARIA`)** | `AI Policy Architect & Venture Builder` | UK AI Opportunities Action Plan, sovereign Isambard-AI compute zones, and European founder talent investing. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Ed Newton-Rex (`Fairly Trained`)** | `Founder, Fairly Trained & AI Copyright Advocate` | Generative music (Jukedeck), creator licensing ethics, and training-data copyright standards. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Ian Hogarth (`UK AI Safety Institute` / `Plural`)** | `Inaugural Chair, UK AI Safety Institute & State of AI Co-Author` | Frontier AI safety evaluations, national AI governance, AI nationalism, and deep-tech venture investing. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **UK AI Security Institute (`UK AISI`)** | `National Frontier AI Safety & Evaluation Institute` | Open-source frontier model safety evaluations (Inspect), bio/cyber capability testing, and international safety standards. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
 | [`IE`](Global-AI-Voices-Ireland.md) | **Prof. Barry O'Sullivan (`UCC` / `Insight`)** | `Constraint Programming & EU AI Policy Pioneer` | Constraint satisfaction/optimization (`AI 3.0` symbolic roots) and Vice-Chair of the original EU High-Level Expert Group on AI. | [Ireland](Global-AI-Voices-Ireland.md) |
 | [`IE`](Global-AI-Voices-Ireland.md) | **Dr. Abeba Birhane (`Trinity College Dublin` — `AI Accountability Lab`)** | `Dataset Audit & Accountability Scientist` | Empirical audits of multimodal web-scraped datasets (`LAION`/`ImageNet` flaws) and relational AI ethics. | [Ireland](Global-AI-Voices-Ireland.md) |
 | [`IE`](Global-AI-Voices-Ireland.md) | **Tines (`Eoin Hinchy` & `Thomas Kinsella`)** | `Deterministic Security & Agent Orchestration Unicorn` | Mission-critical security & enterprise workflow automation combining strict deterministic steps with controlled AI actions. | [Ireland](Global-AI-Voices-Ireland.md) |
@@ -1061,11 +1079,11 @@ Every one of the **`4249` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`2078` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`2095` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `2078` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `2095` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -1109,8 +1127,8 @@ Every one of the **`4249` curated AI voices** across all `53` country and Nomad 
 | [`AU`](Global-AI-Voices-Australia.md) | **Australian Institute for Machine Learning (`AIML — Adelaide University`)** | `Australia's Flagship Academic Machine Learning & 3D Vision Institute` | Conducts foundational and applied research across 3D geometric computer vision, visual question answering, robotic perception, medical AI, and sentient satellites. | [Australia](Global-AI-Voices-Australia.md) |
 | [`FR`](Global-AI-Voices-France.md) | **Gaël Varoquaux (`scikit-learn` / `Probabl`)** | `Classical & Tabular ML Pioneer` | `scikit-learn`, tabular machine learning (`skrub`), and frugal enterprise AI versus wasteful LLM overuse. | [France](Global-AI-Voices-France.md) |
 | [`FR`](Global-AI-Voices-France.md) | **Olivier Grisel (`Probabl` / `scikit-learn`)** | `Core `scikit-learn` Maintainer & ML Engineer` | `scikit-learn` internals, statistical machine learning, Python numerical computing, and open-source ML tooling. | [France](Global-AI-Voices-France.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Alex Kendall & Wayve** | `Embodied Physical AI Founder / Unicorn` | `AV2.0` mapless end-to-end embodied driving models (`LINGO` vision-language-action explainability). | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
-| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Victor Riparbelli & Synthesia** | `Enterprise AI Video Founder / Unicorn` | Enterprise multilingual AI video avatars, ethical synthetic-media watermarking, and B2B AI SaaS scaling. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Alex Kendall (`Wayve`)** | `Co-Founder & CEO, Embodied Physical AI Unicorn` | AV2.0 mapless end-to-end embodied driving models, GAIA world models, and LINGO vision-language-action explainability. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
+| [`UK`](Global-AI-Voices-United-Kingdom.md) | **Wayve (`Embodied AI`)** | `Embodied Physical AI & Autonomous Driving Lab` | End-to-end foundation models for embodied driving, generative world simulation, and automotive fleet deployment. | [United Kingdom](Global-AI-Voices-United-Kingdom.md) |
 | [`IE`](Global-AI-Voices-Ireland.md) | **Prof. John D. Kelleher (`ADAPT Centre` / `TCD`)** | `NLP & ML Author / Lab Director` | Author of *MIT Press* textbooks on Deep Learning & Data Science; Director of Ireland's flagship `ADAPT` SFI Centre. | [Ireland](Global-AI-Voices-Ireland.md) |
 | [`IE`](Global-AI-Voices-Ireland.md) | **Dr. Patricia Scanlon** | `Ireland's First National AI Ambassador / SoapBox Founder` | Child speech recognition (`SoapBox Labs`), zero-bias edge audio, and national Irish SME/public AI literacy. | [Ireland](Global-AI-Voices-Ireland.md) |
 | [`EE`](Global-AI-Voices-Estonia.md) | **Taivo Pungas (`Pactum AI` CIO & `taivo.ai`)** | `Chief Intelligence Officer & Estonian Technical AI Essayist` | Production agentic engineering, LLM evaluation, data science leadership, and deep technical essays on AI systems at taivo.ai. | [Estonia](Global-AI-Voices-Estonia.md) |
