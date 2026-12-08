@@ -1,21 +1,21 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`3458` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`3545` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`3458` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`3545` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`3458` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`3545` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
 | **`🚨 Doomer / X-Risk Hawk`** | **`53`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`121`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`640`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`501`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`436`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`1707`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`122`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`664`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`511`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`455`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`1740`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
@@ -83,7 +83,7 @@ Every one of the **`3458` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-believer"></a>
-## 🚀 AGI Believer / Scaling Maximalist (`121` Voices Across `40` Countries/Groups)
+## 🚀 AGI Believer / Scaling Maximalist (`122` Voices Across `40` Countries/Groups)
 
 > *Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration.*
 
@@ -169,7 +169,8 @@ Every one of the **`3458` curated AI voices** across all `53` country and Nomad 
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Dr. Tom White (`Victoria University of Wellington` — Latent Space Generative Models & Perception Engines)** | `Computational Design Senior Lecturer & Generative Representation Pioneer` | Latent-space vector arithmetic (*Sampling Generative Networks*), visual classifier perception engines, and creative generative AI tooling. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Prof. Mark Billinghurst (`Empathic Computing Lab — University of Auckland`)** | `Director of Empathic Computing Lab & Multimodal AR/AI Pioneer` | Emotion-sensing wearable AR glasses, gaze-and-EEG physiological ML, and collaborative spatial AI copilots (`ARToolKit` co-creator). | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`CZ`](Global-AI-Voices-Czechia.md) | **Marek Rosa (`GoodAI`)** | `Continual Learning & Agentic Games Researcher/Founder` | Long-term episodic memory benchmarks (`LTM Benchmark`), continual learning, and general-purpose AI agents in games. | [Czechia](Global-AI-Voices-Czechia.md) |
-| [`IT`](Global-AI-Voices-Italy.md) | **Oversonic Robotics (`Fabio Puglia`)** | `Industrial Cognitive Humanoid Robotics` | `RoBee` EN-certified cognitive humanoid robot deployed on Italian manufacturing & hospital floors. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Oversonic Robotics (`Fabio Puglia` — `RoBee`)** | `Industrial Cognitive Humanoid Robotics` | RoBee EN-certified cognitive humanoid robot deployed on Italian manufacturing and hospital floors. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Ivan Fioravanti (`CoreView` Founder & AI Technology Advisor)** | `Tech Founder, Investor & AI Builder` | Enterprise AI adoption, local/cloud LLM benchmarks, Kubernetes AI stacks, and Italian startup investing. | [Italy](Global-AI-Voices-Italy.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Wing K. Lee (`YTL Communications` CEO — Sovereign NVIDIA AI Cloud & AI-First Telco Infrastructure)** | `Sovereign GPU Supercomputing & AI-Native 5G Telecommunications Executive` | Spearheads YTL's NVIDIA Blackwell/Hopper sovereign AI cloud cluster in Johor and AI-native 5G network automation across Yes 5G and Malaysian enterprise infrastructure. | [Malaysia](Global-AI-Voices-Malaysia.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Dato' Chu Jenn Weng (`ViTrox` Co-Founder & CEO — Penang 3D Semiconductor Vision)** | `Global Automated Optical (`AOI`) & X-Ray (`AXI`) Chip-Packaging Vision Champion` | Pioneers sub-micron 3D Automated Optical (`AOI`) and X-Ray (`AXI`) deep-learning defect inspection inside global AI server, GPU, and PCB manufacturing lines. | [Malaysia](Global-AI-Voices-Malaysia.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Vishen Lakhiani (`Mindvalley` Founder — Global EdTech Personalization & GenAI Transformation Voice)** | `Kuala Lumpur Global EdTech Founder & AI Workforce Productivity Evangelist` | Speaks and publishes globally from Kuala Lumpur on AI-personalized learning curricula, generative media pipelines, and radical AI-first organizational redesign. | [Malaysia](Global-AI-Voices-Malaysia.md) |
@@ -214,11 +215,11 @@ Every one of the **`3458` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`640` Voices Across `47` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`664` Voices Across `47` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`220` of `640`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`224` of `664`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -365,8 +366,12 @@ Every one of the **`3458` curated AI voices** across all `53` country and Nomad 
 | [`CZ`](Global-AI-Voices-Czechia.md) | **Ondřej Dušek, PhD (`UFAL — Charles University`)** | `Grounded Data-to-Text & Hallucination-Free NLG Researcher` | Semantic accuracy and hallucination prevention in structured data-to-text generation (`ERC` grantee at Charles University). | [Czechia](Global-AI-Voices-Czechia.md) |
 | [`CZ`](Global-AI-Voices-Czechia.md) | **Filuta AI (`Filip Dvořák`)** | `Neuro-Symbolic Automated Planning & Composite AI Startup` | Composite neuro-symbolic AI combining machine learning with automated planning for verifiable industrial and gaming QA. | [Czechia](Global-AI-Voices-Czechia.md) |
 | [`PT`](Global-AI-Voices-Portugal.md) | **Prof. Pedro Domingos (`Portuguese Diaspora` — `UW`)** | `Author of *The Master Algorithm* & Markov Logic Pioneer` | **Markov Logic Networks** (foundational Neuro-Symbolic framework uniting First-Order Logic and graphical models!). | [Portugal](Global-AI-Voices-Portugal.md) |
-| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Roberto Navigli (`Sapienza NLP` — `BabelNet` & `Minerva`)** | `Multilingual Knowledge Graphs & Open Italian LLMs` | `BabelNet` encyclopedic semantic ontology (`AI 3.0` lexical graphs!) and from-scratch Italian open `Minerva` LLMs. | [Italy](Global-AI-Voices-Italy.md) |
-| [`IT`](Global-AI-Voices-Italy.md) | **Piero Savastano (`Cheshire Cat AI` — Open-Source Agent Framework)** | `Creator of Cheshire Cat AI & Italian YouTube Educator` | Hackable, plugin-based self-hosted agent framework (`Cheshire Cat AI`) and Italian neuro-symbolic/cognitive tutorials. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Roberto Navigli (`Sapienza NLP` — `BabelNet` & `Minerva` LLMs)** | `Multilingual Knowledge Graphs & Open Italian LLMs Leader` | BabelNet encyclopedic semantic ontology and from-scratch open-weight Italian Minerva LLMs trained on CINECA Leonardo. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Piero Savastano (`Cheshire Cat AI` — Open-Source Agent Framework)** | `Creator of Cheshire Cat AI & Italian YouTube Educator` | Hackable, plugin-based self-hosted AI agent framework (Cheshire Cat AI) and Italian neuro-symbolic/cognitive tutorials. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Diego Calvanese (`Free University of Bozen-Bolzano`)** | `Knowledge Representation & Description Logics Authority` | Description logics, ontology-based data access (OBDA), virtual knowledge graphs, and formal automated reasoning. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Giuseppe De Giacomo (`Sapienza University of Rome`)** | `Automated Reasoning, Planning & Formal Verification Pioneer` | Reasoning about actions, temporal logics (LTLf), reactive synthesis, and restraining RL agents with formal logic. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Marco Gori (`University of Siena` — `SAILab`)** | `Graph Neural Networks & Constraint-Based Learning Pioneer` | Graph Neural Networks (GNNs), learning from constraints, and bridging symbolic logic with continuous neural computation. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Michela Milano (`University of Bologna` — `Alma AI`)** | `Constraint Programming & Hybrid AI Leader` | Integrating constraint programming and combinatorial optimization with machine learning for trustworthy decision support. | [Italy](Global-AI-Voices-Italy.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **See Wai Hun (`JurisTech` Co-Founder & CEO — Rule-Verified Banking Decisioning)** | `Hybrid Symbolic Rule-Engine + Predictive ML Banking Platform Founder` | Combines deterministic Bank Negara Malaysia and Shariah-compliant credit/recovery rule engines with predictive ML scoring and governed AI lending agents across Tier-1 banks. | [Malaysia](Global-AI-Voices-Malaysia.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **John Lim (`JurisTech` Co-Founder & CTO — Neuro-Symbolic Credit & Decisioning Architecture)** | `Enterprise Symbolic Rules, Explainable AutoML & Governed Banking AI CTO` | Architects JurisTech's low-code decisioning engine uniting formal regulatory rule trees with explainable predictive models for credit origination and debt recovery. | [Malaysia](Global-AI-Voices-Malaysia.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Prof. Dr. Loo Chu Kiong (`Universiti Malaya` — Continual Cognitive Robotics & XAI)** | `Lifelong Robotic Memory, Topological Neural Nets & Explainable Medical AI` | Advances continual and lifelong episodic learning without catastrophic forgetting, quantum-inspired fuzzy topological neural networks, and explainable clinical imaging. | [Malaysia](Global-AI-Voices-Malaysia.md) |
@@ -446,11 +451,11 @@ Every one of the **`3458` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`501` Voices Across `49` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`511` Voices Across `49` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`223` of `501`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`228` of `511`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -596,7 +601,12 @@ Every one of the **`3458` curated AI voices** across all `53` country and Nomad 
 | [`CZ`](Global-AI-Voices-Czechia.md) | **Prof. Ondřej Bojar (`UFAL — Charles University`)** | `Machine Translation & Multilingual NLP Professor` | Neural machine translation, `WMT` shared task benchmarks, spoken language translation, and open Czech-English corpora. | [Czechia](Global-AI-Voices-Czechia.md) |
 | [`PT`](Global-AI-Voices-Portugal.md) | **Prof. Arlindo Oliveira (`IST` / `INESC-ID`)** | `Author & National Compute Architect` | Author of *The Digital Mind* (MIT Press), `Amália` Portuguese LLM initiative, and algorithmic design. | [Portugal](Global-AI-Voices-Portugal.md) |
 | [`PT`](Global-AI-Voices-Portugal.md) | **Prof. António Branco & `NLX-Group` Lisbon (`Glória` Open Portuguese LLM)** | `Open European-Portuguese Albertina &  Gervásio Models` | Open-access European Portuguese (`PT-PT` distinct from `PT-BR`!) encoders and decoders (`Albertina` & `Gervásio`). | [Portugal](Global-AI-Voices-Portugal.md) |
-| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Rita Cucchiara (`UNIMORE` / `CINI AIIS`)** | `Computer Vision & National AI Lab Leader` | Human-centric computer vision, video understanding, cultural-heritage AI, and `IT4LIA` EuroHPC AI Factory. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Rita Cucchiara (`UNIMORE` / `CINI AIIS` — `AImageLab`)** | `Computer Vision & National AI Lab Leader` | Human-centric computer vision, video understanding, cultural-heritage AI, and the IT4LIA EuroHPC AI Factory. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Ettore Di Giacinto (`mudler` — Creator of `LocalAI`)** | `Open-Source Local AI Infrastructure Creator` | LocalAI open-source drop-in OpenAI API alternative for running LLMs, image, and audio models locally on consumer hardware. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Barbara Caputo (`Politecnico di Torino` — `VANDAL Lab`)** | `Computer Vision, Robotics & National AI Strategy Leader` | Visual recognition, domain generalization, continual learning for robotics, and Italian/European AI research policy. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Vincenzo Lomonaco (`LUISS` — `ATLAS Lab` & `ContinualAI` Co-Founder)** | `Continual Learning Pioneer & Open Community Founder` | Continual and lifelong learning, Avalanche open-source framework, and adaptive neural architectures. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **FAIR Foundation (`Fondazione Future Artificial Intelligence Research`)** | `National PNRR AI Research Hub & Spoke Consortium` | Nationwide foundational AI research spanning human-centered AI, green AI, resilient AI, and sovereign models. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **AIxIA (`Associazione Italiana per l'Intelligenza Artificiale`)** | `National Scientific Society for Artificial Intelligence` | Annual AIxIA conferences, Italian AI working groups, doctoral consortia, and national AI science outreach. | [Italy](Global-AI-Voices-Italy.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Husein Zolkepli (`Mesolitica` Co-Founder & CTO — `Malaya`, `Malaya-Speech` & `MaLLaM`)** | `Open-Source Bahasa Melayu NLP & Sovereign Malaysian LLM Architect` | Created open-source `Malaya`, `Malaya-Speech`, and `MaLLaM` (`Malaysian Large Language Model`) mastering Manglish code-switching, Jawi, 16+ regional dialects (`Sarawak`/`Sabah`/`Kelantan`), and Malaysian statutory corpora. | [Malaysia](Global-AI-Voices-Malaysia.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Khalil Nooh (`Mesolitica` Co-Founder & CEO — Sovereign Enterprise LLM Deployment)** | `Sovereign Malaysian On-Premise LLM Founder & LinkedIn Ecosystem Voice` | Deploys sovereign, air-gapped Malaysian LLMs (`MaLLaM`) across ministries, GLCs, and regulated enterprises without foreign cloud data leakage. | [Malaysia](Global-AI-Voices-Malaysia.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Foong Chee Mun (`YTL AI Labs` CEO — `ILMU` Sovereign Multimodal LLM & Johor Green AI Park)** | `Sovereign Compute, `MalayMMLU` & Malaysian Multimodal LLM Builder` | Builds Malaysia's homegrown multimodal model `ILMU` (`ILMUchat`), the open `MalayMMLU` benchmark (with Universiti Malaya), and Johor's 500 MW solar-backed green AI compute campus. | [Malaysia](Global-AI-Voices-Malaysia.md) |
@@ -681,11 +691,11 @@ Every one of the **`3458` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`436` Voices Across `51` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`455` Voices Across `51` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`239` of `436`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`242` of `455`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -844,9 +854,12 @@ Every one of the **`3458` curated AI voices** across all `53` country and Nomad 
 | [`PT`](Global-AI-Voices-Portugal.md) | **Virgílio Bento & Sword Health** | `Clinical Physical-Therapy AI Unicorn` | Sensor-guided musculoskeletal physical therapy combining deterministic clinical biomechanics + human PTs (`Phoenix`). | [Portugal](Global-AI-Voices-Portugal.md) |
 | [`PT`](Global-AI-Voices-Portugal.md) | **Nuno Sebastião & Pedro Bizarro (`Feedzai`)** | `Real-Time Financial Crime AI Unicorn` | Millisecond stream-processing fraud detection (`OpenML`/fairness tools) protecting trillions in bank transactions. | [Portugal](Global-AI-Voices-Portugal.md) |
 | [`PT`](Global-AI-Voices-Portugal.md) | **DareData / Visor.ai / Defined.ai (`Daniela Braga`)** | `Speech Data & Sovereign AI Marketplace Founder` | Ethically sourced, bias-audited speech & multimodal training datasets (`Defined.ai`). | [Portugal](Global-AI-Voices-Portugal.md) |
-| [`IT`](Global-AI-Voices-Italy.md) | **Marco Uliana / Domyn (formerly `iGenius` — `Uljan Sharka`)** | `Regulated Finance & Sovereign LLM Unicorn` | Regulated banking/public-sector models (`Colosseum` trained on `CINECA` / sovereign clusters). | [Italy](Global-AI-Voices-Italy.md) |
-| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Fosca Giannotti (`Scuola Normale Superiore` — Pisa)** | `Explainable AI (XAI) Pioneer` | Rule-based local & global explanations (`LORE`), mobility data science, and trustworthy decision systems. | [Italy](Global-AI-Voices-Italy.md) |
-| [`IT`](Global-AI-Voices-Italy.md) | **Father Paolo Benanti** | `AI Ethics Advisor (UN & G7)` | *Algor-ethics*, human dignity in automated decisions, G7 Hiroshima/Apulia AI governance, and UN AI Advisory Body. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Domyn (formerly `iGenius` — `Uljan Sharka` & `Colosseum` Sovereign LLM)** | `Regulated Finance & Sovereign LLM Scaleup` | Regulated banking and public-sector enterprise models (Colosseum) trained on CINECA sovereign clusters. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Fosca Giannotti (`Scuola Normale Superiore` — Pisa)** | `Explainable AI (XAI) Pioneer` | Rule-based local and global explanations (LORE), mobility data science, and trustworthy algorithmic decision systems. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Father Paolo Benanti (`Pontifical Gregorian University` — UN & G7 AI Advisor)** | `AI Ethics Advisor (UN, G7 & Italian Government)` | Algor-ethics, human dignity in automated decisions, G7 Hiroshima/Apulia AI governance, and UN AI Advisory Body policy. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Battista Biggio (`University of Cagliari` — `PRA Lab` / `sAIfer Lab`)** | `Adversarial Machine Learning Pioneer` | Adversarial machine learning, evasion and poisoning attacks, secure-by-design classifiers, and AI cybersecurity. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Fabio Roli (`University of Trieste` / `University of Cagliari` — `PRA Lab`)** | `Adversarial ML & Pattern Recognition Pioneer` | Adversarial robustness in machine learning, biometric security, and resilient pattern recognition systems. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Luciano Floridi (`University of Bologna` & `Yale Digital Ethics Center`)** | `Philosopher of Information & AI Governance Architect` | Philosophy of information, digital ethics, AI4People governance principles, and European trustworthy AI policy. | [Italy](Global-AI-Voices-Italy.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Sam Majid (`Shamsul Izhan Abdul Majid` — Founding CEO, `National AI Office — NAIO Malaysia`)** | `Chief Executive of Malaysia's National AI Office (`Ministry of Digital`)` | Executes Malaysia's `National AI Action Plan 2026–2030`, `MY-AISafe` technical assurance, ASEAN AI governance guardrails, and public-sector AI adoption. | [Malaysia](Global-AI-Voices-Malaysia.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Prof. Ir. Dr. Raphaël C.-W. Phan (`Monash University Malaysia` — Adversarial ML & Crypto)** | `Adversarial Machine Learning, Malicious AI Defense & Cryptography Professor` | Researches adversarial attacks and defenses on deep networks, privacy-preserving ML, micro-expression vision, and cryptographic hash design (co-designer of NIST SHA-3 finalist `BLAKE`). | [Malaysia](Global-AI-Voices-Malaysia.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Dr. Saat Shukri Embong & `MIMOS Berhad` (`National Applied AI & Semiconductor R&D`)** | `National R&D Centre for AI Standards, Agritech Vision & Edge Semiconductors` | Develops national ISO/IEC AI governance standards (`NSC 07/TC 17`), palm-oil agritech machine vision, smart-chiller energy optimization, and semiconductor failure analysis. | [Malaysia](Global-AI-Voices-Malaysia.md) |
@@ -932,11 +945,11 @@ Every one of the **`3458` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`1707` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`1740` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1707` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1740` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -1008,8 +1021,8 @@ Every one of the **`3458` curated AI voices** across all `53` country and Nomad 
 | [`CZ`](Global-AI-Voices-Czechia.md) | **Rossum (`Petr Baudiš`, `Tomáš Gogár`, `Tomáš Tunys`)** | `Transactional Document AI Scaleup` | Zero-template enterprise invoice and supply-chain document understanding (`Aurora`) with strict validation rules. | [Czechia](Global-AI-Voices-Czechia.md) |
 | [`PT`](Global-AI-Voices-Portugal.md) | **André Martins (`IST Lisbon` / `Unbabel` — `TowerLLM`)** | `Sparse Attention & Translation AI Pioneer` | `Sparsemax` (exact sparse probabilities!), `COMET` translation evaluation standard, and `TowerLLM`. | [Portugal](Global-AI-Voices-Portugal.md) |
 | [`PT`](Global-AI-Voices-Portugal.md) | **Prof. Mário Figueiredo (`IST Lisbon` / `IT`)** | `Statistical ML & Sparse Optimization Leader` | Sparse signal recovery, information theory, and probabilistic machine learning. | [Portugal](Global-AI-Voices-Portugal.md) |
-| [`IT`](Global-AI-Voices-Italy.md) | **Istituto Italiano di Tecnologia (`IIT Genoa` — `Giorgio Metta` & `Daniele Pucci`)** | `Humanoid & Physical Robotics Powerhouse` | `iCub` & `ergoCub` open-source humanoid robots, tactile skin sensors, and industrial ergonomics. | [Italy](Global-AI-Voices-Italy.md) |
-| [`IT`](Global-AI-Voices-Italy.md) | **Marco Trombetti & Translated (`Lara`)** | `Human-in-the-Loop Language AI Pioneer` | Symbiosis of `500k+` professional human translators reinforcing context-aware neural translation (`Lara`). | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Prof. Giorgio Metta & Istituto Italiano di Tecnologia (`IIT Genoa` — `iCub` & `ergoCub`)** | `Scientific Director of IIT & Humanoid Robotics Pioneer` | Open-source iCub and ergoCub humanoid robots, tactile skin sensors, embodied AI, and industrial ergonomics. | [Italy](Global-AI-Voices-Italy.md) |
+| [`IT`](Global-AI-Voices-Italy.md) | **Marco Trombetti & Translated (`Lara` Human-in-the-Loop AI)** | `Human-in-the-Loop Language AI Pioneer & CEO` | Symbiosis of 500k+ professional human translators reinforcing context-aware neural translation (Lara). | [Italy](Global-AI-Voices-Italy.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Pentamaster (`Chuah Choon Bin` — Penang Semiconductor & Photonics Test Vision AI)** | `Automated Silicon-Photonics, MEMS & Smart-Factory Vision Systems` | Delivers high-speed optical and machine-vision inspection for AI data-center optical transceivers (`silicon photonics`), automotive SiC power modules, and smart factories. | [Malaysia](Global-AI-Voices-Malaysia.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Goon Koon Yin (`TT Vision` Co-Founder & CEO — Penang Optoelectronics & Vision-Guided Robotics)** | `Machine Vision Inspection & Vision-Guided Robotics Founder` | Develops deep-learning optical inspection and vision-guided robotic sorting equipment for LED, semiconductor, and solar-cell manufacturing lines. | [Malaysia](Global-AI-Voices-Malaysia.md) |
 | [`BR`](Global-AI-Voices-Brazil.md) | **Cesar Gon (`CI&T` — `CI&T FLOW`)** | `Enterprise AI Transformation Founder` | Scaling AI-augmented software engineering (`CI&T FLOW`) across `6,000+` engineers and global enterprises. | [Brazil](Global-AI-Voices-Brazil.md) |
