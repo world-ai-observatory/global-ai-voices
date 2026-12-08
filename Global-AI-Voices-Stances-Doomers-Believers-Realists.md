@@ -1,21 +1,21 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`1881` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`1975` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`1881` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`1975` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`1881` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`1975` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
 | **`🚨 Doomer / X-Risk Hawk`** | **`33`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`77`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`273`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`292`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`245`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`961`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`80`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`288`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`306`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`259`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`1009`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
@@ -63,7 +63,7 @@ Every one of the **`1881` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-believer"></a>
-## 🚀 AGI Believer / Scaling Maximalist (`77` Voices Across `29` Countries/Groups)
+## 🚀 AGI Believer / Scaling Maximalist (`80` Voices Across `30` Countries/Groups)
 
 > *Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration.*
 
@@ -119,6 +119,9 @@ Every one of the **`1881` curated AI voices** across all `53` country and Nomad 
 | [`IN`](Global-AI-Voices-India.md) | **Srikanth Velamakanni (`Fractal` — Enterprise Decision AI & `Fathom-R1` Reasoning)** | `Co-Founder & Group Chief Executive of `Fractal` & `NASSCOM` Chairperson` | Scaled India's flagship pure-play AI enterprise (`Fractal`), incubated `Qure.ai`, and sponsors open-weight mathematical and clinical reasoning models (`Fathom-R1`, `Vaidya.ai`). | [India](Global-AI-Voices-India.md) |
 | [`IN`](Global-AI-Voices-India.md) | **Mukesh Bansal (`Nurix AI` — Autonomous Enterprise Workflow & Voice Agents)** | `Founder & CEO of `Nurix AI`` | Builds human-like real-time voice and workflow agents for global enterprises at `Nurix AI` while publishing widely on AGI-era organizational transformation. | [India](Global-AI-Voices-India.md) |
 | [`IN`](Global-AI-Voices-India.md) | **Varun Mayya (`Aeos Labs` — Generative Media, Agents & AI Ecosystem Commentary)** | `AI Product Founder & High-Reach Indian AI Accelerationist Creator` | Builds generative game, avatar, and autonomous coding workflows while broadcasting deep-dive technical interviews with global and Indian frontier AI leaders. | [India](Global-AI-Voices-India.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Qai (`Qatar Artificial Intelligence` — `H.E. Abdullah Hamad Al Misnad`, `QIA`)** | `National AI Infrastructure & Compute Company` | Deploys sovereign GPU supercomputing clusters in Doha, subsidized startup compute allocations, and a USD 20B global AI infrastructure joint venture. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Hamad Mubarak Al-Hajri (`Snoonu` Founder & CEO — Qatar AI Logistics Unicorn)** | `Tech Unicorn Founder & AI Startup Ecosystem Backer` | Deploys AI dispatch routing, demand forecasting, and conversational commerce across Qatar's homegrown super-app while funding student AI startups. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **MEEZA (`MEEZA.AI` Sovereign Data Centers & Enterprise AI Platform)** | `Hyperscale AI Data Center & Managed AI Provider` | Hosts `Qai`'s high-density domestic GPU clusters across `M-VAULT` Tier III data centers and delivers enterprise AI deployment via `MEEZA.AI`. | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`PL`](Global-AI-Voices-Poland.md) | **Wojciech Zaremba (`OpenAI` Co-Founder)** | `Frontier Reasoning & Coding Pioneer` | Co-founder of OpenAI; led robotics (`Dactyl`), `Codex` (GitHub Copilot engine), and frontier reasoning. | [Poland](Global-AI-Voices-Poland.md) |
 | [`PL`](Global-AI-Voices-Poland.md) | **Łukasz Kaiser** | `Co-Author of *Attention Is All You Need* (Transformer)` | Co-invented the `Transformer` (2017), `Tensor2Tensor`, and reasoning architectures at Google Brain & OpenAI. | [Poland](Global-AI-Voices-Poland.md) |
 | [`PL`](Global-AI-Voices-Poland.md) | **Jakub Pachocki (`OpenAI` Chief Scientist)** | `Reasoning Model Architect` | Algorithmic competitive-programming champion (`University of Warsaw`) leading `GPT-4` and `o1/o3` reasoning research. | [Poland](Global-AI-Voices-Poland.md) |
@@ -150,11 +153,11 @@ Every one of the **`1881` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`273` Voices Across `41` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`288` Voices Across `41` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`135` of `273`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`140` of `288`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -242,7 +245,12 @@ Every one of the **`1881` curated AI voices** across all `53` country and Nomad 
 | [`IN`](Global-AI-Voices-India.md) | **Dr. Amit Sharma (`Microsoft Research India` — `DoWhy` & `PyWhy` Causal ML)** | `Principal Researcher & Co-Creator of `DoWhy` Causal Inference Ecosystem` | Co-created `DoWhy`, `DiCE` counterfactual explanations, and the `PyWhy` causal ML ecosystem, integrating causal DAGs and test-time verifiers with LLM reasoning. | [India](Global-AI-Voices-India.md) |
 | [`IN`](Global-AI-Voices-India.md) | **Prof. Supratik Chakraborty (`IIT Bombay` — Formal Verification & `ApproxMC`)** | `Formal Methods, Constrained Sampling & Verified AI Systems Pioneer` | Co-invented scalable SAT/SMT approximate model counting (`ApproxMC`) and constrained sampling algorithms applied to formal verification of intelligent and safety-critical systems. | [India](Global-AI-Voices-India.md) |
 | [`IN`](Global-AI-Voices-India.md) | **Prof. Partha Pratim Talukdar (`IISc Bangalore` & `Google DeepMind India`)** | `Knowledge Graph, Graph Neural Network & Multilingual Foundation Model Leader` | Pioneered temporal and graph-convolutional knowledge graph learning at `MALL Lab` (`IISc`) and co-leads `Gemini` multilinguality research in Bengaluru. | [India](Global-AI-Voices-India.md) |
-| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Ahmed Elmagarmid (`QCRI — HBKU`)** | `Founding Executive Director of QCRI` | National Arabic foundation models (`Fanar`), precision medicine (`Qatar Genome`), data cleaning (`HoloClean` symbolic+ML heritage!), and cyber resilience. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Ahmed Elmagarmid (`Qatar Computing Research Institute — HBKU`)** | `Founding Executive Director of QCRI` | Architects Qatar's sovereign Arabic foundation models (`Fanar`), precision genomics infrastructure, neuro-symbolic data cleaning (`HoloClean` heritage), and national cyber resilience. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Mourad Ouzzani (`QCRI` Research Director — Data Integration & `Rayyan` AI)** | `Research Director of Research Engineering at QCRI` | Leads hybrid rule-and-ML data cleaning (`NADEEF`), scientific workflow systems, and originated `Rayyan`, the AI systematic-review platform used by hundreds of thousands of researchers. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Prof. Michael A. Trick (`Carnegie Mellon University in Qatar` — Constraint Optimization)** | `Dean of CMU-Qatar & Operations Research Pioneer` | Researches combinatorial optimization, constraint programming, and automated scheduling while leading `CMU-Q`'s dedicated B.S. in Artificial Intelligence. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Prof. Gianni Di Caro (`Carnegie Mellon University in Qatar` — Swarm Robotics)** | `Teaching Professor of Robotics & Autonomous Swarm AI` | Co-invented `AntNet` swarm routing and builds multi-robot autonomous planning, aerial/marine robot teams, and `Greenhouse-5.0` agricultural robotics in Qatar. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Saif Al-Kuwari (`Qatar Center for Quantum Computing — HBKU`)** | `Director of QC2 & Quantum Machine Learning Scientist` | Leads research in quantum machine learning, formal cryptographic verification, and post-quantum security at the Qatar Center for Quantum Computing (`QC2`). | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Andrew Heiss (`Georgetown University in Qatar` — Causal Inference & Bayesian Stats)** | `Assistant Professor & Open Causal-ML Educator` | Publishes open-source tutorials, R/Stan packages, and research on causal inference, directed acyclic graphs (`DAGs`), and Bayesian multilevel modeling. | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Prof. Albert Bifet (`Waikato AI Institute` — `MOA` & `River` Stream ML)** | `Director of Waikato AI Institute & Real-Time Data-Stream Learning Pioneer` | Frugal continuous online learning from infinite IoT and financial data streams via `MOA` in Java and `River` in Python without costly batch retraining. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Prof. Bernhard Pfahringer (`Waikato AI Institute` — Ensemble & Stream Learning)** | `Machine Learning Professor & WEKA/MOA Core Researcher` | Meta-learning, random model trees, multi-label classification, and high-efficiency data-stream algorithms in `WEKA` and `MOA`. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Prof. Michael Witbrock (`Strong AI Lab — University of Auckland`)** | `Director of Strong AI Lab & Neuro-Symbolic Commonsense Reasoning Pioneer` | Combining formal logical ontologies, automated theorem proving, and neural foundation models for continual planning and verifiable reasoning. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
@@ -297,11 +305,11 @@ Every one of the **`1881` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`292` Voices Across `44` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`306` Voices Across `44` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`135` of `292`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`140` of `306`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -384,7 +392,12 @@ Every one of the **`1881` curated AI voices** across all `53` country and Nomad 
 | [`IN`](Global-AI-Voices-India.md) | **Prof. Ganesh Ramakrishnan (`BharatGen` & `IIT Bombay` — Multimodal Sovereign Foundation Models)** | `Principal Investigator of `BharatGen` Sovereign AI Consortium` | Leads `BharatGen`, India's government-backed academic consortium building open-weight multilingual text, speech, and document vision foundation models from scratch. | [India](Global-AI-Voices-India.md) |
 | [`IN`](Global-AI-Voices-India.md) | **Amitabh Nag (`Digital India Bhashini` — National Language Translation Mission)** | `CEO of `Digital India BHASHINI` Voice & Language DPI` | Runs `BHASHINI`, India's open voice-and-language Digital Public Infrastructure connecting speech-to-speech translation models across 22 scheduled Indian languages to `UPI` and public services. | [India](Global-AI-Voices-India.md) |
 | [`IN`](Global-AI-Voices-India.md) | **Dr. Anoop Kunchukuttan (`AI4Bharat` & `Microsoft` — `IndicNLP` & `IndicTrans2`)** | `Co-Founder of `AI4Bharat` & Author of the `Indic NLP Library`` | Created the widely used open-source `Indic NLP Library`, `IndicBART`, `IndicCorp`, and `IndicTrans2` neural machine translation models. | [India](Global-AI-Voices-India.md) |
-| [`QA`](Global-AI-Voices-Qatar.md) | **Fanar Sovereign Arabic AI Team (`QCRI` — `Dr. Preslav Nakov` / `Dr. Firoj Alam` / `Dr. Kareem Darwish` alumni & `QCRI` ALT)** | `Factuality, Disinformation & Arabic LLM Leaders` | `Fanar` multimodal Arabic-centric AI preserving Islamic, legal, and cultural accuracy alongside `AraBench` evaluation. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Fanar Sovereign Arabic AI Platform (`QCRI — HBKU` — `Fanar 1.0` & `Fanar 2.0`)** | `Flagship Sovereign Arabic Multimodal LLM Platform` | Develops open-weight `Fanar` (`7B`, `9B`, and `27B`) Arabic-centric multimodal LLMs, `FanarGuard` safety filters, speech synthesis, and `AraBench` cultural-factuality benchmarks. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Mohamed Eltabakh (`QCRI` Principal Scientist & `Fanar` Project Lead)** | `Principal Scientist & Sovereign LLM Architect` | Leads engineering and data pipelines for `Fanar 1.0` and `Fanar 2.0` Arabic multimodal foundation models alongside large-scale data management systems. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Firoj Alam (`QCRI` Senior Scientist — `LLMeBench` & Multimodal Disinformation)** | `Open-Source LLM Benchmarking & Multimodal NLP Lead` | Maintains the open-source `LLMeBench` evaluation framework, core `Fanar` multimodal datasets, Arabic disinformation detection, and crisis-computing models. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Qatar Center for Artificial Intelligence (`QCAI` at `QCRI — HBKU`)** | `National Foundational & Applied AI Research Center` | Conducts open foundational ML, Arabic speech and language modeling, precision health AI, and algorithmic transparency research. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Ahmed Ali (`Kanari AI` Co-Founder & `QASR` Arabic Speech Pioneer)** | `Arabic Speech AI Founder & Researcher` | Created the `QASR` 2,000-hour multi-dialect Arabic speech corpus, `MGB` broadcast speech challenges, and enterprise dialectal ASR at `Kanari AI`. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Hamdy Mubarak (`QCRI` Principal Software Engineer — Arabic NLP & `Fanar`)** | `Principal Arabic NLP Engineer & Corpus Architect` | Co-authored `Fanar 1.0` and `Fanar 2.0`, `AraBERT`/`QCRI` dialectal tokenizers, `Farasa` Arabic text processing, and Arabic hate-speech benchmarks. | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`PL`](Global-AI-Voices-Poland.md) | **SpeakLeash (`Bielik` — `Sebastian Kondracki` & `Remigiusz Kinas`)** | `Grassroots Open Polish LLM Movement` | Open-science `Bielik-11B` Polish language models trained on `ACK Cyfronet` Krakow supercomputers. | [Poland](Global-AI-Voices-Poland.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Peter-Lucas Jones (`Te Hiku Media` — `Papa Reo` Indigenous Speech AI)** | `Indigenous Data Sovereignty & Te Reo Māori Speech AI Leader` | Community-governed *Te Reo Māori* automatic speech recognition (`92%+` accuracy) and indigenous linguistic sovereignty under the `Kaitiakitanga` license. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Keoni Mahelona (`Te Hiku Media` CTO — `Papa Reo` & `Kaitiakitanga License`)** | `CTO of Te Hiku Media & Co-Architect of Kaitiakitanga Data Sovereignty License` | Low-resource speech recognition engineering, corpus curation for Polynesian languages, and legal-technical defenses against unauthorized LLM scraping. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
@@ -444,11 +457,11 @@ Every one of the **`1881` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`245` Voices Across `45` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`259` Voices Across `45` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`151` of `245`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`156` of `259`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -545,7 +558,12 @@ Every one of the **`1881` curated AI voices** across all `53` country and Nomad 
 | [`IN`](Global-AI-Voices-India.md) | **Prof. Subhashis Banerjee (`Ashoka University` & `IIT Delhi` — Computer Vision & Digital Governance)** | `Professor of Computer Science & Digital Public Systems Auditor` | Researches 3D geometric computer vision alongside rigorous cryptographic, statistical, and governance audits of national biometric, voting, and public AI infrastructure. | [India](Global-AI-Voices-India.md) |
 | [`IN`](Global-AI-Voices-India.md) | **Prof. Siddharth Barman (`IISc Bangalore` — Algorithmic Fairness & Game-Theoretic AI)** | `Associate Professor of Computer Science and Automation at `IISc`` | Proves mathematical guarantees for fair resource allocation, multi-armed bandits with fairness constraints, and algorithmic economics. | [India](Global-AI-Voices-India.md) |
 | [`IN`](Global-AI-Voices-India.md) | **Prof. Ponnurangam Kumaraguru — "PK" (`Precog — IIIT Hyderabad` — Responsible AI)** | `Founder of `Precog` Research Group in Trustworthy AI & Social Computing` | Studies multimodal misinformation, privacy-preserving ML, harmful online coordination, and Indian socio-cultural safety guardrails for LLMs. | [India](Global-AI-Voices-India.md) |
-| [`QA`](Global-AI-Voices-Qatar.md) | **H.E. Mohammed bin Ali Al Mannai (`MCIT` — Qatar National AI Strategy & `QAI`)** | `Sovereign Infrastructure & Policy` | `QAR 9B` digital/AI investment incentives, sovereign cloud zones, and `Fanar` public rollout. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Global Alliance for AI Ethics (`GAAIE` — Hosted by `Qatar Foundation` & `HBKU`)** | `Multilateral AI Governance & Ethics Alliance` | Advances inclusive global AI risk governance, cultural representation standards, and cross-border regulatory interoperability. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Prof. Junaid Qadir (`Qatar University` — Trustworthy & Human-Centered AI)** | `Professor of Computer Engineering & AI Ethics Lead` | Publishes widely on adversarial ML robustness, LLM hallucinations and safety in healthcare and education, and Islamic/global AI ethics frameworks. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Mashael S. Al-Sabah (`QCRI` Acting Senior Research Director, `QCAI` & Cyber AI)** | `Qatari AI Security Leader & Research Director` | Researches privacy-enhancing technologies, AI-driven network security, blockchain forensics, and trustworthy deployment of national AI systems. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Issa Khalil (`QCRI` Research Director, Cyber Security)** | `Research Director for AI Cybersecurity & Threat Intelligence` | Develops graph-neural-network threat hunting, malicious domain prediction, and adversarial ML defenses for critical infrastructure. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Ting Yu (`QCRI` / MENA Privacy-Preserving & Security ML)** | `Privacy-Preserving & Security ML Scientist` | Advances differential privacy, federated learning security, synthetic data anonymization, and automated cyber threat intelligence. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Scale AI MENA Regional Headquarters (`Doha` — Public-Sector AI Evaluation & Data)** | `Enterprise AI Evaluation, RLHF & GovTech Hub` | Partners with `MCIT` to build Arabic RLHF evaluation benchmarks, red-teaming workflows, and predictive public-service AI across Qatari ministries. | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Madeline Newman (`AI Forum New Zealand` — *Te Kāhui Atamai Iahiko o Aotearoa*)** | `Executive Director of AI Forum New Zealand` | National AI productivity benchmarking, responsible enterprise AI governance, and the *AI Blueprint for Aotearoa*. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Dr. Karaitiana Taiuru (`Taiuru & Associates` — Māori Data Sovereignty & AI Governance)** | `Indigenous AI Ethicist & Te Tiriti Data Governance Specialist` | *Te Tiriti o Waitangi*-aligned AI ethics guidelines, algorithmic bias auditing, and Māori intellectual property protection in generative AI. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Prof. Alistair (Ali) Knott (`Victoria University of Wellington` — GPAI & Foundation Model Policy)** | `Professor of AI & Global Partnership on AI Governance Expert` | Foundation model transparency, social-media recommender accountability, sensorimotor grounding of language, and *A Citizen's Guide to Artificial Intelligence* (MIT Press). | [New Zealand](Global-AI-Voices-New-Zealand.md) |
@@ -607,11 +625,11 @@ Every one of the **`1881` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`961` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`1009` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `961` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1009` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -673,8 +691,8 @@ Every one of the **`1881` curated AI voices** across all `53` country and Nomad 
 | [`ES`](Global-AI-Voices-Spain.md) | **Jon Hernández** | `Applied AI Creator & Podcaster` | Weekly AI industry synthesis, Spanish SME productivity workflows, and founder interviews. | [Spain](Global-AI-Voices-Spain.md) |
 | [`IN`](Global-AI-Voices-India.md) | **Nandan Nilekani (`EkStep` / `People+ai` — Digital Public Infrastructure Architect)** | `Digital Public Infrastructure + Frugal Population-Scale AI Statesman` | Combines `Aadhaar`, `UPI`, `ONDC`, and open voice `Bhashini` (`DPI + AI`) to deliver agricultural, educational, and judicial AI services at sub-cent transaction costs. | [India](Global-AI-Voices-India.md) |
 | [`IN`](Global-AI-Voices-India.md) | **Prof. Raj Reddy (`Turing Award` Laureate & Founding Mentor of `IIIT Hyderabad`)** | `Turing Award AI & Continuous Speech Recognition Pioneer` | Pioneered continuous speech recognition (`Hearsay`), robotic perception, and voice-driven AI literacy systems for rural populations unable to read text. | [India](Global-AI-Voices-India.md) |
-| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Sanjay Chawla (`QCRI` Research Director, Data Analytics)** | `Physics-Informed ML & Optimization Scientist` | Anomaly detection, sports analytics, physics-informed neural networks, and adversarial robustness. | [Qatar](Global-AI-Voices-Qatar.md) |
-| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Ting Yu (`QCRI` / `MBZUAI`-MENA Cyber & Privacy AI)** | `Privacy-Preserving & Security ML` | Differential privacy, secure data sharing, and automated cyber threat intelligence. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Sanjay Chawla (`QCRI` Chief Scientist & Data Analytics Lead)** | `Chief Scientist of QCRI & ML Strategist` | Advances anomaly detection, physics-informed neural networks, sports tracking analytics, and adversarial machine learning robustness. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`QA`](Global-AI-Voices-Qatar.md) | **Prof. Ponnuthurai Nagaratnam Suganthan (`KINDI Center`, `Qatar University`)** | `Research Professor of Neural Networks & Evolutionary ML` | Pioneers randomized neural networks, deep ensemble architectures, neuro-evolutionary metaheuristics, and IEEE CEC optimization benchmarks. | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`PL`](Global-AI-Voices-Poland.md) | **Mati Staniszewski & Piotr Dąbkowski (`ElevenLabs`)** | `Voice AI Unicorn Co-Founders` | Expressive multilingual speech synthesis, real-time voice agents, and major Warsaw AI R&D hub. | [Poland](Global-AI-Voices-Poland.md) |
 | [`PL`](Global-AI-Voices-Poland.md) | **Prof. Piotr Sankowski (`IDEAS` / `MIM Solutions`)** | `Algorithmic Optimization & Research Leader` | Four-time ERC grant winner fighting to build world-class independent AI research institutes inside Poland. | [Poland](Global-AI-Voices-Poland.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Emeritus Prof. Ian H. Witten (`University of Waikato` — Co-Creator of `WEKA`)** | `Founding Architect of WEKA Open-Source Machine Learning & Data Mining Author` | Foundational open-source machine learning software (`WEKA`), text compression, digital libraries, and the classic *Data Mining: Practical Machine Learning Tools and Techniques* textbook. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
