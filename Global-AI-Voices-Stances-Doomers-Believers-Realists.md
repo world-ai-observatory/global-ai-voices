@@ -1,21 +1,21 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`3902` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`3990` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`3902` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`3990` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`3902` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`3990` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
 | **`🚨 Doomer / X-Risk Hawk`** | **`54`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`126`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`733`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`559`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`492`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`1938`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`128`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`755`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`573`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`499`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`1981`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
@@ -84,7 +84,7 @@ Every one of the **`3902` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-believer"></a>
-## 🚀 AGI Believer / Scaling Maximalist (`126` Voices Across `41` Countries/Groups)
+## 🚀 AGI Believer / Scaling Maximalist (`128` Voices Across `42` Countries/Groups)
 
 > *Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration.*
 
@@ -121,6 +121,8 @@ Every one of the **`3902` curated AI voices** across all `53` country and Nomad 
 | [`KR`](Global-AI-Voices-South-Korea.md) | **Junghee Ryu (`RLWRLD` — Dexterous Manipulation & Industrial Robotics Foundation Models)** | `Founder & CEO of RLWRLD (Physical AI & Dexterous Robotics Foundation Lab)` | Multi-finger dexterous robot hand foundation models, vision-language-action (`VLA`) industrial manipulation policies, and real-world factory teleoperation data. | [South Korea](Global-AI-Voices-South-Korea.md) |
 | [`DK`](Global-AI-Voices-Denmark.md) | **Andreas Cleve (`Corti` Co-Founder & CEO)** | `Healthcare AI Founder & CEO` | Scaling real-time clinical AI assistants across emergency dispatch centers and hospitals globally. | [Denmark](Global-AI-Voices-Denmark.md) |
 | [`DK`](Global-AI-Voices-Denmark.md) | **Bjarke Ruse Sejersen (`Go Autonomous` Co-Founder & CEO)** | `Autonomous Commerce AI Founder` | Autonomous B2B order-to-cash AI agents parsing unstructured enterprise emails and PDFs. | [Denmark](Global-AI-Voices-Denmark.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Stef van Grieken (`Cradle` Co-Founder & CEO)** | `Generative Protein AI Founder & CEO` | Generative AI for protein engineering, programmable biology, and wet-lab-in-the-loop ML. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Arkady Volozh (`Nebius Group` Co-Founder & CEO)** | `AI Cloud & GPU Infrastructure CEO` | Hyperscale GPU clusters, European AI cloud infrastructure, and full-stack generative AI compute. | [Netherlands](Global-AI-Voices-Netherlands.md) |
 | [`SE`](Global-AI-Voices-Sweden.md) | **Sebastian Siemiatkowski (`Klarna` — Enterprise AI Automation)** | `Fintech Co-Founder, CEO & AI Executive Voice` | Real-world corporate benchmarks on aggressive LLM customer-service automation and subsequent quality recalibration with human specialists. | [Sweden](Global-AI-Voices-Sweden.md) |
 | [`TW`](Global-AI-Voices-Taiwan.md) | **`TSMC` (`Dr. C.C. Wei` — Sub-2nm AI Silicon Foundry & `CoWoS` Advanced Packaging)** | `Physical Silicon Backbone of Global Frontier AI Compute` | Advances sub-3nm/2nm logic nodes, `CoWoS` and `SoIC` 3D chiplet packaging, and AI-accelerated semiconductor manufacturing for virtually all frontier GPUs and custom AI ASICs. | [Taiwan](Global-AI-Voices-Taiwan.md) |
 | [`TW`](Global-AI-Voices-Taiwan.md) | **Sega Cheng (`iKala` Co-Founder & CEO — Enterprise GenAI Transformation Evangelist)** | `Pan-Asian Cloud, Martech & Enterprise AI Scaling Leader` | Builds AI-powered cloud transformation and social-commerce analytics (`KOL Radar`) across Asia while authoring bestselling Mandarin books on enterprise AI adoption. | [Taiwan](Global-AI-Voices-Taiwan.md) |
@@ -220,11 +222,11 @@ Every one of the **`3902` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`733` Voices Across `48` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`755` Voices Across `49` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`242` of `733`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`248` of `755`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -276,6 +278,12 @@ Every one of the **`3902` curated AI voices** across all `53` country and Nomad 
 | [`DK`](Global-AI-Voices-Denmark.md) | **Prof. Mikkel N. Schmidt (`DTU Compute`)** | `Bayesian Nonparametrics & Probabilistic ML Professor` | Bayesian nonparametrics, probabilistic latent variable models, and statistical signal processing. | [Denmark](Global-AI-Voices-Denmark.md) |
 | [`DK`](Global-AI-Voices-Denmark.md) | **Prof. Christian S. Jensen (`Aalborg University`)** | `Data Mining, Knowledge & Spatiotemporal AI Professor` | Spatiotemporal data management, graph/trajectory mining, and structured knowledge reasoning. | [Denmark](Global-AI-Voices-Denmark.md) |
 | [`DK`](Global-AI-Voices-Denmark.md) | **Prof. Steffen Lilholt Lauritzen (`UCPH`)** | `Pioneer of Graphical Models & Causal Inference` | Probabilistic graphical models, Bayesian networks, and statistical causal inference. | [Denmark](Global-AI-Voices-Denmark.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Thomas Kipf** | `Graph & Structured World-Model Researcher` | Graph Convolutional Networks (`GCN`), `Slot Attention` object-centric representations, and video/3D perception. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Prof. Eric-Jan Wagenmakers (`University of Amsterdam` — `JASP`)** | `Bayesian Inference & Statistical Methodology Leader` | Bayesian modeling, causal inference, and open-source statistical software (`JASP`). | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Dr. Tobias Kuhn (`Vrije Universiteit Amsterdam`)** | `Knowledge Graphs, Nanopublications & Semantic Web Researcher` | Nanopublications, decentralized knowledge graphs, and machine-interpretable scientific claims. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Prof. Aad van der Vaart (`Delft University of Technology`)** | `Spinoza Prize Statistician & Bayesian Theory Leader` | High-dimensional statistics, nonparametric Bayesian inference, and mathematical foundations of machine learning. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Prof. Thomas Bäck (`Leiden University`)** | `Evolutionary Computation & Optimization Pioneer` | Evolutionary algorithms, black-box optimization, hyperparameter tuning, and industrial AutoML. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Prof. Ivan Titov (`University of Amsterdam`)** | `Structured NLP, Interpretability & Causal Language Professor` | Structured prediction in NLP, faithful interpretability, latent-variable models, and semantic parsing. | [Netherlands](Global-AI-Voices-Netherlands.md) |
 | [`SE`](Global-AI-Voices-Sweden.md) | **Prof. Fredrik Heintz (`Linköping University` — `REAL Lab` & `EurAI`)** | `Neuro-Symbolic & Stream Reasoning Professor` | Stream reasoning, hybrid knowledge-driven and data-driven neuro-symbolic AI, trustworthy certification, and European AI leadership. | [Sweden](Global-AI-Voices-Sweden.md) |
 | [`SE`](Global-AI-Voices-Sweden.md) | **Assoc. Prof. Moa Johansson (`Chalmers` — Neuro-Symbolic Automated Reasoning)** | `Neuro-Symbolic AI & Automated Theorem Proving Researcher` | Automated mathematical theory exploration, inductive theorem proving, and combining LLMs with formal symbolic verifiers. | [Sweden](Global-AI-Voices-Sweden.md) |
 | [`SE`](Global-AI-Voices-Sweden.md) | **Prof. Jana Tumova (`KTH` — Formal Methods & Verifiable Robotics)** | `Formal Verification & Autonomous Planning Professor` | Temporal logic motion planning, formal synthesis of Provably Safe controllers, and neuro-symbolic safety shields for autonomous robots. | [Sweden](Global-AI-Voices-Sweden.md) |
@@ -474,11 +482,11 @@ Every one of the **`3902` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`559` Voices Across `50` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`573` Voices Across `50` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`247` of `559`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`251` of `573`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -534,7 +542,11 @@ Every one of the **`3902` curated AI voices** across all `53` country and Nomad 
 | [`DK`](Global-AI-Voices-Denmark.md) | **Dan Saattrup Smart, PhD (`Alexandra Institute` — `EuroEval`)** | `Principal AI Specialist & Benchmark Creator` | Scandinavian and European LLM evaluation (EuroEval), open Danish models, and applied NLP. | [Denmark](Global-AI-Voices-Denmark.md) |
 | [`DK`](Global-AI-Voices-Denmark.md) | **Thomas Vitale (`CNCF Ambassador` & Author)** | `Open-Source Java & Cloud-Native AI Architect` | Spring AI, open-source LLM integration on Kubernetes, and cloud-native AI engineering. | [Denmark](Global-AI-Voices-Denmark.md) |
 | [`NL`](Global-AI-Voices-Netherlands.md) | **Axelera AI (`Fabrizio Del Maffeo`)** | `Edge NPU Silicon Unicorn-Contender` | In-memory computing (`Metis` & `Titania` AIPU chips) for ultra-high-TOPS/Watt edge vision & sovereign HPC. | [Netherlands](Global-AI-Voices-Netherlands.md) |
-| [`NL`](Global-AI-Voices-Netherlands.md) | **Rick Lamers (`Orchestra`)** | `Dutch DevTools & Sovereign AI Founder` | Open-source ML pipelines (`Orchest`), sovereign European AI compute, and Amsterdam AI meetups. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Tom Aarsen (`Hugging Face` — `SentenceTransformers` / `SetFit`)** | `Maintainer of SentenceTransformers & SetFit` | Maintains `SentenceTransformers`, `SetFit` (few-shot CPU text classification without LLMs), and `SpanMarker` NER. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Rick Lamers (`Orchestra` / `Orchest`)** | `Dutch DevTools & Sovereign AI Founder` | Open-source ML pipelines (`Orchest`), sovereign European AI compute, and Amsterdam AI meetups. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Prof. Holger H. Hoos (`Leiden University` / `CLAIRE` Co-Founder)** | `AutoML Pioneer & European AI Confederation Co-Founder` | Automated machine learning (`AutoML`), SAT/constraint optimization, and European AI sovereignty (`CLAIRE`). | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Peter Wittenburg (`Max Planck Institute for Psycholinguistics`)** | `FAIR Data & Language Infrastructure Architect` | FAIR digital objects, semantic web ontologies, and open European language data infrastructure. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Daniël de Kok (`Hugging Face`)** | `Machine Learning Ops Engineer & Rust NLP Builder` | Open-source Rust NLP libraries, machine learning operations, and efficient language model infrastructure at Hugging Face. | [Netherlands](Global-AI-Voices-Netherlands.md) |
 | [`SE`](Global-AI-Voices-Sweden.md) | **Joel Hellermark (`Sana Labs` — Enterprise Knowledge Agents)** | `Enterprise Knowledge AI Founder` | Enterprise knowledge agents, adaptive AI learning systems, and Nordic sovereign AI deployment. | [Sweden](Global-AI-Voices-Sweden.md) |
 | [`SE`](Global-AI-Voices-Sweden.md) | **Dr. Magnus Sahlgren (`AI Sweden` — `GPT-SW3` Sovereign Nordic LLMs)** | `Head of Research for Natural Language Understanding` | `GPT-SW3` open-weight Nordic foundation language models and sovereign public-sector and clinical NLP across Sweden. | [Sweden](Global-AI-Voices-Sweden.md) |
 | [`SE`](Global-AI-Voices-Sweden.md) | **Evroc (European Sovereign Hyperscale Cloud & AI Factory)** | `Sovereign European AI Cloud Infrastructure Scaleup` | Sustainable European hyperscale cloud architecture, sovereign GPU AI factories, and Nordic clean-energy compute data centers. | [Sweden](Global-AI-Voices-Sweden.md) |
@@ -733,11 +745,11 @@ Every one of the **`3902` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`492` Voices Across `52` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`499` Voices Across `52` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`260` of `492`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`264` of `499`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -794,8 +806,12 @@ Every one of the **`3902` curated AI voices** across all `53` country and Nomad 
 | [`DK`](Global-AI-Voices-Denmark.md) | **Prof. Isabelle Augenstein (`UCPH` — `CopeNLU`)** | `NLP, Fact-Checking & Explainable AI Professor` | Automated fact-checking, explainable NLP, and evaluating factual reliability in large language models. | [Denmark](Global-AI-Voices-Denmark.md) |
 | [`DK`](Global-AI-Voices-Denmark.md) | **Gry Hasselbalch, PhD (`DataEthics.eu` / EU HLEG on AI)** | `AI Ethics Scholar & EU Policy Advisor` | Human-centric AI governance, power dynamics in Big Tech, and enforceable EU AI Act ethics standards. | [Denmark](Global-AI-Voices-Denmark.md) |
 | [`DK`](Global-AI-Voices-Denmark.md) | **Prof. Veronika Cheplygina (`ITU Copenhagen`)** | `Medical Imaging ML & Open Science Professor` | Medical image analysis, dataset bias, reproducibility, and trustworthy clinical machine learning. | [Denmark](Global-AI-Voices-Denmark.md) |
-| [`NL`](Global-AI-Voices-Netherlands.md) | **Prof. Maarten de Rijke** | `Information Retrieval & Search AI` | Neural information retrieval, trustworthy RAG/search systems, and Director of the Dutch `ICAI` lab network. | [Netherlands](Global-AI-Voices-Netherlands.md) |
-| [`NL`](Global-AI-Voices-Netherlands.md) | **Prof. Sennay Ghebreab & Civic AI Lab** | `Socially Inclusive AI` | Public-sector algorithmic fairness, healthcare equity, and municipal AI auditing. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Prof. Maarten de Rijke (`University of Amsterdam` / `ICAI`)** | `Information Retrieval & Search AI Pioneer` | Neural information retrieval, trustworthy RAG/search systems, and Director of the Dutch `ICAI` lab network. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Prof. Sennay Ghebreab & Civic AI Lab (`UvA`)** | `Socially Inclusive AI Professor & Lab Director` | Public-sector algorithmic fairness, healthcare equity, and municipal AI auditing. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Dr. Maarten van Smeden (`UMC Utrecht` / `Utrecht University`)** | `Director, AI Methods Lab & Health Data Science Critic` | Clinical prediction model validation, medical AI bias auditing, and statistical rigor in healthcare ML. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Prof. Laure Wynants (`Maastricht University`)** | `Healthcare AI Evaluation & Epidemiological ML Leader` | Rigorous validation and risk-of-bias auditing for clinical machine learning and diagnostic AI models. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Prof. Mykola Pechenizkiy (`Eindhoven University of Technology`)** | `Responsible Data Mining & Trustworthy ML Professor` | Concept drift adaptation, explainable and trustworthy ML, and responsible data mining. | [Netherlands](Global-AI-Voices-Netherlands.md) |
+| [`NL`](Global-AI-Voices-Netherlands.md) | **Patrick Altmeyer (`Delft University of Technology`)** | `Trustworthy AI & Counterfactual Explanations Researcher` | Counterfactual explanations, algorithmic recourse, and probabilistic ML in Julia and Python. | [Netherlands](Global-AI-Voices-Netherlands.md) |
 | [`SE`](Global-AI-Voices-Sweden.md) | **Prof. Virginia Dignum (`Umeå University` & `AI Policy Lab`)** | `Responsible AI Chair & UN AI Advisory Voice` | Accountable socio-technical AI engineering, EU AI Act implementation, and global governance on the UN High-Level Advisory Body on AI. | [Sweden](Global-AI-Voices-Sweden.md) |
 | [`SE`](Global-AI-Voices-Sweden.md) | **Dr. Christian Guttmann (`Nordic AI Institute` & `Karolinska Institutet`)** | `Nordic AI Institute Founder & Enterprise AI Executive` | Multi-agent clinical decision support, responsible enterprise AI governance, and private-equity AI transformation. | [Sweden](Global-AI-Voices-Sweden.md) |
 | [`SE`](Global-AI-Voices-Sweden.md) | **Recorded Future (AI-Driven Cyber Threat Intelligence Graph)** | `AI Threat Intelligence & Cybersecurity Unicorn` | Automated NLP threat extraction, temporal intelligence graphs, and adversarial cyber-threat forecasting. | [Sweden](Global-AI-Voices-Sweden.md) |
@@ -1005,11 +1021,11 @@ Every one of the **`3902` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`1938` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`1981` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1938` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1981` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
