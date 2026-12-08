@@ -1,26 +1,26 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`2940` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`3028` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`2940` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`3028` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`2940` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`3028` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
-| **`🚨 Doomer / X-Risk Hawk`** | **`43`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`114`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`500`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`437`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`381`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`1465`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🚨 Doomer / X-Risk Hawk`** | **`47`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`116`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`520`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`450`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`388`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`1507`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
 <a id="camp-doomer"></a>
-## 🚨 Doomer / X-Risk Hawk (`43` Voices Across `24` Countries/Groups)
+## 🚨 Doomer / X-Risk Hawk (`47` Voices Across `25` Countries/Groups)
 
 > *Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps.*
 
@@ -57,6 +57,10 @@ Every one of the **`2940` curated AI voices** across all `53` country and Nomad 
 | [`EE`](Global-AI-Voices-Estonia.md) | **Jaan Tallinn (`Metaplanet`, `CSER` & `Future of Life Institute`)** | `Skype Co-Founder & Global AI Existential Safety Philanthropist` | Existential AI alignment risk, frontier governance, and early-stage investments in DeepMind, Anthropic, Cambridge CSER, and the Future of Life Institute. | [Estonia](Global-AI-Voices-Estonia.md) |
 | [`EE`](Global-AI-Voices-Estonia.md) | **Roland Pihlakas (`Independent AI Safety & Alignment Architect`)** | `Independent AI Safety & Multi-Objective Alignment Researcher` | AI safety gridworlds, multi-objective alignment, bounded agency, self-preservation hazards, and safe interruptibility benchmarks. | [Estonia](Global-AI-Voices-Estonia.md) |
 | [`IN`](Global-AI-Voices-India.md) | **AI Safety India (`AISIN` — Technical Alignment & Frontier X-Risk Research Network)** | `Independent Frontier AI Alignment, Red-Teaming & Catastrophic-Risk Collective` | Runs technical AI alignment fellowships, mechanistic interpretability cohorts, and frontier existential/catastrophic risk policy briefs across Indian engineering campuses. | [India](Global-AI-Voices-India.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Prof. Andrzej Dragan (`University of Warsaw` — Author of *Quo vAIdis*)** | `Quantum Physicist & Frontier AI Existential-Risk Commentator` | Emergent capabilities of large neural networks, loss-of-control risks from superhuman optimization, quantum physics, and his bestselling book *Quo vAIdis*. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Jan Betley (`Truthful AI` — Lead Author on *Emergent Misalignment*)** | `Technical AI Alignment & Emergent Misalignment Researcher` | Empirical alignment failures in LLMs, out-of-context reasoning, deceptive behavior, and *Nature*-published research on *Emergent Misalignment*. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **AI Safety Polska (`Fundacja AI Safety Polska` & `Warsaw AI Safety Day`)** | `National Technical AI Alignment & X-Risk Research Community` | Technical AI alignment fellowships, mechanistic interpretability reading groups, existential-risk mitigation, and the annual `Warsaw AI Safety Day`. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Mateusz Bagiński (`AI Safety Polska` — Alignment Researcher)** | `AI Alignment Theorist & X-Risk Community Organizer` | Alignment problem taxonomies, inner/outer alignment dynamics, frontier lab governance critiques on the Alignment Forum, and Polish safety community building. | [Poland](Global-AI-Voices-Poland.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **AI Safety Aotearoa (`AISA` — Catastrophic AI Risk & Technical Alignment)** | `Independent Technical AI Safety & Existential-Risk Organisation` | Frontier AI alignment failure modes, loss-of-control risks, biosecurity hazards, and policy briefings translating catastrophic AI risk for New Zealand. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Effective Altruism New Zealand (`EANZ` — Frontier AI Alignment & X-Risk Community)** | `National AI Alignment, Biosecurity & Global Catastrophic Risk Network` | AI alignment fellowships, existential-risk reading groups, and national summits examining transformative AGI safety and governance. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **AI Safety Malaysia & Effective Altruism Malaysia (`aisafety.my` — Alignment & Existential-Risk Community)** | `Grassroots Frontier AI Alignment, Technical Safety & Existential-Risk Network` | Organizes Malaysian study cohorts, alignment reading groups, and technical governance discussions on frontier AI existential risks, loss-of-control scenarios, and model evaluations. | [Malaysia](Global-AI-Voices-Malaysia.md) |
@@ -73,7 +77,7 @@ Every one of the **`2940` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-believer"></a>
-## 🚀 AGI Believer / Scaling Maximalist (`114` Voices Across `38` Countries/Groups)
+## 🚀 AGI Believer / Scaling Maximalist (`116` Voices Across `38` Countries/Groups)
 
 > *Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration.*
 
@@ -145,9 +149,11 @@ Every one of the **`2940` curated AI voices** across all `53` country and Nomad 
 | [`QA`](Global-AI-Voices-Qatar.md) | **Qai (`Qatar Artificial Intelligence` — `H.E. Abdullah Hamad Al Misnad`, `QIA`)** | `National AI Infrastructure & Compute Company` | Deploys sovereign GPU supercomputing clusters in Doha, subsidized startup compute allocations, and a USD 20B global AI infrastructure joint venture. | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`QA`](Global-AI-Voices-Qatar.md) | **Hamad Mubarak Al-Hajri (`Snoonu` Founder & CEO — Qatar AI Logistics Unicorn)** | `Tech Unicorn Founder & AI Startup Ecosystem Backer` | Deploys AI dispatch routing, demand forecasting, and conversational commerce across Qatar's homegrown super-app while funding student AI startups. | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`QA`](Global-AI-Voices-Qatar.md) | **MEEZA (`MEEZA.AI` Sovereign Data Centers & Enterprise AI Platform)** | `Hyperscale AI Data Center & Managed AI Provider` | Hosts `Qai`'s high-density domestic GPU clusters across `M-VAULT` Tier III data centers and delivers enterprise AI deployment via `MEEZA.AI`. | [Qatar](Global-AI-Voices-Qatar.md) |
-| [`PL`](Global-AI-Voices-Poland.md) | **Wojciech Zaremba (`OpenAI` Co-Founder)** | `Frontier Reasoning & Coding Pioneer` | Co-founder of OpenAI; led robotics (`Dactyl`), `Codex` (GitHub Copilot engine), and frontier reasoning. | [Poland](Global-AI-Voices-Poland.md) |
-| [`PL`](Global-AI-Voices-Poland.md) | **Łukasz Kaiser** | `Co-Author of *Attention Is All You Need* (Transformer)` | Co-invented the `Transformer` (2017), `Tensor2Tensor`, and reasoning architectures at Google Brain & OpenAI. | [Poland](Global-AI-Voices-Poland.md) |
-| [`PL`](Global-AI-Voices-Poland.md) | **Jakub Pachocki (`OpenAI` Chief Scientist)** | `Reasoning Model Architect` | Algorithmic competitive-programming champion (`University of Warsaw`) leading `GPT-4` and `o1/o3` reasoning research. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Wojciech Zaremba (`OpenAI` Co-Founder)** | `Frontier Reasoning & Coding Pioneer` | Co-founder of OpenAI who led robotic dexterity (`Dactyl`), `Codex` (powering GitHub Copilot), and frontier reasoning and alignment teams. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Łukasz Kaiser (`OpenAI` — Co-Author of *Attention Is All You Need*)** | `Co-Inventor of the Transformer Architecture` | Co-invented the `Transformer` (2017), `Tensor2Tensor`, `Trax`, and frontier reasoning architectures across Google Brain and OpenAI. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Jakub Pachocki (`OpenAI` Chief Scientist)** | `Frontier Reasoning Model Architect` | Leads OpenAI's pre-training, `GPT-4`, and `o1`/`o3` deep reasoning research paradigms. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Filip Kozera (`Wordware` Co-Founder & CEO)** | `Natural-Language Programming & Agentic Workspace Founder` | Natural-language programming environments, cross-functional AI agent orchestration, and personal context-aware autonomous agents. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Miron Mironiuk (`Cosmose AI` Founder & CEO)** | `Offline-to-Online Behavioral Retail AI Founder` | Spatial-behavioral prediction models connecting physical store footfall with digital commerce, plus Polish STEM & competitive-programming advocacy. | [Poland](Global-AI-Voices-Poland.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Greg Cross (`Soul Machines` — Autonomous Digital People)** | `Co-Founder & CEO of Soul Machines` | Empathetic autonomous digital avatars, experiential generative AI agents, and commercializing neuro-animated virtual humans globally. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Ben Reid (`Memia` & Founding Executive Director of `AI Forum New Zealand`)** | `AI Strategist, Author of Fast Forward Aotearoa & Memia Newsletter Publisher` | Frontier AI capability scaling, national technological foresight (*Fast Forward Aotearoa*), and weekly synthesis of global AI breakthroughs. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Dr. Tom White (`Victoria University of Wellington` — Latent Space Generative Models & Perception Engines)** | `Computational Design Senior Lecturer & Generative Representation Pioneer` | Latent-space vector arithmetic (*Sampling Generative Networks*), visual classifier perception engines, and creative generative AI tooling. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
@@ -197,11 +203,11 @@ Every one of the **`2940` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`500` Voices Across `45` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`520` Voices Across `46` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`194` of `500`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`200` of `520`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -313,6 +319,12 @@ Every one of the **`2940` curated AI voices** across all `53` country and Nomad 
 | [`QA`](Global-AI-Voices-Qatar.md) | **Prof. Gianni Di Caro (`Carnegie Mellon University in Qatar` — Swarm Robotics)** | `Teaching Professor of Robotics & Autonomous Swarm AI` | Co-invented `AntNet` swarm routing and builds multi-robot autonomous planning, aerial/marine robot teams, and `Greenhouse-5.0` agricultural robotics in Qatar. | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Saif Al-Kuwari (`Qatar Center for Quantum Computing — HBKU`)** | `Director of QC2 & Quantum Machine Learning Scientist` | Leads research in quantum machine learning, formal cryptographic verification, and post-quantum security at the Qatar Center for Quantum Computing (`QC2`). | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Andrew Heiss (`Georgetown University in Qatar` — Causal Inference & Bayesian Stats)** | `Assistant Professor & Open Causal-ML Educator` | Publishes open-source tutorials, R/Stan packages, and research on causal inference, directed acyclic graphs (`DAGs`), and Bayesian multilevel modeling. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Prof. Marek Cygan (`Nomagic` Co-Founder & Chief AI Officer / `University of Warsaw`)** | `Algorithmic Optimization & Robotic Learning Scientist` | Parameterized algorithms, reinforcement learning for robotic manipulation, sim-to-real transfer, and world-model planning in physical warehouses. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Prof. Henryk Michalewski (`University of Warsaw` — Automated Reasoning & Math AI)** | `Neuro-Symbolic Theorem Proving & Formal Reasoning Pioneer` | Integrating neural networks with formal theorem provers (`Minerva`, automated proof search), quantitative mathematical reasoning, and program synthesis. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Prof. Piotr Miłoś (`Polish Academy of Sciences` & `University of Warsaw`)** | `Hierarchical Planning, RL & Automated Theorem Proving Researcher` | Subgoal search (`kSubS`), neuro-symbolic hammer integration for theorem provers (`Thor`), long-context transformers (`Focused Transformer`), and model-based RL. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Prof. Agnieszka Ławrynowicz (`Poznań University of Technology`)** | `Neuro-Symbolic AI, Knowledge Graphs & Ontology Learning Leader` | Neuro-symbolic machine learning, semantic web ontologies, structured knowledge graphs, culinary/chemical domain reasoning, and explainable symbolic AI. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Prof. Andrzej Skowron (`Systems Research Institute, Polish Academy of Sciences`)** | `Rough Set Theory, Granular Computing & Interactive AI Pioneer` | Rough set foundations, interactive granular computing, adaptive complex systems, and grounded physical-symbolic perception. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Prof. Janusz Kacprzyk (`Systems Research Institute, Polish Academy of Sciences`)** | `Computational Intelligence, Fuzzy Logic & Decision Theory Dean` | Fuzzy logic, computing with words, uncertainty reasoning, multi-agent consensus decision making, and hybrid symbolic-computational intelligence. | [Poland](Global-AI-Voices-Poland.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Prof. Albert Bifet (`Waikato AI Institute` — `MOA` & `River` Stream ML)** | `Director of Waikato AI Institute & Real-Time Data-Stream Learning Pioneer` | Frugal continuous online learning from infinite IoT and financial data streams via `MOA` in Java and `River` in Python without costly batch retraining. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Prof. Bernhard Pfahringer (`Waikato AI Institute` — Ensemble & Stream Learning)** | `Machine Learning Professor & WEKA/MOA Core Researcher` | Meta-learning, random model trees, multi-label classification, and high-efficiency data-stream algorithms in `WEKA` and `MOA`. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Prof. Michael Witbrock (`Strong AI Lab — University of Auckland`)** | `Director of Strong AI Lab & Neuro-Symbolic Commonsense Reasoning Pioneer` | Combining formal logical ontologies, automated theorem proving, and neural foundation models for continual planning and verifiable reasoning. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
@@ -403,11 +415,11 @@ Every one of the **`2940` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`437` Voices Across `47` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`450` Voices Across `47` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`193` of `437`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`198` of `450`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -514,7 +526,12 @@ Every one of the **`2940` curated AI voices** across all `53` country and Nomad 
 | [`QA`](Global-AI-Voices-Qatar.md) | **Qatar Center for Artificial Intelligence (`QCAI` at `QCRI — HBKU`)** | `National Foundational & Applied AI Research Center` | Conducts open foundational ML, Arabic speech and language modeling, precision health AI, and algorithmic transparency research. | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Ahmed Ali (`Kanari AI` Co-Founder & `QASR` Arabic Speech Pioneer)** | `Arabic Speech AI Founder & Researcher` | Created the `QASR` 2,000-hour multi-dialect Arabic speech corpus, `MGB` broadcast speech challenges, and enterprise dialectal ASR at `Kanari AI`. | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Hamdy Mubarak (`QCRI` Principal Software Engineer — Arabic NLP & `Fanar`)** | `Principal Arabic NLP Engineer & Corpus Architect` | Co-authored `Fanar 1.0` and `Fanar 2.0`, `AraBERT`/`QCRI` dialectal tokenizers, `Farasa` Arabic text processing, and Arabic hate-speech benchmarks. | [Qatar](Global-AI-Voices-Qatar.md) |
-| [`PL`](Global-AI-Voices-Poland.md) | **SpeakLeash (`Bielik` — `Sebastian Kondracki` & `Remigiusz Kinas`)** | `Grassroots Open Polish LLM Movement` | Open-science `Bielik-11B` Polish language models trained on `ACK Cyfronet` Krakow supercomputers. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Sebastian Kondracki (`SpeakLeash` & `Bielik.AI` Co-Founder)** | `Grassroots Open Polish LLM Co-Founder` | Open-science `Bielik` Polish language models, terabyte-scale Polish corpus curation (`SpeakLeash`), and sovereign enterprise LLM deployment. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Remigiusz Kinas (`SpeakLeash` / `Bielik` Technical Lead & Kaggle Grandmaster)** | `Open-Weight LLM Modeling & Quantization Lead` | Post-training alignment, quantization, and multimodal fine-tuning of open-weight `Bielik` models alongside competitive ML pipelines. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Krzysztof Ociepa (`SpeakLeash` / `Bielik` Chief Architect)** | `Distributed LLM Training Architect` | Multi-node GPU pre-training pipelines, continual pre-training, and RLHF/DPO alignment for the `Bielik-7B` and `Bielik-11B` model series. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Dr. Krzysztof Wróbel (`SpeakLeash` / `Jagiellonian University`)** | `Principal NLP Evaluation & Polish LLM Researcher` | Open Polish LLM Leaderboards, `PolEval` NLP evaluation benchmarks, data quality filtering, and speech/text corpus processing. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Prof. Maciej Piasecki (`PLLuM` Consortium Coordinator & `CLARIN-PL` Director)** | `National Sovereign Polish LLM Consortium Leader` | Coordinating the `PLLuM` (Polish Large Language Universal Model) open-weight family (8B–70B), `plWordNet`, and `CLARIN-PL` language infrastructure. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Prof. Jan Kocoń (`Wrocław University of Science and Technology` — `CLARIN-PL` & `PLLuM`)** | `Lead Architect of `PLLuM` Alignment & Subjective NLP` | Instruction tuning and preference alignment for `PLLuM`, personalized affective NLP, hate-speech detection, and LLM evaluation (`ChatGPT: Jack of all trades`). | [Poland](Global-AI-Voices-Poland.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Peter-Lucas Jones (`Te Hiku Media` — `Papa Reo` Indigenous Speech AI)** | `Indigenous Data Sovereignty & Te Reo Māori Speech AI Leader` | Community-governed *Te Reo Māori* automatic speech recognition (`92%+` accuracy) and indigenous linguistic sovereignty under the `Kaitiakitanga` license. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Keoni Mahelona (`Te Hiku Media` CTO — `Papa Reo` & `Kaitiakitanga License`)** | `CTO of Te Hiku Media & Co-Architect of Kaitiakitanga Data Sovereignty License` | Low-resource speech recognition engineering, corpus curation for Polynesian languages, and legal-technical defenses against unauthorized LLM scraping. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Prof. Maui Hudson (`Te Kotahi Research Institute — University of Waikato`)** | `Director of Te Kotahi Research Institute & Co-Founder of Te Mana Raraunga` | CARE Principles for Indigenous Data Governance, biocultural labels, and sovereign data rights for AI and genomic datasets. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
@@ -608,11 +625,11 @@ Every one of the **`2940` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`381` Voices Across `50` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`388` Voices Across `51` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`212` of `381`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`218` of `388`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -733,6 +750,12 @@ Every one of the **`2940` curated AI voices** across all `53` country and Nomad 
 | [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Issa Khalil (`QCRI` Research Director, Cyber Security)** | `Research Director for AI Cybersecurity & Threat Intelligence` | Develops graph-neural-network threat hunting, malicious domain prediction, and adversarial ML defenses for critical infrastructure. | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Ting Yu (`QCRI` / MENA Privacy-Preserving & Security ML)** | `Privacy-Preserving & Security ML Scientist` | Advances differential privacy, federated learning security, synthetic data anonymization, and automated cyber threat intelligence. | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`QA`](Global-AI-Voices-Qatar.md) | **Scale AI MENA Regional Headquarters (`Doha` — Public-Sector AI Evaluation & Data)** | `Enterprise AI Evaluation, RLHF & GovTech Hub` | Partners with `MCIT` to build Arabic RLHF evaluation benchmarks, red-teaming workflows, and predictive public-service AI across Qatari ministries. | [Qatar](Global-AI-Voices-Qatar.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Pamela Krzypkowska (`Ministry of Digital Affairs` — Director of Research & Innovation)** | `National AI Policy, EU AI Act & Public-Sector Innovation Director` | Poland's national AI policy, regulatory sandboxes under the EU AI Act, sovereign public-sector LLM deployment (`PLLuM`), and AI ethics. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Prof. Szymon Łukasik (`NASK` AI Safety Research Center Director / `AGH`)** | `Director of Poland's National AI Safety Research Center` | Adversarial robustness, red-teaming multimodal and Polish language models, deepfake/disinformation detection, and international AI Safety Institute standards. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Katarzyna Szymielewicz (`Panoptykon Foundation` Co-Founder & President)** | `Digital Rights Lawyer & Algorithmic Accountability Watchdog` | EU AI Act fundamental-rights safeguards, bans on biometric mass surveillance, opaque algorithmic profiling, and GDPR challenges against unlawful LLM data scraping. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Prof. Przemysław Biecek (`MI2.AI` Lab — `Warsaw University of Technology` & `UW`)** | `Explainable AI (`DALEX`) & Responsible ML Pioneer` | Explainable and red-teamed machine learning (`DALEX`, `drwhy`), *Explanatory Model Analysis*, medical AI auditing, and human-centered model inspection. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Dr. Marek Pawlicki (`Bydgoszcz University of Science and Technology`)** | `Adversarial Machine Learning & Cybersecurity AI Researcher` | Adversarial evasion attacks against intrusion-detection neural networks, explainable cybersecurity AI, and resilient network defense. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Prof. Halina Kwaśnicka (`Wrocław University of Science and Technology` — Dept. of AI)** | `Explainable Medical Imaging & Ethical AI Dean` | Explainable computer vision for oncology/medical imaging, evolutionary computation, and trustworthy human-centered AI. | [Poland](Global-AI-Voices-Poland.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Madeline Newman (`AI Forum New Zealand` — *Te Kāhui Atamai Iahiko o Aotearoa*)** | `Executive Director of AI Forum New Zealand` | National AI productivity benchmarking, responsible enterprise AI governance, and the *AI Blueprint for Aotearoa*. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Dr. Karaitiana Taiuru (`Taiuru & Associates` — Māori Data Sovereignty & AI Governance)** | `Indigenous AI Ethicist & Te Tiriti Data Governance Specialist` | *Te Tiriti o Waitangi*-aligned AI ethics guidelines, algorithmic bias auditing, and Māori intellectual property protection in generative AI. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Prof. Alistair (Ali) Knott (`Victoria University of Wellington` — GPAI & Foundation Model Policy)** | `Professor of AI & Global Partnership on AI Governance Expert` | Foundation model transparency, social-media recommender accountability, sensorimotor grounding of language, and *A Citizen's Guide to Artificial Intelligence* (MIT Press). | [New Zealand](Global-AI-Voices-New-Zealand.md) |
@@ -832,11 +855,11 @@ Every one of the **`2940` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`1465` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`1507` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1465` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1507` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -900,8 +923,8 @@ Every one of the **`2940` curated AI voices** across all `53` country and Nomad 
 | [`IN`](Global-AI-Voices-India.md) | **Prof. Raj Reddy (`Turing Award` Laureate & Founding Mentor of `IIIT Hyderabad`)** | `Turing Award AI & Continuous Speech Recognition Pioneer` | Pioneered continuous speech recognition (`Hearsay`), robotic perception, and voice-driven AI literacy systems for rural populations unable to read text. | [India](Global-AI-Voices-India.md) |
 | [`QA`](Global-AI-Voices-Qatar.md) | **Dr. Sanjay Chawla (`QCRI` Chief Scientist & Data Analytics Lead)** | `Chief Scientist of QCRI & ML Strategist` | Advances anomaly detection, physics-informed neural networks, sports tracking analytics, and adversarial machine learning robustness. | [Qatar](Global-AI-Voices-Qatar.md) |
 | [`QA`](Global-AI-Voices-Qatar.md) | **Prof. Ponnuthurai Nagaratnam Suganthan (`KINDI Center`, `Qatar University`)** | `Research Professor of Neural Networks & Evolutionary ML` | Pioneers randomized neural networks, deep ensemble architectures, neuro-evolutionary metaheuristics, and IEEE CEC optimization benchmarks. | [Qatar](Global-AI-Voices-Qatar.md) |
-| [`PL`](Global-AI-Voices-Poland.md) | **Mati Staniszewski & Piotr Dąbkowski (`ElevenLabs`)** | `Voice AI Unicorn Co-Founders` | Expressive multilingual speech synthesis, real-time voice agents, and major Warsaw AI R&D hub. | [Poland](Global-AI-Voices-Poland.md) |
-| [`PL`](Global-AI-Voices-Poland.md) | **Prof. Piotr Sankowski (`IDEAS` / `MIM Solutions`)** | `Algorithmic Optimization & Research Leader` | Four-time ERC grant winner fighting to build world-class independent AI research institutes inside Poland. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Mati Staniszewski (`ElevenLabs` Co-Founder & CEO)** | `Voice AI Unicorn Co-Founder & CEO` | Expressive multilingual neural speech synthesis, conversational voice agents, dubbing, and building `ElevenLabs`' flagship Warsaw AI R&D hub. | [Poland](Global-AI-Voices-Poland.md) |
+| [`PL`](Global-AI-Voices-Poland.md) | **Piotr Dąbkowski (`ElevenLabs` Co-Founder & CTO)** | `Voice AI Unicorn Co-Founder & Chief Technology Officer` | Low-latency generative audio architectures, emotional prosody modeling, and scalable voice AI inference infrastructure. | [Poland](Global-AI-Voices-Poland.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Emeritus Prof. Ian H. Witten (`University of Waikato` — Co-Creator of `WEKA`)** | `Founding Architect of WEKA Open-Source Machine Learning & Data Mining Author` | Foundational open-source machine learning software (`WEKA`), text compression, digital libraries, and the classic *Data Mining: Practical Machine Learning Tools and Techniques* textbook. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Prof. Eibe Frank (`Waikato AI Institute` — `WEKA` & `TAIAO` Environmental AI)** | `Co-Creator of WEKA & Co-Director of Waikato AI Institute` | Practical tabular classification, rule-learning algorithms, deep learning extensions in `WEKA`, and environmental machine learning under the `TAIAO` program. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`CZ`](Global-AI-Voices-Czechia.md) | **Prof. Jan Hajič (`UFAL — Charles University`)** | `Computational Linguistics & OpenEuroLLM Coordinator` | `Prague Dependency Treebank`, `Universal Dependencies`, and leading the EU-wide `OpenEuroLLM` alliance. | [Czechia](Global-AI-Voices-Czechia.md) |
