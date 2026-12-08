@@ -1,26 +1,26 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`4683` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`4772` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`4683` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`4772` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`4683` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`4772` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
-| **`🚨 Doomer / X-Risk Hawk`** | **`59`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
+| **`🚨 Doomer / X-Risk Hawk`** | **`60`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
 | **`🚀 AGI Believer / Scaling Maximalist`** | **`147`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`953`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`681`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`585`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`2258`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`987`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`689`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`589`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`2300`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
 <a id="camp-doomer"></a>
-## 🚨 Doomer / X-Risk Hawk (`59` Voices Across `31` Countries/Groups)
+## 🚨 Doomer / X-Risk Hawk (`60` Voices Across `32` Countries/Groups)
 
 > *Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps.*
 
@@ -78,6 +78,7 @@ Every one of the **`4683` curated AI voices** across all `53` country and Nomad 
 | [`MY`](Global-AI-Voices-Malaysia.md) | **AI Safety Malaysia & Effective Altruism Malaysia (`aisafety.my` — Alignment & Existential-Risk Community)** | `Grassroots Frontier AI Alignment, Technical Safety & Existential-Risk Network` | Organizes Malaysian study cohorts, alignment reading groups, and technical governance discussions on frontier AI existential risks, loss-of-control scenarios, and model evaluations. | [Malaysia](Global-AI-Voices-Malaysia.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **Pause AI Romania (`pauseai.ro` — Frontier AI X-Risk Advocacy)** | `National Frontier AI Safety & Moratorium Chapter` | Existential risks from misaligned superintelligence, international compute governance treaties, and frontier AI pause advocacy in Romanian and English. | [Romania](Global-AI-Voices-Romania.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Long Phan (`Center for AI Safety` `CAIS` — Frontier X-Risk & `Humanity's Last Exam`)** | `Frontier AI Catastrophic-Risk & Safety Benchmark Engineer` | Co-leads frontier AI safety and existential-risk evaluations at the Center for AI Safety, including Humanity's Last Exam, HarmBench, WMDP bio/cyber risk benchmarks, and representation engineering. | [Vietnam](Global-AI-Voices-Vietnam.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **BAISH (`Buenos Aires AI Safety Hub` — `AISAR`)** | `Technical AI Safety & X-Risk Research Hub` | Mitigating existential and catastrophic risks from advanced AI via the `AISAR` fellowship, technical alignment courses, and `BAISH Labs`. | [Argentina](Global-AI-Voices-Argentina.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Mansur M. Arief, PhD (`AI Safety Indonesia` Executive Director & `Stanford Center for AI Safety`)** | `AI Safety Verification, Catastrophic-Risk Evaluation & Alignment Scientist` | Researches rare-event safety validation for autonomous systems, rigorous failure-mode stress testing, and domestic alignment and frontier risk preparedness through `AI Safety Indonesia`. | [Indonesia](Global-AI-Voices-Indonesia.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **AI Safety Asia (`AISA` — Catastrophic AI Risk & Indonesian Policy Alignment Initiative)** | `Regional Frontier AI Risk, Red-Teaming & Policy Alignment Organization` | Conducts frontier-model catastrophic-risk briefings, red-teaming workshops, and alignment policy training for Indonesian civil-society leaders and ministries. | [Indonesia](Global-AI-Voices-Indonesia.md) |
 | [`ZA`](Global-AI-Voices-South-Africa.md) | **Cape Institute for Safe AI (`CISAI` / `AI Safety South Africa` — Co-Founded by `Leo Hyams`)** | `Frontier AI Alignment, Control & Existential-Risk Research Institute` | Evolved from `AI Safety South Africa (AISSA)` into a dedicated Cape Town safety hub hosting AI Control hackathons, frontier capability evaluations, and the Cooperative AI Research Fellowship. | [South Africa](Global-AI-Voices-South-Africa.md) |
@@ -243,11 +244,11 @@ Every one of the **`4683` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`953` Voices Across `50` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`987` Voices Across `50` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`283` of `953`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`288` of `987`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -491,7 +492,12 @@ Every one of the **`4683` curated AI voices** across all `53` country and Nomad 
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Actable AI (`Dr. Trung Huynh` — Causal Inference & Tabular AutoML)** | `Founder of Causal Analytics & Automated Data Science Platform` | Builds no-code causal inference, counterfactual analytics, and tabular machine learning tools enabling enterprises to separate causation from correlation. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Dr. Nguyen Manh Tuan (`tuannmueh` — Explainable AI `XAI` at `UEH`)** | `Explainable AI & Business Intelligence Academic Leader` | Researches and teaches Explainable AI (XAI), interpretable business decision models, and e-commerce machine learning at UEH. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Prof. Wray Buntine (`VinUniversity` — Probabilistic, Bayesian & Causal NLP Pioneer)** | `Bayesian Graphical Models & Causal Inference Pioneer` | Pioneered hierarchical Bayesian topic models, probabilistic graphical networks, causal inference, and low-resource NLP, serving as founding CS Director and Professor at VinUniversity. | [Vietnam](Global-AI-Voices-Vietnam.md) |
-| [`AR`](Global-AI-Voices-Argentina.md) | **Enzo Ferrante, PhD (`CONICET` / `UBA`)** | `Fairness & Geometric Medical Imaging Researcher` | Anatomical topological constraints in medical image segmentation (`AI 3.0` priors!) and demographic bias audits. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Enzo Ferrante, PhD (`CONICET` / `UBA`)** | `Fairness & Geometric Medical Imaging Researcher` | Anatomical topological constraints in medical image segmentation and demographic bias audits in healthcare AI. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Luciana Ferrer, PhD (`CONICET` / `UBA` — `ICC`)** | `Speech Recognition & Audio AI Researcher` | Speaker recognition, speech synthesis, calibration of probabilistic ML models, and spoken dialogue systems. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **María Eugenia Torres, PhD (`CONICET` / `UNER`)** | `Biomedical Signal & Speech Processing Researcher` | Empirical mode decomposition, speech and audio signal processing, and biomedical AI diagnostics. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Diego Humberto Milone, PhD (`CONICET` / `UNL` — `sinc(i)`)** | `Speech & Bioinformatics Machine Learning Professor` | Deep learning for RNA/bioinformatics, speech recognition, and computational intelligence at `sinc(i)`. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Pablo M. Granitto, PhD (`CONICET` / `UNR` — `CIFASIS`)** | `Machine Learning & Data Classification Researcher` | Neural networks, ensemble methods, feature selection, and applied ML in agriculture and industry. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Alejandro Ariel Vaisman, PhD (`ITBA` — Semantic Web & Data)** | `Semantic Web, Ontologies & Knowledge Graph Professor` | Knowledge graphs, semantic web ontologies, temporal databases, and structured data warehousing. | [Argentina](Global-AI-Voices-Argentina.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Dr. Ruli Manurung (`Google Research` / Former `Fasilkom Universitas Indonesia`)** | `Foundational Indonesian Computational Linguist & Structured NLG Pioneer` | Pioneered constraint-driven evolutionary natural-language generation, formal morphological analyzers (`MorphInd`), and semantic parsing for Bahasa Indonesia. | [Indonesia](Global-AI-Voices-Indonesia.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Dr. Adila Alfa Krisnadhi (`Fasilkom Universitas Indonesia` & `Tokopedia-UI AI Center`)** | `Knowledge Graphs, Ontology Design Patterns & Neuro-Symbolic AI Researcher` | Publishes foundational work on description logics, ontology design patterns, automated reasoning, and neuro-symbolic knowledge-graph question answering (`KGQA`). | [Indonesia](Global-AI-Voices-Indonesia.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Dr. Fariz Darari (`Fasilkom Universitas Indonesia` — `Wikidata` Knowledge Graphs & Semantic QA)** | `Knowledge Graph Completeness, Semantic Web & Structured QA Researcher` | Researches data completeness reasoning over `Wikidata` knowledge graphs, SHACL/RDF constraints, and grounding LLM question answering in structured knowledge bases. | [Indonesia](Global-AI-Voices-Indonesia.md) |
@@ -538,11 +544,11 @@ Every one of the **`4683` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`681` Voices Across `51` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`689` Voices Across `51` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`285` of `681`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`289` of `689`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -787,8 +793,12 @@ Every one of the **`4683` curated AI voices** across all `53` country and Nomad 
 | [`VN`](Global-AI-Voices-Vietnam.md) | **VNPT AI (`vnptai.io` — National Digital Identity & Enterprise AI)** | `National eKYC, Biometrics & Sovereign GenAI Platform` | Develops NIST-ranked facial recognition, national eKYC identity verification, smart-city video analytics, and Vietnamese enterprise generative AI. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **VinBigdata (`Dr. Dao Duc Minh` — `ViGPT`, `ViVi` & `VinDr` Medical AI)** | `Sovereign Vietnamese LLM & Open Medical Imaging Institute` | Trains ViGPT sovereign Vietnamese language models, the ViVi automotive voice assistant, and global open-access radiology benchmarks such as VinDr-CXR. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Quan Nguyen (`VILM` — `VinaLLaMA` Open-Weight Vietnamese LLMs)** | `Open-Weight Vietnamese Foundation Model Architect` | Co-created the VinaLLaMA open-weight Vietnamese language and vision-language model family and contributes to high-throughput LLM post-training and vLLM inference. | [Vietnam](Global-AI-Voices-Vietnam.md) |
-| [`AR`](Global-AI-Voices-Argentina.md) | **Omar Sanseviero (`Hugging Face` Chief Llama Officer / LatAm Roots) & Pedro Cuenca** | `Open-Source Ecosystem Leaders` | Open-weight model releases, Spanish-speaking ML community building (`SomosNLP`), and developer advocacy. | [Argentina](Global-AI-Voices-Argentina.md) |
-| [`AR`](Global-AI-Voices-Argentina.md) | **Prof. Diego Fernandez Slezak (`UBA` — `Instituto de Ciencias de la Computación`)** | `Clinical & Computational Psychiatry NLP` | Quantitative speech/text biomarkers in neurology and sovereign Argentine hospital data science. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Omar Sanseviero (`Hugging Face` / LatAm Open-Weight)** | `Open-Source AI Ecosystem Leader` | Open-weight model releases, Spanish-speaking ML community building (`SomosNLP`), and open-source developer advocacy. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Prof. Diego Fernández Slezak (`UBA` — `LIAA` / `ICC`)** | `Clinical & Computational Psychiatry NLP Director` | Quantitative speech and text biomarkers in neurology, computational psychiatry, and sovereign Argentine hospital data science. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Juan Manuel Pérez (`pysentimiento` — `UDESA` / `UBA`)** | `Open-Source Spanish NLP Researcher & Professor` | Widely downloaded open-source Rioplatense and pan-Hispanic NLP models (`RoBERTuito`, `pysentimiento`). | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Khipu.ai (`Latin American AI Institute` / `KHIPUx`)** | `Regional AI Research & Summer School Network` | Biennial Latin American machine learning summer schools, `KHIPUx` grassroots workshops, and regional AI research collaboration. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **sinc(i) — Research Institute for Signals, Systems & Computational Intelligence (`UNL` / `CONICET`)** | `National AI & Computational Intelligence Research Institute` | Open-source deep learning, medical imaging, bioinformatics, speech processing, and signal intelligence research. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Machine Learning and Applications Group (`CIFASIS` — `CONICET` / `UNR`)** | `Academic Machine Learning Research Group` | Applied machine learning, neural networks, computer vision, and agricultural/industrial data classification. | [Argentina](Global-AI-Voices-Argentina.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Patrick Walujo (`GoTo Group`) & `Sahabat-AI` Sovereign Open-Weight LLM Ecosystem** | `Sovereign 70B Open Bahasa Indonesia & Regional-Language LLM Ecosystem` | Co-leads Indonesia's flagship open-weight `Sahabat-AI` (`9B` to `70B`) foundation models mastering Bahasa Indonesia and regional languages such as Javanese, Sundanese, Balinese, and Batak. | [Indonesia](Global-AI-Voices-Indonesia.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Vikram Sinha & `Indosat Ooredoo Hutchison` (`IOH` Sovereign AI & `Sahabat-AI` Co-Initiator)** | `National Sovereign AI Telecom & Compute Infrastructure Co-Initiator` | Spearheads sovereign Indonesian AI telco infrastructure, NVIDIA-backed domestic GPU deployments, and open-weight `Sahabat-AI` language models for `280M` citizens. | [Indonesia](Global-AI-Voices-Indonesia.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Bayu Hanantasena & `Lintasarta` (`GPU Merdeka` Sovereign Indonesian AI Cloud)** | `Domestic Sovereign GPU Cloud & Enterprise AI Infrastructure Provider` | Operates `GPU Merdeka`, Indonesia's high-density domestic NVIDIA GPU cloud powering `Sahabat-AI` training and regulated on-shore enterprise AI workloads. | [Indonesia](Global-AI-Voices-Indonesia.md) |
@@ -835,11 +845,11 @@ Every one of the **`4683` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`585` Voices Across `52` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`589` Voices Across `52` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`288` of `585`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`292` of `589`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -1086,7 +1096,11 @@ Every one of the **`4683` curated AI voices** across all `53` country and Nomad 
 | [`VN`](Global-AI-Voices-Vietnam.md) | **CyRadar (`Nguyen Minh Duc` — Machine Learning Threat & Phishing Detection)** | `Co-Founder & CEO of AI-Driven Cyber Threat Intelligence Firm` | Applies machine learning and anomaly detection to malicious domain hunting, endpoint threat triage, and enterprise network defense. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **CyStack (`cystack.net` — Automated Application Security & Cyber Defense)** | `Cybersecurity Research & Automated Vulnerability Platform` | Builds automated web/cloud security monitoring, crowdsourced vulnerability triage, and zero-knowledge credential security tools from Hanoi. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Ngo Minh Hieu (`Hiếu PC` — `ChongLuaDao` AI Anti-Scam & Phishing Defense)** | `Co-Founder of Community AI Anti-Phishing & Fraud Shield` | Leads ChongLuaDao, combining ML phishing-URL classifiers with threat feeds to block online scams, deepfake voice/video fraud, and malicious domains for millions of Vietnamese citizens. | [Vietnam](Global-AI-Voices-Vietnam.md) |
-| [`AR`](Global-AI-Voices-Argentina.md) | **Luciana Benotti, PhD (`UNC Córdoba`)** | `Grounded Dialogue & Latam-GPT Researcher` | Clarification/grounding in natural language instructions and Latin American dataset representation. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Luciana Benotti, PhD (`UNC Córdoba` — `FAMAF`)** | `Grounded Dialogue & Latam-GPT Researcher` | Clarification and grounding in natural language instructions, dialogue systems, and Latin American dataset representation. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Fundación Vía Libre (`Beatriz Busaniche` — `EDIA`)** | `Digital Rights & Algorithmic Bias Watchdog` | Algorithmic bias, stereotypes in LLMs (`EDIA` project), digital rights, and critical AI governance policy in Argentina. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Laura Alonso Alemany, PhD (`UNC Córdoba` — `FAMAF`)** | `NLP & AI Ethics Professor` | Computational linguistics, Spanish NLP, and auditing algorithmic bias and stereotypes in language models. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Agostina J. Larrazabal, PhD (`CONICET` / `UNL` — `sinc(i)`)** | `Fairness in Medical Imaging AI Researcher` | Gender imbalance and demographic fairness in medical imaging datasets and clinical deep learning. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Gustavo Aragón (`Oktsec` — Security for AI Agents)** | `AI Agent Security Founder & AAIF Ambassador` | Runtime security, guardrails, and threat modeling for autonomous AI agents. | [Argentina](Global-AI-Voices-Argentina.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Assoc. Prof. Derry Tanti Wijaya, PhD (`Monash University Indonesia` — `Data & Democracy Research Hub`)** | `Multilingual Media Framing, Disinformation & Low-Resource NLP Professor` | Researches computational media-framing analysis, election disinformation detection, semi-supervised regional Indonesian machine translation, and `SEACrowd`. | [Indonesia](Global-AI-Voices-Indonesia.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Prof. Dr. Ir. Hammam Riza (`KORIKA` — Collaborative AI Research & Industrial Innovation Indonesia)** | `President of `KORIKA` & Architect of Indonesia's National AI Strategy (`Stranas KA`)` | Stewards Indonesia's National AI Strategy (`Stranas KA 2020–2045`), UNESCO AI readiness assessments, sovereign Bahasa LLM governance, and quad-helix industry adoption. | [Indonesia](Global-AI-Voices-Indonesia.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Gita Wirjawan (`Endgame` Podcast — ASEAN Compute Diplomacy & STEM Thought Leader)** | `ASEAN Geopolitics, Education & Energy-for-AI Thought Leader` | Explores STEM numeracy urgency, ASEAN clean-grid diplomacy (`Batam`/Borneo hydro-solar power for AI data centers), and deep-tech sovereignty through long-form dialogues. | [Indonesia](Global-AI-Voices-Indonesia.md) |
@@ -1135,11 +1149,11 @@ Every one of the **`4683` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`2258` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`2300` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `2258` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `2300` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -1229,8 +1243,8 @@ Every one of the **`4683` curated AI voices** across all `53` country and Nomad 
 | [`TR`](Global-AI-Voices-Turkey.md) | **Selçuk Bayraktar (`Baykar` / `T3 Foundation` / `KIZILELMA`)** | `Autonomous UAV Edge AI Architect & TEKNOFEST Founder` | Builds real-time onboard sensor-fusion and autonomous flight-control systems for unmanned aircraft alongside sovereign Turkish AI initiatives and TEKNOFEST competitions. | [Turkey](Global-AI-Voices-Turkey.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Dr. Bui Hai Hung (`VinAI` Founding CEO -> VP of AI at `Qualcomm` Vietnam)** | `Bayesian Deep Learning & Automotive Edge Vision Leader` | Former Stanford AI Lab, Adobe, and DeepMind scientist who built VinAI into a Top-20 global NeurIPS/ICML corporate lab before its generative AI acquisition by Qualcomm. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Zalo AI (`VNG` — `Kiến` LLM & `Kiki` Voice Ecosystem)** | `100M-User Vietnamese Consumer & In-Car Voice AI Lab` | Develops the Kiến Vietnamese large language model, Kiki automotive and smart-home assistant deployed in over 1M vehicles in Vietnam, and Zalo AI Challenge benchmarks. | [Vietnam](Global-AI-Voices-Vietnam.md) |
-| [`AR`](Global-AI-Voices-Argentina.md) | **Martín Migoya & Globant (`Enterprise AI Pods`)** | `Global AI Software Engineering Founder` | Agentic software development pods (`Augoor`, `MagnifAI` automated testing) across global Fortune 500 clients. | [Argentina](Global-AI-Voices-Argentina.md) |
-| [`AR`](Global-AI-Voices-Argentina.md) | **Santiago Valdarrama (`@svpino`)** | `Practical ML Engineering Top Voice` | Production ML pipelines, debunking toy Jupyter notebooks, and hands-on engineering curricula. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Martín Migoya & Globant (`Enterprise AI Pods`)** | `Global AI Software Engineering Founder` | Agentic software development pods (`Augoor`, `MagnifAI` automated testing) and enterprise AI transformation across global Fortune 500 clients. | [Argentina](Global-AI-Voices-Argentina.md) |
+| [`AR`](Global-AI-Voices-Argentina.md) | **Santiago Valdarrama (`@svpino`)** | `Practical ML Engineering Top Voice` | Production ML pipelines, debunking toy Jupyter notebooks, and hands-on machine learning engineering curricula. | [Argentina](Global-AI-Voices-Argentina.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Genta Indra Winata, PhD (`IndoNLP` & `SEACrowd` Co-Founder / `Capital One` AI Foundations)** | `Director of Applied Research (LLM Core & Agentic AI) & `IndoNLP` Co-Founder` | Publishes research on multilingual code-switching, `IndoBERT`, `IndoNLU`, `NusaCrowd`, `WorldCuisines` cultural multimodal benchmarks, and enterprise agentic foundation models. | [Indonesia](Global-AI-Voices-Indonesia.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Prof. Dr. Ayu Purwarianti (`ITB Bandung` — `Center for AI` Chair & `Prosa.ai` Co-Founder)** | `Chair of `ITB` AI Research Center & Indonesian Speech/Text Analytics Pioneer` | Leads `ITB`'s AI Research Center and co-founded `Prosa.ai`, advancing Bahasa Indonesia automatic speech recognition, expressive TTS, syntactic parsing, and hoax detection. | [Indonesia](Global-AI-Voices-Indonesia.md) |
 | [`MX`](Global-AI-Voices-Mexico.md) | **Enrique Cortés Rello (`Tec de Monterrey AI Hub`)** | `National Academic-Industrial AI Connector` | Industrial nearshoring automation, responsible AI adoption, and founding `IA2030Mx` coalition. | [Mexico](Global-AI-Voices-Mexico.md) |
