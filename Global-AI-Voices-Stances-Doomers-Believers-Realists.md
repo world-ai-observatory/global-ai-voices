@@ -1,21 +1,21 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`2235` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`2323` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`2235` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`2323` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`2235` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`2323` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
 | **`🚨 Doomer / X-Risk Hawk`** | **`36`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`89`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`337`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`343`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`296`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`1134`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`92`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`358`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`357`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`305`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`1175`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
@@ -66,7 +66,7 @@ Every one of the **`2235` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-believer"></a>
-## 🚀 AGI Believer / Scaling Maximalist (`89` Voices Across `31` Countries/Groups)
+## 🚀 AGI Believer / Scaling Maximalist (`92` Voices Across `32` Countries/Groups)
 
 > *Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration.*
 
@@ -145,6 +145,9 @@ Every one of the **`2235` curated AI voices** across all `53` country and Nomad 
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Alvin Foo (`Venture Partner & Global AI Commentary Creator`)** | `High-Reach AI Trend Strategist, Venture Advisor & Tech Creator` | Curates daily analyses on frontier robotics, autonomous vehicles, generative video, and Asia-Pacific enterprise AI disruption for hundreds of thousands of followers. | [Malaysia](Global-AI-Voices-Malaysia.md) |
 | [`MY`](Global-AI-Voices-Malaysia.md) | **Khailee Ng (`500 Global` Managing Partner — `Malaysian.ai` Residency & Deep-Tech Venture Catalyst)** | `Global Venture Capitalist Backing Malaysian & ASEAN AI-Native Founders` | Invests in early-stage AI-native founders and initiated the `Malaysian.ai` Residency in Kuala Lumpur to turn local engineers into global AI product shippers. | [Malaysia](Global-AI-Voices-Malaysia.md) |
 | [`GR`](Global-AI-Voices-Greece.md) | **Ioannis Antonoglou (`AlphaGo` Co-Creator / `Reflection AI`)** | `Reinforcement Learning & Autonomous Coding Pioneer` | Core architect of `AlphaGo`, `AlphaZero`, and `MuZero` (tree search + neural nets = `AI 3.0` classic!) and Co-founder of `Reflection AI`. | [Greece](Global-AI-Voices-Greece.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Burkay Gür (`fal.ai` Co-Founder & CEO)** | `Generative Media Inference Cloud Unicorn Co-Founder` | Scales sub-second GPU inference infrastructure powering FLUX, diffusion video models, and real-time generative media APIs. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Görkem Yurtseven (`fal.ai` Co-Founder & CTO)** | `High-Throughput Generative Inference Systems Architect` | Architects low-latency CUDA compilation, serverless GPU scheduling, and real-time multimodal inference pipelines at fal.ai. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Koray Kavukcuoglu (`Google DeepMind` CTO & VP of Research)** | `Chief Technology Officer at Google DeepMind` | Co-authored seminal deep reinforcement learning, representation learning, and Gemini frontier multimodal foundation model breakthroughs. | [Turkey](Global-AI-Voices-Turkey.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Dr. Quoc V. Le (`Google DeepMind` — Vietnamese Global AI Icon)** | `Co-Inventor of Seq2Seq, Doc2Vec, AutoML & Chain-of-Thought` | Co-invented Sequence-to-Sequence learning, Doc2Vec, Neural Architecture Search (AutoML), Chain-of-Thought prompting, and AlphaGeometry. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Dr. Nguyen Xuan Phong (`FPT Corporation` CTO & Chief AI Officer)** | `Enterprise AI Transformation & Mila Partnership Leader` | Architects AI-first software engineering workflows, autonomous coding agents, and FPT's strategic research alliance with Yoshua Bengio's Mila institute. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Willson Cuaca (`East Ventures` Co-Founder & Managing Partner — `AI-First Southeast Asia`)** | `Indonesian & ASEAN AI-First Venture Capital Pioneer` | Champions rapid `AI-first` enterprise and consumer adoption across Indonesia, publishing regional AI transformation playbooks and backing early-stage Indonesian GenAI startups. | [Indonesia](Global-AI-Voices-Indonesia.md) |
@@ -165,11 +168,11 @@ Every one of the **`2235` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`337` Voices Across `42` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`358` Voices Across `42` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`155` of `337`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`160` of `358`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -294,7 +297,12 @@ Every one of the **`2235` curated AI voices** across all `53` country and Nomad 
 | [`GR`](Global-AI-Voices-Greece.md) | **Prof. Christos Papadimitriou (`Columbia` & `Archimedes Athens`)** | `Computational Complexity & Brain/AI Theorist` | Algorithmic foundations, neural assemblies of language in the brain, and Greek computer science mentorship. | [Greece](Global-AI-Voices-Greece.md) |
 | [`GR`](Global-AI-Voices-Greece.md) | **Causaly (`Yiannis Kiachopoulos`)** | `Biomedical Causal Knowledge Graph Platform` | Extracting machine-readable cause-and-effect biological graphs from `35M+` biomedical papers for pharma R&D. | [Greece](Global-AI-Voices-Greece.md) |
 | [`CL`](Global-AI-Voices-Chile.md) | **Prof. Jorge Pérez & Prof. Marcelo Arenas (`PUC` / `IMFD` — Formal Logic of Transformers!)** | `Theoretical Foundations & Neuro-Symbolic Logic` | Proved exact mathematical Turing-completeness / circuit-complexity bounds of Transformers, Graph Neural Nets, and SPARQL knowledge graphs! | [Chile](Global-AI-Voices-Chile.md) |
-| [`TR`](Global-AI-Voices-Turkey.md) | **Prof. Sinan Kalkan & Prof. Erol Şahin (`METU — KOVAN Robotics Lab`)** | `Embodied Affordances & Cognitive Robotics` | Coined *Swarm Robotics* (`Erol Şahin`!) and researches neuro-symbolic concept/affordance grounding on physical robots. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Prof. Sinan Kalkan (`METU — KOVAN Lab & ROMER Robotics Center`)** | `Neuro-Symbolic Affordances & Cognitive Robotics Researcher` | Investigates neuro-symbolic concept grounding, physical robot affordances, object detection loss design, and continual embodied learning. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Prof. Erol Şahin (`METU — Center for Robotics and AI / ROMER`)** | `Swarm Robotics Pioneer & Founding Director of ROMER` | Pioneered the formal definition of Swarm Robotics and researches embodied affordance formalisms and multi-robot coordination. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Prof. Zehra Çataltepe (`TAZI AI Systems` Co-Founder & CEO)** | `Continuous Adaptive & Explainable AutoML Founder` | Builds human-in-the-loop, explainable streaming machine learning platforms that adapt continuously to non-stationary enterprise data. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Prof. Ethem Alpaydın (`Özyeğin University`)** | `Author of MIT Press 'Introduction to Machine Learning'` | Authors foundational statistical machine learning textbooks and researches statistical pattern recognition, dimensionality reduction, and adaptive algorithms. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Prof. Esra Erdem (`Sabancı University` — Automated Reasoning & Cognitive Robotics)** | `Global Pioneer of Answer Set Programming & Symbolic Robotics` | Researches knowledge representation, nonmonotonic automated reasoning, Answer Set Programming (ASP), and verifiable task planning for cognitive robots. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Asst. Prof. Fatma Güney (`KUIS AI — Koç University` Autonomous Vision Group)** | `Autonomous Driving World-Model & 3D Motion Researcher` | Researches self-supervised video world models, optical flow, occupancy prediction, and 3D scene understanding for autonomous vehicles. | [Turkey](Global-AI-Voices-Turkey.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Dr. Thang Luong (`Google DeepMind` — `AlphaGeometry` & `VietAI` Co-Founder)** | `Attention Mechanism & Neuro-Symbolic Olympiad Reasoning Pioneer` | Pioneered Luong Attention in neural machine translation, leads Olympiad-level mathematical reasoning (AlphaGeometry & Gemini Deep Think), and co-founded VietAI. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Dr. Trieu H. Trinh (`AlphaGeometry` — Olympiad Neuro-Symbolic Deduction)** | `Neuro-Symbolic Automated Theorem-Proving Researcher` | Lead architect of AlphaGeometry and AlphaGeometry2, pairing neural language models with symbolic deduction engines (DD+AR) to solve IMO geometry problems. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Assoc. Prof. Tho Quan (`HCMUT` — `URA-LLaMA` & Formal Verification)** | `Formal Verification & Sovereign Academic LLM Lab Director` | Leads the Unlimited Research Group of AI (URA) at HCMUT, publishing open-weight Vietnamese models (URA-LLaMA, MixSUra) alongside symbolic execution and ontology reasoning. | [Vietnam](Global-AI-Voices-Vietnam.md) |
@@ -332,11 +340,11 @@ Every one of the **`2235` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`343` Voices Across `45` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`357` Voices Across `46` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`155` of `343`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`161` of `357`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -458,6 +466,12 @@ Every one of the **`2235` curated AI voices** across all `53` country and Nomad 
 | [`CL`](Global-AI-Voices-Chile.md) | **Álvaro Soto, PhD (`CENIA` & `PUC Chile` — `Latam-GPT`)** | `Director of Chile's National AI Center` | Coordinating the `30+` institution **`Latam-GPT`** open regional LLM and publishing the *Latin American AI Index (ILIA)*. | [Chile](Global-AI-Voices-Chile.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **Prof. Radu Tudor Ionescu (`University of Bucharest`)** | `Computer Vision & Audio-Visual ML Scientist` | Video anomaly detection, medical imaging, and low-resource Romanian NLP (`RoBERT` collaborations). | [Romania](Global-AI-Voices-Romania.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **Mihai Dumitrescu (`OpenLLM-Ro`)** | `Open-Source Romanian Language Models` | `RoLlama` / `RoMistral` open weights, Romanian instruction datasets, and local evaluation benchmarks. | [Romania](Global-AI-Voices-Romania.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Prof. Gülşen Eryiğit (`Istanbul Technical University — ITU NLP Group`)** | `Agglutinative Turkish Computational Linguistics Pioneer` | Develops morphological analyzers, dependency treebanks, and native NLP pipelines tailored to agglutinative Turkish language structure. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Merve Noyan (`Hugging Face` Alumni / Google Developer Expert in ML)** | `Open-Source Vision-Language & Multimodal Developer Advocate` | Publishes open-source Vision-Language Model benchmarks, smol-vision compact multimodal code recipes, and developer tutorials. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Deniz Oktar (`VNGRS` — `Kumru` Open Turkish LLM)** | `From-Scratch Sovereign Turkish Pre-Trained LLM Co-Founder` | Pre-trained Kumru from scratch on curated Turkish corpora with a compact Turkish-native tokenizer running efficiently on single GPUs. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Furkan Gözükara, PhD (`SECourses`)** | `Open-Weight Local Diffusion & Quantization Educator` | Produces deep-dive reproducible benchmarks on running FLUX, LoRA fine-tuning, and quantized open models on consumer GPUs. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **M. Emin Budak (`Wiro AI` Founder)** | `Turkish GPU Cloud & Open-Model Inference Infrastructure Founder` | Operates serverless GPU inference APIs and fine-tuned open-weight Turkish language and diffusion model endpoints. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **HAVELSAN MAIN (`HAVELSAN` Sovereign Enterprise & Defense AI Lab)** | `Air-Gapped Sovereign Turkish Enterprise LLM & Multimodal Platform` | Develops the MAIN air-gapped Turkish enterprise LLM, secure RAG, and multimodal decision-support suites for government and defense networks. | [Turkey](Global-AI-Voices-Turkey.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Dr. Dat Quoc Nguyen (`PhoBERT`, `PhoWhisper` & `PhoGPT` Creator)** | `Principal Open-Source Vietnamese NLP Architect` | Created PhoBERT, PhoGPT, PhoWhisper, PhoNLP, VnCoreNLP, and BERTweet — the foundational open-source models for Vietnamese language processing. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Truong Gia Binh & `FPT Smart Cloud / FPT.AI` (`Le Hong Viet`)** | `$200M Sovereign AI Factory & Enterprise Coding Agents` | Operates sovereign NVIDIA GPU AI Factories in Hanoi and Japan, the FPT.AI conversational platform, CodeVista coding assistants, and akaCam industrial vision. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Viettel AI (`Nguyen Manh Quy` — Sovereign Telecom & Gov AI)** | `Telecom, 5G Open-RAN, Cyber & Sovereign State AI` | Builds high-precision Vietnamese regional-dialect speech engines, sovereign civil-service virtual assistants, digital twins, and 5G network intelligence. | [Vietnam](Global-AI-Voices-Vietnam.md) |
@@ -499,11 +513,11 @@ Every one of the **`2235` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`296` Voices Across `46` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`305` Voices Across `47` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`171` of `296`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`177` of `305`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -643,6 +657,12 @@ Every one of the **`2235` curated AI voices** across all `53` country and Nomad 
 | [`CL`](Global-AI-Voices-Chile.md) | **Claudia López Moncada (`UTFSM` & `CENIA`)** | `Human-Centered AI & Fairness` | Participatory public-sector algorithm audits and Chilean AI gender/indigenous inclusion. | [Chile](Global-AI-Voices-Chile.md) |
 | [`CL`](Global-AI-Voices-Chile.md) | **Zippedi (`Luis Vera`)** | `Autonomous Retail Shelf-Scanning Robotics` | Autonomous aisle-roaming vision robots auditing SKU prices and stockouts across Home Depot/Cencosud stores in the Americas. | [Chile](Global-AI-Voices-Chile.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **Bitdefender AI & Threat Research (`Florin Talpeș` & `Mihaela Păun`)** | `Cybersecurity ML Powerhouse` | Behavioral malware detection protecting `500M+` endpoints globally with low-footprint local ML. | [Romania](Global-AI-Voices-Romania.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Batuhan Özcan (`Syntonym` Founder & CEO)** | `Lossless Generative Privacy & Visual Anonymization Founder` | Replaces real faces in edge video feeds with non-existent synthetic identities that preserve gaze and expression metrics while enforcing GDPR/KVKK privacy. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Dr. Mehmet Haklıdır (`TÜBİTAK BİLGEM Artificial Intelligence Institute — YZE`)** | `Director of TÜBİTAK Artificial Intelligence Institute` | Steers Turkey's National AI Strategy, public-sector foundation model programs, and OECD/GPAI trustworthy AI governance alignment. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Prof. Cem Say (`Boğaziçi University`)** | `Theoretical Computer Scientist, AI Author & Algorithmic Governance Critic` | Researches computational complexity, quantum computing, and qualitative reasoning while writing bestselling Turkish books and columns dissecting AI hype and digital forensics. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Dr. Cansu Canca (`AI Ethics Lab` Founder)** | `AI Ethics Philosopher & Responsible Governance Architect` | Designs operational AI ethics frameworks, clinical/algorithmic fairness audits, and responsible innovation governance toolkits. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Dr. Merve Ayyüce Kızrak (`HUX AI` Founder / `Deep Learning Türkiye`)** | `Human-Centric AI Researcher, Founder & Turkish AI Community Pioneer` | Publishes on trustworthy human-centric AI, privacy-aware machine learning, and open Turkish deep learning curricula. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Dr. Berivan Işık (Boğaziçi Alumna / Federated & Compression ML Researcher)** | `Privacy-Preserving Federated Learning & Neural Compression Scientist` | Researches differential privacy, communication-efficient federated learning, and information-theoretic model compression. | [Turkey](Global-AI-Voices-Turkey.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Prof. Ho Tu Bao (`VIASM` Data Science Lab & `JAIST` Emeritus)** | `Elder Statesman of Vietnamese Data Science & National AI Policy` | Heads the Data Science Laboratory at the Vietnam Institute for Advanced Study in Mathematics (VIASM) and advises on national AI governance, healthcare data ethics, and digital strategy. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Assoc. Prof. Bui The Duy (`VNU` / `VAST` — Architect of Vietnam's National AI Strategy)** | `National AI Strategy & Risk-Tiered AI Governance Leader` | Computer science professor and senior science-policy leader who steered Vietnam's National AI Strategy to 2030, human-centric AI ethics guidelines, and regulatory sandbox frameworks. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Nguyen Anh Tuan (`Boston Global Forum` & `AI World Society` `AIWS`)** | `Global AI Social Contract & Democratic Governance Architect` | Former founding Editor-in-Chief of VietNamNet who co-founded the Boston Global Forum and AI World Society (AIWS), authoring the Social Contract for the AI Age. | [Vietnam](Global-AI-Voices-Vietnam.md) |
@@ -682,11 +702,11 @@ Every one of the **`2235` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`1134` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`1175` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1134` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1175` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -772,8 +792,8 @@ Every one of the **`2235` curated AI voices** across all `53` country and Nomad 
 | [`CL`](Global-AI-Voices-Chile.md) | **ALeRCE (`Prof. Francisco Förster` & `Guillermo Cabrera-Vives` — `U. de Chile` / `UdeC`)** | `Real-Time Astronomical Stream ML` | Classifying millions of nightly supernova/transient alerts in milliseconds from Atacama telescopes (`ZTF` & `Vera C. Rubin LSST`). | [Chile](Global-AI-Voices-Chile.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **Daniel Dines & Marius Tîrcă (`UiPath`)** | `Enterprise Agentic Automation Pioneers` | Orchestrating deterministic enterprise RPA bots alongside controlled LLM/agentic document & UI workflows. | [Romania](Global-AI-Voices-Romania.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **DRUID AI (`Liviu Drăgan` — Legacy Tribute & `Andreea Plesea`)** | `Enterprise Conversational Business Agents` | Structured ERP/CRM enterprise conversational workflows across banking, healthcare, and utilities. | [Romania](Global-AI-Voices-Romania.md) |
-| [`TR`](Global-AI-Voices-Turkey.md) | **Refik Anadol (`Refik Anadol Studio` / `DATALAND`)** | `Global Generative Data-Sculpture Pioneer` | `Large Nature Model` ethically trained on museum/Smithsonian/rainforest archives (`MoMA`, Las Vegas `Sphere`, `DATALAND`). | [Turkey](Global-AI-Voices-Turkey.md) |
-| [`TR`](Global-AI-Voices-Turkey.md) | **Selçuk Bayraktar (`Baykar` / `T3 Foundation` / `CEZERİ` / `T3 AI`)** | `Autonomous UAV Edge AI & TEKNOFEST Founder` | MIT-trained autonomous flight control engineer; onboard sensor-fusion (`KIZILELMA`), open Turkish `T3 AI` LLM, and `1M+` youth `TEKNOFEST` robotics competitions. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Refik Anadol (`Refik Anadol Studio` / `DATALAND`)** | `Global Generative Data-Sculpture Pioneer` | Develops the Large Nature Model and immersive generative AI architectures trained ethically on curated museum, Smithsonian, and rainforest archives. | [Turkey](Global-AI-Voices-Turkey.md) |
+| [`TR`](Global-AI-Voices-Turkey.md) | **Selçuk Bayraktar (`Baykar` / `T3 Foundation` / `KIZILELMA`)** | `Autonomous UAV Edge AI Architect & TEKNOFEST Founder` | Builds real-time onboard sensor-fusion and autonomous flight-control systems for unmanned aircraft alongside sovereign Turkish AI initiatives and TEKNOFEST competitions. | [Turkey](Global-AI-Voices-Turkey.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Dr. Bui Hai Hung (`VinAI` Founding CEO -> VP of AI at `Qualcomm` Vietnam)** | `Bayesian Deep Learning & Automotive Edge Vision Leader` | Former Stanford AI Lab, Adobe, and DeepMind scientist who built VinAI into a Top-20 global NeurIPS/ICML corporate lab before its generative AI acquisition by Qualcomm. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Zalo AI (`VNG` — `Kiến` LLM & `Kiki` Voice Ecosystem)** | `100M-User Vietnamese Consumer & In-Car Voice AI Lab` | Develops the Kiến Vietnamese large language model, Kiki automotive and smart-home assistant deployed in over 1M vehicles in Vietnam, and Zalo AI Challenge benchmarks. | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`AR`](Global-AI-Voices-Argentina.md) | **Martín Migoya & Globant (`Enterprise AI Pods`)** | `Global AI Software Engineering Founder` | Agentic software development pods (`Augoor`, `MagnifAI` automated testing) across global Fortune 500 clients. | [Argentina](Global-AI-Voices-Argentina.md) |
