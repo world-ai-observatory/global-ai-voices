@@ -1,21 +1,21 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`934` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`1022` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`934` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`1022` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`934` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`1022` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
 | **`🚨 Doomer / X-Risk Hawk`** | **`21`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`37`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`121`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`121`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`125`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`509`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`41`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`134`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`139`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`131`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`556`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
@@ -51,7 +51,7 @@ Every one of the **`934` curated AI voices** across all `53` country and Nomad d
 ---
 
 <a id="camp-believer"></a>
-## 🚀 AGI Believer / Scaling Maximalist (`37` Voices Across `22` Countries/Groups)
+## 🚀 AGI Believer / Scaling Maximalist (`41` Voices Across `23` Countries/Groups)
 
 > *Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration.*
 
@@ -66,6 +66,10 @@ Every one of the **`934` curated AI voices** across all `53` country and Nomad d
 | [`IL`](Global-AI-Voices-Israel.md) | **Ilya Sutskever (`Safe Superintelligence Inc. — SSI`)** | `Co-Inventor of AlexNet, Seq2Seq & SSI Founder` | Single-focus research into provably safe superintelligence with major Tel Aviv research lab. | [Israel](Global-AI-Voices-Israel.md) |
 | [`CA`](Global-AI-Voices-Canada.md) | **Prof. Richard S. Sutton (`University of Alberta` / `Amii` / `Keen`)** | `2024 Turing Laureate — Father of Reinforcement Learning` | Temporal-Difference (`TD`) learning, *The Bitter Lesson*, `Alberta Plan for AI` continual experiential `AI 4.0` learning. | [Canada](Global-AI-Voices-Canada.md) |
 | [`CA`](Global-AI-Voices-Canada.md) | **Sanctuary AI (`Geordie Rose` & `Suzanne Gildert`)** | `Dexterous Tactile Humanoid Robotics` | `Phoenix` hydraulic fine-motor tactile hands tackling the `AI 4.0` dexterous manipulation bottleneck. | [Canada](Global-AI-Voices-Canada.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Honglak Lee (`LG AI Research` CSAI — Deep RL & Multimodal Representation)** | `Chief Scientist of AI at LG AI Research & Foundations of Deep Learning Pioneer` | Hierarchical feature representation learning, large-scale agentic reinforcement learning, and frontier reasoning scaling in `EXAONE` models. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Seyoung Lee (`Wrtn Technologies` — `5M+` MAU Consumer Agentic AI Super-App)** | `Co-Founder & CEO of Wrtn Technologies` | Mass-market consumer AI agent workflows, multi-LLM routing, character/companion AI, and zero-friction daily generative AI adoption. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Minjoon Seo (`KAIST` AI — `BiDAF` Co-Creator, Parametric Memory & Agentic LLMs)** | `Associate Professor at KAIST Graduate School of AI & Co-Founder of Config Intelligence` | Bidirectional attention flow (`BiDAF`), dense phrase retrieval, continual knowledge injection into LLM weights, and autonomous world/agent models. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Junghee Ryu (`RLWRLD` — Dexterous Manipulation & Industrial Robotics Foundation Models)** | `Founder & CEO of RLWRLD (Physical AI & Dexterous Robotics Foundation Lab)` | Multi-finger dexterous robot hand foundation models, vision-language-action (`VLA`) industrial manipulation policies, and real-world factory teleoperation data. | [South Korea](Global-AI-Voices-South-Korea.md) |
 | [`SE`](Global-AI-Voices-Sweden.md) | **Sebastian Siemiatkowski (`Klarna`)** | `Fintech AI Executive Voice` | Real-world corporate lessons on both aggressive AI customer-service automation and where human quality still matters. | [Sweden](Global-AI-Voices-Sweden.md) |
 | [`JP`](Global-AI-Voices-Japan.md) | **Dr. Ryota Kanai (`Araya Inc.` Founder & CEO — Machine Consciousness & Neuro-AI)** | `Computational Neuroscientist, Machine Consciousness & BMI Entrepreneur` | Applies Integrated Information Theory, predictive coding, and brain-machine interfaces under Japan's `Moonshot R&D` program to build conscious-like AI agents and neuro-tech. | [Japan](Global-AI-Voices-Japan.md) |
 | [`JP`](Global-AI-Voices-Japan.md) | **Prof. Yoichi Ochiai (`University of Tsukuba` / `Pixie Dust` — *Digital Nature* & GenAI)** | `Media Artist, Deep-Tech Founder & Public Generative AI Philosopher` | Explores *Digital Nature* (ubiquitous computational matter and autonomous LLM/diffusion agents), civic open-source AI workflows, and acoustic/optical wave-field deep tech. | [Japan](Global-AI-Voices-Japan.md) |
@@ -98,11 +102,11 @@ Every one of the **`934` curated AI voices** across all `53` country and Nomad d
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`121` Voices Across `36` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`134` Voices Across `37` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`76` of `121`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`82` of `134`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -118,6 +122,12 @@ Every one of the **`934` curated AI voices** across all `53` country and Nomad d
 | [`IL`](Global-AI-Voices-Israel.md) | **Prof. Yoav Shoham & Ori Goshen (`AI21 Labs`)** | `Hybrid Jamba Mamba-Transformer & Reliable Agent Founders` | Pioneered production hybrid State-Space + Transformer open models (`Jamba` `256K` context) and `Maestro` constraint-validated enterprise execution. | [Israel](Global-AI-Voices-Israel.md) |
 | [`CA`](Global-AI-Voices-Canada.md) | **Graham Taylor (`University of Guelph` / `Vector`) & Pascal Poupart (`Waterloo`)** | `Time-Series, Engineering & Symbolic-RL Researchers` | Industrial time-series, spatio-temporal forecasting, and `Waterloo` co-op engineering pipelines. | [Canada](Global-AI-Voices-Canada.md) |
 | [`FI`](Global-AI-Voices-Finland.md) | **Prof. Aapo Hyvärinen (`University of Helsinki`)** | `ICA & Causal Discovery Pioneer` | Independent Component Analysis (`FastICA`), score matching (mathematical ancestor of diffusion models!), and nonlinear causal representation. | [Finland](Global-AI-Voices-Finland.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Kwangkeun Yi (`Seoul National University` `ROPAS` — Abstract Interpretation & Formal Verification)** | `Pioneer of Static Program Analysis, Abstract Interpretation & Verified Software` | Sound static program analysis, abstract interpretation, mathematical verification of mission-critical C/system software, and data-driven static analyzers. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Hongseok Yang (`Korea Institute for Advanced Study` — Probabilistic Programming & Separation Logic)** | `Co-Creator of Concurrent Separation Logic & Probabilistic Program Verification Pioneer` | Formal semantics of differentiable and probabilistic programming languages, separation logic, causal inference verification, and provably sound ML. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Hakjoo Oh (`Korea University` `PRL` — Neuro-Symbolic Program Synthesis & Automated Repair)** | `Professor of Program Synthesis, Automated Reasoning & Neuro-Symbolic Software Engineering` | Inductive program synthesis, neuro-symbolic automated program repair, data-driven static analysis, and verified LLM code generation. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Joyce Jiyoung Whang (`KAIST` `BDI Lab` — Knowledge Graphs & Relational Reasoning)** | `Associate Professor of Knowledge Graph Reasoning & Graph Machine Learning` | Hyper-relational knowledge graph completion, inductive multi-hop logical reasoning over graphs, and knowledge-grounded factual verification. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Sanghack Lee (`Seoul National University` — Structural Causal Inference & Causal RL)** | `Associate Professor of Causal Machine Learning & Structural Causal Models` | Causal discovery under unobserved confounding, transportability across structural causal models (co-authored with Judea Pearl & Elias Bareinboim), and causal RL. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Jong Chul Ye (`KAIST` AI — Diffusion Inverse Problems & Physics-Informed Medical Imaging)** | `KAIST Professor of AI, IEEE Fellow & Deep Inverse-Problem Theorist (`44k+` Citations)` | Diffusion models for ill-posed inverse problems (`DPS`), geometric theory of deep convolutional framelets, and low-dose CT/MRI reconstruction. | [South Korea](Global-AI-Voices-South-Korea.md) |
 | [`SE`](Global-AI-Voices-Sweden.md) | **Fredrik Heintz (`Linköping University`)** | `Neuro-Symbolic & Reasoning AI Professor` | Stream reasoning, hybrid knowledge-driven + data-driven `AI 3.0`, and President of EurAI. | [Sweden](Global-AI-Voices-Sweden.md) |
 | [`JP`](Global-AI-Voices-Japan.md) | **Issei Takino & `Mujin` (`Intelligent Robot Controller` — Deterministic Physical AI)** | `Deterministic Motion-Planning Industrial Robotics Scaleup` | Combines 3D machine vision with exact mathematical kinematic motion planning (`no-teach` autonomous warehouse and factory robots) operating without stochastic hallucination. | [Japan](Global-AI-Voices-Japan.md) |
 | [`JP`](Global-AI-Voices-Japan.md) | **Dr. Rosen Diankov (`Mujin` Co-Founder & CTO — Creator of `OpenRAVE`)** | `Kinematic Motion-Planning & Symbolic-Geometric Robotics Architect` | Created `OpenRAVE` (`ikfast` analytic inverse kinematics solver) and `MujinController` digital-twin motion-planning software uniting exact geometric reasoning with 3D perception. | [Japan](Global-AI-Voices-Japan.md) |
@@ -186,11 +196,11 @@ Every one of the **`934` curated AI voices** across all `53` country and Nomad d
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`121` Voices Across `43` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`139` Voices Across `43` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`101` of `121`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`104` of `139`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -215,9 +225,12 @@ Every one of the **`934` curated AI voices** across all `53` country and Nomad d
 | [`CA`](Global-AI-Voices-Canada.md) | **Joelle Pineau, PhD (`McGill` / `Mila`)** | `Reproducible ML & Open Science Pioneer` | Instituted the NeurIPS ML Reproducibility Checklist, medical RL, and led Meta FAIR (`Llama` open-weight era). | [Canada](Global-AI-Voices-Canada.md) |
 | [`FI`](Global-AI-Voices-Finland.md) | **Peter Sarlin, PhD (`AMD Silo AI` / `PostScriptum`)** | `Nordic AI Founder & Compute Investor` | Open European foundation models (`Poro`, `Viking`, `OpenEuroLLM`) and enterprise applied AI. | [Finland](Global-AI-Voices-Finland.md) |
 | [`FI`](Global-AI-Voices-Finland.md) | **Sampo Pyysalo (`TurkuNLP`)** | `Open Multilingual LLM Scientist` | Training open-source `FinGPT`, `Poro`, and multilingual models on `LUMI` EuroHPC. | [Finland](Global-AI-Voices-Finland.md) |
-| [`KR`](Global-AI-Voices-South-Korea.md) | **June Paik (`FuriosaAI` — `RNGD` Tensor Contraction NPU)** | `Low-Wattage Data-Center Inference Silicon Founder` | `RNGD` (`Renegade`) `HBM3` tensor-contraction AI chip delivering `2x–3x` higher LLM inference performance-per-watt than GPUs (`LG EXAONE` deployed!). | [South Korea](Global-AI-Voices-South-Korea.md) |
-| [`KR`](Global-AI-Voices-South-Korea.md) | **Sunghyun Park, PhD (`Rebellions` — `ATOM` & `REBEL` Chips)** | `Sovereign AI Inference Semiconductor Unicorn` | Merged with SK's `Sapeon` to form Korea's `$1B+` AI NPU unicorn (`ATOM` low-latency financial/data-center accelerators). | [South Korea](Global-AI-Voices-South-Korea.md) |
-| [`KR`](Global-AI-Voices-South-Korea.md) | **Dr. Bae Kyung-hoon (`LG AI Research` — `EXAONE`)** | `Industrial, Chemical & Materials Multimodal AI` | Open-weight `EXAONE 3.5` & `EXAONE Deep` reasoning models discovering OLED molecules, battery cathodes, and factory defect patterns. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **June Paik (`FuriosaAI` — `RNGD` Tensor Contraction NPU)** | `Low-Wattage Data-Center Inference Silicon Founder & CEO` | `RNGD` (`Renegade`) `HBM3` tensor-contraction AI accelerators delivering 2x–3x higher LLM inference performance-per-watt than GPUs in enterprise deployments. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Sunghyun Park, PhD (`Rebellions` — `ATOM` & `REBEL` Chips)** | `Sovereign AI Inference Semiconductor Unicorn Co-Founder & CEO` | Low-latency data-center AI inference accelerators (`ATOM` and chiplet-based `REBEL` paired with Korean `HBM3E` memory) following Rebellions' merger with SK's Sapeon. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Dr. Bae Kyung-hoon (`LG AI Research` — `EXAONE` Foundation Models)** | `President of LG AI Research & Bilingual Open-Weight Industrial AI Pioneer` | Open-weight `EXAONE 3.5` and `EXAONE Deep` reasoning models accelerating OLED molecule discovery, battery cathode synthesis, and precision manufacturing. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **SK Telecom (`skt` — Sovereign `A.X` Foundation LLMs & `TITAN` Supercomputer)** | `Sovereign Korean Telco & Open-Weight Foundation Model Lab` | Open-weight `A.X 4.0` and `A.X-Encoder` Korean-centric foundation models, `KoBERT` heritage tools, and long-context telco/enterprise reasoning. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Kakao Corp (`Kanana` — Bilingual MoE & Multi-Head Latent Attention Open LLMs)** | `Bilingual Korean-English Open-Weight LLM & Agentic AI Division` | Compute-efficient `Kanana` bilingual language and multimodal models utilizing Mixture-of-Experts (`MoE`) and tool-calling optimization for mobile agents. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **NCSOFT AI (`VARCO` & `VARCO-VISION` — Multimodal OCR, Game & Speech Foundation Models)** | `Multimodal Vision-Language, Document Grounding & Game AI Research Lab` | Open-weight `VARCO-VISION` Korean-English multimodal VLMs, high-precision Korean OCR/document grounding, and interactive 3D game character AI. | [South Korea](Global-AI-Voices-South-Korea.md) |
 | [`DK`](Global-AI-Voices-Denmark.md) | **Nadia Carlsten, PhD (`DCAI` — `Gefion` Supercomputer)** | `Sovereign Compute CEO` | Operating `Gefion` (backed by Novo Nordisk Foundation & EIFO) for quantum, biotech, and climate AI. | [Denmark](Global-AI-Voices-Denmark.md) |
 | [`NL`](Global-AI-Voices-Netherlands.md) | **Axelera AI (`Fabrizio Del Maffeo`)** | `Edge NPU Silicon Unicorn-Contender` | In-memory computing (`Metis` & `Titania` AIPU chips) for ultra-high-TOPS/Watt edge vision & sovereign HPC. | [Netherlands](Global-AI-Voices-Netherlands.md) |
 | [`NL`](Global-AI-Voices-Netherlands.md) | **Rick Lamers (`Orchestra`)** | `Dutch DevTools & Sovereign AI Founder` | Open-source ML pipelines (`Orchest`), sovereign European AI compute, and Amsterdam AI meetups. | [Netherlands](Global-AI-Voices-Netherlands.md) |
@@ -299,11 +312,11 @@ Every one of the **`934` curated AI voices** across all `53` country and Nomad d
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`125` Voices Across `42` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`131` Voices Across `42` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`103` of `125`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`108` of `131`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -328,7 +341,12 @@ Every one of the **`934` curated AI voices** across all `53` country and Nomad d
 | [`FI`](Global-AI-Voices-Finland.md) | **Prof. Teemu Roos (`University of Helsinki`)** | `Elements of AI Creator` | Public AI literacy (`Elements of AI` completed by `1.5M+` citizens globally) and trustworthy ML. | [Finland](Global-AI-Voices-Finland.md) |
 | [`FI`](Global-AI-Voices-Finland.md) | **Valohai (`Eero Laaksonen`)** | `Enterprise MLOps Platform` | Reproducible, versioned MLOps pipelines across hybrid on-prem and cloud hardware. | [Finland](Global-AI-Voices-Finland.md) |
 | [`FI`](Global-AI-Voices-Finland.md) | **Saidot (`Meeri Haataja`)** | `AI Governance & Registry Platform` | Public-sector algorithmic transparency registries (Helsinki & Amsterdam AI registers) and EU AI Act compliance. | [Finland](Global-AI-Voices-Finland.md) |
-| [`KR`](Global-AI-Voices-South-Korea.md) | **Dr. Jung-Woo Ha (`Naver Cloud AI Innovation`)** | `Global Champion of 'Sovereign AI' & HyperCLOVA X` | Sovereign Korean `HyperCLOVA X` models, AI safety collaboration, and Korea's national compute/talent strategy. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Dr. Jung-Woo Ha (`Naver Cloud AI Innovation` — `HyperCLOVA X` & Sovereign AI)** | `Global Champion of 'Sovereign AI', Safety Governance & HyperCLOVA X` | Sovereign Korean `HyperCLOVA X` foundation models, frontier AI safety evaluations, and South Korea's national compute and AI Basic Act governance strategy. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Alice Oh (`KAIST` School of Computing — Multicultural NLP & `CLIcK` Benchmark)** | `Multicultural LLM Alignment Professor & NeurIPS/ICML General Leadership` | Cultural and linguistic alignment benchmarks (`CLIcK` Korean cultural QA), online hate-speech mitigation, and computational social science for LLMs. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Myung-Joo Kim (`Korea AI Safety Institute` — Inaugural Director & `RAISE` Center)** | `Inaugural Director of Korea AI Safety Institute (`Korea AISI`) & AI Ethics Architect` | Frontier LLM red-teaming, national AI risk evaluation protocols, deepfake mitigation, and the `Seoul PACT` accountability framework. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Seong Joon Oh (`KAIST` / `Tübingen` — `CutMix`, Trustworthy AI & Safety Alignment)** | `Trustworthy Machine Learning, Weak Supervision & AI Safety Researcher` | Model evaluation reliability, uncertainty quantification, `CutMix` generalization, dataset bias auditing, and agentic AI safety guardrails. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Sang-Wook Lee (`Hanyang University` — Philosophy of AI, Ethics & National Governance)** | `Professor of Philosophy & Artificial Intelligence, UNESCO & National AI Ethics Advisor` | Human-centered AI governance, UNESCO Recommendation on AI Ethics implementation, algorithmic accountability, and critique of ungrounded AGI hype. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Prof. Changick Kim (`KAIST` — Safe LLM Fine-Tuning & Robust Multimodal Vision)** | `Professor of Electrical Engineering & Safe Foundation Model Customization Researcher` | Alignment-preserving fine-tuning defenses against jailbreak degradation, 3D point-cloud robustness, and visual anomaly detection. | [South Korea](Global-AI-Voices-South-Korea.md) |
 | [`DK`](Global-AI-Voices-Denmark.md) | **Prof. Anders Søgaard (`UCPH`)** | `NLP, Fairness & Interpretability Researcher` | Cross-lingual NLP, mechanistic interpretability, and limitations of pure text pre-training. | [Denmark](Global-AI-Voices-Denmark.md) |
 | [`DK`](Global-AI-Voices-Denmark.md) | **2021.AI (`Mikael Munck`)** | `Enterprise AI Governance Platform` | `GRACE` platform for EU AI Act inventory, risk classification, and auditability. | [Denmark](Global-AI-Voices-Denmark.md) |
 | [`DK`](Global-AI-Voices-Denmark.md) | **Leon Derczynski, PhD (`ITU Copenhagen` / `garak` LLM Vulnerability Scanner)** | `Creator of garak Open-Source Red-Teaming` | Created **`garak`** (`nmap` for LLM prompt-injection & hallucination security scanning!). | [Denmark](Global-AI-Voices-Denmark.md) |
@@ -414,11 +432,11 @@ Every one of the **`934` curated AI voices** across all `53` country and Nomad d
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`509` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`556` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `509` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `556` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -440,8 +458,8 @@ Every one of the **`934` curated AI voices** across all `53` country and Nomad d
 | [`CA`](Global-AI-Voices-Canada.md) | **Jim Keller & Tenstorrent** | `AI & RISC-V Silicon Legend` | Open-source `TT-Metalium` software stack, `Wormhole`/`Blackhole` RISC-V AI accelerators without CUDA lock-in. | [Canada](Global-AI-Voices-Canada.md) |
 | [`FI`](Global-AI-Voices-Finland.md) | **Prof. Samuel Kaski (`Aalto University` / `FCAI`)** | `Probabilistic & Collaborative AI Pioneer` | Bayesian user modeling, human-in-the-loop collaborative AI, and experimental design. | [Finland](Global-AI-Voices-Finland.md) |
 | [`FI`](Global-AI-Voices-Finland.md) | **Speechly /igin & Nokia Bell Labs Finland (`Harri Valpola`)** | `Unsupervised & Industrial Robotics AI` | Ladder networks, semi-supervised industrial robotics (`Curious AI` heritage), and 6G edge learning. | [Finland](Global-AI-Voices-Finland.md) |
-| [`KR`](Global-AI-Voices-South-Korea.md) | **Sung Kim (`Upstage` — `Solar` LLMs & Document Parse)** | `Compact High-Efficiency LLM & Document AI Founder` | `Depth-Up Scaling (DUS)` inside `Solar-10.7B/Pro` and enterprise `Document Parse` table/layout extraction. | [South Korea](Global-AI-Voices-South-Korea.md) |
-| [`KR`](Global-AI-Voices-South-Korea.md) | **Dr. Kyunghyun Cho (`NYU` / `Genentech` — Korean ML Luminary)** | `Co-Inventor of Neural Attention & GRU` | Co-authored Bahdanau-Cho-Bengio (2014 Neural Attention!) and invented the **Gated Recurrent Unit (`GRU`)**. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Sung Kim (`Upstage` — `Solar` LLMs & Document Parse)** | `Compact High-Efficiency LLM & Enterprise Document AI Founder` | `Depth-Up Scaling (DUS)` inside `Solar` open-weight and Pro LLMs alongside enterprise `Document Parse` table and layout extraction. | [South Korea](Global-AI-Voices-South-Korea.md) |
+| [`KR`](Global-AI-Voices-South-Korea.md) | **Dr. Kyunghyun Cho (`NYU` / `Genentech` — Co-Inventor of Neural Attention & `GRU`)** | `Co-Inventor of Neural Attention & Gated Recurrent Units (`GRU`)` | Foundational neural machine translation attention mechanisms, Gated Recurrent Units (`GRU`), and causal machine learning for therapeutic protein design. | [South Korea](Global-AI-Voices-South-Korea.md) |
 | [`DK`](Global-AI-Voices-Denmark.md) | **Prof. Serge Belongie (`Pioneer Centre for AI`)** | `Computer Vision & National Lab Director` | Fine-grained visual categorization, multimodal foundation models, and societal AI challenges. | [Denmark](Global-AI-Voices-Denmark.md) |
 | [`DK`](Global-AI-Voices-Denmark.md) | **Prof. Ole Winther (`DTU` & `UCPH`)** | `Bayesian Deep Learning & Bio-ML Professor` | Probabilistic machine learning, protein language models, and medical signal analysis. | [Denmark](Global-AI-Voices-Denmark.md) |
 | [`NL`](Global-AI-Voices-Netherlands.md) | **Prof. Max Welling (`UvA` / `CuspAI`)** | `Graph Neural Nets & Generative Matter Pioneer` | Variational Autoencoders (`VAEs`, co-invented with Diederik Kingma), Graph Convolutional Networks (`GCNs`), and AI for carbon-capture materials (`CuspAI`). | [Netherlands](Global-AI-Voices-Netherlands.md) |
