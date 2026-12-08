@@ -1,26 +1,26 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`1113` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`1204` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`1113` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`1204` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`1113` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`1204` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
-| **`🚨 Doomer / X-Risk Hawk`** | **`23`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`44`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`148`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`153`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`142`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`603`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🚨 Doomer / X-Risk Hawk`** | **`25`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`48`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`158`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`166`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`148`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`659`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
 <a id="camp-doomer"></a>
-## 🚨 Doomer / X-Risk Hawk (`23` Voices Across `12` Countries/Groups)
+## 🚨 Doomer / X-Risk Hawk (`25` Voices Across `13` Countries/Groups)
 
 > *Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps.*
 
@@ -49,11 +49,13 @@ Every one of the **`1113` curated AI voices** across all `53` country and Nomad 
 | [`EE`](Global-AI-Voices-Estonia.md) | **Jaan Tallinn** | `Skype/Kazaa Co-Founder & Global AI Safety Investor` | Early investor in `DeepMind`, `Anthropic`, and bio/neuro-tech; co-founder of Cambridge `CSER` and `FLI`. | [Estonia](Global-AI-Voices-Estonia.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **AI Safety Aotearoa (`AISA` — Catastrophic AI Risk & Technical Alignment)** | `Independent Technical AI Safety & Existential-Risk Organisation` | Frontier AI alignment failure modes, loss-of-control risks, biosecurity hazards, and policy briefings translating catastrophic AI risk for New Zealand. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
 | [`NZ`](Global-AI-Voices-New-Zealand.md) | **Effective Altruism New Zealand (`EANZ` — Frontier AI Alignment & X-Risk Community)** | `National AI Alignment, Biosecurity & Global Catastrophic Risk Network` | AI alignment fellowships, existential-risk reading groups, and national summits examining transformative AGI safety and governance. | [New Zealand](Global-AI-Voices-New-Zealand.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Jan Llenzl "Lenz" Dagohoy (`Safe AI Philippines` & `AI4PH`)** | `Technical AI Alignment, Catastrophic Risk & Frontier Safety Researcher` | Researches catastrophic and systemic frontier AI risks, autonomous agent alignment, and Global South safety evaluations while running technical AI safety fellowships in Manila. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Safe AI Philippines (`Danielle Castillo` & `Kyle Reynoso` — Frontier AI Risk & Governance)** | `National Frontier AI Safety & Catastrophic Risk Institute` | Leads Philippine capacity-building on catastrophic AI risk, compute governance, and international frontier AI safety treaties through the AI Governance Accelerator. | [Philippines](Global-AI-Voices-Philippines.md) |
 
 ---
 
 <a id="camp-believer"></a>
-## 🚀 AGI Believer / Scaling Maximalist (`44` Voices Across `24` Countries/Groups)
+## 🚀 AGI Believer / Scaling Maximalist (`48` Voices Across `24` Countries/Groups)
 
 > *Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration.*
 
@@ -101,17 +103,21 @@ Every one of the **`1113` curated AI voices** across all `53` country and Nomad 
 | [`GR`](Global-AI-Voices-Greece.md) | **Ioannis Antonoglou (`AlphaGo` Co-Creator / `Reflection AI`)** | `Reinforcement Learning & Autonomous Coding Pioneer` | Core architect of `AlphaGo`, `AlphaZero`, and `MuZero` (tree search + neural nets = `AI 3.0` classic!) and Co-founder of `Reflection AI`. | [Greece](Global-AI-Voices-Greece.md) |
 | [`VN`](Global-AI-Voices-Vietnam.md) | **Dr. Quoc V. Le (`Google DeepMind` — Vietnamese Global AI Icon)** | `Co-Inventor of Seq2Seq, Doc2Vec, AutoML & Chain-of-Thought!` | Co-invented `Sequence-to-Sequence` (with Sutskever & Vinyals), `Chain-of-Thought Prompting` (with Jason Wei), `NAS`, and `AlphaGeometry`! | [Vietnam](Global-AI-Voices-Vietnam.md) |
 | [`MX`](Global-AI-Voices-Mexico.md) | **Clara & Konfío Risk ML Teams (`David Arana`)** | `SME Credit & Real-Time Fiscal Graph AI` | Leveraging Mexico's mandatory structured `SAT` electronic-invoicing (`XML` `CFDI`) graphs for instant SME underwriting! | [Mexico](Global-AI-Voices-Mexico.md) |
-| [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Prospero Naval Jr. (`CVMIG — UP Diliman`)** | `Marine Coral-Reef Vision, Retinal Screening & Healthcare AI` | Autonomous underwater coral-reef biodiversity vision (`Coral Triangle`), retinopathy of prematurity, and low-cost diagnostic imaging. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Prospero Naval Jr. (`Computer Vision & Machine Intelligence Group — UP Diliman`)** | `Marine Coral-Reef Vision, Retinal Screening & Deep Learning Pioneer` | Develops deep computer-vision models for autonomous underwater coral-reef biodiversity monitoring in the Coral Triangle, retinopathy of prematurity screening, and low-cost medical imaging. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Rowel Atienza (`UP Diliman EEEI` — `PARSeq` Vision & `AI Horizons PH`)** | `Deep Learning Scientist, Vision Transformer Researcher & Textbook Author` | Co-authored `PARSeq` scene text recognition, efficient vision/speech transformers, and the globally adopted textbook *Advanced Deep Learning with TensorFlow 2 and Keras*. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Abien Fred Agarap (`De La Salle University` — Deep Learning & `GRU-SVM`)** | `Highly Cited Deep Learning & Neural Architecture Researcher` | Authored foundational, widely cited papers on rectified linear units (`ReLU`), `GRU-SVM` hybrid neural classifiers, and deep learning for intrusion and healthcare detection. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Daniel Stanley Tan (`Asian Institute of Management` — Generative Vision & Deep Learning)** | `Generative Models, Image Synthesis & Computer Vision Scientist` | Publishes on generative image synthesis, self-supervised representation learning, and medical computer vision in top international venues. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Darwin Bautista (`UP Diliman` — `PARSeq` Permuted Autoregressive Scene Text Recognition)** | `Computer Vision & Scene-Text Transformer Researcher` | First-authored `PARSeq` (*ECCV*), one of the world's most widely adopted open-source scene text recognition (`OCR`) transformer architectures. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`CO`](Global-AI-Voices-Colombia.md) | **Prof. Fabio González (`UNAL — Universidad Nacional de Colombia`)** | `Multimodal Representation & Medical Imaging` | Multimodal histopathology + clinical text fusion and open Colombian computer science education. | [Colombia](Global-AI-Voices-Colombia.md) |
 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`148` Voices Across `38` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`158` Voices Across `39` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`88` of `148`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`94` of `158`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -203,15 +209,21 @@ Every one of the **`1113` curated AI voices** across all `53` country and Nomad 
 | [`ZA`](Global-AI-Voices-South-Africa.md) | **Prof. Benjamin Rosman (`Wits University` — `MIND Institute`)** | `Reinforcement Learning & Robotics Director` | Compositional skill composition in RL (Boolean algebra over learned policies = **Neuro-Symbolic RL!**) & Director of Wits `MIND` Institute. | [South Africa](Global-AI-Voices-South-Africa.md) |
 | [`ZA`](Global-AI-Voices-South-Africa.md) | **Prof. Thomas Meyer (`CAIR` — `UCT` Cape Town)** | `Knowledge Representation, Defeasible Logic & AI 3.0` | Belief revision, description logics, ontologies, and Co-Director of South Africa's `Centre for AI Research (CAIR)`. | [South Africa](Global-AI-Voices-South-Africa.md) |
 | [`TH`](Global-AI-Voices-Thailand.md) | **Charin Polpanumas (`PyThaiNLP` & `WangchanBERTa` Co-Creator)** | `Open-Source Thai ML & Causal Inference Engineer` | Co-created `WangchanBERTa`, tabular causal inference, and open-source Thai medical/e-commerce ML. | [Thailand](Global-AI-Voices-Thailand.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Henry N. Adorna (`UP Diliman` — `LCLab` Formal Verification & Membrane Computing)** | `Formal Verification, Automata Theory & Unconventional Computing Pioneer` | Leads formal verification using Coq proof assistants, formal language theory, and spiking neural P systems at `UP Diliman`'s Logic and Computability Laboratory. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Francis George C. Cabarle (`UP Diliman` — `ACLab` Spiking Neural P Systems)** | `Head of `UP Diliman` Algorithms & Complexity Lab` | Investigates spiking neural P systems, computability, formal logic, and GPU-accelerated symbolic-neural membrane computing architectures. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Jeremiah Joven Joaquin (`De La Salle University` — Formal Logic & Reasoning)** | `Formal Logician & Symbolic Reasoning Researcher` | Publishes on non-classical formal logic, automated deduction, knowledge representation, and the epistemological limits of machine reasoning. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Ethel Ong (`De La Salle University` — Commonsense Ontologies & `ORSEN`)** | `Knowledge Representation, Semantic Ontologies & Conversational AI Professor` | Combines commonsense knowledge graphs, semantic ontologies, and symbolic planning with NLP to power storytelling and mental-health dialogue agents (`ORSEN`). | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Proceso L. Fernandez Jr. (`Ateneo de Manila University` — Graph & Algorithmic AI)** | `Head of `Ateneo` Algorithms & Computing Applications Lab` | Researches graph-based link prediction, combinatorial optimization, heuristic search, and algorithmic machine learning at `Ateneo DISCS`. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Jan Michael C. Yap (`UP Diliman DCS` — Causal Inference & Biological Networks)** | `Causal Inference & Computational Systems Biology Professor` | Develops regression-based causal discovery algorithms and structured network inference models for genomics and biological systems. | [Philippines](Global-AI-Voices-Philippines.md) |
 
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`153` Voices Across `43` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`166` Voices Across `44` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`108` of `153`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`114` of `166`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -320,6 +332,12 @@ Every one of the **`1113` curated AI voices** across all `53` country and Nomad 
 | [`ZA`](Global-AI-Voices-South-Africa.md) | **Pelonomi Moiloa & Jade Abbott (`Lelapa AI` — `InkubaLM`)** | `Frugal Small Language Model Founders` | `InkubaLM` (`0.4B` parameter compact multilingual model for isiZulu, Yoruba, Swahili, isiXhosa, Hausa) & `Vulavula` speech. | [South Africa](Global-AI-Voices-South-Africa.md) |
 | [`TH`](Global-AI-Voices-Thailand.md) | **SCB 10X (`Kasima Tharnpipitchai` & `Kunat Pipatanakul` — `Typhoon` Open Thai LLM)** | `Thai Open-Weight LLM & Multimodal Leaders` | `Typhoon 2` Thai-English open weights, `Typhoon-OCR` Thai document parsing, and `Typhoon-Audio` real-time Thai speech! | [Thailand](Global-AI-Voices-Thailand.md) |
 | [`TH`](Global-AI-Voices-Thailand.md) | **Dr. Kobkrit Viriyayudhakorn (`iApp Technology` & `OpenThaiGPT` / `AIEAT`)** | `OpenThaiGPT Leader & Thai AI Entrepreneur President` | President of the `AI Entrepreneurs Association of Thailand (AIEAT)`, leading `OpenThaiGPT` on `NECTEC Lanta` supercomputer + Thai OCR/ASR (`iApp`). | [Thailand](Global-AI-Voices-Thailand.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Jan Christian Blaise Cruz, PhD (`Filipino/Tagalog NLP` — `RoBERTa-Tagalog`, `FilBench` & `SEACrowd`)** | `Open-Weight Tagalog & Philippine Languages NLP Pioneer` | Released foundational open-weight `RoBERTa-Tagalog` and `Electra` models, `WikiText-TL-39`, `NewsPH`, and `FilBench` / `SEACrowd` evaluation suites for Philippine languages. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Lj V. Miranda (`calamanCy` Tagalog NLP, `TLUnified-NER` & `FilBench`)** | `Creator of `calamanCy` Open-Source Tagalog NLP Toolkit & Multilingual Researcher` | Maintains `calamanCy` (spaCy pipelines for Tagalog), `TLUnified-NER`, and `FilBench`, advancing equitable low-resource NLP and open-weight Filipino language evaluation. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Joseph Marvin Imperial (`National University PH` / `SEACrowd` & `PH-LegalBench`)** | `Philippine Languages NLP, Legal Reasoning & LLM Safety Benchmark Researcher` | Researches Tagalog, Cebuano, and Bikol NLP corpora, controlled generation, `PH-LegalBench` legal reasoning for Philippine jurisprudence, and `SEACrowd` open datasets. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Charibeth Ko Cheng (`De La Salle University CeLT` & `Senti AI`)** | `Head of `DLSU` Center for Language Technologies & Regional Filipino NLP Pioneer` | Leads research on Filipino speech recognition, regional Philippine language corpora, clinical/public-health text mining, and low-resource machine translation at `DLSU`. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Rachel Edita O. Roxas (`UP Los Baños` / `DLSU` — Philippine Computational Linguistics)** | `Foundational Pioneer of Philippine Computational Linguistics & Machine Translation` | Pioneered rule-based and statistical machine translation, morphological analyzers, and parallel speech/text corpora across Tagalog, Cebuano, Ilocano, and Hiligaynon. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Franz A. de Leon & DOST-ASTI (`ASTI-ALaM`, `DIMER` & `SkAI-Pinas`)** | `Director of `DOST-ASTI` & National Sovereign AI Infrastructure Lead` | Directs the Philippines' national `COARE` HPC facility, the `ASTI-ALaM` automated labeling and sovereign LLM effort, and the `DIMER` decentralized public AI model repository. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`NG`](Global-AI-Voices-Nigeria.md) | **Silas Adekunle (`Awarri` — Nigerian Sovereign Multilingual LLM)** | `Robotics Engineer & Sovereign AI Founder` | Co-leading Nigeria's sovereign local-language LLM (`Yoruba`, `Hausa`, `Igbo`, `Nigerian Pidgin`, `Ibibio`) and robotics education. | [Nigeria](Global-AI-Voices-Nigeria.md) |
 | [`NG`](Global-AI-Voices-Nigeria.md) | **David Adelani, PhD (`Masakhane` / `McGill` / `UCL`)** | `Global Leader in African Language Benchmarks (IrokoBench)` | `MasakhaNER`, `AfroLM`, `IrokoBench`, converting 20+ low-resource African languages from zero benchmarks to world-class evaluation. | [Nigeria](Global-AI-Voices-Nigeria.md) |
 | [`NG`](Global-AI-Voices-Nigeria.md) | **Chris Emezue & Bonaventure Dossou (`Lanfrica` / `Mila`)** | `African Dataset Discovery & Speech Translation` | Indexing African ML datasets/papers (`Lanfrica`) and low-resource speech-to-speech translation. | [Nigeria](Global-AI-Voices-Nigeria.md) |
@@ -327,11 +345,11 @@ Every one of the **`1113` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`142` Voices Across `42` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`148` Voices Across `42` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`113` of `142`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`117` of `148`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -442,8 +460,12 @@ Every one of the **`1113` curated AI voices** across all `53` country and Nomad 
 | [`ID`](Global-AI-Voices-Indonesia.md) | **Ainun Najib (`KawalPemilu` / `KawalCOVID19` Co-Initiator & Applied Data/AI Voice)** | `Civic Open-Data Verification & Popular Indonesian AI Practitioner Voice` | Crowdsourced OCR + human audit pipelines for election tally verification (`KawalPemilu`), public-health data transparency, and daily AI/LLM literacy for Indonesians. | [Indonesia](Global-AI-Voices-Indonesia.md) |
 | [`MX`](Global-AI-Voices-Mexico.md) | **Pablo Castillon (`Algotive`)** | `Autonomous Edge Vision Founder` | Autonomous video analytics for traffic safety and public infrastructure. | [Mexico](Global-AI-Voices-Mexico.md) |
 | [`MX`](Global-AI-Voices-Mexico.md) | **Cristina Martínez Pinto & `Pit Policy Lab` (`CMinds` — `Constanza Gómez-Mont`)** | `Public-Sector AI Governance Voices` | Latin American AI sandboxes, municipal open data, and UNESCO/OECD AI readiness pilots in Mexico. | [Mexico](Global-AI-Voices-Mexico.md) |
-| [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Erika Fille Legara (`Aboitiz Data Innovation` / `AIM`)** | `Architect of the Philippine National AI Strategy & Data Science Degrees` | Co-authored the original Philippine AI Roadmap (`DTI`) and built banking, power-grid (`AboitizPower`), and urban-transit ML. | [Philippines](Global-AI-Voices-Philippines.md) |
-| [`PH`](Global-AI-Voices-Philippines.md) | **Analytics & AI Association of the Philippines (`AAP` — `Michelle Alarcon` & `Dominic Ligot`)** | `National Practitioner & Upskilling Coalition` | Data ethics, Philippine election/disaster analytics (`CirroLytix`), and SME AI workforce frameworks. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Erika Fille Legara (`Center for AI Research — CAIR` / `Asian Institute of Management`)** | `Architect of the Philippine National AI Strategy & Founding CAIR Managing Director` | Co-authored the Philippine National AI Strategy Roadmap (`DTI`), founded AIM's Master of Science in Data Science program, and leads responsible industrial AI governance and deployment. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Dominic "Doc" Ligot (`CirroLytix` & `Data Ethics PH`)** | `AI Ethics, Disinformation Forensics & Public-Interest Analytics Leader` | Investigates AI-driven election disinformation, algorithmic harms, dengue/climate forecasting (`Project AEDES`), and practical AI risk governance across the Philippines. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Analytics & AI Association of the Philippines (`AAP` — `Michelle Alarcon` & `Sherwin Pelayo`)** | `National AI Governance, Ethics & Workforce Standards Coalition` | Convenes industry, government, and academia around national AI competency frameworks, responsible enterprise AI standards, and SME workforce upskilling. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Atty. Edsel F. Tupaz (`Gorriceta` / `Tech For Good Institute` — AI Law & Data Governance)** | `Philippine AI Regulation, Privacy & Cybersecurity Law Authority` | Publishes comparative legal analyses on Philippine congressional AI bills, ASEAN AI governance frameworks, and `National Privacy Commission` automated-decision rules. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Peter Sy (`University of the Philippines` — AI Ethics & Institutional Governance)** | `UP Vice President for Digital Transformation & National AI Policy Adviser` | Co-authored the University of the Philippines Principles for Responsible and Trustworthy AI and advises national agencies on public-health ethics and digital accountability. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Ma. Regina Justina E. Estuar (`Ateneo ACCCR` & `FASSSTER` Epidemiological AI)** | `Public-Health Informatics, Disaster Analytics & Responsible AI Professor` | Led the `FASSSTER` disease-surveillance platform and researches health-data governance, social-media disaster mining, and responsible public-sector ML at `Ateneo`. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Dr. Golestan (Sally) Radwan** | `Architect of Egypt's National AI Strategy & UNEP Chief Digital Officer` | Led Egypt's first National AI Strategy (`MCIT`), OECD/UNESCO AI governance, and environmental sustainability AI. | [Egypt](Global-AI-Voices-Egypt.md) |
 | [`KE`](Global-AI-Voices-Kenya.md) | **Philip Thigo, MBS** | `Kenya's Special Envoy on Technology & UN AI Advisory Member` | Global South compute equity, green geothermal AI corridors, and UN High-Level Advisory Body on AI. | [Kenya](Global-AI-Voices-Kenya.md) |
 | [`KE`](Global-AI-Voices-Kenya.md) | **Dr. Shikoh Gitau (`Qhala`)** | `African Digital & Sovereign AI Innovation CEO` | `Qubit Hub`, African AI talent/policy readiness, and deploying applied AI in public health, agriculture, and banking. | [Kenya](Global-AI-Voices-Kenya.md) |
@@ -452,11 +474,11 @@ Every one of the **`1113` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`603` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`659` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `603` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `659` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -556,8 +578,8 @@ Every one of the **`1113` curated AI voices** across all `53` country and Nomad 
 | [`ZA`](Global-AI-Voices-South-Africa.md) | **Frans Cronje & DataProphet (`PRESCRIBE`)** | `Zero-Defect Manufacturing Control AI` | Prescriptive industrial control cutting scrap & defects by `40%+` in foundries and automotive plants globally. | [South Africa](Global-AI-Voices-South-Africa.md) |
 | [`TH`](Global-AI-Voices-Thailand.md) | **Prof. Sarana Nutanong (`VISTEC` — Vidyasirimedhi Institute of Science & Technology)** | `Elite Graduate AI & WangchanBERTa Research Hub` | Originated `WangchanBERTa` Thai transformer models, geometric vision (`Prof. Supasorn Suwajanakorn`!), and EEG/robotics. | [Thailand](Global-AI-Voices-Thailand.md) |
 | [`TH`](Global-AI-Voices-Thailand.md) | **Assoc. Prof. Dr. Supasorn Suwajanakorn (`VISTEC`)** | `*TIME100 AI* Synthetic-Media & 3D Vision Researcher` | 3D facial/object reconstruction, ethical synthetic-video detection, and accessible sign-language vision. | [Thailand](Global-AI-Voices-Thailand.md) |
-| [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Christopher Monterola (`Aboitiz School of Innovation, Technology & Entrepreneurship — AIM`)** | `Complex Systems, Urban Mobility & Enterprise AI Pioneer` | Head of the `ACCeSs@AIM` supercomputing/data lab, complex network physics, and co-author of the Philippines' National AI Roadmap. | [Philippines](Global-AI-Voices-Philippines.md) |
-| [`PH`](Global-AI-Voices-Philippines.md) | **Jan Christian Blaise Cruz, PhD (`Filipino/Tagalog NLP` — `RoBERTa-Tagalog` & `SEACrowd`)** | `Open-Source Tagalog & Philippine Languages NLP Pioneer` | Released the foundational open-source `Tagalog-RoBERTa` / `Electra` models, `WikiText-TL-39`, and Cebuano/Tagalog benchmarks. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Christopher Monterola (`Aboitiz School of Innovation, Technology & Entrepreneurship — AIM`)** | `Complex Systems, Urban Mobility & Enterprise AI Pioneer` | Heads the `ACCeSs@AIM` supercomputing and data science laboratory, researching complex network physics, urban transit optimization, and co-authoring the Philippines' National AI Strategy Roadmap. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Elmer P. Dadios (`De La Salle University` — `NAST` Intelligent Systems & Robotics)** | `National Pioneer of Neural Networks, Fuzzy Control & Robotics` | Publishes extensively on neural network architectures, fuzzy logic controllers, smart agriculture vision, and intelligent robotics with over 600 scientific papers. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`CO`](Global-AI-Voices-Colombia.md) | **Prof. Pablo Arbeláez (`CinfonIA — Universidad de los Andes`)** | `Biomedical Vision & Segmentation Pioneer` | Co-author of `BSDS500` contour/region segmentation (`UC Berkeley` PhD/postdoc with Jitendra Malik) and surgical/pathology AI. | [Colombia](Global-AI-Voices-Colombia.md) |
 | [`CO`](Global-AI-Voices-Colombia.md) | **Simón Borrero & Sebastián Mejía (`Rappi` & `Tako`)** | `Real-Time Dispatch & Administrative Automation Founders` | Real-time spatial routing across 9 LatAm nations (`Rappi`) and automated Latin American payroll/compliance agents (`Tako`). | [Colombia](Global-AI-Voices-Colombia.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Prof. Aly Farag & Cairo/Alexandria Computer Vision School (`Prof. Marwan Torki` — `Alexandria U.`)** | `Biomedical Vision & Arabic OCR Research` | Medical image reconstruction, historical Arabic manuscript OCR, and competitive programming (`ACPC`). | [Egypt](Global-AI-Voices-Egypt.md) |
