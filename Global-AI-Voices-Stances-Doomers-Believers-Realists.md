@@ -1,21 +1,21 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`2852` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`2940` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`2852` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`2940` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`2852` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`2940` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
 | **`🚨 Doomer / X-Risk Hawk`** | **`43`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`112`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`471`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`428`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`370`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`1428`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`114`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`500`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`437`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`381`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`1465`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
@@ -73,7 +73,7 @@ Every one of the **`2852` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-believer"></a>
-## 🚀 AGI Believer / Scaling Maximalist (`112` Voices Across `38` Countries/Groups)
+## 🚀 AGI Believer / Scaling Maximalist (`114` Voices Across `38` Countries/Groups)
 
 > *Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration.*
 
@@ -161,7 +161,9 @@ Every one of the **`2852` curated AI voices** across all `53` country and Nomad 
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Yaroslav Azhnyuk (`The Fourth Law` Autonomous Robotics & `Petcube`)** | `Autonomous Defense Robotics & Edge Terminal Guidance Founder` | Builds mass-producible onboard AI autonomy modules and interceptor terminal guidance at `The Fourth Law` to scale autonomous robotic defense. | [Ukraine](Global-AI-Voices-Ukraine.md) |
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Haiqu Quantum-AI Middleware (`Mykola Maksymenko` & `Richard Givhan`)** | `Quantum-AI Circuit Optimization & Execution Middleware` | Applies ML-guided pulse compilation, error mitigation, and hardware-aware middleware to unlock orders-of-magnitude deeper circuits on near-term QPUs. | [Ukraine](Global-AI-Voices-Ukraine.md) |
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Yakiv Kramarenko (`yashaka` — `Synoetic` Multi-Agent Worlds & `Selene`)** | `Collaborative Multi-Agent Environments & Open-Source Python Author` | Architects `Synoetic` persistent human-and-AI multi-agent collaborative towns alongside widely used open-source automation frameworks. | [Ukraine](Global-AI-Voices-Ukraine.md) |
-| [`GR`](Global-AI-Voices-Greece.md) | **Ioannis Antonoglou (`AlphaGo` Co-Creator / `Reflection AI`)** | `Reinforcement Learning & Autonomous Coding Pioneer` | Core architect of `AlphaGo`, `AlphaZero`, and `MuZero` (tree search + neural nets = `AI 3.0` classic!) and Co-founder of `Reflection AI`. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Ioannis Antonoglou (`Reflection AI` Co-Founder / `AlphaGo` & `MuZero` Co-Creator)** | `Reinforcement Learning & Autonomous Coding Pioneer` | Planning-augmented reinforcement learning (`AlphaGo`, `AlphaZero`, `MuZero`) and frontier autonomous software engineering agents at `Reflection AI`. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Dr. Yannis Assael (`Google DeepMind` Staff Research Scientist — `Ithaka` & `Pythia`)** | `Multimodal Deep Learning & Ancient Greek Epigraphy AI Pioneer` | `Nature`-featured `Ithaka` and `Pythia` deep neural networks restoring damaged Ancient Greek inscriptions, audio-visual speech recognition, and AI for heritage. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Prof. Ioannis Mitliagkas (`Mila` / `UdeM` & `Archimedes Athena RC`)** | `Large-Scale Deep Learning Optimization & Distributed Training Scientist` | Stochastic optimization dynamics, asynchronous distributed training, adversarial robustness, and generative model scaling. | [Greece](Global-AI-Voices-Greece.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **Cornel Amariei (`.lumen` — Spatial AI Glasses for the Blind)** | `Founder & CEO of `.lumen`` | Wearable pedestrian autonomous-driving AI, real-time 3D semantic mapping, and haptic guidance systems for blind mobility. | [Romania](Global-AI-Voices-Romania.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **Florinel-Alin Croitoru (`University of Bucharest` — Generative Diffusion AI)** | `Generative Vision & Diffusion Models Scientist` | Denoising diffusion probabilistic models, generative video synthesis, and self-supervised visual scaling. | [Romania](Global-AI-Voices-Romania.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **Robert Sasu (`TheAISchoolOS` — AI Infrastructure & VM Systems)** | `Principal AI Infrastructure Engineer & Patent Holder` | High-performance WASM/VM execution sandboxes, decentralized AI infrastructure, and autonomous learning environments. | [Romania](Global-AI-Voices-Romania.md) |
@@ -195,11 +197,11 @@ Every one of the **`2852` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`471` Voices Across `45` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`500` Voices Across `45` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`191` of `471`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`194` of `500`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -335,9 +337,12 @@ Every one of the **`2852` curated AI voices** across all `53` country and Nomad 
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Prof. Victoria Vysotska (`Lviv Polytechnic National University`)** | `Computational Linguistics, Ontologies & Disinformation Detection` | Researches Ukrainian NLP, semantic ontologies, stylometric authorship attribution, and automated detection of hybrid propaganda. | [Ukraine](Global-AI-Voices-Ukraine.md) |
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Prof. Vasyl Lytvyn (`Lviv Polytechnic National University` — Information Systems Dept)** | `Ontological Knowledge Engineering & Intelligent Decision Support` | Architects adaptive ontology-driven decision-support systems, knowledge graphs, and Ukrainian natural language processing frameworks. | [Ukraine](Global-AI-Voices-Ukraine.md) |
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Prof. Roman Tkachenko (`Lviv Polytechnic National University` — SGTM Neural Models)** | `Geometric Neural-Like Structures (`SGTM`) & Fast Approximation Pioneer` | Pioneered deterministic neural-like structures of the Successive Geometric Transformations Model (`SGTM`) for non-iterative regression and classification. | [Ukraine](Global-AI-Voices-Ukraine.md) |
-| [`GR`](Global-AI-Voices-Greece.md) | **Prof. Constantinos Daskalakis (`MIT` & `Archimedes Athens`)** | `Game Theory, Equilibrium & ML Pioneer` | Complexity of Nash equilibria, multi-agent game-theoretic learning, and statistical robustness. | [Greece](Global-AI-Voices-Greece.md) |
-| [`GR`](Global-AI-Voices-Greece.md) | **Prof. Christos Papadimitriou (`Columbia` & `Archimedes Athens`)** | `Computational Complexity & Brain/AI Theorist` | Algorithmic foundations, neural assemblies of language in the brain, and Greek computer science mentorship. | [Greece](Global-AI-Voices-Greece.md) |
-| [`GR`](Global-AI-Voices-Greece.md) | **Causaly (`Yiannis Kiachopoulos`)** | `Biomedical Causal Knowledge Graph Platform` | Extracting machine-readable cause-and-effect biological graphs from `35M+` biomedical papers for pharma R&D. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Prof. Constantinos Daskalakis (`MIT CSAIL` & `Archimedes Athens`)** | `Game Theory, Multi-Agent Equilibrium & National AI Strategy Chair` | Computational complexity of Nash equilibria, multi-agent game-theoretic learning, statistical robustness, and Greece's national AI blueprint. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Causaly (`Yiannis Kiachopoulos` & `Artur Saudabayev` — Athens R&D)** | `Neuro-Symbolic Biomedical Causal Knowledge Graph Platform` | Machine-reading `35M+` biomedical publications into verifiable cause-and-effect biological knowledge graphs for drug target discovery. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **JADBio (`Gnosis Data Analysis` — University of Crete Spin-Off)** | `Causal Feature-Selection & Multi-Omics AutoML Platform` | Statistically sound automated machine learning, biosignature discovery, and bias-corrected biomarker validation for small-sample multi-omics data. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Prof. Ioannis Tsamardinos (`University of Crete` & `Mens X Machina` Lab)** | `Causal Discovery, Markov Blankets & Automated ML Pioneer` | Max-Min Hill-Climbing (`MMHC`) Bayesian network learning, causal Markov blanket discovery, and trustworthy biomedical AutoML. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Aisthesis Medical (`VIOSync` Explainable Sepsis & Acute-Care Twins)** | `Explainable Clinical Decision-Support & Patient Digital Twins` | Explainable physiological digital twins (`VIOSync`) predicting sepsis and perioperative organ deterioration hours before clinical onset. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Dr. Timos Sellis (`Archimedes` AI Research Unit Scientific Director — `Athena RC`)** | `Data Science, Spatial Knowledge & National AI Center Director` | Large-scale data management, spatial-temporal indexing (`R+-trees`), and building world-class AI and algorithm research hubs in Greece. | [Greece](Global-AI-Voices-Greece.md) |
 | [`CL`](Global-AI-Voices-Chile.md) | **Prof. Jorge Pérez & Prof. Marcelo Arenas (`PUC` / `IMFD` — Formal Logic of Transformers!)** | `Theoretical Foundations & Neuro-Symbolic Logic` | Proved exact mathematical Turing-completeness / circuit-complexity bounds of Transformers, Graph Neural Nets, and SPARQL knowledge graphs! | [Chile](Global-AI-Voices-Chile.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **Prof. Grigore Roșu (`Runtime Verification` Bucharest/UIUC — `K Framework`)** | `Founder & CEO of `Runtime Verification` & Creator of `Matching Logic`` | Matching logic, the `K` formal semantics framework, mathematical proof generation, and neuro-symbolic verifiable computing. | [Romania](Global-AI-Voices-Romania.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **Assoc. Prof. Traian Florin Șerbănuță (`University of Bucharest` & `ILDS`)** | `Co-Architect of the `K Framework` & Formal Verification Researcher` | Reachability logic, formal program verification, runtime monitoring, and symbolic proof engines. | [Romania](Global-AI-Voices-Romania.md) |
@@ -398,11 +403,11 @@ Every one of the **`2852` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`428` Voices Across `47` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`437` Voices Across `47` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`189` of `428`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`193` of `437`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -533,8 +538,12 @@ Every one of the **`2852` curated AI voices** across all `53` country and Nomad 
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Dmytro Chaplynskyi (`lang-uk` Co-Founder & Open NLP Architect)** | `Ukrainian Corpus Engineering & Open Civic NLP Builder` | Architects large-scale Ukrainian text corpora (`UberText`), morphological analyzers, and open civic-tech NLP datasets inside `lang-uk`. | [Ukraine](Global-AI-Voices-Ukraine.md) |
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Yehor Smoliakov (`egorsmkv` — Ukrainian ASR & TTS Open-Source Builder)** | `Open-Weight Ukrainian Speech Recognition & Synthesis Engineer` | Publishes open-weight Ukrainian Wav2Vec2/Whisper speech recognition models, `tts_uk` synthesis pipelines, and speech evaluation benchmarks. | [Ukraine](Global-AI-Voices-Ukraine.md) |
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Yurii Paniv (`robinhad` — `UCU` & `ukrainian-tts` / `Kruk` LLM)** | `Open-Source Ukrainian Speech & Instruction-LLM Researcher` | Created the widely adopted `ukrainian-tts` ESPnet engine with automatic stress placement and early Ukrainian instruction-tuned `Kruk` models. | [Ukraine](Global-AI-Voices-Ukraine.md) |
-| [`GR`](Global-AI-Voices-Greece.md) | **Omilia (`Dimitris Vassos`)** | `Conversational Banking & Voice Security AI` | Zero-outsourced sovereign speech recognition, voice biometrics, and deterministic banking dialogue flows. | [Greece](Global-AI-Voices-Greece.md) |
-| [`GR`](Global-AI-Voices-Greece.md) | **Krikri (`ILSP / Athena RC` — Open Greek LLM)** | `Sovereign Greek Language Model Team` | `Meltemi` & `Krikri` open-weight Greek foundation models and cultural-heritage corpora. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Krikri & Meltemi Open LLM Team (`ILSP / Athena Research Center`)** | `Sovereign Open-Weight Greek Foundation Model Builders` | `Llama-Krikri-8B` (128k context, Modern & Ancient polytonic Greek) and `Meltemi-7B` open-weight Greek foundation models and benchmarks. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Dr. Lefteris Loukas (`Helvia.ai` Head of AI — `EDGAR-CRAWLER` & `Greek NLP Toolkit`)** | `Financial NLP & Open-Source Greek Language Tooling Creator` | Financial document intelligence (`EDGAR-CRAWLER`), retrieval-augmented generation benchmarks, and the open-source `Greek NLP Toolkit`. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Gerasimos (Makis) Maropoulos (`Iris` Go Framework Creator & `PNOĒ` AI Lead Architect)** | `High-Throughput Open-Source Systems & Health-AI Architect` | Ultra-fast Go backend systems (`Iris`, `25k+` GitHub stars) and production clinical AI inference pipelines at `PNOĒ`. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Pharos AI Factory (`DAEDALUS` EuroHPC Supercomputer & `GRNET` Consortium)** | `National EuroHPC Sovereign AI Factory & Startup Compute Hub` | Sovereign pre-exascale AI training (`DAEDALUS` HPC), curated Greek health/climate/language data spaces, and startup compute access. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Dr. Vassilis Katsouros (`ILSP / Athena Research Center` Director)** | `Speech, Music/Audio ML & Sovereign Greek LLM Program Director` | Speech and audio signal processing, multimodal educational AI, and institutional stewardship of the open `Meltemi` and `Krikri` Greek LLMs. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Prof. Alexandros G. Dimakis (`UC Berkeley` & `Bespoke Labs` — `NTUA` Alumnus)** | `Data-Centric Open Reasoning LLMs & Diffusion Theory Pioneer` | Open-data reasoning distillation (`OpenThoughts`, `DataComp`), diffusion inverse problems, and transparent open-weight model curation. | [Greece](Global-AI-Voices-Greece.md) |
 | [`CL`](Global-AI-Voices-Chile.md) | **Álvaro Soto, PhD (`CENIA` & `PUC Chile` — `Latam-GPT`)** | `Director of Chile's National AI Center` | Coordinating the `30+` institution **`Latam-GPT`** open regional LLM and publishing the *Latin American AI Index (ILIA)*. | [Chile](Global-AI-Voices-Chile.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **Prof. Radu Tudor Ionescu (`University of Bucharest`)** | `Professor of Computer Vision & Multimodal ML` | Video anomaly detection, diffusion models in vision, medical imaging, and open Romanian NLP resources. | [Romania](Global-AI-Voices-Romania.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **Mihai Dumitrescu & `OpenLLM-Ro` (`RoLlama` / `RoMistral`)** | `Open-Weight Romanian LLM Initiative` | Open-weight `RoLlama`, `RoMistral`, and `RoGemma` models, Romanian instruction corpora, and cultural evaluation benchmarks. | [Romania](Global-AI-Voices-Romania.md) |
@@ -599,11 +608,11 @@ Every one of the **`2852` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`370` Voices Across `49` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`381` Voices Across `50` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`206` of `370`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`212` of `381`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -751,6 +760,12 @@ Every one of the **`2852` curated AI voices** across all `53` country and Nomad 
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Prof. Iurii V. Krak (`Taras Shevchenko National University of Kyiv` & `Glushkov Institute of Cybernetics`)** | `Explainable AI (`XAI`), Sign-Language Vision & Multimodal Accessibility` | Researches explainable neural decision systems, Ukrainian sign-language gesture recognition/synthesis, and assistive human-AI interfaces. | [Ukraine](Global-AI-Voices-Ukraine.md) |
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Dr. Mariia Golovianko (`Kharkiv National University of Radio Electronics` — `NURE`)** | `Adversarial ML Robustness, Industry 4.0/5.0 Safety & Collective AI` | Investigates adversarial patch attacks, deepfake/robustness defenses, and human-centric trustworthy AI governance for smart industry. | [Ukraine](Global-AI-Voices-Ukraine.md) |
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Prof. Olga Lozynska (`Lviv Polytechnic National University`)** | `Ukrainian NLP Safety, Hate-Speech Detection & Sign-Language Translation` | Builds rule-and-neural Ukrainian sign-language machine translation systems and online hate-speech/cyberbullying NLP classifiers. | [Ukraine](Global-AI-Voices-Ukraine.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Dr. Vangelis Karkaletsis (`NCSR Demokritos` Director & European AI Board Representative)** | `National Multidisciplinary Research Director & EU AI Governance Delegate` | Trustworthy AI deployment, biomedical and multilingual NLP, scientific AI infrastructure, and European AI Act governance. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Prof. Yannis Ioannidis (`NKUA`, `ACM` President & `Archimedes` Advisory Board)** | `Global Computing Governance, Open Science & Data Infrastructure Leader` | Query optimization, scientific data infrastructures (`OpenAIRE`), responsible AI governance, and global computing ethics. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Prof. Charalambos Tsekeris (`National Commission for Bioethics & Technoethics` Chair)** | `Techno-Ethics, Foresight & National AI Advisory Committee Member` | Generative AI democratic risks, human-rights safeguards, algorithmic epistemic manipulation, and long-horizon strategic foresight. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Prof. Lilian Mitrou (`University of the Aegean` — AI Act & Data Protection Law)** | `EU AI Act, Algorithmic Accountability & Privacy Law Scholar` | Automated administrative decision-making, GDPR-AI Act interplay, regulatory sandboxes, and fundamental-rights impact assessments. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Homo Digitalis (`Eleftherios Chelioudakis` & `Lamprini Gyftokosta` — Digital Rights NGO)** | `Civil-Society AI Act Watchdog & Algorithmic Rights Organization` | Biometric mass-surveillance audits, border-tech AI accountability, EU AI Act enforcement, and fundamental rights litigation in Greece. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Fotis Chantzis (`OpenAI` Agent Security Lead — `ithilgore`)** | `Frontier Autonomous Agent Security & AI Red-Teaming Leader` | Autonomous AI agent sandboxing, prompt-injection and cyber-offense red-teaming, GPT-4 safety infrastructure, and network security (`Ncrack`). | [Greece](Global-AI-Voices-Greece.md) |
 | [`CL`](Global-AI-Voices-Chile.md) | **Rodrigo Durán (`CENIA` Executive Director)** | `Regional AI Policy & Readiness Index Lead` | Benchmarking 19 Latin American & Caribbean nations across infrastructure, talent, and governance (`ILIA` with CEPAL). | [Chile](Global-AI-Voices-Chile.md) |
 | [`CL`](Global-AI-Voices-Chile.md) | **ZeroQ / Dart (`Rodrigo Contreras` / `Gonzalo Fuenzalida`) & Diagnostic Radiology AI** | `Hospital Workflow & Triage Tech` | Diabetic retinopathy screening (`Dart`) deployed across Chile's public primary healthcare network (`MINSAL`). | [Chile](Global-AI-Voices-Chile.md) |
 | [`CL`](Global-AI-Voices-Chile.md) | **Claudia López Moncada (`UTFSM` & `CENIA`)** | `Human-Centered AI & Fairness` | Participatory public-sector algorithm audits and Chilean AI gender/indigenous inclusion. | [Chile](Global-AI-Voices-Chile.md) |
@@ -817,11 +832,11 @@ Every one of the **`2852` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`1428` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`1465` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1428` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1465` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -901,8 +916,8 @@ Every one of the **`2852` curated AI voices** across all `53` country and Nomad 
 | [`BR`](Global-AI-Voices-Brazil.md) | **Prof. Anderson Rocha (`Recod.ai — UNICAMP`)** | `Deepfake Forensics & Multimodal AI Pioneer` | Digital media forensics, synthetic deepfake detection, and medical pathology vision. | [Brazil](Global-AI-Voices-Brazil.md) |
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Mykhailo Fedorov (`Ministry of Digital Transformation` — `Diia.AI` & `WINWIN` AI State)** | `Digital Transformation & Defense-Tech AI Architect` | Architects `Diia.AI` public citizen services for over 20 million Ukrainians alongside rapid wartime deployment of autonomous defense-tech systems. | [Ukraine](Global-AI-Voices-Ukraine.md) |
 | [`UA`](Global-AI-Voices-Ukraine.md) | **Brave1 Autonomous AI Cluster (`Nataliia Kushnerska`)** | `Defense Edge Vision & Swarm Robotics Cluster` | Coordinates low-wattage onboard terminal optical navigation, EW-resilient autonomous UAVs, unmanned ground robotics, and acoustic sensor networks. | [Ukraine](Global-AI-Voices-Ukraine.md) |
-| [`GR`](Global-AI-Voices-Greece.md) | **Anastasis Germanidis (`Runway` Co-Founder)** | `Generative Video Pioneer` | `Gen-2`/`Gen-3` cinematic video models and creative AI editing suites. | [Greece](Global-AI-Voices-Greece.md) |
-| [`GR`](Global-AI-Voices-Greece.md) | **Prof. Ion Androutsopoulos (`AUEB` & `Archimedes`)** | `Greek & Legal/Biomedical NLP Leader` | `Legal-BERT` (downloaded millions of times globally!), `Greek-BERT`, and biomedical QA. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Anastasis Germanidis (`Runway` Co-Founder & Former CTO)** | `Generative Video & Multimodal Creative AI Pioneer` | Generative video world simulators (`Gen-2`, `Gen-3 Alpha`), latent diffusion architectures, and real-time creative AI tooling. | [Greece](Global-AI-Voices-Greece.md) |
+| [`GR`](Global-AI-Voices-Greece.md) | **Prof. Ion Androutsopoulos (`AUEB NLP Group` & `Archimedes` — `Legal-BERT` & `Greek-BERT`)** | `Greek, Legal & Biomedical Natural Language Processing Leader` | `Legal-BERT`, `Greek-BERT`, biomedical question answering, hate-speech detection, and open Greek NLP toolkits. | [Greece](Global-AI-Voices-Greece.md) |
 | [`CL`](Global-AI-Voices-Chile.md) | **Karim Pichara, PhD & Matías Muchnick (`NotCo` — `Giuseppe` AI)** | `Molecular Food-Science AI Unicorn Founders` | `Giuseppe` molecular-pairing discovery platform combining chemosensory graphs + ML for consumer R&D (`Kraft Heinz` JV). | [Chile](Global-AI-Voices-Chile.md) |
 | [`CL`](Global-AI-Voices-Chile.md) | **ALeRCE (`Prof. Francisco Förster` & `Guillermo Cabrera-Vives` — `U. de Chile` / `UdeC`)** | `Real-Time Astronomical Stream ML` | Classifying millions of nightly supernova/transient alerts in milliseconds from Atacama telescopes (`ZTF` & `Vera C. Rubin LSST`). | [Chile](Global-AI-Voices-Chile.md) |
 | [`RO`](Global-AI-Voices-Romania.md) | **Daniel Dines (`UiPath` — Agentic Enterprise Automation)** | `Co-Founder & CEO of `UiPath`` | Orchestrating deterministic enterprise RPA robots alongside controlled LLM and agentic document workflows. | [Romania](Global-AI-Voices-Romania.md) |
