@@ -1,21 +1,21 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`3636` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`3721` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`3636` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`3721` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`3636` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`3721` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
 | **`🚨 Doomer / X-Risk Hawk`** | **`54`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`125`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`688`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`519`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`462`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`1788`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`126`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`708`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`541`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`469`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`1823`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
@@ -30,7 +30,7 @@ Every one of the **`3636` curated AI voices** across all `53` country and Nomad 
 | [`US`](Global-AI-Voices-United-States.md) | **Dan Hendrycks (`Center for AI Safety — CAIS`)** | `AI Extinction-Risk Benchmark & Policy Director` | `MMLU` & catastrophic-risk benchmarks (`WMDP`), AI safety textbooks, and the 2023 one-sentence *Statement on AI Risk* equating AI extinction risk with nuclear war. | [United States](Global-AI-Voices-United-States.md) |
 | [`CN`](Global-AI-Voices-China.md) | **Prof. Yi Zeng (`Center for Long-term AI` & `Beijing-AISI`)** | `Existential AI Risk Researcher & UN AI Advisory Body Member` | Researches brain-inspired cognitive AI (`BrainCog`), superalignment red lines, self-awareness hazards, and catastrophic frontier AI risk mitigation. | [China](Global-AI-Voices-China.md) |
 | [`CN`](Global-AI-Voices-China.md) | **Concordia AI (`Brian Tse` / `安远AI` — Frontier AI Safety)** | `Frontier AI Safety & Catastrophic Risk Governance Institute` | Publishes the flagship *State of AI Safety in China* report, frontier model evaluation frameworks, biosecurity/cyber red-line benchmarks, and Track-2 international AI safety dialogues. | [China](Global-AI-Voices-China.md) |
-| [`CH`](Global-AI-Voices-Switzerland.md) | **Pour Demain (`Swiss Catastrophic AI Risk & Policy Think Tank`)** | `Existential & Catastrophic AI Risk Policy Institute` | Frontier AI catastrophic & biosecurity risks, mandatory third-party model evaluations, EU/Swiss AI governance red lines, and compute oversight. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Pour Demain (`Swiss Catastrophic AI Risk & Policy Think Tank`)** | `Existential & Catastrophic AI Risk Policy Institute` | Frontier AI catastrophic and biosecurity risks, mandatory third-party model evaluations, EU/Swiss AI governance red lines, and compute oversight. | [Switzerland](Global-AI-Voices-Switzerland.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Prof. Yuval Noah Harari (`Hebrew University` / `Sapienship` — *Nexus*)** | `Global AI Existential-Risk Historian & Author of *Nexus*` | Authors global bestsellers (*Homo Deus*, *Nexus*) warning that autonomous AI agents hacking human language, financial systems, and democratic institutions pose civilization-scale existential risk. | [Israel](Global-AI-Voices-Israel.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Ram Rachum (`CHAI` / `IAEAI` — Open-Source & AI Safety Researcher)** | `AI Alignment & Safety Researcher (`PSF` Fellow)` | Conducts technical AI alignment and agentic safety research affiliated with UC Berkeley CHAI and IAEAI while maintaining widely used open-source Python debugging tools (`PySnooper`). | [Israel](Global-AI-Voices-Israel.md) |
 | [`CA`](Global-AI-Voices-Canada.md) | **Prof. Geoffrey Hinton (`University of Toronto` / `Vector`)** | `Nobel & Turing Laureate` | Backpropagation, Boltzmann machines, `AlexNet`, and global catastrophic AI risk governance. | [Canada](Global-AI-Voices-Canada.md) |
@@ -84,7 +84,7 @@ Every one of the **`3636` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-believer"></a>
-## 🚀 AGI Believer / Scaling Maximalist (`125` Voices Across `41` Countries/Groups)
+## 🚀 AGI Believer / Scaling Maximalist (`126` Voices Across `41` Countries/Groups)
 
 > *Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration.*
 
@@ -99,7 +99,8 @@ Every one of the **`3636` curated AI voices** across all `53` country and Nomad 
 | [`CN`](Global-AI-Voices-China.md) | **StepFun (`Dr. Jiang Daxin` — `Step-Video` & `Step-Audio`)** | `Trillion-Parameter Multimodal & Native Audio-Video Lab` | Develops the `Step` series of trillion-parameter MoE models and open-sources `Step-Video-T2V`, `Step-Audio` end-to-end voice interaction, and `GOT-OCR2.0` unified optical character recognition. | [China](Global-AI-Voices-China.md) |
 | [`CN`](Global-AI-Voices-China.md) | **Manus AI (`Butterfly Effect` — General Autonomous Agent)** | `Cloud-Sandboxed General Autonomous AI Agent Pioneer` | Architects multi-step cloud-sandboxed autonomous agents combining browser navigation, Linux shell execution, data synthesis, and persistent tool orchestration. | [China](Global-AI-Voices-China.md) |
 | [`CN`](Global-AI-Voices-China.md) | **Peng Zhihui (`稚晖君`) & AgiBot (`智元机器人` — `Lingxi` & `AgiBot World`)** | `Full-Stack Humanoid Hardware & Embodied VLA Dataset Pioneer` | Builds mass-manufactured humanoid robots (`Expedition` and `Lingxi X1`), open `AimRT` robotics middleware, and the million-trajectory `AgiBot World` Vision-Language-Action dataset. | [China](Global-AI-Voices-China.md) |
-| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Dr. Jürgen Schmidhuber** | `LSTM & Modern Deep Learning Pioneer` | `LSTM` recurrent networks, meta-learning, artificial curiosity, and historical foundations of deep learning. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Dr. Jürgen Schmidhuber (`IDSIA` Lugano / `KAUST`)** | `LSTM & Modern Deep Learning Pioneer` | LSTM recurrent networks, meta-learning, artificial curiosity, and historical foundations of deep learning. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **NNAISENSE (`IDSIA` Spinout — Industrial & Financial Neural AI)** | `General-Purpose Neural Network & Financial AI Lab` | Deep reinforcement learning, neural network control, and generative AI for institutional portfolio management. | [Switzerland](Global-AI-Voices-Switzerland.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Ilya Sutskever (`Safe Superintelligence Inc. — SSI`)** | `Co-Inventor of `AlexNet`, `Seq2Seq` & `SSI` Co-Founder` | Leads single-focus frontier research into provably safe superintelligence with a flagship R&D center in Tel Aviv. | [Israel](Global-AI-Voices-Israel.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Dr. Yossi Matias (`Google` VP & Head of `Google Research`)** | `VP of Engineering & Global Head of `Google Research`` | Directs global Google Research initiatives in foundational AI, flood forecasting, climate modeling, clinical healthcare AI, and generative AI factuality. | [Israel](Global-AI-Voices-Israel.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **AA-I Technologies (`doubleAI` — `Dr. Yoav Levine`, `Dr. Or Sharir` & `Dr. Noam Weiss`)** | `Frontier Scientific & Mathematical Super-Reasoning AI Lab` | Develops Artificial-Intelligence Mentored (`AIM`) multi-agent test-time compute and scientific reasoning systems solving Olympiad-level physics, math, and engineering problems. | [Israel](Global-AI-Voices-Israel.md) |
@@ -219,11 +220,11 @@ Every one of the **`3636` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`688` Voices Across `47` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`708` Voices Across `47` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`228` of `688`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`232` of `708`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -237,8 +238,12 @@ Every one of the **`3636` curated AI voices** across all `53` country and Nomad 
 | [`CN`](Global-AI-Voices-China.md) | **Dr. Qi Tian (`Huawei Cloud` Chief AI Scientist — `PanGu-Weather`)** | `Scientific Weather Forecasting (`Nature`) & Industrial Foundation Model Leader` | Led `PanGu-Weather` (3D Earth-specific transformer published in *Nature* outperforming numerical weather prediction at `10,000x` speed) alongside industrial `PanGu` models (`63,000+` citations). | [China](Global-AI-Voices-China.md) |
 | [`CN`](Global-AI-Voices-China.md) | **DeepModeling & DP Technology (`Prof. Weinan E` & `Linfeng Zhang` — `DeePMD-kit`)** | `Gordon Bell Prize AI-for-Science & Molecular Simulation Pioneer` | Maintains `DeePMD-kit`, `ABACUS`, and `Uni-Mol` 3D molecular foundation models integrating quantum-mechanical physical symmetries with deep neural potentials. | [China](Global-AI-Voices-China.md) |
 | [`CN`](Global-AI-Voices-China.md) | **Prof. Zhi-Hua Zhou (`Nanjing University LAMDA` — Abductive Learning)** | `Ensemble Learning, `Isolation Forest` & Neuro-Symbolic AI Pioneer` | Co-invented `Isolation Forest` anomaly detection, `gcForest` deep forests, `Learnware`, and **Abductive Learning (`ABL`)** unifying sub-symbolic neural perception with first-order symbolic logic. | [China](Global-AI-Voices-China.md) |
-| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Martin Vechev (`ETH Zurich` / `INSAIT` / `LogicStar`)** | `Safe & Neuro-Symbolic Code AI Pioneer` | Constrained decoding (`LMQL`), formal neural verification, EU AI Act technical compliance (`COMPL-AI`), and neuro-symbolic software agents. | [Switzerland](Global-AI-Voices-Switzerland.md) |
-| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Antoine Bosselut** | `NLP & Knowledge Reasoning Researcher` | Commonsense knowledge graphs (`COMET`), medical LLMs (`Meditron`), and open-weight `Apertus` co-leadership. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Martin Vechev (`ETH Zurich` / `INSAIT` / `LogicStar`)** | `Safe & Neuro-Symbolic Code AI Pioneer` | Constrained decoding (LMQL), formal neural verification, EU AI Act technical compliance (COMPL-AI), and neuro-symbolic software agents. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Antoine Bosselut (`EPFL NLP Lab`)** | `NLP & Knowledge Reasoning Researcher` | Commonsense knowledge graphs (COMET), open medical LLMs (Meditron), and Apertus co-leadership. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Bernhard Schölkopf (`ETH Zurich` / `MPI-IS`)** | `Causal Representation Learning & Kernel ML Pioneer` | Causal inference, causal representation learning, kernel methods, and out-of-distribution generalization. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Peter Bühlmann (`ETH Zurich` — Statistical & Causal ML)** | `Causal Inference & High-Dimensional Statistics Leader` | Invariant causal prediction, distributional robustness, and high-dimensional statistical machine learning. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Volkan Cevher (`EPFL LIONS Lab`)** | `Optimization Theory & Foundation Model Researcher` | Mathematical foundations of deep learning, scalable optimization, and alignment dynamics in LLMs. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Fanny Yang (`ETH Zurich` — Statistical ML Group)** | `Statistical Learning Theory & Robust ML Researcher` | Generalization under distribution shift, spurious correlations, and theoretical foundations of robust ML. | [Switzerland](Global-AI-Voices-Switzerland.md) |
 | [`EU27`](Global-AI-Voices-European-Union.md) | **CLAIRE (Confederation of Laboratories for AI Research in Europe — Holger Hoos)** | `Hybrid AI Research Network` | Human-centered & hybrid Neuro-Symbolic AI (`AI 3.0`), formal verification, and mission-driven European AI. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Prof. Amnon Shashua (`Mobileye` / `AI21 Labs` / `Mentee Robotics` / `AA-I`)** | `Autonomous Driving & Formal Safety (`RSS`) Pioneer` | Pioneered Responsibility-Sensitive Safety (`RSS` — a mathematical symbolic safety envelope over neural ADAS vision), hybrid `Jamba` language models, humanoid robotics (`Mentee Robotics`), and expert scientific reasoning (`AA-I`). | [Israel](Global-AI-Voices-Israel.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Ori Goshen (`AI21 Labs` — `Jamba` & `Maestro`)** | `Co-Founder & Co-CEO of `AI21 Labs`` | Leads production hybrid State-Space + Transformer open-weight foundation models (`Jamba` 256K context) and `Maestro` constraint-validated enterprise AI execution. | [Israel](Global-AI-Voices-Israel.md) |
@@ -459,11 +464,11 @@ Every one of the **`3636` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`519` Voices Across `49` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`541` Voices Across `49` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`233` of `519`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`238` of `541`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -477,7 +482,12 @@ Every one of the **`3636` curated AI voices** across all `53` country and Nomad 
 | [`CN`](Global-AI-Voices-China.md) | **Binyuan Hui (`Qwen-Coder` Lead, `Alibaba Cloud`)** | `Open-Weight Coding LLM Architect` | Architects the open-weight `Qwen2.5-Coder` and `Qwen3-Coder` families from compact `1.5B` laptop assistants to frontier `32B+` code-generation and repository-reasoning models. | [China](Global-AI-Voices-China.md) |
 | [`CN`](Global-AI-Voices-China.md) | **01.AI (`零一万物` — `Yi-1.5`, `Yi-Lightning` & `Yi-Coder`)** | `Bilingual Open-Weight & Cost-Efficient MoE Lab` | Releases open-weight `Yi-1.5`, `Yi-VL`, and `Yi-Coder` models alongside low-latency `Yi-Lightning` MoE inference stacks for enterprise agents. | [China](Global-AI-Voices-China.md) |
 | [`CN`](Global-AI-Voices-China.md) | **Zhipu AI (`Z.ai` — `ChatGLM`, `CogVideoX` & `AutoGLM`)** | `Flagship Bilingual Foundation Model & Agent Unicorn` | Releases open-weight and enterprise `GLM-4` / `GLM-4.5` language models, `CogVideoX` video generation models, and `AutoGLM` autonomous phone and browser execution agents. | [China](Global-AI-Voices-China.md) |
-| [`CH`](Global-AI-Voices-Switzerland.md) | **Swiss AI Initiative (`Prof. Alexander Ilic` & `Prof. Marcel Salathé`)** | `Sovereign Open Foundation Ecosystem` | Fully open-source `Apertus` multilingual LLMs, climate/medtech foundation models on `10,000+` Grace Hopper GPUs (`Alps`). | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Swiss AI Initiative (`ETH` + `EPFL` + `CSCS Alps` — `Apertus`)** | `Sovereign Open Foundation Model Ecosystem` | Fully open-source Apertus multilingual LLMs and climate/medtech foundation models trained on 10,000+ Grace Hopper GPUs (Alps). | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Marcel Salathé (`EPFL AI Center` & `Swiss AI Initiative`)** | `Co-Director of EPFL AI Center & Open AI Champion` | Digital epidemiology, open-source AI infrastructure, and public-interest Swiss foundation models. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Dr. Imanol Schlag (`ETH AI Center` — `Apertus` Co-Lead)** | `Open Foundation Model & Neural Architecture Scientist` | Transparent open-source LLMs (Apertus), linear transformers, and associative RNNs (DeltaNet). | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Martin Jaggi (`EPFL MLO Lab` & `Swiss AI Initiative`)** | `Scalable ML Optimization & Open LLM Co-Leader` | Distributed optimization, decentralized training, and co-leading Switzerland's open-weight Apertus LLM. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Leandro von Werra (`Hugging Face` — Post-Training & Open LLMs)** | `Open-Source LLM Post-Training & TRL Lead` | Open-source LLM post-training, RLHF tooling (TRL), SmolLM, and Natural Language Processing with Transformers. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Rico Sennrich (`University of Zurich` — Computational Linguistics)** | `BPE Subword Tokenization & Machine Translation Pioneer` | Subword Byte-Pair Encoding (BPE) tokenization, neural machine translation, and multilingual NLP. | [Switzerland](Global-AI-Voices-Switzerland.md) |
 | [`EU27`](Global-AI-Voices-European-Union.md) | **LAION (Large-Scale Artificial Intelligence Open Network)** | `Open-Source Dataset Non-Profit` | Open multimodal datasets (`LAION-5B`), `OpenCLIP`, open evaluation benchmarks, and democratized foundation research. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
 | [`EU27`](Global-AI-Voices-European-Union.md) | **OpenEuroLLM Consortium (Jan Hajič & Peter Sarlin)** | `Open Multilingual Initiative` | Transparent, open-weight foundation models across all 24 official EU languages trained on EuroHPC. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
 | [`EU27`](Global-AI-Voices-European-Union.md) | **Maxime Labonne, PhD** | `Open-Weight LLM Author` | `LLM Course` (`45k+` stars), model merging, quantization, and local post-training. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
@@ -704,11 +714,11 @@ Every one of the **`3636` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`462` Voices Across `51` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`469` Voices Across `51` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`247` of `462`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`249` of `469`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -722,10 +732,12 @@ Every one of the **`3636` curated AI voices** across all `53` country and Nomad 
 | [`CN`](Global-AI-Voices-China.md) | **Prof. Yaodong Yang (`Peking University` — `PKU-Alignment` & `Safe-RLHF`)** | `LLM Alignment, Safe RLHF & Multi-Agent Game Theory Researcher` | Created `Safe-RLHF`, `BeaverTails` safety-preference datasets, `Align-Anything` omni-modal alignment frameworks, and weak-to-strong `Aligner` residual correction models. | [China](Global-AI-Voices-China.md) |
 | [`CN`](Global-AI-Voices-China.md) | **PKU-Alignment (`Peking University` — `Safe-RLHF`, `BeaverTails` & `Align-Anything`)** | `Open-Source Frontier Safety Alignment & Red-Teaming Collective` | Publishes open-weight `Aligner` models, constrained Lagrangian `Safe-RLHF` decoupled helpfulness/harmlessness algorithms, and `Align-Anything` multimodal alignment. | [China](Global-AI-Voices-China.md) |
 | [`CN`](Global-AI-Voices-China.md) | **Prof. Yinpeng Dong (`Tsinghua University` — Adversarial ML & LLM Red-Teaming)** | `Adversarial Robustness & Multimodal Safety Evaluation Researcher` | Invented momentum iterative adversarial attacks (`MI-FGSM`), `ARES` adversarial robustness benchmarks, and multimodal jailbreak red-teaming suites (`MultiTrust`). | [China](Global-AI-Voices-China.md) |
-| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Andreas Krause** | `Probabilistic ML & Safe RL Leader` | Bayesian optimization, safe reinforcement learning under physical constraints, and Chair of the ETH AI Center. | [Switzerland](Global-AI-Voices-Switzerland.md) |
-| [`CH`](Global-AI-Voices-Switzerland.md) | **Lakera (`David Haber` & `Mateo Rojas-Carulla`)** | `Real-Time AI Security Lab` | Prompt-injection defense (`Gandalf` red-team benchmark played by `1M+` users) and runtime agent guardrails. | [Switzerland](Global-AI-Voices-Switzerland.md) |
-| [`CH`](Global-AI-Voices-Switzerland.md) | **LatticeFlow AI (`Petar Tsankov`)** | `Trustworthy AI Diagnostics` | Automated robustness testing for computer vision & LLMs (`COMPL-AI` EU AI Act technical benchmark). | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Andreas Krause (`ETH Zurich` — `ETH AI Center`)** | `Probabilistic ML & Safe RL Leader` | Bayesian optimization, safe reinforcement learning under physical constraints, and Chair of the ETH AI Center. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Lakera (`David Haber`, `Matthias Kraft` & `Mateo Rojas-Carulla`)** | `Real-Time AI Security Lab` | Prompt-injection defense (Gandalf red-team benchmark played by 1M+ users) and runtime agent guardrails. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **LatticeFlow AI (`Dr. Petar Tsankov` & `Dr. Pavol Bielik`)** | `Trustworthy AI Diagnostics Platform` | Automated robustness testing for computer vision and LLMs, plus COMPL-AI EU AI Act technical benchmarking. | [Switzerland](Global-AI-Voices-Switzerland.md) |
 | [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Florian Tramèr (`ETH Zurich SPY Lab`)** | `Adversarial ML Security & Guardrail Skeptic` | Breaking frontier LLM alignment guardrails, indirect prompt injection, training-data extraction, and rigorous empirical red-teaming. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Sabine Süsstrunk (`EPFL IVRL` & `Swiss Science Council`)** | `Computational Imaging Leader & National Science Policy Chair` | Computational photography, generative imaging, visual perception, and Swiss national AI and science policy. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Swiss AI Safety Days (`ETH Zurich` Community)** | `National Technical AI Safety & Alignment Forum` | Technical AI alignment, frontier safety evaluations, catastrophic risk mitigation, and European AI governance. | [Switzerland](Global-AI-Voices-Switzerland.md) |
 | [`EU27`](Global-AI-Voices-European-Union.md) | **Dr. Lucilla Sioli & European AI Office** | `Regulatory & Policy Institution` | Implementation of the EU AI Act, General-Purpose AI (`GPAI`) Codes of Practice, and `GenAI4EU` industrial uptake. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
 | [`EU27`](Global-AI-Voices-European-Union.md) | **Dragoș Tudorache** | `AI Governance Voice` | Democratic AI governance, transatlantic standards alignment, and post-AI-Act European competitiveness. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
 | [`EU27`](Global-AI-Voices-European-Union.md) | **Brando Benifei** | `AI Policy Voice` | Workplace AI rights, transparency obligations, and European digital regulation. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
@@ -963,11 +975,11 @@ Every one of the **`3636` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`1788` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`1823` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1788` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1823` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -977,8 +989,8 @@ Every one of the **`3636` curated AI voices** across all `53` country and Nomad 
 | [`US`](Global-AI-Voices-United-States.md) | **Chip Huyen** | `AI Engineering Systems Author` | O'Reilly bestsellers *Designing Machine Learning Systems* and *AI Engineering*, evaluation pipelines, and latency economics. | [United States](Global-AI-Voices-United-States.md) |
 | [`CN`](Global-AI-Voices-China.md) | **Yang Zhilin, PhD (`Moonshot AI` — `Kimi`)** | `Long-Context & Agentic Reasoning LLM Founder` | Co-invented `Transformer-XL` and `XLNet` before founding Moonshot AI to build `Kimi` (`k1.5` multimodal RL and `Kimi K2` open agentic MoE trained at scale with the `Muon` optimizer). | [China](Global-AI-Voices-China.md) |
 | [`CN`](Global-AI-Voices-China.md) | **Wang Xingxing & Unitree Robotics (`Go2`, `G1` & `H1` Humanoids)** | `Quadruped & Humanoid Hardware-AI Pioneer` | Designs high-torque actuators, affordable `Go2` quadrupeds, and `G1`/`H1` humanoid robots running open sim-to-real reinforcement learning locomotion and whole-body manipulation. | [China](Global-AI-Voices-China.md) |
-| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Marco Hutter & ANYbotics** | `Legged Industrial Robotics Pioneer` | Reinforcement-learned quadrupedal locomotion (`ANYmal`) for offshore oil/gas, chemical, and power-plant inspection. | [Switzerland](Global-AI-Voices-Switzerland.md) |
-| [`CH`](Global-AI-Voices-Switzerland.md) | **Andy Fitze & Dalith Steiger (`SwissCognitive`)** | `Global Enterprise AI Conveners` | Practical board-level AI strategy, cross-industry case studies, and global AI leadership summits. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **Prof. Marco Hutter (`ETH Robotic Systems Lab`)** | `Legged Industrial Robotics Pioneer` | Reinforcement-learned quadrupedal locomotion, dynamic whole-body control, and field robotics. | [Switzerland](Global-AI-Voices-Switzerland.md) |
+| [`CH`](Global-AI-Voices-Switzerland.md) | **ANYbotics (`Dr. Péter Fankhauser` & `Andrea Corda`)** | `Autonomous Legged Industrial Robotics Scaleup` | Autonomous four-legged robots (ANYmal) powered by AI for offshore oil/gas, chemical, and power-plant inspection. | [Switzerland](Global-AI-Voices-Switzerland.md) |
 | [`EU27`](Global-AI-Voices-European-Union.md) | **ELLIS (European Laboratory for Learning and Intelligent Systems)** | `Pan-European Research Network` | Retaining Europe's elite ML/PhD talent across 43 research institutes, fellowships, and cross-border PhD exchanges. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
 | [`EU27`](Global-AI-Voices-European-Union.md) | **Daniel van Strien (`Hugging Face`)** | `Open Datasets & Local VLM Librarian` | Small OCR/document vision models, `GLiNER` structured extraction tutorials, and open cultural datasets. | [European Union (Cross-Border Institutions & Voices)](Global-AI-Voices-European-Union.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Prof. Yoav Goldberg (`Bar-Ilan University` & `AI2`)** | `NLP Scientist & Rigorous Empirical Critic` | Author of *Neural Network Methods in Natural Language Processing*, syntactic structural probing, and sharp methodological critiques of unverified LLM evaluation claims. | [Israel](Global-AI-Voices-Israel.md) |
