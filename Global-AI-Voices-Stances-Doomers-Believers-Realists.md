@@ -1,26 +1,26 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`2065` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`2155` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`2065` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`2155` curated AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`2065` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`2155` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
-| **`🚨 Doomer / X-Risk Hawk`** | **`33`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`84`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`301`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`318`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`267`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`1062`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
+| **`🚨 Doomer / X-Risk Hawk`** | **`34`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`87`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`313`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`333`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`283`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`1105`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
 
 ---
 
 <a id="camp-doomer"></a>
-## 🚨 Doomer / X-Risk Hawk (`33` Voices Across `19` Countries/Groups)
+## 🚨 Doomer / X-Risk Hawk (`34` Voices Across `20` Countries/Groups)
 
 > *Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps.*
 
@@ -59,11 +59,12 @@ Every one of the **`2065` curated AI voices** across all `53` country and Nomad 
 | [`ID`](Global-AI-Voices-Indonesia.md) | **AI Safety Asia (`AISA` — Catastrophic AI Risk & Indonesian Policy Alignment Initiative)** | `Regional Frontier AI Risk, Red-Teaming & Policy Alignment Organization` | Conducts frontier-model catastrophic-risk briefings, red-teaming workshops, and alignment policy training for Indonesian civil-society leaders and ministries. | [Indonesia](Global-AI-Voices-Indonesia.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Jan Llenzl "Lenz" Dagohoy (`Safe AI Philippines` & `AI4PH`)** | `Technical AI Alignment, Catastrophic Risk & Frontier Safety Researcher` | Researches catastrophic and systemic frontier AI risks, autonomous agent alignment, and Global South safety evaluations while running technical AI safety fellowships in Manila. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Safe AI Philippines (`Danielle Castillo` & `Kyle Reynoso` — Frontier AI Risk & Governance)** | `National Frontier AI Safety & Catastrophic Risk Institute` | Leads Philippine capacity-building on catastrophic AI risk, compute governance, and international frontier AI safety treaties through the AI Governance Accelerator. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Hekima AI (`Akili kwa Wote` — Nairobi AGI Existential-Risk & Safety Fellowship)** | `East African AI Alignment & Long-Term AGI Risk Education Hub` | Technical AI alignment curricula, catastrophic and existential AGI risk analysis, and frontier governance seminars tailored to East African researchers. | [Kenya](Global-AI-Voices-Kenya.md) |
 
 ---
 
 <a id="camp-believer"></a>
-## 🚀 AGI Believer / Scaling Maximalist (`84` Voices Across `30` Countries/Groups)
+## 🚀 AGI Believer / Scaling Maximalist (`87` Voices Across `31` Countries/Groups)
 
 > *Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration.*
 
@@ -153,15 +154,18 @@ Every one of the **`2065` curated AI voices** across all `53` country and Nomad 
 | [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Daniel Stanley Tan (`Asian Institute of Management` — Generative Vision & Deep Learning)** | `Generative Models, Image Synthesis & Computer Vision Scientist` | Publishes on generative image synthesis, self-supervised representation learning, and medical computer vision in top international venues. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Darwin Bautista (`UP Diliman` — `PARSeq` Permuted Autoregressive Scene Text Recognition)** | `Computer Vision & Scene-Text Transformer Researcher` | First-authored `PARSeq` (*ECCV*), one of the world's most widely adopted open-source scene text recognition (`OCR`) transformer architectures. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`CO`](Global-AI-Voices-Colombia.md) | **Prof. Fabio González (`UNAL — Universidad Nacional de Colombia`)** | `Multimodal Representation & Medical Imaging` | Multimodal histopathology + clinical text fusion and open Colombian computer science education. | [Colombia](Global-AI-Voices-Colombia.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Marvin Ngesa (`Google Developer Expert ML` & Founder of `Nairobi AI`)** | `Google Developer Expert (Machine Learning) & Enterprise GenAI Lead` | Agentic generative AI architectures, industrial IoT-to-LLM integration, and rapid enterprise scaling of foundation models in East Africa. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Nairobi AI Community (`Nairobi AI` & `GDG Nairobi` Developer Collective)** | `Grassroots Generative AI & Agentic Engineering Community` | Hands-on Gemini, Vertex AI, and multi-agent buildathons bringing hundreds of Kenyan engineers into production generative AI shipping. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Joe Njengah (`Nairobi Agentic Systems & LLM Evaluation Tooling Engineer`)** | `AI Infrastructure & Agentic Systems Engineer` | Multi-agent orchestration frameworks, LLM infrastructure, and automated testing harnesses for AI-native software engineering. | [Kenya](Global-AI-Voices-Kenya.md) |
 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`301` Voices Across `41` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`313` Voices Across `42` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`145` of `301`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`151` of `313`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -310,15 +314,21 @@ Every one of the **`2065` curated AI voices** across all `53` country and Nomad 
 | [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Ethel Ong (`De La Salle University` — Commonsense Ontologies & `ORSEN`)** | `Knowledge Representation, Semantic Ontologies & Conversational AI Professor` | Combines commonsense knowledge graphs, semantic ontologies, and symbolic planning with NLP to power storytelling and mental-health dialogue agents (`ORSEN`). | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Proceso L. Fernandez Jr. (`Ateneo de Manila University` — Graph & Algorithmic AI)** | `Head of `Ateneo` Algorithms & Computing Applications Lab` | Researches graph-based link prediction, combinatorial optimization, heuristic search, and algorithmic machine learning at `Ateneo DISCS`. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Jan Michael C. Yap (`UP Diliman DCS` — Causal Inference & Biological Networks)** | `Causal Inference & Computational Systems Biology Professor` | Develops regression-based causal discovery algorithms and structured network inference models for genomics and biological systems. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Dr. Skyler Speakman (`IBM Research Africa — Nairobi`)** | `Senior Research Scientist in Anomalous Pattern Detection` | Penalized subset scanning, statistical out-of-distribution activation auditing inside deep neural networks, and causal program evaluation. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Prof. Henry O. Nyongesa (`Dedan Kimathi University of Technology` — Fuzzy Logic & Neural Control)** | `Professor of Computer Science & Neuro-Fuzzy Control Systems` | Fuzzy logic inference, evolutionary algorithms, and hybrid neuro-symbolic control systems for industrial and engineering applications. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Dr. Lawrence Muchemi (`University of Nairobi` — Lexical Semantics, Ontologies & Kenyan NLP)** | `Senior Lecturer in Artificial Intelligence & Computational Semantics` | Lexical semantics, knowledge representation, morphological parsing of Bantu languages, and Kenyan hate-speech detection. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Dr. Barack Wanjawa (`University of Nairobi` — Semantic Web, Knowledge Networks & `KenCorpus`)** | `Semantic Networks, Ontologies & Low-Resource NLP Researcher` | Semantic-network question answering, structured knowledge graphs over unstructured text, and KenCorpus Swahili/Dholuo/Luhya benchmarks. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Dr. Lawrence Nderu (`JKUAT` Chairman of Computing & `JHUB Africa` Lead)** | `Chairman of Department of Computing & Fuzzy/Rough-Set AI Lead` | Rough sets, fuzzy logic, anomaly detection, and translating university AI prototypes into agricultural and climate startups via JHUB Africa. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Prof. Ronald Waweru Mwangi (`JKUAT` — Rough Sets, Fuzzy Systems & Explainable AI)** | `Professor of Computing & Explainable AI Researcher` | Rough-set theory, fuzzy logic classifiers, explainable AI (XAI), and network intrusion anomaly detection. | [Kenya](Global-AI-Voices-Kenya.md) |
 
 ---
 
 <a id="camp-open-sovereign"></a>
-## 🔓 Open-Weight & Sovereign Champion (`318` Voices Across `44` Countries/Groups)
+## 🔓 Open-Weight & Sovereign Champion (`333` Voices Across `45` Countries/Groups)
 
 > *Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies.*
 
-> *Showing up to `6` flagship `open-sovereign` voices per country (`144` of `318`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `open-sovereign` voices per country (`150` of `333`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -463,6 +473,12 @@ Every one of the **`2065` curated AI voices** across all `53` country and Nomad 
 | [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Charibeth Ko Cheng (`De La Salle University CeLT` & `Senti AI`)** | `Head of `DLSU` Center for Language Technologies & Regional Filipino NLP Pioneer` | Leads research on Filipino speech recognition, regional Philippine language corpora, clinical/public-health text mining, and low-resource machine translation at `DLSU`. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Prof. Rachel Edita O. Roxas (`UP Los Baños` / `DLSU` — Philippine Computational Linguistics)** | `Foundational Pioneer of Philippine Computational Linguistics & Machine Translation` | Pioneered rule-based and statistical machine translation, morphological analyzers, and parallel speech/text corpora across Tagalog, Cebuano, Ilocano, and Hiligaynon. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Franz A. de Leon & DOST-ASTI (`ASTI-ALaM`, `DIMER` & `SkAI-Pinas`)** | `Director of `DOST-ASTI` & National Sovereign AI Infrastructure Lead` | Directs the Philippines' national `COARE` HPC facility, the `ASTI-ALaM` automated labeling and sovereign LLM effort, and the `DIMER` decentralized public AI model repository. | [Philippines](Global-AI-Voices-Philippines.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Kathleen Siminyu (`Mozilla Common Voice` / `Masakhane` / `DAIR`)** | `Kiswahili & East African Open Voice AI Researcher` | Community-owned open speech and NLP corpora for Kiswahili, Luhya, Dholuo, and Kikuyu through Mozilla Common Voice and Masakhane. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Jacaranda Health (`PROMPTS` Maternal Triage & `UlizaLlama` Swahili Clinical LLM)** | `Open-Weight Swahili Clinical LLM & Maternal SMS Triage Lab` | Open-weight Swahili language models (UlizaLlama) and PROMPTS human-in-the-loop SMS clinical triage serving over 3 million mothers across 1,200+ Kenyan hospitals. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **KenyaNLP (`Kenyan Natural Language Processing Research Consortium`)** | `Multi-Institutional Kenyan Language AI Consortium` | Open benchmarks, evaluation pipelines, and corpora for Kiswahili, Dholuo, Luhya, Kikuyu, Kalenjin, and Sheng code-switched text and speech. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Dr. Clemencia Siro (`Maseno University` & `KenyaNLP` Co-Lead)** | `Conversational Information Seeking & Kenyan NLP Scientist` | Dialogue system evaluation, conversational recommender systems, and data sourcing pipelines for low-resource Kenyan languages. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Cynthia Amol (`KenyaNLP` & `Masakhane` Low-Resource NLP Researcher)** | `Kenyan Indigenous Language Dataset & Evaluation Researcher` | Corpus cleaning, benchmark curation, and multilingual LLM evaluation across Dholuo, Kiswahili, and East African languages. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Dr. Lilian Wanzare (`Maseno University` — `KenCorpus` Principal Investigator)** | `Principal Investigator of KenCorpus & Computational Linguist` | KenCorpus speech, POS-tagging, question-answering, and machine translation datasets for Kiswahili, Dholuo, and Luhya dialects. | [Kenya](Global-AI-Voices-Kenya.md) |
 | [`NG`](Global-AI-Voices-Nigeria.md) | **Silas Adekunle (`Awarri` — Nigerian Sovereign Multilingual LLM)** | `Robotics Engineer & Sovereign AI Founder` | Co-leading Nigeria's sovereign local-language LLM (`Yoruba`, `Hausa`, `Igbo`, `Nigerian Pidgin`, `Ibibio`) and robotics education. | [Nigeria](Global-AI-Voices-Nigeria.md) |
 | [`NG`](Global-AI-Voices-Nigeria.md) | **David Adelani, PhD (`Masakhane` / `McGill` / `UCL`)** | `Global Leader in African Language Benchmarks (IrokoBench)` | `MasakhaNER`, `AfroLM`, `IrokoBench`, converting 20+ low-resource African languages from zero benchmarks to world-class evaluation. | [Nigeria](Global-AI-Voices-Nigeria.md) |
 | [`NG`](Global-AI-Voices-Nigeria.md) | **Chris Emezue & Bonaventure Dossou (`Lanfrica` / `Mila`)** | `African Dataset Discovery & Speech Translation` | Indexing African ML datasets/papers (`Lanfrica`) and low-resource speech-to-speech translation. | [Nigeria](Global-AI-Voices-Nigeria.md) |
@@ -470,11 +486,11 @@ Every one of the **`2065` curated AI voices** across all `53` country and Nomad 
 ---
 
 <a id="camp-safety-governance"></a>
-## ⚖️ Safety, Security & Governance Critic (`267` Voices Across `46` Countries/Groups)
+## ⚖️ Safety, Security & Governance Critic (`283` Voices Across `46` Countries/Groups)
 
 > *Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance.*
 
-> *Showing up to `6` flagship `safety-governance` voices per country (`162` of `267`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `safety-governance` voices per country (`166` of `283`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -637,18 +653,22 @@ Every one of the **`2065` curated AI voices** across all `53` country and Nomad 
 | [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Peter Sy (`University of the Philippines` — AI Ethics & Institutional Governance)** | `UP Vice President for Digital Transformation & National AI Policy Adviser` | Co-authored the University of the Philippines Principles for Responsible and Trustworthy AI and advises national agencies on public-health ethics and digital accountability. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`PH`](Global-AI-Voices-Philippines.md) | **Dr. Ma. Regina Justina E. Estuar (`Ateneo ACCCR` & `FASSSTER` Epidemiological AI)** | `Public-Health Informatics, Disaster Analytics & Responsible AI Professor` | Led the `FASSSTER` disease-surveillance platform and researches health-data governance, social-media disaster mining, and responsible public-sector ML at `Ateneo`. | [Philippines](Global-AI-Voices-Philippines.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Dr. Golestan (Sally) Radwan** | `Architect of Egypt's National AI Strategy & UNEP Chief Digital Officer` | Led Egypt's first National AI Strategy (`MCIT`), OECD/UNESCO AI governance, and environmental sustainability AI. | [Egypt](Global-AI-Voices-Egypt.md) |
-| [`KE`](Global-AI-Voices-Kenya.md) | **Philip Thigo, MBS** | `Kenya's Special Envoy on Technology & UN AI Advisory Member` | Global South compute equity, green geothermal AI corridors, and UN High-Level Advisory Body on AI. | [Kenya](Global-AI-Voices-Kenya.md) |
-| [`KE`](Global-AI-Voices-Kenya.md) | **Dr. Shikoh Gitau (`Qhala`)** | `African Digital & Sovereign AI Innovation CEO` | `Qubit Hub`, African AI talent/policy readiness, and deploying applied AI in public health, agriculture, and banking. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Philip Thigo, MBS (`Special Envoy on Technology, Republic of Kenya` & `UN AI Advisory Body`)** | `Kenya's Special Envoy on Technology & UN High-Level AI Advisory Member` | Global South compute equity, Olkaria green geothermal AI data-center corridors, and multilateral guardrails on the UN High-Level Advisory Body on AI. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Dr. Shikoh Gitau (`Qhala` & `Qubit Hub` Nairobi)** | `African Digital & Sovereign AI Innovation CEO` | Building Nairobi's Qubit Hub sovereign AI research ecosystem, African AI talent readiness, and accountable deployment across healthcare, agriculture, and banking. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **AI Safety Institute Kenya (`AISIK` — Ministry of Information, Communications & The Digital Economy)** | `Africa's First National AI Safety Institute` | Multilingual frontier model safety evaluations, conformity testing under the Kenya National AI Strategy 2025-2030, and red-teaming for African linguistic contexts. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Victor Jotham Ashioya (`Google Developer Expert in AI/JAX` & AI Safety Researcher)** | `Google Developer Expert (AI & JAX) and AI Safety Advocate` | High-performance JAX neural training tutorials, LLM safety evaluations, and developer workshops across GDG Pwani and Nairobi. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Dr. Sarah Kiptinness (`Penda Health` — Clinical AI Evaluation Lead)** | `Clinical Research & Healthcare AI Safety Investigator` | Empirical safety audits, clinician-AI workflow ergonomics, and patient outcome trials for LLM medical copilots in Kenyan clinics. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Dr. Jacki O'Neill (`Microsoft Research Africa — Nairobi` Director)** | `Managing Director of Microsoft Research Africa (Nairobi)` | Human-centered AI for African future-of-work, low-resource Swahili/vernacular voice interfaces, and equitable global AI data labor. | [Kenya](Global-AI-Voices-Kenya.md) |
 | [`NG`](Global-AI-Voices-Nigeria.md) | **Dr. Bosun Tijani** | `Minister of Communications, Innovation & Digital Economy` | Co-created `CcHUB` Lagos, launched Nigeria's `National AI Strategy (NAIS)`, `3MTT` (`3 Million Technical Talent`), and open multilingual Nigerian LLM. | [Nigeria](Global-AI-Voices-Nigeria.md) |
 
 ---
 
 <a id="camp-builder"></a>
-## 🛠️ Pragmatic Builder & Educator (`1062` Voices Across `53` Countries/Groups)
+## 🛠️ Pragmatic Builder & Educator (`1105` Voices Across `53` Countries/Groups)
 
 > *Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma.*
 
-> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1062` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing top `106` national builder anchors across all `53` countries/groups below — filter all `1105` builders interactively in [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice / Organization | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |
@@ -754,7 +774,7 @@ Every one of the **`2065` curated AI voices** across all `53` country and Nomad 
 | [`CO`](Global-AI-Voices-Colombia.md) | **Simón Borrero & Sebastián Mejía (`Rappi` & `Tako`)** | `Real-Time Dispatch & Administrative Automation Founders` | Real-time spatial routing across 9 LatAm nations (`Rappi`) and automated Latin American payroll/compliance agents (`Tako`). | [Colombia](Global-AI-Voices-Colombia.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **Prof. Aly Farag & Cairo/Alexandria Computer Vision School (`Prof. Marwan Torki` — `Alexandria U.`)** | `Biomedical Vision & Arabic OCR Research` | Medical image reconstruction, historical Arabic manuscript OCR, and competitive programming (`ACPC`). | [Egypt](Global-AI-Voices-Egypt.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **WideBot AI (`Mohamed Nabil`)** | `Egyptian & Gulf Dialect Enterprise AI Platform` | `Aqeel` Arabic LLM + structured government/banking workflow bots serving millions of MENA users. | [Egypt](Global-AI-Voices-Egypt.md) |
-| [`KE`](Global-AI-Voices-Kenya.md) | **Kathleen Siminyu (`Mozilla Common Voice` / `Masakhane`)** | `Kiswahili & East African Open Voice AI Leader` | Community-owned open speech datasets for Kiswahili, Luhya, Luo, and Kikuyu (`Common Voice` Kiswahili Fellowship). | [Kenya](Global-AI-Voices-Kenya.md) |
-| [`KE`](Global-AI-Voices-Kenya.md) | **Jacaranda Health (`PROMPTS` — `Nick Pearson`, `Sathy Rajasekharan`, `Jay Patel`)** | `Maternal Triage SMS + Swahili Clinical AI` | `PROMPTS` Swahili/English maternal SMS triage flagging preeclampsia/hemorrhage emergencies in minutes across `1,200+` public hospitals (`3M+` mothers!). | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Prof. Ciira wa Maina (`DSAIL — Dedan Kimathi University of Technology`)** | `Bioacoustic, Edge IoT & Conservation AI Pioneer` | Solar-powered Raspberry Pi edge acoustic sensors, wildlife conservation ML, hydrological telemetry, and low-resource speech processing in rural Kenya. | [Kenya](Global-AI-Voices-Kenya.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **Apollo Agriculture (`Eli Pollak` & `Benjamin Njenga` — Geospatial Agronomic Credit AI)** | `Satellite Vision & Agronomic Smallholder Underwriting Scaleup` | Satellite field-boundary computer vision and soil/weather machine learning underwriting farm inputs and agronomic advice for 350,000+ Kenyan smallholders. | [Kenya](Global-AI-Voices-Kenya.md) |
 | [`NG`](Global-AI-Voices-Nigeria.md) | **Dr. Olubayo (Bayo) Adekanmbi (`Data Science Nigeria — DSN` / `EqualyzAI`)** | `Africa's Largest Grassroots AI Talent Builder` | Trained hundreds of thousands of Nigerian students via free bootcamps/textbooks and builds small offline-capable uAgents (`EqualyzAI`) for informal markets. | [Nigeria](Global-AI-Voices-Nigeria.md) |
 | [`NG`](Global-AI-Voices-Nigeria.md) | **Tejumade Afonja (`AISaturdays Lagos` & `CISPA`)** | `Privacy-Preserving ML & Community Co-Founder` | Free 16-week intensive ML cohorts in Lagos that propelled dozens of Nigerian students into top global labs (`Masakhane` contributor). | [Nigeria](Global-AI-Voices-Nigeria.md) |

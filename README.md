@@ -1,10 +1,10 @@
 # Global AI Voices — Country-by-Country Builders, Researchers, Influencers & Audited Predictions Ledger [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) ![Global AI Voices](https://img.shields.io/badge/Global_AI_Voices-World_AI_Observatory-10B981)
 
-Open, PR-extensible observatory directory of **`2065+` verified AI builders, frontier & neuro-symbolic researchers, technical educators, startup founders, LinkedIn / X / Bluesky / YouTube AI influencers, Digital Nomads, and an empirical [AI Doomers & Hype Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md)**—organized country-by-country across **51 sovereign nations + the European Union (`EU-27`) + Global Nomads** *(and openly extensible to every nation on Earth via Pull Request)*.
+Open, PR-extensible observatory directory of **`2155+` verified AI builders, frontier & neuro-symbolic researchers, technical educators, startup founders, LinkedIn / X / Bluesky / YouTube AI influencers, Digital Nomads, and an empirical [AI Doomers & Hype Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md)**—organized country-by-country across **51 sovereign nations + the European Union (`EU-27`) + Global Nomads** *(and openly extensible to every nation on Earth via Pull Request)*.
 
 > **🧭 Explore, Search & Extend (`CC BY 4.0`):**
 > - **⚠️ NEW — AI Doomers, Hype Prophets & Audited Predictions Ledger (`2016–2026`):** [`AI-Doomers-Hype-and-Predictions-Ledger.md`](AI-Doomers-Hype-and-Predictions-Ledger.md) · [`CSV`](data/ai-predictions-ledger.csv) *(primary-source audit of bad doom visions, missed AGI/zero-coder deadlines, and vindicated neuro-symbolic forecasts)*.
-> - **📊 Machine-Readable Datasets:** [`data/global-ai-voices.csv`](data/global-ai-voices.csv) (`2065` voices with `stance_category`) · [`data/ai-predictions-ledger.csv`](data/ai-predictions-ledger.csv) (`12` flagship audited forecasts).
+> - **📊 Machine-Readable Datasets:** [`data/global-ai-voices.csv`](data/global-ai-voices.csv) (`2155` voices with `stance_category`) · [`data/ai-predictions-ledger.csv`](data/ai-predictions-ledger.csv) (`12` flagship audited forecasts).
 > - **🏛️ World AI Observatory Sister Repos:** [Global AI Nations Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard) · [Sovereign & On-Premise AI](https://github.com/world-ai-observatory/sovereign-and-onprem-ai) · [CPU & NPU Edge AI](https://github.com/world-ai-observatory/cpu-and-npu-edge-ai).
 ---
 
@@ -51,12 +51,12 @@ Every voice in every country file is tagged across **6 Worldview Camps** — ope
 
 | AI Worldview / Stance Camp | Global Count | Representative Voices |
 | :--- | :---: | :--- |
-| **`🚨 Doomer / X-Risk Hawk`** | **`33`** | Eliezer Yudkowsky (`US`), Geoffrey Hinton & Yoshua Bengio (`CA`), Nick Bostrom & Max Tegmark (`SE`), Stuart Russell & Connor Leahy (`UK`), Jaan Tallinn (`EE`), Thomas Metzinger (`DE`), CeSIA (`FR`), Pour Demain (`CH`) |
-| **`🚀 AGI Believer / Scaling Maximalist`** | **`84`** | Sam Altman, Dario Amodei & Marc Andreessen (`US`), Demis Hassabis & Shane Legg (`UK`), Richard Sutton (`CA`), Ilya Sutskever (`IL`), Jürgen Schmidhuber (`CH`), Leopold Aschenbrenner (`DE`) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`301`** | François Chollet, Gary Marcus & Subbarao Kambhampati (`US`), Yann LeCun (`FR`), Martin Vechev (`CH`), Luc De Raedt (`BE`), Sepp Hochreiter & Thomas Henzinger (`AT`), Kristian Kersting (`DE`) |
-| **`🔓 Open-Weight & Sovereign Champion`** | **`318`** | Clément Delangue & Arthur Mensch (`FR`), Liang Wenfeng / DeepSeek & Qwen (`CN`), Georgi Gerganov (`NOMAD`), Robin Rombach (`DE`), Swiss AI Initiative (`CH`), Sarvam AI (`IN`), Lelapa AI (`ZA`) |
-| **`⚖️ Safety, Security & Governance Critic`** | **`267`** | Florian Tramèr & Lakera (`CH`), Percy Liang & Chris Olah (`US`), Toby Walsh (`AU`), Abeba Birhane (`IE`), Nuria Oliver (`ES`), Audrey Tang (`TW`), Andrew Yao (`CN`) |
-| **`🛠️ Pragmatic Builder & Educator`** | **`1062`** | Andrej Karpathy, Andrew Ng & Sebastian Raschka (`US`), Simon Willison & Pieter Levels (`NOMAD`), Jeremy Howard (`AU`), Marco Hutter / ANYbotics & Davide Scaramuzza (`CH`) |
+| **`🚨 Doomer / X-Risk Hawk`** | **`34`** | Eliezer Yudkowsky (`US`), Geoffrey Hinton & Yoshua Bengio (`CA`), Nick Bostrom & Max Tegmark (`SE`), Stuart Russell & Connor Leahy (`UK`), Jaan Tallinn (`EE`), Thomas Metzinger (`DE`), CeSIA (`FR`), Pour Demain (`CH`) |
+| **`🚀 AGI Believer / Scaling Maximalist`** | **`87`** | Sam Altman, Dario Amodei & Marc Andreessen (`US`), Demis Hassabis & Shane Legg (`UK`), Richard Sutton (`CA`), Ilya Sutskever (`IL`), Jürgen Schmidhuber (`CH`), Leopold Aschenbrenner (`DE`) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`313`** | François Chollet, Gary Marcus & Subbarao Kambhampati (`US`), Yann LeCun (`FR`), Martin Vechev (`CH`), Luc De Raedt (`BE`), Sepp Hochreiter & Thomas Henzinger (`AT`), Kristian Kersting (`DE`) |
+| **`🔓 Open-Weight & Sovereign Champion`** | **`333`** | Clément Delangue & Arthur Mensch (`FR`), Liang Wenfeng / DeepSeek & Qwen (`CN`), Georgi Gerganov (`NOMAD`), Robin Rombach (`DE`), Swiss AI Initiative (`CH`), Sarvam AI (`IN`), Lelapa AI (`ZA`) |
+| **`⚖️ Safety, Security & Governance Critic`** | **`283`** | Florian Tramèr & Lakera (`CH`), Percy Liang & Chris Olah (`US`), Toby Walsh (`AU`), Abeba Birhane (`IE`), Nuria Oliver (`ES`), Audrey Tang (`TW`), Andrew Yao (`CN`) |
+| **`🛠️ Pragmatic Builder & Educator`** | **`1105`** | Andrej Karpathy, Andrew Ng & Sebastian Raschka (`US`), Simon Willison & Pieter Levels (`NOMAD`), Jeremy Howard (`AU`), Marco Hutter / ANYbotics & Davide Scaramuzza (`CH`) |
 
 ---
 
@@ -79,7 +79,7 @@ Solo indie hackers and nomadic open-source builders shipping `$1M+` AI products 
 
 Every file intentionally pairs **2–3 national Foundational Pioneers** (foundational scientists & flagship unicorns) with **active daily builders, founders, open-source maintainers, and LinkedIn / X / Bluesky voices** — zero faceless conglomerates or dead PR accounts!
 
-- **Master CSV (`2065` Curated Voices):** [`data/global-ai-voices.csv`](data/global-ai-voices.csv)
+- **Master CSV (`2155` Curated Voices):** [`data/global-ai-voices.csv`](data/global-ai-voices.csv)
 
 | Code | Country / Category | Region | Voices | Spotlight Highlights (Preview) | Country Voices Dossier | National AI Scorecard & SWOT |
 | :---: | :--- | :--- | :---: | :--- | :--- | :--- |
@@ -134,7 +134,7 @@ Every file intentionally pairs **2–3 national Foundational Pioneers** (foundat
 | [`PH`](Global-AI-Voices-Philippines.md) | **[Philippines](Global-AI-Voices-Philippines.md)** | `Asia-Pacific (ASEAN)` | `100` | **Prof. Christopher Monterola (`AIM — ACCeSs@AIM`)** · **Dr. Erika Fille Legara (`CAIR` / `AIM`)** · **Prof. Elmer P. Dadios (`De La Salle University`)** | **[Open `Global-AI-Voices-Philippines.md` →](Global-AI-Voices-Philippines.md)** | [Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ph-philippines.md) / [SWOT](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ph-philippines-swot.md) |
 | [`CO`](Global-AI-Voices-Colombia.md) | **[Colombia](Global-AI-Voices-Colombia.md)** | `Latin America` | `10` | **Prof. Pablo Arbeláez** · **Simón Borrero & Sebastián Mejía** · **Humberto Pertuz & Helmuth Corzo / Ricardo Marín** | **[Open `Global-AI-Voices-Colombia.md` →](Global-AI-Voices-Colombia.md)** | [Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/co-colombia.md) / [SWOT](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/co-colombia-swot.md) |
 | [`EG`](Global-AI-Voices-Egypt.md) | **[Egypt](Global-AI-Voices-Egypt.md)** | `Africa / MENA` | `10` | **Dr. Golestan Radwan** · **Prof. Aly Farag & Cairo/Alexandria Computer Vision School** · **WideBot AI** | **[Open `Global-AI-Voices-Egypt.md` →](Global-AI-Voices-Egypt.md)** | [Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/eg-egypt.md) / [SWOT](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/eg-egypt-swot.md) |
-| [`KE`](Global-AI-Voices-Kenya.md) | **[Kenya](Global-AI-Voices-Kenya.md)** | `Africa` | `10` | **Philip Thigo, MBS** · **Dr. Shikoh Gitau** · **Kathleen Siminyu** | **[Open `Global-AI-Voices-Kenya.md` →](Global-AI-Voices-Kenya.md)** | [Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ke-kenya.md) / [SWOT](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ke-kenya-swot.md) |
+| [`KE`](Global-AI-Voices-Kenya.md) | **[Kenya](Global-AI-Voices-Kenya.md)** | `Africa` | `100` | **Philip Thigo, MBS** · **Dr. Shikoh Gitau (`Qhala`)** · **Kathleen Siminyu (`Masakhane`)** | **[Open `Global-AI-Voices-Kenya.md` →](Global-AI-Voices-Kenya.md)** | [Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ke-kenya.md) / [SWOT](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ke-kenya-swot.md) |
 | [`NG`](Global-AI-Voices-Nigeria.md) | **[Nigeria](Global-AI-Voices-Nigeria.md)** | `Africa` | `12` | **Dr. Bosun Tijani** · **Dr. Olubayo Adekanmbi** · **Silas Adekunle** | **[Open `Global-AI-Voices-Nigeria.md` →](Global-AI-Voices-Nigeria.md)** | [Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ng-nigeria.md) / [SWOT](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ng-nigeria-swot.md) |
 
 ---
