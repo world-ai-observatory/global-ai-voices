@@ -1,5 +1,8 @@
 # Contributing to Global AI Voices & Audited Predictions Ledger (`CONTRIBUTING.md`)
 
+> **Don't use Git or Pull Requests?** Use our **[1-Click GitHub Issue Form](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml)** to suggest any missing AI voice, fix a link, or update a role track in 30 seconds — no coding or Git required. Lists are open-ended and extensible (no hard cap per country).
+
+
 Thank you for helping expand **Global AI Voices (`world-ai-observatory/global-ai-voices`)**—the open, country-by-country directory of AI builders, researchers, technical educators, founders, policy leaders, Digital Nomads, and empirically audited AI predictions (`CC BY 4.0`).
 
 ---

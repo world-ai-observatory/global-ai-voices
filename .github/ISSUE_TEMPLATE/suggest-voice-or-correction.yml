@@ -1,0 +1,60 @@
+name: "Suggest an AI Voice or Correction (No Git Needed)"
+description: "Add a missing AI researcher, open-source builder, founder, or policy voice — or fix a link/category without opening a Pull Request."
+title: "[Voice Suggestion / Fix]: "
+labels: ["voice-suggestion", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep **Global AI Voices** accurate and comprehensive! No Git or Pull Request knowledge is required — just fill out the fields below.
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: "Request Type"
+      options:
+        - "Add a new AI voice / lab"
+        - "Update or fix a profile link"
+        - "Fix role track or stance category"
+        - "Remove / opt-out request"
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: "Country / Region"
+      placeholder: "e.g., Germany (DE), India (IN), Malaysia (MY), or Digital Nomads"
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: "Full Name or Organization / Lab"
+      placeholder: "e.g., Dr. Jane Doe (University / Startup / Open-Source Project)"
+    validations:
+      required: true
+  - type: dropdown
+    id: track
+    attributes:
+      label: "Primary Role Track"
+      options:
+        - "Academic R&D"
+        - "Open-Source & Engineering"
+        - "Startup / Industry"
+        - "Policy, Ethics & Philosophy"
+        - "Community & Media"
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: "Verified Public Profile Links (LinkedIn, GitHub, X, Bluesky, ORCID, Google Scholar, or Official Website)"
+      placeholder: "Paste 1–3 official URLs (no guessed handles)."
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Short Description / Why They Belong (or What Needs Fixing)"
+      placeholder: "1–2 sentences about their work, open-source projects, papers, or correction details."
+    validations:
+      required: true
