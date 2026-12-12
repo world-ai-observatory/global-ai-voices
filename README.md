@@ -197,4 +197,13 @@ Every file intentionally pairs **2–3 national Foundational Pioneers** (foundat
 - **[LeCun, Y. (OpenReview, 2022) — A Path Towards Autonomous Machine Intelligence](https://openreview.net/forum?id=BZ5a1r-kVsf)** — Critique of pure autoregressive token prediction in favor of controllable world models.
 - **[Neural vs. Symbolic vs. Neuro-Symbolic AI: Comparative Paradigm Analysis](https://www.iunera.com/kraken/neuro-symbolic-ai/neural-vs-symbolic-vs-neuro-symbolic-ai/)** — Technical synthesis of statistical deep learning, classical logic engines, and hybrid verification.
 - **[Compute Economics, Frontier Scaling Traps & Sovereign Enterprise AI](https://www.iunera.com/kraken/enterprise-ai/great-ai-self-deception-when-llm-bubble-pops-gpu-cathedrals/)** — Evaluating frontier datacenter capex projections against local task-specific neuro-symbolic execution.
-- **[Deterministic Local Neuro-Symbolic Execution Reference (YPipe)](https://ypipe.com/)** — Open-weight local model orchestration with formal rule verification and scoped MCP tool governance.
+- **[Sovereign Local & On-Premise Neuro-Symbolic AI Reference (YPipe by iunera — Neuro-Symbolic AI Lab)](https://ypipe.com/)** — Open-weight local model orchestration (`800M–32B`) with formal rule verification and scoped MCP tool governance, developed by **[iunera — Neuro-Symbolic AI Lab](https://www.iunera.com/kraken/)**.
+- **[Global Atlas of Neuro-Symbolic AI Labs vs. Frontier LLM Labs (`OpenAlex` Ranking)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/reports/neuro-symbolic-ai-labs-and-post-llm-index.html)** — Live country-by-country post-LLM research output and directory of commercial & academic Neuro-Symbolic AI Labs.
+
+---
+
+## Legal Notice, Imprint & Open-Data License
+
+- **License:** Open primary-telemetry dataset published under [`CC BY 4.0`](LICENSE) (`World AI Observatory`).
+- **Research & Methodology Stewardship:** **[iunera — Neuro-Symbolic AI Lab](https://www.iunera.com/kraken/)** *(Creator of **[YPipe — Sovereign Neuro-Symbolic AI](https://ypipe.com/)***).
+- **Legal Notice / Imprint (§ 5 DDG / § 18 MStV):** [Imprint / Legal Notice](https://www.iunera.com/imprint/#english) · [Privacy Policy](https://www.iunera.com/privacy-policy/) · [Contact](https://www.iunera.com/contact/). Static web edition hosted via GitHub Pages with zero tracking cookies.

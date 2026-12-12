@@ -306,28 +306,34 @@ def main() -> None:
                 "name": "World AI Observatory",
                 "url": "https://world-ai-observatory.github.io/global-ai-nations-scorecard/",
             },
+            "publisher": {
+                "@type": "ResearchOrganization",
+                "name": "iunera — Neuro-Symbolic AI Lab",
+                "url": "https://www.iunera.com/kraken/",
+            },
             "isBasedOn": "https://www.iunera.com/kraken/",
         }
 
         if is_scorecard:
             nav_html = (
                 f'<a href="{prefix}index.html">Leaderboard (Latest)</a>'
+                f'<a href="{prefix}reports/neuro-symbolic-ai-labs-and-post-llm-index.html">Neuro-Symbolic AI Labs</a>'
                 f'<a href="{prefix}reports/ai-brain-drain-and-talent-migration.html">Brain-Drain Report</a>'
                 f'<a href="{prefix}reports/industrial-power-prices-and-ai-compute.html">Power &amp; Compute</a>'
                 f'<a href="{prefix}reports/global-ai-regulation-and-sandbox-tracker.html">AI Law &amp; Sandboxes</a>'
-                f'<a href="{prefix}reports/robotics-imports-and-clinical-ai-trials.html">Robotics &amp; Clinical AI</a>'
                 f'<a href="https://world-ai-observatory.github.io/global-ai-voices/">Global AI Voices</a>'
-                f'<a href="https://www.iunera.com/kraken/">Kraken Studies</a>'
+                f'<a href="https://www.iunera.com/kraken/">Neuro-Symbolic AI Studies</a>'
                 f'<a href="https://github.com/world-ai-observatory/{REPO_NAME}">GitHub CSVs</a>'
             )
         else:
             nav_html = (
                 f'<a href="{prefix}index.html">Global Directory</a>'
+                f'<a href="https://world-ai-observatory.github.io/global-ai-nations-scorecard/reports/neuro-symbolic-ai-labs-and-post-llm-index.html">Neuro-Symbolic AI Labs</a>'
                 f'<a href="{prefix}AI-Doomers-Hype-and-Predictions-Ledger.html">Predictions Ledger</a>'
                 f'<a href="{prefix}Global-AI-Voices-Stances-Doomers-Believers-Realists.html">Stance Atlas</a>'
                 f'<a href="{prefix}Global-AI-Voices-Nomads.html">AI Nomads</a>'
                 f'<a href="https://world-ai-observatory.github.io/global-ai-nations-scorecard/">Nations Scorecard</a>'
-                f'<a href="https://www.iunera.com/kraken/">Kraken Studies</a>'
+                f'<a href="https://www.iunera.com/kraken/">Neuro-Symbolic AI Studies</a>'
                 f'<a href="https://github.com/world-ai-observatory/{REPO_NAME}">GitHub CSVs</a>'
             )
 
@@ -364,8 +370,18 @@ def main() -> None:
     </article>
   </main>
   <footer>
-    <div><strong>World AI Observatory</strong> · Open Primary-Telemetry Dataset (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</div>
-    <div>Companion Research: <a href="https://www.iunera.com/kraken/">iunera Kraken Hub</a> · Sovereign Runtime Reference: <a href="https://ypipe.com/">YPipe</a> · <a href="https://github.com/world-ai-observatory/{REPO_NAME}">Source &amp; Raw CSVs on GitHub</a></div>
+    <div>
+      <strong>World AI Observatory</strong> · Open Primary-Telemetry Dataset (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) ·
+      Research &amp; Methodology by <a href="https://www.iunera.com/kraken/"><strong>iunera — Neuro-Symbolic AI Lab</strong></a>
+      (Creator of <a href="https://ypipe.com/">YPipe — Sovereign Neuro-Symbolic AI</a>) ·
+      <a href="https://github.com/world-ai-observatory/{REPO_NAME}">Source &amp; Raw CSVs on GitHub</a>
+    </div>
+    <div>
+      <a href="https://www.iunera.com/imprint/#english"><strong>Imprint / Legal Notice</strong></a> ·
+      <a href="https://www.iunera.com/privacy-policy/">Privacy Policy</a> ·
+      <a href="https://www.iunera.com/contact/">Contact</a> ·
+      <span>Static GitHub Pages site (zero tracking cookies)</span>
+    </div>
   </footer>
 </body>
 </html>

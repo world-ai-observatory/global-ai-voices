@@ -1,4 +1,4 @@
-name: Monthly Global AI Voices Substance Telemetry Snapshot
+name: Monthly Global AI Voices Substance Telemetry Snapshot (+ Pages)
 
 on:
   schedule:
@@ -8,6 +8,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
   monthly-voices-telemetry:
@@ -41,3 +43,37 @@ jobs:
           else
             echo "No changes to commit."
           fi
+
+  deploy-pages:
+    needs: monthly-voices-telemetry
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout updated main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python & Markdown
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build static HTML site (100% dofollow + Imprint + Sitemap)
+        run: |
+          pip install markdown
+          python3 scripts/build_pages_site.py
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
