@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`CH`):** Unified 2026 Score: **`60.6%`** (Rank `#9`) · Workforce Skill Multiplier: **`90.2%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ch-switzerland.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ch-switzerland-swot.md)
+> **📊 National AI Readiness & SWOT Context (`CH` · `2026-12`):** Latest Score: **`55.5%`** (Rank `#8`) · Workforce Skill Multiplier: **`79.5%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ch-switzerland.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ch-switzerland-swot.html)
 
 **Ecosystem Overview:** World #2 in `P9` Human-AI Reinforcement (`90.2%`), anchored by `ETH Zurich`, `EPFL`, `IDSIA`, the `CSCS Alps` Grace Hopper supercomputer, `Swiss AI Initiative (Apertus)`, and legged industrial robotics (`ANYbotics`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Switzerland](https://img.shields.io/badge/Global_AI_Voices-Switzerland_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Switzerland.md)
 > ```
 > **Missing someone active in Switzerland?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Switzerland (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Switzerland.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Switzerland.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `CH` Builder & Research Footprint (`72` Featured Humans):** **`1,534,931`** peer-reviewed OpenAlex citations · **`34,168★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Switzerland Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Switzerland.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Rico Sennrich (`University of Zurich` — Computational Linguistics)** | **`75.9`** | `31,112` *(h=58)* | `2,866★` *(473 foll.)* | `Academic R&D` | `rsennrich/subword-nmt (2,278★)` |
+| `#2` | **Prof. Antoine Bosselut (`EPFL NLP Lab`)** | **`72.4`** | `26,773` *(h=49)* | `708★` *(166 foll.)* | `Academic R&D` | `atcbosselut/comet-commonsense (686★)` |
+| `#3` | **Prof. Andreas Krause (`ETH Zurich` — `ETH AI Center`)** | **`71.8`** | `47,973` *(h=105)* | — | `Academic R&D` | `591` peer-reviewed OpenAlex works |
+| `#4` | **Prof. Martin Jaggi (`EPFL MLO Lab` & `Swiss AI Initiative`)** | **`70.8`** | `38,911` *(h=67)* | `6,550★` *(0 foll.)* | `Academic R&D` | `epfml/ML_course (2,111★)` |
+| `#5` | **Prof. Dr. Jürgen Schmidhuber (`IDSIA` Lugano / `KAUST`)** | **`61.6`** | `261,467` *(h=115)* | — | `Academic R&D` | `609` peer-reviewed OpenAlex works |
+| `#6` | **Prof. Bernhard Schölkopf (`ETH Zurich` / `MPI-IS`)** | **`60.9`** | `211,213` *(h=177)* | — | `Academic R&D` | `1,611` peer-reviewed OpenAlex works |
+| `#7` | **Yannic Kilcher (`DeepJudge` CTO & ML Educator)** | **`59.6`** | — | `1,091★` *(2,373 foll.)* | `Policy, Ethics & Philosophy` | `yk/gpt-4chan-public (654★)` |
+| `#8` | **Dr. Thomas Unterthiner (`Google DeepMind` Zurich)** | **`58.6`** | `147,317` *(h=29)* | — | `Open-Source & Engineering` | `48` peer-reviewed OpenAlex works |
+| `#9` | **Prof. Roland Siegwart (`ETH Autonomous Systems Lab`)** | **`57.1`** | `89,431` *(h=139)* | — | `Academic R&D` | `1,404` peer-reviewed OpenAlex works |
+| `#10` | **Prof. Çağlar Gülçehre (`EPFL CLAIRE Lab`)** | **`56.6`** | `93,433` *(h=48)* | — | `Academic R&D` | `109` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

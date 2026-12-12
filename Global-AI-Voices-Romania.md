@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`RO`):** Unified 2026 Score: **`40.8%`** (Rank `#40`) · Workforce Skill Multiplier: **`65.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ro-romania.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ro-romania-swot.md)
+> **📊 National AI Readiness & SWOT Context (`RO` · `2026-12`):** Latest Score: **`30.6%`** (Rank `#42`) · Workforce Skill Multiplier: **`58.7%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ro-romania.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ro-romania-swot.html)
 
 **Ecosystem Overview:** Birthplace of global enterprise automation (`UiPath`), world-class competitive programming & systems security (`Bitdefender`), and strong computer vision research in Bucharest and Cluj-Napoca.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Romania](https://img.shields.io/badge/Global_AI_Voices-Romania_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Romania.md)
 > ```
 > **Missing someone active in Romania?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Romania (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Romania.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Romania.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `RO` Builder & Research Footprint (`76` Featured Humans):** **`162,558`** peer-reviewed OpenAlex citations · **`10,250★`** authored GitHub repository stars · **`7,006`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Romania Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Romania.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Radu Tudor Ionescu (`University of Bucharest`)** | **`61.2`** | `15,497` *(h=44)* | `21★` *(24 foll.)* | `Academic R&D` | `raduionescu/vlawe-boswe (10★)` |
+| `#2` | **Paul Iusztin (`Decoding ML` — Open-Source Production LLM & RAG Engineering)** | **`60.8`** | — | `5,375★` *(1,666 foll.)* | `Startup / Industry` | `iusztinpaul/hands-on-llms (3,421★)` |
+| `#3` | **Dr. Nicolae-Cătălin Ristea (`University of Bucharest` & `Politehnica Bucharest`)** | **`58.5`** | `1,866` *(h=22)* | `365★` *(45 foll.)* | `Academic R&D` | `ristea/sspcab (163★)` |
+| `#4` | **Dr. Dan Oneață (`Politehnica Bucharest` — Multimodal Audio-Visual ML)** | **`56.2`** | `1,856` *(h=18)* | `51★` *(59 foll.)* | `Open-Source & Engineering` | `danoneata/fisher_vectors (21★)` |
+| `#5` | **Victor Rentea (`Bucharest` — Java Champion & Enterprise AI Engineering Trainer)** | **`55.8`** | — | `285★` *(1,515 foll.)* | `Startup / Industry` | `victorrentea/intellij-tips (62★)` |
+| `#6` | **Prof. Mihai Oltean (`Babeș-Bolyai University` — Multi-Expression Programming)** | **`54.8`** | `1,931` *(h=21)* | `18★` *(34 foll.)* | `Academic R&D` | `mihaioltean/ca-segmentation (4★)` |
+| `#7` | **Vlad Hondru (`University of Bucharest` — Diffusion & Adversarial Robustness)** | **`53.8`** | `3,458` *(h=8)* | `78★` *(13 foll.)* | `Academic R&D` | `vladhondru25/ExDDV (42★)` |
+| `#8` | **Prof. Dan Mircea Suciu (`University of Washington` & `UBB` Collaborator)** | **`52.1`** | `27,175` *(h=87)* | — | `Academic R&D` | `474` peer-reviewed OpenAlex works |
+| `#9` | **Dan Geabunea (`Brașov` — Pluralsight Author & AI-Assisted Dev Lead)** | **`50.5`** | — | `636★` *(559 foll.)* | `Community & Media` | `dangeabunea/RomanianCoderExamples (469★)` |
+| `#10` | **Prof. Valentina Emilia Bălaș (`Aurel Vlaicu University of Arad`)** | **`47.0`** | `8,228` *(h=39)* | — | `Academic R&D` | `585` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

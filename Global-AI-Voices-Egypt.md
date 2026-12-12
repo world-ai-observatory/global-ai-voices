@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`EG`):** Unified 2026 Score: **`35.2%`** (Rank `#47`) · Workforce Skill Multiplier: **`42.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/eg-egypt.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/eg-egypt-swot.md)
+> **📊 National AI Readiness & SWOT Context (`EG` · `2026-12`):** Latest Score: **`29.2%`** (Rank `#45`) · Workforce Skill Multiplier: **`46.1%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/eg-egypt.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/eg-egypt-swot.html)
 
 **Ecosystem Overview:** North Africa's largest STEM & bilingual Arabic/English engineering pool (`110M+` population, `24.6y` median age), anchored by `Cairo`/`Alexandria`/`AUC`/`GUC`, `InstaDeep` regional ties, and EDA/chip design (`Si-Vision` / `Synopsys Cairo`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Egypt](https://img.shields.io/badge/Global_AI_Voices-Egypt_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Egypt.md)
 > ```
 > **Missing someone active in Egypt?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Egypt (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Egypt.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Egypt.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `EG` Builder & Research Footprint (`68` Featured Humans):** **`396,335`** peer-reviewed OpenAlex citations · **`13,515★`** authored GitHub repository stars · **`210,587`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Egypt Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Egypt.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Dr. Mostafa Saad Ibrahim (`Arabic Competitive Programming` & Vision Researcher)** | **`65.4`** | — | `2,474★` *(5,374 foll.)* | `Community & Media` | `mostafa-saad/ArabicCompetitiveProgramming (1,695★)` |
+| `#2` | **Mahmoud Ahmed (`Pythondeveloper6` / `Code4Learn` — Applied AI Lead & Educator)** | **`62.3`** | — | `803★` *(3,767 foll.)* | `Community & Media` | `Pythondeveloper6/Awesome-MLOPS (382★)` |
+| `#3` | **Mohammed Aly (`QwenCleo-ASR` — Open Egyptian Dialect & Code-Switching ASR)** | **`60.8`** | — | `249★` *(39 foll.)* | `Open-Source & Engineering` | `MohammedAly22/VoiceTuT-TTS (127★)` · HF `mohammedaly22/VoiceTut-TTS-GGUF` (`205,817` dl/30d) |
+| `#4` | **Dr. Haitham Elmarakeby (`Al-Azhar University` — `P-NET` Biologically Informed Deep Nets)** | **`57.4`** | `3,273` *(h=19)* | `177★` *(26 foll.)* | `Academic R&D` | `marakeby/pnet_prostate_paper (170★)` |
+| `#5` | **Ahmed Fawzy Gad (Creator of `PyGAD` Open-Source Genetic Algorithms Library)** | **`56.7`** | — | `3,387★` *(844 foll.)* | `Community & Media` | `ahmedfgad/GeneticAlgorithmPython (2,236★)` |
+| `#6` | **Hesham Asem (Arabic Deep Learning, NLP & Reinforcement Learning Educator)** | **`56.0`** | — | `536★` *(1,471 foll.)* | `Community & Media` | `HeshamAsem/MLHelper (155★)` |
+| `#7` | **Maged Saeed (`ArbML` / `Masader` — Open Arabic NLP & Speech Collective)** | **`54.5`** | — | `1,616★` *(201 foll.)* | `Open-Source & Engineering` | `MagedSaeed/farasapy (146★)` · HF `arbml/Ashaar_model` (`1,104` dl/30d) |
+| `#8` | **Prof. Aboul Ella Hassanien (`Cairo University` & Founder of `Scientific Research Group in Egypt`)** | **`53.6`** | `40,145` *(h=97)* | — | `Academic R&D` | `1,367` peer-reviewed OpenAlex works |
+| `#9` | **Prof. Mohamed Abd Elaziz (`Zagazig University` & `ASRT` — Hybrid Metaheuristic ML)** | **`53.5`** | `38,082` *(h=99)* | — | `Academic R&D` | `556` peer-reviewed OpenAlex works |
+| `#10` | **Abdallah Hemdan (Cairo ICPC World Finalist & Generative Audio/Product AI Engineer)** | **`52.8`** | — | `484★` *(898 foll.)* | `Open-Source & Engineering` | `AbdallahHemdan/Orchestra (143★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

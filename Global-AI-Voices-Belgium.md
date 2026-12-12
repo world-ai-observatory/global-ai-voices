@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`BE`):** Unified 2026 Score: **`49.8%`** (Rank `#27`) · Workforce Skill Multiplier: **`75.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/be-belgium.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/be-belgium-swot.md)
+> **📊 National AI Readiness & SWOT Context (`BE` · `2026-12`):** Latest Score: **`44.8%`** (Rank `#24`) · Workforce Skill Multiplier: **`70.3%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/be-belgium.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/be-belgium-swot.html)
 
 **Ecosystem Overview:** Global sub-2nm & neuromorphic chip R&D hub (`IMEC Leuven`) AND birthplace of modern **Statistical Relational & Neuro-Symbolic AI (`Prof. Luc De Raedt`, `DeepProbLog`)** at `KU Leuven`.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Belgium](https://img.shields.io/badge/Global_AI_Voices-Belgium_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Belgium.md)
 > ```
 > **Missing someone active in Belgium?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Belgium (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Belgium.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Belgium.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `BE` Builder & Research Footprint (`100` Featured Humans):** **`914,016`** peer-reviewed OpenAlex citations · **`28,861★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Belgium Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Belgium.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Gilles Louppe (`University of Liège` — AI for Science)** | **`82.2`** | `69,217` *(h=45)* | `2,566★` *(1,250 foll.)* | `Academic R&D` | `glouppe/info8010-deep-learning (1,296★)` |
+| `#2` | **Niels Rogge (`Hugging Face` Vision & Document AI Maintainer)** | **`67.6`** | — | `12,161★` *(4,773 foll.)* | `Open-Source & Engineering` | `NielsRogge/Transformers-Tutorials (11,796★)` |
+| `#3` | **Prof. Luc De Raedt (`KU Leuven.AI` — `DeepProbLog`)** | **`66.5`** | `22,232` *(h=71)* | `2,043★` *(0 foll.)* | `Academic R&D` | `ML-KULeuven/socceraction (836★)` |
+| `#4` | **Prof. Laure Wynants (`KU Leuven` — Clinical AI)** | **`65.8`** | `28,456` *(h=43)* | — | `Academic R&D` | `195` peer-reviewed OpenAlex works |
+| `#5` | **Prof. Peter Bienstman (`Ghent University` — `imec` Photonics)** | **`63.3`** | `21,549` *(h=65)* | `86★` *(13 foll.)* | `Academic R&D` | `pbienst/active-math (86★)` |
+| `#6` | **Prof. Pierre Geurts (`University of Liège` — Montefiore)** | **`62.4`** | `30,130` *(h=46)* | `0★` *(19 foll.)* | `Academic R&D` | `248` peer-reviewed OpenAlex works |
+| `#7` | **Prof. Matthew B. Blaschko (`KU Leuven` — ESAT-PSI)** | **`59.2`** | `16,269` *(h=47)* | `13★` *(10 foll.)* | `Academic R&D` | `blaschko/ksupport (8★)` |
+| `#8` | **Prof. Marco Dorigo (`IRIDIA — Université Libre de Bruxelles`)** | **`57.4`** | `102,422` *(h=107)* | — | `Academic R&D` | `584` peer-reviewed OpenAlex works |
+| `#9` | **Prof. Tinne Tuytelaars (`KU Leuven` — ESAT-PSI)** | **`55.7`** | `70,676` *(h=80)* | — | `Academic R&D` | `556` peer-reviewed OpenAlex works |
+| `#10` | **Radu Matei (`Fermyon` Co-Founder & CTO)** | **`55.5`** | — | `662★` *(634 foll.)* | `Startup / Industry` | `radu-matei/websocket-manager (455★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`IT`):** Unified 2026 Score: **`51.1%`** (Rank `#22`) · Workforce Skill Multiplier: **`64.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/it-italy.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/it-italy-swot.md)
+> **📊 National AI Readiness & SWOT Context (`IT` · `2026-12`):** Latest Score: **`49.6%`** (Rank `#18`) · Workforce Skill Multiplier: **`64.3%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/it-italy.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/it-italy-swot.html)
 
 **Ecosystem Overview:** Southern Europe's #1 sovereign supercomputing hub (`CINECA Leonardo` & `IT4LIA` in Bologna), `#2` EU robotics/machinery powerhouse (`IIT Genoa`), and rigorous computer vision & algorithmic research.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Italy](https://img.shields.io/badge/Global_AI_Voices-Italy_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Italy.md)
 > ```
 > **Missing someone active in Italy?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Italy (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Italy.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Italy.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `IT` Builder & Research Footprint (`81` Featured Humans):** **`731,616`** peer-reviewed OpenAlex citations · **`86,667★`** authored GitHub repository stars · **`1,694,966`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Italy Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Italy.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Ettore Di Giacinto (`mudler` — Creator of `LocalAI`)** | **`85.0`** | — | `57,524★` *(2,669 foll.)* | `Open-Source & Engineering` | `mudler/LocalAI (50,829★)` · HF `mudler/Ornith-1.5-35B-A3B-APEX-MTP-GGUF` (`1,644,020` dl/30d) |
+| `#2` | **Prof. Dirk Hovy (`Bocconi University` — `MilaNLP Lab`)** | **`70.6`** | `16,411` *(h=57)* | `416★` *(106 foll.)* | `Policy, Ethics & Philosophy` | `dirkhovy/MACE (143★)` |
+| `#3` | **Prof. Roberto Navigli (`Sapienza NLP` — `BabelNet` & `Minerva` LLMs)** | **`67.1`** | `30,163` *(h=75)* | — | `Academic R&D` | HF `sapienzanlp/Minerva-350M-base-v1.0` (`21,756` dl/30d) |
+| `#4` | **Prof. Giorgio Metta (`Istituto Italiano di Tecnologia — IIT Genoa` / `iCub`)** | **`65.1`** | `19,278` *(h=65)* | `1,437★` *(0 foll.)* | `Academic R&D` | `robotology/yarp (607★)` |
+| `#5` | **Stefano Fiorucci (`anakin87` — Open-Source NLP & RAG Engineer)** | **`59.1`** | — | `764★` *(547 foll.)* | `Open-Source & Engineering` | `anakin87/qwen-scheduler-grpo (273★)` · HF `anakin87/Phi-3.5-mini-ITA` (`19,192` dl/30d) |
+| `#6` | **Daniil Gentili (`danog` — AI-Native Security Researcher)** | **`57.7`** | — | `4,164★` *(909 foll.)* | `Open-Source & Engineering` | `danog/MadelineProto (3,579★)` |
+| `#7` | **Prof. Tomaso Poggio (`IIT Genoa` & `MIT CBMM` — Computational Vision)** | **`57.3`** | `95,944` *(h=134)* | — | `Academic R&D` | `912` peer-reviewed OpenAlex works |
+| `#8` | **Raffaello Bonghi (`rbonghi` — Edge Robotics & NVIDIA Jetson Expert)** | **`55.7`** | — | `3,217★` *(675 foll.)* | `Open-Source & Engineering` | `rbonghi/jetson_stats (2,642★)` |
+| `#9` | **Pietro Monticone (`pitmonticone` — AI & Formal Verification in `Lean`)** | **`55.2`** | — | `157★` *(1,208 foll.)* | `Open-Source & Engineering` | `pitmonticone/EnergySystemModelling (71★)` |
+| `#10` | **Ruslan Magana Vsevolodovna (`ruslanmv` — Distributed & Multi-Agent AI)** | **`55.0`** | — | `635★` *(264 foll.)* | `Open-Source & Engineering` | `ruslanmv/BOT-MMORPG-AI (330★)` · HF `ruslanmv/hp-piper-voices` (`9,998` dl/30d) |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

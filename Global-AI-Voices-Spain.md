@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`ES`):** Unified 2026 Score: **`50.6%`** (Rank `#24`) · Workforce Skill Multiplier: **`68.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/es-spain.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/es-spain-swot.md)
+> **📊 National AI Readiness & SWOT Context (`ES` · `2026-12`):** Latest Score: **`49.2%`** (Rank `#19`) · Workforce Skill Multiplier: **`66.4%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/es-spain.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/es-spain-swot.html)
 
 **Ecosystem Overview:** Anchored by the `Barcelona Supercomputing Center (MareNostrum 5)`, `ALIA` open Spanish/co-official models, `ELLIS Alicante`, Europe's first AI regulator (`AESIA`), and clean solar compute.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Spain](https://img.shields.io/badge/Global_AI_Voices-Spain_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Spain.md)
 > ```
 > **Missing someone active in Spain?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Spain (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Spain.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Spain.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `ES` Builder & Research Footprint (`82` Featured Humans):** **`792,188`** peer-reviewed OpenAlex citations · **`48,859★`** authored GitHub repository stars · **`516`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Spain Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Spain.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Miguel Ángel Durán (`@midudev`)** | **`80.5`** | — | `37,778★` *(40,440 foll.)* | `Open-Source & Engineering` | `midudev/aprendiendo-react (8,983★)` |
+| `#2` | **Prof. Natalia Díaz-Rodríguez (`Universidad de Granada`)** | **`71.6`** | `26,072` *(h=35)* | `54★` *(493 foll.)* | `Academic R&D` | `NataliaDiaz/XAI-tutorial (13★)` |
+| `#3` | **Prof. Gustau Camps-Valls (`ISP — Universitat de València`)** | **`67.6`** | `53,800` *(h=104)* | — | `Academic R&D` | `726` peer-reviewed OpenAlex works |
+| `#4` | **Prof. Eneko Agirre (`HiTZ` Basque Center for Language Technology)** | **`64.2`** | `24,015` *(h=60)* | `640★` *(0 foll.)* | `Academic R&D` | `hitz-zentroa/GoLLIE (447★)` |
+| `#5` | **Santiago Fernández de Valderrama Aparicio (Creator of `career-ops`)** | **`62.0`** | — | `1,181★` *(3,460 foll.)* | `Open-Source & Engineering` | `santifer/cv-santiago (883★)` |
+| `#6` | **Prof. João P. Marques-Silva (`ICREA` & `CSIC`)** | **`60.0`** | `16,363` *(h=64)* | `4★` *(14 foll.)* | `Academic R&D` | `jpmarquessilva/esslli25 (3★)` |
+| `#7` | **Víctor Mayoral Vilches (Roboticist, AI & Cybersecurity Researcher)** | **`59.1`** | — | `3,649★` *(1,463 foll.)* | `Startup / Industry` | `vmayoral/ros-robotics-companies (1,898★)` |
+| `#8` | **Prof. José Hernández-Orallo (`Universitat Politècnica de València`)** | **`56.8`** | `13,100` *(h=49)* | `2★` *(7 foll.)* | `Academic R&D` | `jorallo/ctest-one (1★)` |
+| `#9` | **Prof. Salvador García (`Universidad de Granada`)** | **`54.7`** | `58,180` *(h=67)* | — | `Academic R&D` | `273` peer-reviewed OpenAlex works |
+| `#10` | **Prof. Javier Del Ser (`University of the Basque Country` & `Tecnalia`)** | **`53.4`** | `41,295` *(h=71)* | — | `Academic R&D` | `496` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

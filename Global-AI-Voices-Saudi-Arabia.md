@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`SA`):** Unified 2026 Score: **`50.8%`** (Rank `#23`) · Workforce Skill Multiplier: **`58.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/sa-saudi-arabia.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/sa-saudi-arabia-swot.md)
+> **📊 National AI Readiness & SWOT Context (`SA` · `2026-12`):** Latest Score: **`43.6%`** (Rank `#27`) · Workforce Skill Multiplier: **`53.2%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/sa-saudi-arabia.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/sa-saudi-arabia-swot.html)
 
 **Ecosystem Overview:** Unmatched `<3 ct/kWh` solar/gas energy economics, sovereign `HUMAIN` & `SDAIA` (`ALLaM` Arabic LLM), `KAUST` (`Center of Excellence for GenAI`), and industrial energy AI (`Aramco`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Saudi Arabia](https://img.shields.io/badge/Global_AI_Voices-Saudi_Arabia_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Saudi-Arabia.md)
 > ```
 > **Missing someone active in Saudi Arabia?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Saudi Arabia (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Saudi-Arabia.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Saudi-Arabia.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `SA` Builder & Research Footprint (`82` Featured Humans):** **`1,198,287`** peer-reviewed OpenAlex citations · **`37,794★`** authored GitHub repository stars · **`8,340`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Saudi Arabia Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Saudi-Arabia.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Mohamed Elhoseiny (`KAUST` — `Vision-CAIR` & `MiniGPT-4`)** | **`71.9`** | `26,323` *(h=53)* | `27,561★` *(0 foll.)* | `Academic R&D` | `Vision-CAIR/MiniGPT-4 (25,535★)` |
+| `#2` | **Dr. Zaid Alyafeai (`KAUST` & `KFUPM` — Co-Founder of `ArbML`)** | **`69.8`** | `10,587` *(h=21)* | `1,478★` *(642 foll.)* | `Startup / Industry` | `zaidalyafeai/ml-projects (662★)` |
+| `#3` | **Prof. Tong Zhang (`KAUST` — Statistical Machine Learning & Optimization)** | **`68.7`** | `58,764` *(h=122)* | `0★` *(47 foll.)* | `Academic R&D` | `672` peer-reviewed OpenAlex works |
+| `#4` | **Dr. Vinayakumar Ravi (`Prince Mohammad bin Fahd University` — Cyber & Medical AI)** | **`68.6`** | `8,387` *(h=50)* | `921★` *(310 foll.)* | `Academic R&D` | `vinayakumarr/Network-Intrusion-Detection (776★)` |
+| `#5` | **Prof. Jürgen Schmidhuber (`KAUST AI Initiative` Director)** | **`61.6`** | `261,467` *(h=115)* | — | `Academic R&D` | `609` peer-reviewed OpenAlex works |
+| `#6` | **Prof. Robert Hoehndorf (`KAUST` — `BORG` Bio-Ontology & Neuro-Symbolic AI)** | **`60.5`** | `9,559` *(h=46)* | `567★` *(0 foll.)* | `Academic R&D` | `bio-ontology-research-group/machine-learning-with-ontologies (132★)` |
+| `#7` | **Dr. Guohao Li (`CAMEL-AI` Creator & `KAUST` PhD Alumnus)** | **`57.3`** | — | `3,500★` *(966 foll.)* | `Open-Source & Engineering` | `lightaime/cs231n (1,406★)` |
+| `#8` | **Prof. Mohammad Ali Moni (`IMSIU` — Healthcare & Bioinformatics Machine Learning)** | **`56.7`** | `86,092` *(h=107)* | — | `Academic R&D` | `555` peer-reviewed OpenAlex works |
+| `#9` | **Prof. Xin Yao (`KAUST` — Evolutionary Computation & Neural Optimization)** | **`56.3`** | `75,120` *(h=126)* | — | `Academic R&D` | `1,166` peer-reviewed OpenAlex works |
+| `#10` | **Dr. Rui Men (`KAUST` — Multimodal & Foundation Model Researcher)** | **`55.2`** | `71,229` *(h=26)* | — | `Open-Source & Engineering` | `45` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

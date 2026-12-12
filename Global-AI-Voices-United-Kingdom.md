@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`UK`):** Unified 2026 Score: **`64.8%`** (Rank `#3`) · Workforce Skill Multiplier: **`77.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/uk-united-kingdom.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/uk-united-kingdom-swot.md)
+> **📊 National AI Readiness & SWOT Context (`UK` · `2026-12`):** Latest Score: **`65.0%`** (Rank `#3`) · Workforce Skill Multiplier: **`69.4%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/uk-united-kingdom.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/uk-united-kingdom-swot.html)
 
 **Ecosystem Overview:** Europe's #1 AI venture capital hub (`$5.90B`) and home to `Google DeepMind`, `Wayve`, `Synthesia`, `UK AISI`, and the Oxford-Cambridge-London 'Golden Triangle' (`6%` of world elite ML researchers).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — United Kingdom](https://img.shields.io/badge/Global_AI_Voices-United_Kingdom_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Kingdom.md)
 > ```
 > **Missing someone active in United Kingdom?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — United Kingdom (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-United-Kingdom.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-United-Kingdom.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `UK` Builder & Research Footprint (`92` Featured Humans):** **`3,200,426`** peer-reviewed OpenAlex citations · **`55,483★`** authored GitHub repository stars · **`254,812`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — United Kingdom Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-United-Kingdom.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Ash Hart (`TensorFold`)** | **`69.2`** | — | `3,335★` *(429 foll.)* | `Open-Source & Engineering` | `ashhart/TensorFold (2,724★)` · HF `TensorFold/Qwen3.8-Flash-Next-MLX-4bit` (`247,066` dl/30d) |
+| `#2` | **Samuel Colvin (`Pydantic` & `Pydantic AI`)** | **`68.3`** | — | `5,911★` *(6,784 foll.)* | `Startup / Industry` | `samuelcolvin/watchfiles (2,575★)` |
+| `#3` | **Benedek Rozemberczki (`Google UK` / Ex-Edinburgh)** | **`67.0`** | — | `16,879★` *(3,145 foll.)* | `Academic R&D` | `benedekrozemberczki/awesome-graph-classification (4,804★)` |
+| `#4` | **Daniel van Strien (`Hugging Face`)** | **`66.2`** | — | `729★` *(406 foll.)* | `Open-Source & Engineering` | `davanstrien/awesome-synthetic-datasets (344★)` · HF `davanstrien/chat_topics` (`7,746` dl/30d) |
+| `#5` | **Owain Lewis (`GradientWork`)** | **`65.8`** | — | `19,183★` *(1,802 foll.)* | `Startup / Industry` | `owainlewis/awesome-artificial-intelligence (16,948★)` |
+| `#6` | **Oriol Vinyals (`Google DeepMind`)** | **`62.0`** | `363,441` *(h=110)* | — | `Startup / Industry` | `198` peer-reviewed OpenAlex works |
+| `#7` | **Sir Demis Hassabis (`Google DeepMind` & `Isomorphic Labs`)** | **`62.0`** | `302,813` *(h=103)* | — | `Academic R&D` | `168` peer-reviewed OpenAlex works |
+| `#8` | **Karen Simonyan (`Microsoft AI` / Ex-DeepMind & `Oxford`)** | **`61.1`** | `240,567` *(h=57)* | — | `Academic R&D` | `79` peer-reviewed OpenAlex works |
+| `#9` | **Pushmeet Kohli (`Google DeepMind`)** | **`60.0`** | `182,938` *(h=124)* | — | `Startup / Industry` | `457` peer-reviewed OpenAlex works |
+| `#10` | **Timothy Lillicrap (`Google DeepMind`)** | **`59.4`** | `164,947` *(h=76)* | — | `Academic R&D` | `134` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

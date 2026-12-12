@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`NG`):** Unified 2026 Score: **`33.3%`** (Rank `#51`) · Workforce Skill Multiplier: **`39.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ng-nigeria.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ng-nigeria-swot.md)
+> **📊 National AI Readiness & SWOT Context (`NG` · `2026-12`):** Latest Score: **`23.5%`** (Rank `#50`) · Workforce Skill Multiplier: **`32.8%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ng-nigeria.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ng-nigeria-swot.html)
 
 **Ecosystem Overview:** Africa's largest youth & developer growth engine (`19.2y` median age, `230M` population), anchored by Lagos fintech ML (`Moniepoint`, `Paystack`), `Data Science Nigeria (DSN)`, `Awarri`, and multilingual audio/NLP.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Nigeria](https://img.shields.io/badge/Global_AI_Voices-Nigeria_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Nigeria.md)
 > ```
 > **Missing someone active in Nigeria?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Nigeria (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Nigeria.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Nigeria.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `NG` Builder & Research Footprint (`94` Featured Humans):** **`79,154`** peer-reviewed OpenAlex citations · **`26,953★`** authored GitHub repository stars · **`407,879`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Nigeria Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Nigeria.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prosper Otemuyiwa (`@unicodeveloper` & `ForLoop Africa`)** | **`69.0`** | — | `20,129★` *(4,583 foll.)* | `Open-Source & Engineering` | `unicodeveloper/awesome-nextjs (11,104★)` |
+| `#2` | **Adedapo Adeniran (`Microsoft MVP` & Top 0.5% Kaggle Data Scientist)** | **`55.3`** | — | `137★` *(1,458 foll.)* | `Community & Media` | `Brainydaps/TicTacToeApp (29★)` |
+| `#3` | **Shamsuddeen Hassan Muhammad, PhD (`HausaNLP` & `AfriSenti` / `BUK`)** | **`51.9`** | `7,737` *(h=27)* | `17★` *(0 foll.)* | `Startup / Industry` | `hausanlp/Awesome-HausaNLP (8★)` |
+| `#4` | **Dr. Sakinat Folorunso (`Olabisi Onabanjo University` / `IndabaX Nigeria`)** | **`51.9`** | `1,777` *(h=21)* | `30★` *(8 foll.)* | `Academic R&D` | `Sakinat-Folorunso/OOU_CSC309_Artificial_Intelligence (11★)` |
+| `#5` | **ArkhAngelLifeJiggy (`TCP Ecosystem` — Offensive Security & AI Infra)** | **`51.8`** | — | `79★` *(196 foll.)* | `Open-Source & Engineering` | `LifeJiggy/Awesome-Grok-Skills (52★)` · HF `ArkhAngelLifeJiggy/Cyber-Tiel-Coder-35B-A3B-GGUF` (`9,226` dl/30d) |
+| `#6` | **Abdulkabir Musa (`AIEraDev` — AI Platform Engineer)** | **`51.5`** | — | `3,426★` *(148 foll.)* | `Open-Source & Engineering` | `AIEraDev/Clypra (3,418★)` |
+| `#7` | **Agboola Olawale Damilola (`Cybersecurity & AI Security`)** | **`50.0`** | — | `40★` *(702 foll.)* | `Open-Source & Engineering` | `TechByDami/alx-low_level_programming (9★)` |
+| `#8` | **Abdulrahman Adeeyo (`AI Systems & Cloud Builder`)** | **`49.4`** | — | `39★` *(639 foll.)* | `Open-Source & Engineering` | `abdulboyprogramming-arch/crypto-price-tracker (17★)` |
+| `#9` | **David Ifeoluwa Adelani, PhD (`Masakhane` / `McGill` / `UCL`)** | **`47.6`** | — | — | `Open-Source & Engineering` | HF `Davlan/xlm-roberta-base-ner-hrl` (`398,653` dl/30d) |
+| `#10` | **Ifihanagbara Olusheye (`AI Research & Open-Source Engineer`)** | **`47.2`** | — | `180★` *(412 foll.)* | `Open-Source & Engineering` | `Ifihan/briefen-me (63★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

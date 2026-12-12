@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`EE`):** Unified 2026 Score: **`50.1%`** (Rank `#25`) · Workforce Skill Multiplier: **`85.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ee-estonia.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ee-estonia-swot.md)
+> **📊 National AI Readiness & SWOT Context (`EE` · `2026-12`):** Latest Score: **`37.5%`** (Rank `#33`) · Workforce Skill Multiplier: **`68.9%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ee-estonia.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ee-estonia-swot.html)
 
 **Ecosystem Overview:** #1 globally in unicorns per capita, `X-Road` digital state (`Bürokratt`), national `AI Leap` education rollout, `#6` global `HAIR` (`85.5%`), and autonomous negotiation AI (`Pactum`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Estonia](https://img.shields.io/badge/Global_AI_Voices-Estonia_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Estonia.md)
 > ```
 > **Missing someone active in Estonia?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Estonia (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Estonia.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Estonia.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `EE` Builder & Research Footprint (`93` Featured Humans):** **`134,267`** peer-reviewed OpenAlex citations · **`7,868★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Estonia Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Estonia.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Tanel Alumäe (`TalTech` — Head of Laboratory of Language Technology)** | **`63.5`** | `2,225` *(h=19)* | `1,699★` *(252 foll.)* | `Academic R&D` | `alumae/kaldi-gstreamer-server (1,093★)` |
+| `#2` | **Prof. Marlon Dumas (`University of Tartu` & `Apromore` Co-Founder)** | **`61.5`** | `39,157` *(h=89)* | `0★` *(8 foll.)* | `Academic R&D` | `518` peer-reviewed OpenAlex works |
+| `#3` | **Assoc. Prof. Kaur Alasoo (`University of Tartu` — `eQTL Catalogue` & Genomics ML)** | **`61.0`** | `8,467` *(h=22)* | `88★` *(53 foll.)* | `Academic R&D` | `kauralasoo/wiggleplotr (44★)` |
+| `#4` | **Assoc. Prof. Sven Laur (`University of Tartu` — `EstNLTK` & Privacy ML)** | **`55.0`** | `4,436` *(h=27)* | `191★` *(0 foll.)* | `Academic R&D` | `estnltk/estnltk (131★)` |
+| `#5` | **Prof. Tanel Tammet (`TalTech` — Head of Applied Artificial Intelligence Group)** | **`54.5`** | `1,069` *(h=17)* | `146★` *(26 foll.)* | `Academic R&D` | `tammet/logictools (77★)` |
+| `#6` | **Prof. Meelis Kull (`University of Tartu` & Head of `EXAI`)** | **`53.5`** | `6,178` *(h=23)* | `0★` *(9 foll.)* | `Academic R&D` | `78` peer-reviewed OpenAlex works |
+| `#7` | **Prof. Mark Fišel (`University of Tartu` — Chair of Natural Language Processing)** | **`53.4`** | `4,279` *(h=25)* | `95★` *(0 foll.)* | `Academic R&D` | `TartuNLP/text-to-speech-worker (20★)` |
+| `#8` | **Prof. Paweł Maria Sobociński (`TalTech` — Laboratory for Compositional Systems)** | **`51.5`** | `3,056` *(h=31)* | `8★` *(4 foll.)* | `Academic R&D` | `sobocinski/button-box (8★)` |
+| `#9` | **Assoc. Prof. Leopold Parts (`University of Tartu` — AI in Genomics & Bioimaging)** | **`51.4`** | `27,239` *(h=50)* | — | `Academic R&D` | `129` peer-reviewed OpenAlex works |
+| `#10` | **Ilya Kuzovkin, PhD (`Imitation Machines` CEO & `Neurotech Lab` Founder)** | **`51.1`** | — | `2,006★` *(293 foll.)* | `Academic R&D` | `kuz/DeepMind-Atari-Deep-Q-Learner (1,828★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

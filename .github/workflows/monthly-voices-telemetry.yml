@@ -1,0 +1,43 @@
+name: Monthly Global AI Voices Substance Telemetry Snapshot
+
+on:
+  schedule:
+    # Runs at 02:35 UTC on the 1st of every month
+    - cron: "35 2 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  monthly-voices-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch GitHub GraphQL, OpenAlex ORCID, Hugging Face & Bluesky telemetry
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          python3 scripts/fetch_voice_telemetry.py
+          python3 scripts/inject_voice_telemetry_tables.py
+
+      - name: Commit and push monthly voices snapshot
+        run: |
+          git config user.name "world-ai-observatory-bot"
+          git config user.email "bot@world-ai-observatory.org"
+          git add data/ snapshots/ README.md Global-AI-Voices-*.md
+          if ! git diff --cached --quiet; then
+            MONTH=$(date -u +%Y-%m)
+            git commit -m "Monthly Global AI Voices substance telemetry snapshot ($MONTH)"
+            git push origin main
+          else
+            echo "No changes to commit."
+          fi

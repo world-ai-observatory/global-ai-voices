@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`NL`):** Unified 2026 Score: **`56.8%`** (Rank `#14`) · Workforce Skill Multiplier: **`84.2%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/nl-netherlands.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/nl-netherlands-swot.md)
+> **📊 National AI Readiness & SWOT Context (`NL` · `2026-12`):** Latest Score: **`53.0%`** (Rank `#12`) · Workforce Skill Multiplier: **`74.9%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/nl-netherlands.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/nl-netherlands-swot.html)
 
 **Ecosystem Overview:** Global semiconductor lithography chokepoint (`ASML`) paired with world-class geometric & graph deep learning (`UvA`, `ELLIS Amsterdam`), `TU Delft` robotics, and `84.2%` `HAIR` workforce skill.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Netherlands](https://img.shields.io/badge/Global_AI_Voices-Netherlands_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Netherlands.md)
 > ```
 > **Missing someone active in Netherlands?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Netherlands (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Netherlands.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Netherlands.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `NL` Builder & Research Footprint (`95` Featured Humans):** **`993,222`** peer-reviewed OpenAlex citations · **`129,009★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Netherlands Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Netherlands.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Dr. Holger Caesar (`TU Delft` — `nuScenes` & `ELLIS Unit Delft`)** | **`73.5`** | `22,681` *(h=20)* | `5,475★` *(273 foll.)* | `Startup / Industry` | `nightrome/really-awesome-gan (3,768★)` |
+| `#2` | **Dr. Maarten van Smeden (`UMC Utrecht` / `Utrecht University`)** | **`72.8`** | `41,832` *(h=65)* | — | `Academic R&D` | `329` peer-reviewed OpenAlex works |
+| `#3` | **Dr. Tobias Kuhn (`Vrije Universiteit Amsterdam`)** | **`69.2`** | `31,217` *(h=32)* | `76★` *(163 foll.)* | `Academic R&D` | `tkuhn/aida (21★)` |
+| `#4` | **Prof. Geert J. S. Litjens (`Radboud University Medical Center`)** | **`68.1`** | `48,921` *(h=61)* | `8★` *(59 foll.)* | `Academic R&D` | `GeertLitjens/advent-of-code-2021 (6★)` |
+| `#5` | **Prof. Eric-Jan Wagenmakers (`University of Amsterdam` — `JASP`)** | **`67.5`** | `75,985` *(h=117)* | `0★` *(23 foll.)* | `Academic R&D` | `1,072` peer-reviewed OpenAlex works |
+| `#6` | **Thomas Kipf** | **`66.8`** | — | `16,574★` *(3,003 foll.)* | `Open-Source & Engineering` | `tkipf/gcn (7,418★)` |
+| `#7` | **Maarten Grootendorst (`BERTopic`)** | **`66.2`** | — | `13,518★` *(3,133 foll.)* | `Community & Media` | `MaartenGr/BERTopic (8,007★)` |
+| `#8` | **Prof. Laure Wynants (`Maastricht University`)** | **`65.8`** | `28,456` *(h=43)* | — | `Academic R&D` | `195` peer-reviewed OpenAlex works |
+| `#9` | **Jeroen Bouma (`Finance Toolkit`)** | **`65.1`** | — | `17,533★` *(1,596 foll.)* | `Community & Media` | `JerBouma/FinanceDatabase (9,721★)` |
+| `#10` | **Vincent D. Warmerdam (`calmcode.io`)** | **`64.8`** | — | `5,590★` *(2,888 foll.)* | `Open-Source & Engineering` | `koaning/drawdata (1,690★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

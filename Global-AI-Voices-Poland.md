@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`PL`):** Unified 2026 Score: **`47.0%`** (Rank `#29`) · Workforce Skill Multiplier: **`73.0%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/pl-poland.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/pl-poland-swot.md)
+> **📊 National AI Readiness & SWOT Context (`PL` · `2026-12`):** Latest Score: **`39.2%`** (Rank `#31`) · Workforce Skill Multiplier: **`59.9%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/pl-poland.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/pl-poland-swot.html)
 
 **Ecosystem Overview:** Central & Eastern Europe's algorithmic powerhouse (`73.0%` `HAIR`), home to Transformer co-authors, `ElevenLabs` R&D, open Polish LLMs (`Bielik`, `PLLuM`), `IDEAS`, and `Cyfronet Helios`.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Poland](https://img.shields.io/badge/Global_AI_Voices-Poland_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Poland.md)
 > ```
 > **Missing someone active in Poland?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Poland (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Poland.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Poland.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `PL` Builder & Research Footprint (`97` Featured Humans):** **`206,131`** peer-reviewed OpenAlex citations · **`106,706★`** authored GitHub repository stars · **`189,881`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Poland Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Poland.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **José Valim (`Dashbit` — Creator of `Elixir`, `Nx`, `Livebook` & `Tidewave AI`)** | **`72.4`** | — | `1,376★` *(16,420 foll.)* | `Open-Source & Engineering` | `josevalim/enginex (440★)` |
+| `#2` | **Prof. Przemysław Biecek (`MI2.AI` Lab — `Warsaw University of Technology` & `UW`)** | **`70.8`** | `10,136` *(h=44)* | `1,340★` *(663 foll.)* | `Academic R&D` | `pbiecek/xai_resources (866★)` |
+| `#3` | **Jacek Laskowski (Independent AI & Data Engineering Author — `books.japila.pl`)** | **`59.5`** | — | `851★` *(2,229 foll.)* | `Community & Media` | `jaceklaskowski/spark-workshop (263★)` |
+| `#4` | **Prof. Jacek Tabor (`GMUM` Head — `Jagiellonian University`)** | **`57.5`** | `4,372` *(h=32)* | `543★` *(0 foll.)* | `Academic R&D` | `gmum/huggingmolecules (125★)` |
+| `#5` | **Dr. Piotr Migdał (`Quesma` Founding AI Engineer & Educator)** | **`57.1`** | — | `4,319★` *(752 foll.)* | `Community & Media` | `stared/science-based-games-list (1,655★)` |
+| `#6` | **Prince Canuma (`Blaizzy` — Creator of `mlx-vlm` & `mlx-audio`)** | **`56.9`** | — | `925★` *(1,563 foll.)* | `Open-Source & Engineering` | `Blaizzy/mlx-embeddings (459★)` |
+| `#7` | **Piotr Skalski (`Roboflow` — Creator of `Supervision` & `RF-DETR`)** | **`56.6`** | — | `84,380★` *(0 foll.)* | `Community & Media` | `roboflow/supervision (52,030★)` |
+| `#8` | **Mateusz Bagiński (`AI Safety Polska` — Alignment Researcher)** | **`54.2`** | — | `1,083★` *(932 foll.)* | `Policy, Ethics & Philosophy` | `Mati365/ts-c-compiler (414★)` |
+| `#9` | **Adam Warski (`SoftwareMill` Co-Founder — Scala/JVM AI & Open Source)** | **`53.5`** | — | `385★` *(808 foll.)* | `Startup / Industry` | `adamw/reactmq (110★)` |
+| `#10` | **Maciej A. Czyżewski (Systems, Cryptography & Computer Vision Researcher)** | **`52.7`** | — | `3,491★` *(224 foll.)* | `Open-Source & Engineering` | `maciejczyzewski/libchaos (1,596★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

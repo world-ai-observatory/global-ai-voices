@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`CN`):** Unified 2026 Score: **`73.3%`** (Rank `#2`) · Workforce Skill Multiplier: **`68.0%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cn-china.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cn-china-swot.md)
+> **📊 National AI Readiness & SWOT Context (`CN` · `2026-12`):** Latest Score: **`71.3%`** (Rank `#2`) · Workforce Skill Multiplier: **`46.5%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cn-china.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cn-china-swot.html)
 
 **Ecosystem Overview:** World #1 in open-weight fine-tune ecosystem (`Qwen` `69%` share, `DeepSeek`), AI patents (`74.2%`), and physical factory robotics (`354k` installs/yr, `59%` global share).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — China](https://img.shields.io/badge/Global_AI_Voices-China_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-China.md)
 > ```
 > **Missing someone active in China?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — China (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-China.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-China.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `CN` Builder & Research Footprint (`52` Featured Humans):** **`910,214`** peer-reviewed OpenAlex citations · **`2,208,505★`** authored GitHub repository stars · **`34,625,936`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — China Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-China.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Liang Wenfeng (`DeepSeek` — `DeepSeek-V3` & `DeepSeek-R1`)** | **`87.0`** | — | `584,492★` *(0 foll.)* | `Startup / Industry` | `deepseek-ai/deepseek-harness (293,773★)` · HF `deepseek-ai/DeepSeek-V3.2` (`26,662,582` dl/30d) |
+| `#2` | **Peng Zhihui (`稚晖君` / `AgiBot` — `Lingxi` & `AgiBot World` Humanoids)** | **`85.6`** | — | `60,729★` *(87,813 foll.)* | `Open-Source & Engineering` | `AgibotTech/genie_sim (1,936★)` |
+| `#3` | **Dr. Mu Li (`李沐` — *Dive into Deep Learning* `d2l-ai`)** | **`82.3`** | — | `163,071★` *(23,953 foll.)* | `Community & Media` | `d2l-ai/d2l-zh (82,980★)` |
+| `#4` | **Junyang Lin (`Qwen` Technical Lead, `Alibaba Cloud`)** | **`81.5`** | `77,944` *(h=50)* | `135,818★` *(0 foll.)* | `Open-Source & Engineering` | `QwenLM/qwen-code (31,319★)` |
+| `#5` | **Binyuan Hui (`Qwen-Coder` Lead, `Alibaba Cloud`)** | **`81.3`** | `70,435` *(h=42)* | `135,818★` *(0 foll.)* | `Open-Source & Engineering` | `QwenLM/qwen-code (31,319★)` |
+| `#6` | **Dr. Yan Junjie (`MiniMax` — `MiniMax-M1` & `Hailuo AI`)** | **`79.8`** | — | `39,897★` *(0 foll.)* | `Startup / Industry` | `MiniMax-AI/skills (14,007★)` · HF `MiniMaxAI/MiniMax-H3` (`7,767,907` dl/30d) |
+| `#7` | **Prof. Zhiyuan Liu (`Tsinghua University NLP` & `OpenBMB`)** | **`78.3`** | `87,461` *(h=133)* | `41,693★` *(0 foll.)* | `Academic R&D` | `thunlp/GNNPapers (16,846★)` |
+| `#8` | **Yinmin Zhong (`PKUFlyingPig` — `DeepSeek` RL Infrastructure & `DistServe`)** | **`77.1`** | — | `84,575★` *(10,490 foll.)* | `Open-Source & Engineering` | `PKUFlyingPig/cs-self-learning (77,038★)` |
+| `#9` | **Prof. Tang Jie (`Tsinghua University KEG` & `Zhipu AI`)** | **`76.1`** | `72,195` *(h=103)* | `22,265★` *(0 foll.)* | `Academic R&D` | `THUDM/slime (8,936★)` |
+| `#10` | **Yaowei Zheng (`hiyouga` — Creator of `LLaMA-Factory`, `Beihang University`)** | **`76.0`** | — | `87,066★` *(6,978 foll.)* | `Academic R&D` | `hiyouga/LlamaFactory (76,518★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

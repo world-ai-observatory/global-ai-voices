@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`IE`):** Unified 2026 Score: **`51.1%`** (Rank `#21`) · Workforce Skill Multiplier: **`78.6%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ie-ireland.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ie-ireland-swot.md)
+> **📊 National AI Readiness & SWOT Context (`IE` · `2026-12`):** Latest Score: **`43.9%`** (Rank `#26`) · Workforce Skill Multiplier: **`69.8%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ie-ireland.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ie-ireland-swot.html)
 
 **Ecosystem Overview:** #1 in Europe for working-age citizen GenAI usage (`49.9%`), home to `ADAPT`, `Insight`, `Tyndall`, indigenous clinical/regtech AI spinouts, and EMEA headquarters of global AI platforms.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Ireland](https://img.shields.io/badge/Global_AI_Voices-Ireland_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ireland.md)
 > ```
 > **Missing someone active in Ireland?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Ireland (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Ireland.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Ireland.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `IE` Builder & Research Footprint (`95` Featured Humans):** **`290,737`** peer-reviewed OpenAlex citations · **`27,865★`** authored GitHub repository stars · **`476`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Ireland Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Ireland.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Dr. Abeba Birhane (`Trinity College Dublin` — `AI Accountability Lab`)** | **`76.2`** | `12,754` *(h=34)* | — | `Academic R&D` | `61` peer-reviewed OpenAlex works |
+| `#2` | **Prof. Barak A. Pearlmutter (`Maynooth University`)** | **`68.4`** | `11,673` *(h=38)* | `706★` *(258 foll.)* | `Academic R&D` | `barak/stalin (417★)` |
+| `#3` | **Dr. John Philip McCrae (`University of Galway` / `Insight`)** | **`64.2`** | `7,523` *(h=47)* | `99★` *(127 foll.)* | `Academic R&D` | `jmccrae/wn-rdf (25★)` |
+| `#4` | **Prof. Kevin McGuinness (`Dublin City University` / `Insight`)** | **`60.7`** | `8,294` *(h=35)* | `99★` *(30 foll.)* | `Academic R&D` | `kevinmcguinness/pdf2pptx (87★)` |
+| `#5` | **Prof. João P. Marques-Silva (`University College Dublin`)** | **`60.0`** | `16,363` *(h=64)* | `4★` *(14 foll.)* | `Academic R&D` | `jpmarquessilva/esslli25 (3★)` |
+| `#6` | **Prof. Barry Smyth (`University College Dublin` / `Insight`)** | **`59.9`** | `20,436` *(h=75)* | `13★` *(7 foll.)* | `Academic R&D` | `barrysmyth/kallysto (7★)` |
+| `#7` | **Dr. Yvette Graham (`Trinity College Dublin` / `ADAPT`)** | **`58.8`** | `7,182` *(h=33)* | `31★` *(27 foll.)* | `Open-Source & Engineering` | `ygraham/direct-assessment (9★)` |
+| `#8` | **Gionata "Joe" Minichino (`fourTheorem` — Cork)** | **`58.2`** | — | `7,810★` *(473 foll.)* | `Open-Source & Engineering` | `techfort/LokiJS (6,815★)` |
+| `#9` | **Gary Meehan (`AI Software Builder` — Wexford)** | **`57.9`** | — | `8,977★` *(328 foll.)* | `Open-Source & Engineering` | `garmeeh/next-seo (8,549★)` |
+| `#10` | **Prof. Ruth M. J. Byrne (`Trinity College Dublin`)** | **`55.4`** | `9,691` *(h=44)* | — | `Academic R&D` | `270` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

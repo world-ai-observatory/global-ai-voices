@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`MX`):** Unified 2026 Score: **`37.0%`** (Rank `#44`) · Workforce Skill Multiplier: **`48.0%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/mx-mexico.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/mx-mexico-swot.md)
+> **📊 National AI Readiness & SWOT Context (`MX` · `2026-12`):** Latest Score: **`30.3%`** (Rank `#44`) · Workforce Skill Multiplier: **`44.9%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/mx-mexico.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/mx-mexico-swot.html)
 
 **Ecosystem Overview:** North America's nearshoring manufacturing & robotics bridge (`Monterrey`, `Guadalajara`, `Querétaro` compute corridor), anchored by `UNAM`, `Tec de Monterrey`, and cross-border enterprise AI founders.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Mexico](https://img.shields.io/badge/Global_AI_Voices-Mexico_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Mexico.md)
 > ```
 > **Missing someone active in Mexico?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Mexico (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Mexico.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Mexico.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `MX` Builder & Research Footprint (`91` Featured Humans):** **`336,035`** peer-reviewed OpenAlex citations · **`3,462★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Mexico Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Mexico.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Juan R. Terven (`CICATA Querétaro` — Deep Vision & YOLO)** | **`59.0`** | `6,963` *(h=21)* | `116★` *(23 foll.)* | `Academic R&D` | `jrterven/Kin2 (38★)` |
+| `#2` | **Prof. Helena Gómez-Adorno (`UNAM IIMAS` — Spanish NLP & Safety)** | **`56.3`** | `2,263` *(h=24)* | `4★` *(50 foll.)* | `Academic R&D` | `helenpy/clusterPAN2017 (3★)` |
+| `#3` | **Prof. Carlos A. Coello Coello (`CINVESTAV-IPN` — Evolutionary AI)** | **`55.4`** | `63,571` *(h=98)* | — | `Academic R&D` | `908` peer-reviewed OpenAlex works |
+| `#4` | **Prof. Alexander F. Gelbukh (`CIC-IPN` — Computational Linguistics)** | **`55.0`** | `20,560` *(h=58)* | `0★` *(2 foll.)* | `Academic R&D` | `808` peer-reviewed OpenAlex works |
+| `#5` | **Rodolfo Ferro (`Mexican Open-Source Python & ML Builder`)** | **`54.7`** | — | `456★` *(1,227 foll.)* | `Open-Source & Engineering` | `RodolfoFerro/python-innovaccion (196★)` |
+| `#6` | **Ringa Tech (`Rodrigo Díaz` — LatAm ML Explainer)** | **`52.8`** | — | `496★` *(889 foll.)* | `Open-Source & Engineering` | `ringa-tech/asistente-virtual (225★)` |
+| `#7` | **Prof. Oscar Castillo (`TecNM / IT Tijuana` — Fuzzy Logic & AI)** | **`52.6`** | `29,938` *(h=95)* | — | `Academic R&D` | `1,495` peer-reviewed OpenAlex works |
+| `#8` | **Prof. Patricia Melín (`TecNM / IT Tijuana` — Modular Neural Nets)** | **`51.5`** | `22,551` *(h=85)* | — | `Academic R&D` | `1,149` peer-reviewed OpenAlex works |
+| `#9` | **Douwe Maan (`Pydantic` AI Lead — Mexico City)** | **`50.8`** | — | `380★` *(672 foll.)* | `Open-Source & Engineering` | `DouweM/pixbyt (168★)` |
+| `#10` | **Prof. Diego A. Oliva (`Universidad de Guadalajara` — Vision & Optimization)** | **`49.3`** | `13,217` *(h=64)* | — | `Academic R&D` | `413` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

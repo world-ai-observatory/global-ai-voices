@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`KR`):** Unified 2026 Score: **`62.3%`** (Rank `#5`) · Workforce Skill Multiplier: **`82.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/kr-south-korea.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/kr-south-korea-swot.md)
+> **📊 National AI Readiness & SWOT Context (`KR` · `2026-12`):** Latest Score: **`59.0%`** (Rank `#6`) · Workforce Skill Multiplier: **`72.3%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/kr-south-korea.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/kr-south-korea-swot.html)
 
 **Ecosystem Overview:** Global `HBM3E/HBM4` AI memory monopoly (`SK Hynix`, `Samsung`), #1 per-capita AI patenting (`14.31/100k`), `82.5%` `HAIR`, sovereign `HyperCLOVA X` / `EXAONE` / `Upstage Solar`, and low-power NPU startups (`Rebellions`, `FuriosaAI`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — South Korea](https://img.shields.io/badge/Global_AI_Voices-South_Korea_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Korea.md)
 > ```
 > **Missing someone active in South Korea?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — South Korea (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-South-Korea.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-South-Korea.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `KR` Builder & Research Footprint (`81` Featured Humans):** **`436,096`** peer-reviewed OpenAlex citations · **`120,253★`** authored GitHub repository stars · **`1,631,578`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — South Korea Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-South-Korea.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Honglak Lee (`LG AI Research` CSAI — Deep RL & Multimodal Representation)** | **`69.6`** | `67,054` *(h=104)* | `39★` *(44 foll.)* | `Academic R&D` | `honglaklee/convDBN (39★)` |
+| `#2` | **Tae Hwan Jung (`graykode` — Creator of `nlp-tutorial` `14k+` Stars & Open-Source LLM Builder)** | **`67.2`** | — | `25,347★` *(1,981 foll.)* | `Community & Media` | `graykode/nlp-tutorial (14,933★)` |
+| `#3` | **Dr. Terry Taewoong Um (`terryum` — Physical AI Robotics Entrepreneur & `Awesome-Deep-Learning-Papers`)** | **`66.8`** | — | `27,265★` *(1,500 foll.)* | `Startup / Industry` | `terryum/awesome-deep-learning-papers (26,202★)` |
+| `#4` | **Prof. Sung Ju Hwang (`KAIST` `MLAI Lab` — Continual Learning, Diffusion & Agentic AI)** | **`66.4`** | `15,151` *(h=57)* | `441★` *(48 foll.)* | `Academic R&D` | `sjhwang82/AdvancedML (375★)` |
+| `#5` | **Junbum Lee (`Beomi` — Creator of `KcBERT`, `KoAlpaca` & Korean Open-LLM Pioneer)** | **`65.2`** | — | `3,116★` *(951 foll.)* | `Academic R&D` | `Beomi/KoAlpaca (1,570★)` · HF `beomi/KcELECTRA-base-v2022` (`27,468` dl/30d) |
+| `#6` | **JUN (`lidge-jun` — Creator of `OpenCodex` `18k+` Stars & Local Multi-Model Coding Agents)** | **`64.9`** | — | `19,516★` *(1,275 foll.)* | `Academic R&D` | `lidge-jun/opencodex (19,013★)` |
+| `#7` | **Jeongho Nam (`samchon` — Creator of `Typia` & `Agentica` Type-Safe Compiler-Verified Function Calling)** | **`64.1`** | — | `10,410★` *(2,252 foll.)* | `Open-Source & Engineering` | `samchon/typia (5,981★)` |
+| `#8` | **Prof. Heuiseok Lim (`Korea University NLP & AI Lab` — `KULLM` Open Korean LLMs)** | **`62.7`** | — | `1,009★` *(0 foll.)* | `Academic R&D` | `nlpai-lab/KULLM (586★)` · HF `nlpai-lab/KURE-v1` (`557,814` dl/30d) |
+| `#9` | **Wonjae (Dan) Kim (`Twelve Labs` — Creator of `ViLT` & Director of Video Foundation Research)** | **`62.4`** | — | `1,720★` *(258 foll.)* | `Academic R&D` | `dandelin/ViLT (1,538★)` · HF `dandelin/vilt-b32-finetuned-vqa` (`63,968` dl/30d) |
+| `#10` | **Teddy Lee (`Teddynote` — Creator of `langchain-kr` & `#1` Korean RAG Educator)** | **`61.5`** | — | `5,809★` *(1,884 foll.)* | `Community & Media` | `teddylee777/machine-learning (3,296★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

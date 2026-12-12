@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`AR`):** Unified 2026 Score: **`38.1%`** (Rank `#42`) · Workforce Skill Multiplier: **`58.0%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ar-argentina.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ar-argentina-swot.md)
+> **📊 National AI Readiness & SWOT Context (`AR` · `2026-12`):** Latest Score: **`25.9%`** (Rank `#48`) · Workforce Skill Multiplier: **`43.4%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ar-argentina.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ar-argentina-swot.html)
 
 **Ecosystem Overview:** Latin America's #1 per-capita software & data-science founder factory (`58.0%` `HAIR`), home to `MercadoLibre`, `Globant`, `UBA` exact sciences, `Hugging Face` open-source maintainers, and ag-biotech.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Argentina](https://img.shields.io/badge/Global_AI_Voices-Argentina_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Argentina.md)
 > ```
 > **Missing someone active in Argentina?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Argentina (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Argentina.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Argentina.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `AR` Builder & Research Footprint (`92` Featured Humans):** **`93,821`** peer-reviewed OpenAlex citations · **`6,611★`** authored GitHub repository stars · **`207`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Argentina Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Argentina.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Moacir Antonelli Ponti, PhD (`MercadoLibre` AI)** | **`63.6`** | `3,827` *(h=29)* | `195★` *(264 foll.)* | `Open-Source & Engineering` | `maponti/imageprocessing_course_icmc (108★)` |
+| `#2` | **Luciana Ferrer, PhD (`CONICET` / `UBA` — `ICC`)** | **`61.8`** | `8,769` *(h=39)* | `197★` *(25 foll.)* | `Open-Source & Engineering` | `luferrer/ConfidenceIntervals (102★)` |
+| `#3` | **Enzo Ferrante, PhD (`CONICET` / `UBA`)** | **`56.3`** | `11,122` *(h=33)* | `3★` *(9 foll.)* | `Open-Source & Engineering` | `eferrante/unicenlexer (2★)` |
+| `#4` | **David Figueroa (`Faro` — AI Adoption & Mobile)** | **`51.5`** | — | `43★` *(863 foll.)* | `Open-Source & Engineering` | `dgfigueroa29/WeatherTest (10★)` |
+| `#5` | **Roni Bandini (`Edge AI & Contracultura Maker`)** | **`51.3`** | — | `1,284★` *(466 foll.)* | `Open-Source & Engineering` | `ronibandini/reggaetonBeGone (1,023★)` |
+| `#6` | **Gustavo Ezequiel Juantorena, PhD (`Computational Psychiatry AI`)** | **`50.2`** | — | `432★` *(585 foll.)* | `Open-Source & Engineering` | `GEJ1/Recursos-neuro (253★)` |
+| `#7` | **Prof. Diego Fernández Slezak (`UBA` — `LIAA` / `ICC`)** | **`47.8`** | `3,684` *(h=25)* | `2★` *(1 foll.)* | `Academic R&D` | `dfslezak/obstacles-model (1★)` |
+| `#8` | **Hugo Leonardo Rufiner, PhD (`CONICET` / `UNL` — `sinc(i)`)** | **`47.6`** | `2,195` *(h=26)* | `1★` *(2 foll.)* | `Open-Source & Engineering` | `lrufiner/Civil_Violence_LLM (1★)` |
+| `#9` | **Carlos Areces, PhD (`CONICET` / `UNC` — `FAMAF`)** | **`47.5`** | `2,318` *(h=24)* | `1★` *(2 foll.)* | `Academic R&D` | `carlosareces/bisimulation-gre (1★)` |
+| `#10` | **Facundo García Martoni (`AI Engineer`)** | **`47.2`** | — | `58★` *(460 foll.)* | `Open-Source & Engineering` | `facmartoni/curso-intermedio-python (28★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`PH`):** Unified 2026 Score: **`35.1%`** (Rank `#49`) · Workforce Skill Multiplier: **`47.0%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ph-philippines.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ph-philippines-swot.md)
+> **📊 National AI Readiness & SWOT Context (`PH` · `2026-12`):** Latest Score: **`24.9%`** (Rank `#49`) · Workforce Skill Multiplier: **`38.5%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ph-philippines.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ph-philippines-swot.html)
 
 **Ecosystem Overview:** Young `25.7y` English-proficient workforce transforming the global `1.7M`-person BPO/customer-experience industry into **Human-in-the-Loop `AI 3.0` Ops**, backed by `DOST-ASTI`, `AIM Aboitiz School`, `UP Diliman`, and `Ateneo`/`DLSU`.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Philippines](https://img.shields.io/badge/Global_AI_Voices-Philippines_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Philippines.md)
 > ```
 > **Missing someone active in Philippines?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Philippines (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Philippines.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Philippines.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `PH` Builder & Research Footprint (`84` Featured Humans):** **`46,928`** peer-reviewed OpenAlex citations · **`7,480★`** authored GitHub repository stars · **`2,812`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Philippines Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Philippines.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Lj V. Miranda (`calamanCy` Tagalog NLP, `TLUnified-NER` & `FilBench`)** | **`59.8`** | — | `2,342★` *(731 foll.)* | `Open-Source & Engineering` | `ljvmiranda921/pyswarms (1,404★)` · HF `ljvmiranda921/tl_calamancy_md` (`557` dl/30d) |
+| `#2` | **Dr. Francis Jesmar P. Montalbo (`Batangas State University` — Lightweight Medical & Agri Vision)** | **`58.6`** | `865` *(h=16)* | `309★` *(188 foll.)* | `Academic R&D` | `francismontalbo/learning_python (155★)` |
+| `#3` | **Prof. Rowel Atienza (`UP Diliman EEEI` — `PARSeq` Vision & `AI Horizons PH`)** | **`53.3`** | — | `2,076★` *(527 foll.)* | `Academic R&D` | `roatienza/Deep-Learning-Experiments (1,209★)` |
+| `#4` | **Lorenzo Ampil (`Dashlabs.ai` — Healthcare AI & ML Engineering)** | **`50.7`** | — | `1,866★` *(279 foll.)* | `Startup / Industry` | `enzoampil/fastquant (1,766★)` |
+| `#5` | **Prof. Elmer P. Dadios (`De La Salle University` — `NAST` Intelligent Systems & Robotics)** | **`46.9`** | `7,928` *(h=39)* | — | `Academic R&D` | `627` peer-reviewed OpenAlex works |
+| `#6` | **Prof. Argel Alejandro Bandala (`De La Salle University` — Swarm Robotics & UAV Vision)** | **`45.7`** | `5,713` *(h=34)* | — | `Academic R&D` | `531` peer-reviewed OpenAlex works |
+| `#7` | **Abien Fred Agarap (`De La Salle University` — Deep Learning & `GRU-SVM`)** | **`44.5`** | `7,309` *(h=8)* | — | `Academic R&D` | `22` peer-reviewed OpenAlex works |
+| `#8` | **Rem "Kuya Dev" Lampa (`The AI Guardrail Podcast` & `freeCodeCamp Manila`)** | **`43.8`** | — | `42★` *(283 foll.)* | `Community & Media` | `RemLampa/facebook-video-speed-control (24★)` |
+| `#9` | **Prof. Ryan Rhay P. Vicerra (`De La Salle University` — Swarm & Underwater Robotics)** | **`43.3`** | `2,978` *(h=25)* | — | `Academic R&D` | `320` peer-reviewed OpenAlex works |
+| `#10` | **Jan Christian Blaise Cruz, PhD (`Filipino/Tagalog NLP` — `RoBERTa-Tagalog`, `FilBench` & `SEACrowd`)** | **`43.1`** | — | `99★` *(46 foll.)* | `Open-Source & Engineering` | `jcblaisecruz02/Filipino-Text-Benchmarks (67★)` · HF `jcblaise/roberta-tagalog-base` (`2,165` dl/30d) |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

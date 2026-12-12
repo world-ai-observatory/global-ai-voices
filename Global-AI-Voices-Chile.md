@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`CL`):** Unified 2026 Score: **`41.7%`** (Rank `#37`) · Workforce Skill Multiplier: **`63.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cl-chile.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cl-chile-swot.md)
+> **📊 National AI Readiness & SWOT Context (`CL` · `2026-12`):** Latest Score: **`30.5%`** (Rank `#43`) · Workforce Skill Multiplier: **`50.3%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cl-chile.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cl-chile-swot.html)
 
 **Ecosystem Overview:** #1 in Latin America on the `ILIA` Readiness Index, coordinator of **`Latam-GPT` (`CENIA`)**, world's #1 astronomical time-domain ML stream (`Vera Rubin` / `ALeRCE`), and `Atacama` solar compute.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Chile](https://img.shields.io/badge/Global_AI_Voices-Chile_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Chile.md)
 > ```
 > **Missing someone active in Chile?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Chile (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Chile.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Chile.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `CL` Builder & Research Footprint (`83` Featured Humans):** **`175,463`** peer-reviewed OpenAlex citations · **`5,398★`** authored GitHub repository stars · **`98`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Chile Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Chile.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Felipe Bravo-Márquez (`U. de Chile` — Spanish NLP & `AffectiveTweets`)** | **`61.3`** | `3,832` *(h=22)* | `138★` *(148 foll.)* | `Academic R&D` | `felipebravom/AffectiveTweets (84★)` |
+| `#2` | **Prof. Marcelo Arenas (`PUC Chile` & `IMFD` Director)** | **`60.5`** | `10,402` *(h=50)* | `34★` *(24 foll.)* | `Academic R&D` | `marceloarenassaavedra/IIC2283-2-21 (23★)` |
+| `#3` | **Marcelo Rovai (`MJRoBot` — Edge AI, TinyML & Robotics Educator)** | **`57.2`** | — | `2,362★` *(1,218 foll.)* | `Academic R&D` | `Mjrovai/OpenCV-Face-Recognition (1,352★)` |
+| `#4` | **Prof. Gonzalo Navarro (`U. de Chile` & `IMFD` — Compact Data Structures)** | **`56.5`** | `24,843` *(h=73)* | `5★` *(1 foll.)* | `Academic R&D` | `gonzalonavarro/AdaptiveDynamicBitvectors (5★)` |
+| `#5` | **Prof. Carlos Riquelme (`PUC Chile` — Deep RL & Multimodal ML)** | **`55.2`** | `8,441` *(h=28)* | `0★` *(10 foll.)* | `Academic R&D` | `37` peer-reviewed OpenAlex works |
+| `#6` | **Bastian Landskron (`Creator of Agnara` — Open-Source AI Frameworks)** | **`53.0`** | — | `77★` *(1,060 foll.)* | `Open-Source & Engineering` | `Blandskron/KronFlow (17★)` |
+| `#7` | **Prof. Jocelyn Dunstan (`PUC Chile` & `CMM` — Clinical NLP & Public Health AI)** | **`51.6`** | `1,718` *(h=19)* | `1★` *(16 foll.)* | `Academic R&D` | `jocelyndunstan/ChileDesperto_wordcloudTwitter (1★)` |
+| `#8` | **Prof. Víctor Leiva (`PUCV` — Bayesian Methods & Reliability)** | **`48.3`** | `9,767` *(h=58)* | — | `Academic R&D` | `332` peer-reviewed OpenAlex works |
+| `#9` | **Prof. Claudio Gutiérrez (`U. de Chile` — Semantic Web & Logic)** | **`48.2`** | `12,835` *(h=36)* | — | `Academic R&D` | `199` peer-reviewed OpenAlex works |
+| `#10` | **Marco Antonio Parra Fernández (`Industrial Computer Vision AI`, Chillán)** | **`48.2`** | — | `7★` *(552 foll.)* | `Open-Source & Engineering` | `maaferna/maaferna (4★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

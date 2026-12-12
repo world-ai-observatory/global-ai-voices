@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`PT`):** Unified 2026 Score: **`44.4%`** (Rank `#33`) · Workforce Skill Multiplier: **`67.8%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/pt-portugal.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/pt-portugal-swot.md)
+> **📊 National AI Readiness & SWOT Context (`PT` · `2026-12`):** Latest Score: **`42.6%`** (Rank `#28`) · Workforce Skill Multiplier: **`67.1%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/pt-portugal.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/pt-portugal-swot.html)
 
 **Ecosystem Overview:** Home to `IST Lisbon`, `Deucalion` EuroHPC, global clinical & language unicorns (`Sword Health`, `Unbabel`, `Feedzai`), and high renewable clean compute (`Sines`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Portugal](https://img.shields.io/badge/Global_AI_Voices-Portugal_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Portugal.md)
 > ```
 > **Missing someone active in Portugal?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Portugal (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Portugal.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Portugal.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `PT` Builder & Research Footprint (`82` Featured Humans):** **`454,695`** peer-reviewed OpenAlex citations · **`3,590★`** authored GitHub repository stars · **`96,639`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Portugal Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Portugal.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **André Martins (`IST Lisbon` / `Unbabel` — `TowerLLM`)** | **`64.6`** | `13,288` *(h=56)* | — | `Open-Source & Engineering` | HF `Unbabel/wmt22-comet-da` (`34,406` dl/30d) |
+| `#2` | **Ricardo Rei (`Unbabel` / `INESC-ID` — `COMET` Creator)** | **`62.4`** | `8,033` *(h=30)* | `234★` *(52 foll.)* | `Academic R&D` | `ricardorei/lightning-text-classification (219★)` |
+| `#3` | **Prof. Mário Figueiredo (`IST Lisbon` / `IT` / `ELLIS Unit Lisbon`)** | **`62.3`** | `30,503` *(h=64)* | — | `Academic R&D` | `366` peer-reviewed OpenAlex works |
+| `#4` | **Prof. Carlos M. Fonseca (`University of Coimbra` / `CISUC`)** | **`62.1`** | `19,052` *(h=39)* | `20★` *(27 foll.)* | `Academic R&D` | `cmfonseca/s3-2023 (8★)` |
+| `#5` | **Prof. João P. Marques-Silva (`INESC-ID` / `IST` — Formal XAI & SAT)** | **`60.0`** | `16,363` *(h=64)* | `4★` *(14 foll.)* | `Academic R&D` | `jpmarquessilva/esslli25 (3★)` |
+| `#6` | **Casimiro Ferreira (`JarbasAI` — `OpenVoiceOS`)** | **`57.1`** | — | `0★` *(345 foll.)* | `Startup / Industry` | HF `OpenVoiceOS/ovos-m2v-intents-multi-128M-v5` (`26,712` dl/30d) |
+| `#7` | **Prof. Fernando M. B. Pereira (`University of Lisbon` / `IT`)** | **`53.4`** | `40,816` *(h=76)* | — | `Academic R&D` | `510` peer-reviewed OpenAlex works |
+| `#8` | **Prof. João Manuel Portela da Gama (`Universidade do Porto` / `INESC TEC`)** | **`52.7`** | `34,563` *(h=72)* | — | `Academic R&D` | `588` peer-reviewed OpenAlex works |
+| `#9` | **Diogo Ribeiro (`Lead Data Scientist & AI Professor`)** | **`49.6`** | — | `55★` *(657 foll.)* | `Academic R&D` | `DiogoRibeiro7/bmssp (26★)` |
+| `#10` | **Prof. Paulo Cesar Cortez (`University of Minho` / `ALGORITMI`)** | **`49.5`** | `15,613` *(h=52)* | — | `Academic R&D` | `409` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

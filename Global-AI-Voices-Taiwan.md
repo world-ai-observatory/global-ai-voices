@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`TW`):** Unified 2026 Score: **`57.1%`** (Rank `#13`) · Workforce Skill Multiplier: **`80.2%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/tw-taiwan.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/tw-taiwan-swot.md)
+> **📊 National AI Readiness & SWOT Context (`TW` · `2026-12`):** Latest Score: **`53.0%`** (Rank `#11`) · Workforce Skill Multiplier: **`77.1%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/tw-taiwan.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/tw-taiwan-swot.html)
 
 **Ecosystem Overview:** Physical silicon heart of global AI (`TSMC` `>90%` sub-3nm GPU/NPU foundry + `CoWoS`, `Foxconn`/`Quanta` server monopoly), `80.2%` `HAIR` hardware-software talent, `Taiwan AI Labs`, `MediaTek`, and `TAIDE`.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Taiwan](https://img.shields.io/badge/Global_AI_Voices-Taiwan_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Taiwan.md)
 > ```
 > **Missing someone active in Taiwan?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Taiwan (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Taiwan.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Taiwan.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `TW` Builder & Research Footprint (`74` Featured Humans):** **`347,838`** peer-reviewed OpenAlex citations · **`72,080★`** authored GitHub repository stars · **`52,429`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Taiwan Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Taiwan.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Chien-Yao Wang (`Academia Sinica IIS` — `YOLOv4` / `YOLOv7` / `YOLOv9` Creator)** | **`84.0`** | `60,887` *(h=22)* | `30,589★` *(2,458 foll.)* | `Academic R&D` | `WongKinYiu/yolov7 (14,155★)` |
+| `#2` | **Prof. Chih-Jen Lin (`National Taiwan University — Creator of LIBSVM & LIBLINEAR`)** | **`80.9`** | `78,352` *(h=66)* | `6,037★` *(617 foll.)* | `Academic R&D` | `cjlin1/libsvm (4,718★)` |
+| `#3` | **Audrey Tang (`Plurality` & Former Minister of Digital Affairs)** | **`70.2`** | — | `5,860★` *(9,010 foll.)* | `Policy, Ethics & Philosophy` | `audreyt/ethercalc (3,069★)` |
+| `#4` | **Prof. Min Sun (`National Tsing Hua University` & Chief AI Scientist at `Appier`)** | **`65.2`** | `12,661` *(h=50)* | `86★` *(102 foll.)* | `Academic R&D` | `aliensunmin/DomainSpecificHighlight (57★)` |
+| `#5` | **Prof. Yun-Nung (Vivian) Chen (`MiuLab — National Taiwan University`)** | **`62.9`** | `7,693` *(h=39)* | `2,995★` *(0 foll.)* | `Academic R&D` | `MiuLab/Taiwan-LLM (1,427★)` |
+| `#6` | **Evan Lin (`LINE Taiwan` DevRel Lead & Google Developer Expert for AI & Go)** | **`61.4`** | — | `6,237★` *(1,703 foll.)* | `Community & Media` | `kkdai/youtube (3,954★)` |
+| `#7` | **Dr. Min-Hung (Steve) Chen (`NVIDIA Research / NVlabs Taipei` — Spatial & Multimodal Video AI)** | **`57.6`** | — | `5,474★` *(648 foll.)* | `Academic R&D` | `cmhungsteve/Awesome-Transformer-Attention (5,053★)` |
+| `#8` | **Jou-ching (George) Sung (`Founding AI Engineer` — LLM Post-Training, `RLVR` & `GRPO`)** | **`57.3`** | — | `1,810★` *(358 foll.)* | `Open-Source & Engineering` | `georgesung/advanced_lane_detection (561★)` · HF `georgesung/llama3_8b_chat_uncensored` (`1,973` dl/30d) |
+| `#9` | **Dr. Da-Shan Shiu (`MediaTek Research` — `Breeze` LLM & `Breeze-ASR`)** | **`53.7`** | — | `1,378★` *(0 foll.)* | `Academic R&D` | `mtkresearch/BreezyVoice (377★)` · HF `MediaTek-Research/Breeze-ASR-25` (`40,936` dl/30d) |
+| `#10` | **Prof. Shyi-Ming Chen (`Asia University / NTUST` — IEEE Fellow in Fuzzy Logic & Reasoning)** | **`52.8`** | `30,594` *(h=103)* | — | `Academic R&D` | `487` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

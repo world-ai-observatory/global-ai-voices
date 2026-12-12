@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`CZ`):** Unified 2026 Score: **`45.5%`** (Rank `#31`) · Workforce Skill Multiplier: **`73.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cz-czechia.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/cz-czechia-swot.md)
+> **📊 National AI Readiness & SWOT Context (`CZ` · `2026-12`):** Latest Score: **`39.2%`** (Rank `#30`) · Workforce Skill Multiplier: **`69.3%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cz-czechia.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/cz-czechia-swot.html)
 
 **Ecosystem Overview:** Stronghold of `Word2Vec` heritage (`Tomáš Mikolov`), `CIIRC CTU Prague` robotics & formal AI, `Charles University (UFAL)` NLP, `Brno` speech/cybersecurity ML, and `Karolina` EuroHPC.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Czechia](https://img.shields.io/badge/Global_AI_Voices-Czechia_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Czechia.md)
 > ```
 > **Missing someone active in Czechia?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Czechia (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Czechia.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Czechia.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `CZ` Builder & Research Footprint (`81` Featured Humans):** **`489,179`** peer-reviewed OpenAlex citations · **`9,949★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Czechia Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Czechia.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Tomáš Mikolov, PhD (`CIIRC CTU Prague` — Inventor of `Word2Vec`)** | **`79.8`** | `155,678` *(h=42)* | `1,597★` *(165 foll.)* | `Open-Source & Engineering` | `tmikolov/word2vec (1,597★)` |
+| `#2` | **Tomáš Vojíř, PhD (`CMP — CTU Prague`)** | **`65.0`** | `7,817` *(h=25)* | `684★` *(123 foll.)* | `Open-Source & Engineering` | `vojirt/kcf (409★)` |
+| `#3` | **Ondřej Dušek, PhD (`UFAL — Charles University`)** | **`64.6`** | `5,544` *(h=33)* | `78★` *(72 foll.)* | `Academic R&D` | `tuetschek/e2e-dataset (29★)` |
+| `#4` | **Daniel Zeman, PhD (`UFAL — Charles University`)** | **`62.1`** | `7,101` *(h=33)* | `8★` *(103 foll.)* | `Academic R&D` | `dan-zeman/interset (8★)` |
+| `#5` | **Prof. Ondřej Bojar (`UFAL — Charles University`)** | **`61.9`** | `19,957` *(h=50)* | `12★` *(23 foll.)* | `Academic R&D` | `obo/Moses-Extensions-at-UFAL (4★)` |
+| `#6` | **Martin Poláček (`Technical University of Liberec`)** | **`55.5`** | `21,710` *(h=6)* | `0★` *(4 foll.)* | `Academic R&D` | `12` peer-reviewed OpenAlex works |
+| `#7` | **Prof. Jan Hajič (`UFAL — Charles University` / `OpenEuroLLM`)** | **`53.9`** | `11,778` *(h=48)* | `0★` *(3 foll.)* | `Academic R&D` | `301` peer-reviewed OpenAlex works |
+| `#8` | **Prof. Lukáš Burget (`Brno University of Technology` — `Speech@FIT`)** | **`51.4`** | `25,406` *(h=60)* | — | `Academic R&D` | `322` peer-reviewed OpenAlex works |
+| `#9` | **Prof. Robert Babuška (`CIIRC CTU Prague`)** | **`51.3`** | `23,873` *(h=67)* | — | `Academic R&D` | `485` peer-reviewed OpenAlex works |
+| `#10` | **Prof. Jan 'Honza' Černocký (`FIT BUT` — Head of `Speech@FIT`)** | **`49.7`** | `17,136` *(h=48)* | — | `Academic R&D` | `245` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

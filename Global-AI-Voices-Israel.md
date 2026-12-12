@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`IL`):** Unified 2026 Score: **`59.7%`** (Rank `#11`) · Workforce Skill Multiplier: **`88.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/il-israel.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/il-israel-swot.md)
+> **📊 National AI Readiness & SWOT Context (`IL` · `2026-12`):** Latest Score: **`51.3%`** (Rank `#15`) · Workforce Skill Multiplier: **`74.0%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/il-israel.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/il-israel-swot.html)
 
 **Ecosystem Overview:** World #1 in AI workforce concentration (`2.10%` LinkedIn share), #3 in `P9` Human-AI Reinforcement (`88.5%`), home to `AI21 Labs (Jamba)`, `Mobileye`, `SSI`, `Technion`, `Weizmann`, and `HUJI`.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Israel](https://img.shields.io/badge/Global_AI_Voices-Israel_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Israel.md)
 > ```
 > **Missing someone active in Israel?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Israel (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Israel.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Israel.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `IL` Builder & Research Footprint (`75` Featured Humans):** **`607,103`** peer-reviewed OpenAlex citations · **`365,403★`** authored GitHub repository stars · **`143,096`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Israel Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Israel.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Yoav Goldberg (`Bar-Ilan University` & `AI2`)** | **`72.2`** | `43,581` *(h=80)* | — | `Academic R&D` | `360` peer-reviewed OpenAlex works |
+| `#2` | **Elie Steinbock (`Inbox Zero` — Open-Source AI Email Agent & YouTuber)** | **`68.7`** | — | `26,220★` *(3,171 foll.)* | `Startup / Industry` | `elie222/inbox-zero (13,341★)` |
+| `#3` | **Assaf Elovic (`GPT Researcher` & `Tavily` -> `Nebius`)** | **`67.3`** | — | `31,925★` *(1,378 foll.)* | `Startup / Industry` | `assafelovic/gpt-researcher (31,151★)` |
+| `#4` | **Prof. Mor Geva (`Tel Aviv University`)** | **`67.0`** | `11,528` *(h=37)* | `690★` *(130 foll.)* | `Academic R&D` | `mega002/llm-interp-tau (346★)` |
+| `#5` | **Liran Tal (`Snyk` — LLM & AI Agent Security Researcher)** | **`66.3`** | — | `16,375★` *(2,585 foll.)* | `Startup / Industry` | `lirantal/nodejs-cli-apps-best-practices (4,154★)` |
+| `#6` | **Dr. Uri Alon (`code2vec`, `PAL` Program-Aided Language Models & `Self-Refine`)** | **`64.4`** | `16,584` *(h=18)* | `2,752★` *(0 foll.)* | `Open-Source & Engineering` | `tech-srl/code2vec (1,149★)` |
+| `#7` | **Ram Rachum (`CHAI` / `IAEAI` — Open-Source & AI Safety Researcher)** | **`62.2`** | — | `17,278★` *(555 foll.)* | `Open-Source & Engineering` | `cool-RR/PySnooper (16,577★)` |
+| `#8` | **Prof. Yaron Lipman (`Weizmann Institute of Science` & `Meta FAIR` — `Flow Matching`)** | **`61.3`** | — | `217,392★` *(0 foll.)* | `Academic R&D` | `facebookresearch/segment-anything (55,245★)` |
+| `#9` | **Prof. Omer Levy (`Tel Aviv University`)** | **`57.8`** | `119,014` *(h=63)* | — | `Academic R&D` | `135` peer-reviewed OpenAlex works |
+| `#10` | **Ori Goshen (`AI21 Labs` — `Jamba` & `Maestro`)** | **`56.9`** | — | `706★` *(0 foll.)* | `Startup / Industry` | `AI21Labs/in-context-ralm (294★)` · HF `ai21labs/Jamba-tiny-dev` (`141,681` dl/30d) |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`ZA`):** Unified 2026 Score: **`36.6%`** (Rank `#46`) · Workforce Skill Multiplier: **`44.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/za-south-africa.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/za-south-africa-swot.md)
+> **📊 National AI Readiness & SWOT Context (`ZA` · `2026-12`):** Latest Score: **`26.7%`** (Rank `#47`) · Workforce Skill Multiplier: **`39.5%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/za-south-africa.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/za-south-africa-swot.html)
 
 **Ecosystem Overview:** Sub-Saharan Africa's #1 AI & data-center hub, birthplace of the **`Deep Learning Indaba`**, **`Lelapa AI` (`InkubaLM` compact African SLMs)**, `Masakhane`, `DataProphet`, and `Zindi`.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — South Africa](https://img.shields.io/badge/Global_AI_Voices-South_Africa_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-South-Africa.md)
 > ```
 > **Missing someone active in South Africa?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — South Africa (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-South-Africa.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-South-Africa.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `ZA` Builder & Research Footprint (`82` Featured Humans):** **`128,649`** peer-reviewed OpenAlex citations · **`16,988★`** authored GitHub repository stars · **`298`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — South Africa Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-South-Africa.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Vukosi Marivate (`University of Pretoria` / `Lelapa AI` / `Masakhane`)** | **`63.4`** | `3,465` *(h=27)* | `818★` *(147 foll.)* | `Academic R&D` | `vukosim/art-of-data-science-python (6★)` |
+| `#2` | **Cobus Greyling (`Agentic AI, Harness & Loop Engineering Evangelist`)** | **`60.6`** | — | `12,364★` *(536 foll.)* | `Community & Media` | `cobusgreyling/loop-engineering (11,910★)` |
+| `#3` | **Dr. Celia Cintas (`IBM Research Africa` — Adversarial Robustness & XAI)** | **`58.7`** | `3,015` *(h=18)* | `74★` *(93 foll.)* | `Open-Source & Engineering` | `celiacintas/star_wars_hackathon (39★)` |
+| `#4` | **Dr. Idris Abdulmumin (`University of Pretoria` `DSFSI` & `Masakhane`)** | **`58.4`** | `5,804` *(h=23)* | `809★` *(0 foll.)* | `Academic R&D` | `dsfsi/textaugment (446★)` |
+| `#5` | **Prof. Catharina Maria Keet (`University of Cape Town` — Formal Ontologies & African NLG)** | **`54.7`** | `2,511` *(h=27)* | `35★` *(15 foll.)* | `Academic R&D` | `mkeet/BookTemplates (17★)` |
+| `#6` | **Leon van Zyl (`AI Engineer & LLM Developer Educator on YouTube`)** | **`53.9`** | — | `1,266★` *(819 foll.)* | `Community & Media` | `leonvanzyl/agentic-coding-starter-kit (456★)` |
+| `#7` | **Jeroen Van Goey (`InstaDeep Cape Town` — Biotech & Peptide Deep Learning)** | **`53.0`** | — | `31★` *(216 foll.)* | `Open-Source & Engineering` | `BioGeek/euler (10★)` |
+| `#8` | **Koketso Raphasha (`Kirov Dynamics` Co-Founder — African LLM & DevSecOps)** | **`52.6`** | — | `42★` *(1,019 foll.)* | `Startup / Industry` | `Raphasha27/Raphasha27 (25★)` |
+| `#9` | **Prof. Francesco Petruccione (`NITheCS` Director & `Stellenbosch University` Quantum ML)** | **`51.3`** | `25,783` *(h=56)* | — | `Academic R&D` | `432` peer-reviewed OpenAlex works |
+| `#10` | **Assoc. Prof. Steven James (`Wits University` — `RAIL Lab` Co-Director)** | **`51.0`** | `968` *(h=14)* | `9★` *(23 foll.)* | `Academic R&D` | `sd-james/gym-treasure-game (4★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

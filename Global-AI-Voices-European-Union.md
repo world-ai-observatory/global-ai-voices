@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`EU27`):** Unified 2026 Score: **`58.2%`** (Rank `#Bloc`) · Workforce Skill Multiplier: **`72.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/eu27-european-union-eu27.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/eu27-european-union-eu27-swot.md)
+> **📊 National AI Readiness & SWOT Context (`EU27` · `2026-12`):** Latest Score: **`60.8%`** (EU-27 Bloc) · Workforce Skill Multiplier: **`65.4%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/eu27-european-union-eu27.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/eu27-european-union-eu27-swot.html)
 
 **Ecosystem Overview:** Pan-European research networks (`ELLIS`), sovereign EuroHPC supercomputing (`JUPITER`, `LUMI`, `Leonardo`, `MareNostrum 5`), open-source alliances (`LAION`), and EU regulatory architects.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — European Union (Cross-Border Institutions & Voices)](https://img.shields.io/badge/Global_AI_Voices-European_Union_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-European-Union.md)
 > ```
 > **Missing someone active in European Union (Cross-Border Institutions & Voices)?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — European Union (Cross-Border Institutions & Voices) (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-European-Union.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-European-Union.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `EU27` Builder & Research Footprint (`52` Featured Humans):** **`0`** peer-reviewed OpenAlex citations · **`93,383★`** authored GitHub repository stars · **`22`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — European Union (Cross-Border Institutions & Voices) Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-European-Union.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Maxime Labonne, PhD (`Liquid AI` / `LLM Course`)** | **`76.5`** | — | `91,916★` *(7,469 foll.)* | `Community & Media` | `mlabonne/llm-course (85,670★)` |
+| `#2` | **Luca Soldaini, PhD (`OLMo` / `Dolma`)** | **`47.3`** | — | — | `Startup / Industry` | Verified ecosystem voice |
+| `#3` | **Daniel van Strien (`Hugging Face`)** | **`44.1`** | — | — | `Open-Source & Engineering` | Verified ecosystem voice |
+| `#4` | **Miguel Tomas Silva (Intelligent Machines & IoE Engineer)** | **`43.6`** | — | `354★` *(175 foll.)* | `Open-Source & Engineering` | `aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware (163★)` |
+| `#5` | **Thomas Bury (ML Engineer & Physicist)** | **`37.6`** | — | `335★` *(36 foll.)* | `Open-Source & Engineering` | `ThomasBury/arfs (146★)` |
+| `#6` | **dham (`rvorias` — Computer Vision & Graphics ML)** | **`36.6`** | — | `225★` *(43 foll.)* | `Open-Source & Engineering` | `rvorias/ind_knn_ad (166★)` |
+| `#7` | **Souvik Ghosh (Staff Machine Learning Engineer)** | **`36.3`** | — | `80★` *(76 foll.)* | `Open-Source & Engineering` | `souvikg10/rasa_multi_bot (22★)` |
+| `#8` | **Nelio Machado, PhD (Statistics & ML Engineer)** | **`35.4`** | — | `45★` *(75 foll.)* | `Open-Source & Engineering` | `MathMachado/DSWP (30★)` |
+| `#9` | **Robert Petras (Apple AI & AR Educator, `Credo Academy`)** | **`35.2`** | — | `6★` *(86 foll.)* | `Community & Media` | `robertpetras/robertpetras (4★)` |
+| `#10` | **Elias Fernandez, PhD (`VUB AI Lab` & `ULB MLG`)** | **`34.7`** | — | `154★` *(37 foll.)* | `Academic R&D` | `Socrats/EGTTools (114★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

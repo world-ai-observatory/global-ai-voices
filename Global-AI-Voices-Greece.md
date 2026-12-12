@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`GR`):** Unified 2026 Score: **`41.7%`** (Rank `#38`) · Workforce Skill Multiplier: **`62.8%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/gr-greece.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/gr-greece-swot.md)
+> **📊 National AI Readiness & SWOT Context (`GR` · `2026-12`):** Latest Score: **`39.5%`** (Rank `#29`) · Workforce Skill Multiplier: **`61.5%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/gr-greece.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/gr-greece-swot.html)
 
 **Ecosystem Overview:** Home to the `Archimedes` AI Research Unit (`Athena RC`), the EU `Pharos` AI Factory (`DAEDALUS` HPC), `#1` global maritime shipping AI testbed, and an extraordinary global ML founder/scientist diaspora.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Greece](https://img.shields.io/badge/Global_AI_Voices-Greece_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Greece.md)
 > ```
 > **Missing someone active in Greece?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Greece (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Greece.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Greece.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `GR` Builder & Research Footprint (`73` Featured Humans):** **`509,720`** peer-reviewed OpenAlex citations · **`39,742★`** authored GitHub repository stars · **`1,238,025`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Greece Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Greece.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Ion Androutsopoulos (`AUEB NLP Group` & `Archimedes` — `Legal-BERT` & `Greek-BERT`)** | **`78.7`** | `22,274` *(h=53)* | `532★` *(0 foll.)* | `Policy, Ethics & Philosophy` | `nlpaueb/greek-bert (151★)` · HF `nlpaueb/legal-bert-base-uncased` (`1,231,876` dl/30d) |
+| `#2` | **Gerasimos (Makis) Maropoulos (`Iris` Go Framework Creator & `PNOĒ` AI Lead Architect)** | **`67.2`** | — | `27,222★` *(1,726 foll.)* | `Open-Source & Engineering` | `kataras/iris (25,546★)` |
+| `#3` | **Dr. Panayiota Poirazi (`FORTH-IMBB` Director of Research — Dendritic & Bio-Inspired AI)** | **`58.4`** | `9,668` *(h=39)* | — | `Startup / Industry` | `200` peer-reviewed OpenAlex works |
+| `#4` | **Dr. Theodoros Giannakopoulos (`pyAudioAnalysis` Creator — Multimodal Audio-Visual ML)** | **`58.4`** | — | `6,868★` *(629 foll.)* | `Open-Source & Engineering` | `tyiannak/pyAudioAnalysis (6,275★)` |
+| `#5` | **Dr. Theodore Dalamagas (`Athena Research Center` — Scientific & Life-Science Data AI)** | **`55.6`** | `10,017` *(h=26)* | `76★` *(0 foll.)* | `Startup / Industry` | `athenarc/YeSQL (21★)` |
+| `#6` | **Dr. Marios Michailidis (`KazAnova` — Former World `#1` Kaggle Grandmaster)** | **`54.7`** | — | `1,570★` *(887 foll.)* | `Community & Media` | `kaz-Anova/StackNet (1,325★)` |
+| `#7` | **Prof. Alexandros Potamianos (`NTUA` Speech & Language Processing Group)** | **`53.5`** | `7,929` *(h=42)* | `24★` *(0 foll.)* | `Academic R&D` | `slp-ntua/patrec-labs (12★)` |
+| `#8` | **Prof. Nikos Komodakis (`University of Crete`, `FORTH-IACM` & `Archimedes`)** | **`52.5`** | `35,157` *(h=53)* | — | `Academic R&D` | `174` peer-reviewed OpenAlex works |
+| `#9` | **Prof. Spiros Denaxas (`NKUA` & `UCL` — Population-Scale Clinical EHR AI)** | **`52.5`** | `33,029` *(h=67)* | — | `Academic R&D` | `453` peer-reviewed OpenAlex works |
+| `#10` | **Dr. Ioannis (Yiannis) Kompatsiaris (`CERTH-ITI` Director — Thessaloniki)** | **`51.4`** | `23,758` *(h=73)* | — | `Startup / Industry` | `1,126` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

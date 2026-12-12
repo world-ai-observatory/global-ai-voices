@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`TR`):** Unified 2026 Score: **`41.6%`** (Rank `#39`) · Workforce Skill Multiplier: **`55.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/tr-turkey.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/tr-turkey-swot.md)
+> **📊 National AI Readiness & SWOT Context (`TR` · `2026-12`):** Latest Score: **`32.9%`** (Rank `#39`) · Workforce Skill Multiplier: **`52.1%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/tr-turkey.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/tr-turkey-swot.html)
 
 **Ecosystem Overview:** Bridge between Europe and Asia with a young `34.1y` engineering base, world-famous generative media art (`Refik Anadol`), autonomous aerial edge AI (`Baykar`), `KUIS AI`, `ITU`/`METU`, and `TÜBİTAK`.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Turkey](https://img.shields.io/badge/Global_AI_Voices-Turkey_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Turkey.md)
 > ```
 > **Missing someone active in Turkey?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Turkey (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Turkey.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Turkey.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `TR` Builder & Research Footprint (`95` Featured Humans):** **`229,271`** peer-reviewed OpenAlex citations · **`221,274★`** authored GitHub repository stars · **`63,648`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Turkey Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Turkey.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Fatih Kadir Akın (`prompts.chat` / `Automattic`)** | **`81.6`** | — | `191,708★` *(11,943 foll.)* | `Open-Source & Engineering` | `f/prompts.chat (179,889★)` |
+| `#2` | **Prof. Deniz Yüret (`KUIS AI — Koç University`)** | **`68.2`** | `5,053` *(h=32)* | `1,665★` *(600 foll.)* | `Academic R&D` | `denizyuret/Knet.jl (1,430★)` |
+| `#3` | **Gökay Aydoğan (`fal.ai` Head of Creative Engineering)** | **`65.7`** | — | `5,341★` *(460 foll.)* | `Community & Media` | `gokayfem/glsl-studies (1,470★)` · HF `gokaygokay/Krea-2-Realism-LoRA` (`30,430` dl/30d) |
+| `#4` | **Merve Noyan (`Hugging Face` Alumni / Google Developer Expert in ML)** | **`64.9`** | — | `4,662★` *(4,324 foll.)* | `Community & Media` | `merveenoyan/smol-vision (2,010★)` |
+| `#5` | **Kadir Nar (`kadirnar` — Open-Source Vision & Hugging Face Maintainer)** | **`64.0`** | — | `3,466★` *(1,184 foll.)* | `Community & Media` | `kadirnar/whisper-plus (1,945★)` · HF `kadirnar/Yolov10` (`2,022` dl/30d) |
+| `#6` | **Mert Çobanov (`cobanov.dev` — Senior AI Engineer & Educator)** | **`62.5`** | — | `2,988★` *(3,148 foll.)* | `Community & Media` | `cobanov/PS5LM (920★)` |
+| `#7` | **Prof. Aykut Erdem (`KUIS AI — Koç University`)** | **`61.2`** | `5,944` *(h=36)* | `2★` *(87 foll.)* | `Academic R&D` | `aykuterdem/aykuterdem.github.io (2★)` |
+| `#8` | **Dr. Merve Ayyüce Kızrak (`HUX AI` Founder / `Deep Learning Türkiye`)** | **`60.0`** | — | `1,016★` *(2,558 foll.)* | `Startup / Industry` | `ayyucekizrak/Udemy_DerinOgrenmeyeGiris (380★)` |
+| `#9` | **Furkan Gözükara, PhD (`SECourses`)** | **`57.9`** | — | `2,926★` *(1,257 foll.)* | `Community & Media` | `FurkanGozukara/Stable-Diffusion (2,796★)` |
+| `#10` | **Dr. M. Ali Bayram (`Magibu` Founder — Turkish NLP & Embeddings)** | **`56.8`** | — | `397★` *(701 foll.)* | `Startup / Industry` | `malibayram/llm-from-scratch (281★)` · HF `alibayram/luciole-1b-compare-gguf` (`1,437` dl/30d) |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

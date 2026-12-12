@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`BR`):** Unified 2026 Score: **`43.9%`** (Rank `#34`) · Workforce Skill Multiplier: **`51.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/br-brazil.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/br-brazil-swot.md)
+> **📊 National AI Readiness & SWOT Context (`BR` · `2026-12`):** Latest Score: **`36.5%`** (Rank `#35`) · Workforce Skill Multiplier: **`46.6%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/br-brazil.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/br-brazil-swot.html)
 
 **Ecosystem Overview:** Latin America's #1 AI powerhouse (`85%` clean hydropower grid, `Pix` financial rails, `PBIA` R$23B national plan, `Maritaca AI`, `UNICAMP`/`USP`/`UFMG`, and `Nubank`/`CI&T` scale).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Brazil](https://img.shields.io/badge/Global_AI_Voices-Brazil_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Brazil.md)
 > ```
 > **Missing someone active in Brazil?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Brazil (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Brazil.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Brazil.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `BR` Builder & Research Footprint (`96` Featured Humans):** **`395,151`** peer-reviewed OpenAlex citations · **`79,535★`** authored GitHub repository stars · **`1,785,263`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Brazil Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Brazil.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Filipe Deschamps** | **`79.4`** | — | `13,516★` *(40,771 foll.)* | `Community & Media` | `filipedeschamps/tabnews.com.br (6,394★)` |
+| `#2` | **Prof. Roberto Lotufo (`UNICAMP` / `NeuralMind` — `BERTimbau`)** | **`79.2`** | `8,841` *(h=35)* | `1,015★` *(0 foll.)* | `Academic R&D` | `neuralmind-ai/portuguese-bert (894★)` · HF `neuralmind/bert-large-portuguese-cased` (`1,773,606` dl/30d) |
+| `#3` | **Fabio Akita (`Akitando` / `AkitaOnRails`)** | **`76.6`** | — | `20,918★` *(23,599 foll.)* | `Open-Source & Engineering` | `akitaonrails/ai-memory (16,989★)` |
+| `#4` | **Felipe Fialho (`AI-Augmented Engineering` & `FrontendBR`)** | **`71.0`** | — | `18,922★` *(7,852 foll.)* | `Startup / Industry` | `felipefialho/frontend-challenges (15,047★)` |
+| `#5` | **Lucas Montano (`Canal Lucas Montano`)** | **`68.8`** | — | `1,273★` *(9,721 foll.)* | `Open-Source & Engineering` | `lucasmontano/lucasmontano.com (555★)` |
+| `#6` | **Paulo Silveira (`Alura` Co-founder / `Hipsters Ponto Tech`)** | **`62.4`** | — | `100★` *(4,046 foll.)* | `Startup / Industry` | `peas/java8 (80★)` |
+| `#7` | **Sandeco Macedo (`Canal Sandeco` — `IFG`/`UFG`)** | **`62.3`** | — | `4,316★` *(2,639 foll.)* | `Academic R&D` | `sandeco/reversa (2,300★)` |
+| `#8` | **Daniel Romero (`infoslack` — Physical AI & Robotics)** | **`61.5`** | — | `8,448★` *(1,291 foll.)* | `Open-Source & Engineering` | `infoslack/awesome-web-hacking (7,383★)` |
+| `#9` | **Téo Calvo (`Téo Me Why` — GitHub Star & Data Educator)** | **`60.2`** | — | `515★` *(2,828 foll.)* | `Community & Media` | `TeoCalvo/teoSQL-V2 (152★)` |
+| `#10` | **Rubens Zimbres, PhD (`Google Developer Expert` in ML & GCP)** | **`58.6`** | — | `1,714★` *(1,819 foll.)* | `Community & Media` | `RubensZimbres/Repo-2017 (1,191★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

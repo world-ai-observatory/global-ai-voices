@@ -26,6 +26,50 @@ If you or your AI startup/lab are listed in any of the 53 files below, paste thi
 
 ---
 
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Empirical Substance Telemetry (`Edition 2026-12` · `4,511` Audited Humans)
+
+> **🌐 Interactive Web & Press Edition (`dofollow` SEO):** **[`https://world-ai-observatory.github.io/global-ai-voices/`](https://world-ai-observatory.github.io/global-ai-voices/)** · **Companion Ranking:** **[Global AI Nations Scorecard (`2026-12`)](https://world-ai-observatory.github.io/global-ai-nations-scorecard/)**
+> - **Substance Over Hype:** Every featured human profile is audited monthly against **GitHub GraphQL** (authored non-fork repository stars & followers), **OpenAlex** (`ORCID`-matched peer-reviewed citations & `h-index`), **Hugging Face Hub** (30-day open-weight downloads), **Bluesky**, and the **[AI Doomers & Hype Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md)**.
+> - **Download Live Datasets:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv) (`4,511` voices) · [`data/country-voice-substance-summary.csv`](data/country-voice-substance-summary.csv) (`53` country/group aggregates feeding `Dimension 9` of the Nations Scorecard) · Monthly Archive: [`snapshots/2026-12/voice-telemetry.csv`](snapshots/2026-12/voice-telemetry.csv).
+
+### 🛠️ Top 12 Open-Source AI Builders Worldwide (by Live Authored GitHub Stars — `2026-12`)
+
+| Rank | Builder (`Country`) | Authored Top-Repo Stars | GitHub Followers | Substance Score | Worldview Camp | Flagship Open-Source Repository / Model |
+| :---: | :--- | :---: | :---: | :---: | :--- | :--- |
+| `#1` | **[Liang Wenfeng (`DeepSeek` — `DeepSeek-V3` & `DeepSeek-R1`)](Global-AI-Voices-China.md)** (`CN`) | **`584,492★`** | `0` | **`87.0`** | `🔓 Open-Weight & Sovereign Champion` | `deepseek-ai/deepseek-harness (293,773★)` · HF `deepseek-ai/DeepSeek-V3.2` (`26,662,582` dl/30d) |
+| `#2` | **[Clémentine Fourrier, PhD (`Hugging Face`)](Global-AI-Voices-France.md)** (`FR`) | **`338,685★`** | `0` | **`71.9`** | `🛠️ Pragmatic Builder & Educator` | `huggingface/transformers (169,746★)` · HF `clefourrier/graphormer-base-pcqm4mv2` (`758` dl/30d) |
+| `#3` | **[Andrej Karpathy (`Eureka Labs` / `llm.c`)](Global-AI-Voices-Nomads.md)** (`NOMAD`) | **`325,616★`** | `237,356` | **`87.0`** | `🔓 Open-Weight & Sovereign Champion` | `karpathy/autoresearch (102,070★)` |
+| `#4` | **[Teknium (`Nous Research`)](Global-AI-Voices-Nomads.md)** (`NOMAD`) | **`286,161★`** | `7,482` | **`80.7`** | `🔓 Open-Weight & Sovereign Champion` | `teknium1/GPTeacher (1,673★)` |
+| `#5` | **[Harrison Chase (`LangChain` & `LangGraph`)](Global-AI-Voices-Nomads.md)** (`NOMAD`) | **`285,731★`** | `10,386` | **`81.4`** | `🛠️ Pragmatic Builder & Educator` | `hwchase17/langchain-hub (3,407★)` |
+| `#6` | **[Dr. Taku Kudo (`Google Tokyo` — Creator of `SentencePiece` & `MeCab`)](Global-AI-Voices-Japan.md)** (`JP`) | **`273,624★`** | `425` | **`74.7`** | `🛠️ Pragmatic Builder & Educator` | `taku910/mecab (1,117★)` |
+| `#7` | **[Prof. Yaron Lipman (`Weizmann Institute of Science` & `Meta FAIR` — `Flow Matching`)](Global-AI-Voices-Israel.md)** (`IL`) | **`217,392★`** | `0` | **`61.3`** | `🛠️ Pragmatic Builder & Educator` | `facebookresearch/segment-anything (55,245★)` |
+| `#8` | **[Jeffrey Morgan (`Ollama`)](Global-AI-Voices-Nomads.md)** (`NOMAD`) | **`205,268★`** | `2,911` | **`77.9`** | `🔓 Open-Weight & Sovereign Champion` | `ollama/ollama (189,937★)` |
+| `#9` | **[Fatih Kadir Akın (`prompts.chat` / `Automattic`)](Global-AI-Voices-Turkey.md)** (`TR`) | **`191,708★`** | `11,943` | **`81.6`** | `🛠️ Pragmatic Builder & Educator` | `f/prompts.chat (179,889★)` |
+| `#10` | **[comfyanonymous (`ComfyUI`)](Global-AI-Voices-Nomads.md)** (`NOMAD`) | **`181,430★`** | `7,331` | **`79.5`** | `🔓 Open-Weight & Sovereign Champion` | `comfyanonymous/ComfyUI_examples (4,739★)` |
+| `#11` | **[Tim Jaeryang Baek (`Open WebUI`)](Global-AI-Voices-Nomads.md)** (`NOMAD`) | **`175,991★`** | `1,864` | **`76.2`** | `🔓 Open-Weight & Sovereign Champion` | `tjbck/learn (19★)` |
+| `#12` | **[Luyu Zhang (`Dify` / `LangGenius` — Open Agentic LLM Workflow Platform)](Global-AI-Voices-China.md)** (`CN`) | **`166,999★`** | `0` | **`60.0`** | `🛠️ Pragmatic Builder & Educator` | `langgenius/dify (162,890★)` |
+
+### 🎓 Top 12 Most-Cited AI Scientists in the Directory (by `ORCID`-Verified `OpenAlex` Citations — `2026-12`)
+
+| Rank | Scientist (`Country`) | OpenAlex Citations | `h-Index` | Peer-Reviewed Works | Worldview Camp | Notes & Forecast Accountability |
+| :---: | :--- | :---: | :---: | :---: | :--- | :--- |
+| `#1` | **[Prof. Yoshua Bengio (`Université de Montréal` / `Mila` / `LawZero`)](Global-AI-Voices-Canada.md)** (`CA`) | **`772,382`** | `240` | `1,383` | `🚨 Doomer / X-Risk Hawk` | `1,383` peer-reviewed OpenAlex works |
+| `#2` | **[Prof. Kaiming He (`MIT CSAIL` — `ResNet` Creator)](Global-AI-Voices-United-States.md)** (`US`) | **`763,150`** | `88` | `115` | `🧠 Neuro-Symbolic / World-Model Realist` | `KaimingHe/deep-residual-networks (6,777★)` |
+| `#3` | **[Dr. Xiangyu Zhang (`Megvii` / `StepFun` — Co-Inventor of `ResNet` & `YOLOX`)](Global-AI-Voices-China.md)** (`CN`) | **`431,877`** | `86` | `222` | `🛠️ Pragmatic Builder & Educator` | `222` peer-reviewed OpenAlex works |
+| `#4` | **[Prof. Yann LeCun (`NYU Courant` / `JEPA` World Models)](Global-AI-Voices-United-States.md)** (`US`) | **`377,392`** | `162` | `524` | `🧠 Neuro-Symbolic / World-Model Realist` | `524` peer-reviewed OpenAlex works · ✅ [P10: Vindicated](AI-Doomers-Hype-and-Predictions-Ledger.md) |
+| `#5` | **[Oriol Vinyals (`Google DeepMind`)](Global-AI-Voices-United-Kingdom.md)** (`UK`) | **`363,441`** | `110` | `198` | `🚀 AGI Believer / Scaling Maximalist` | `198` peer-reviewed OpenAlex works |
+| `#6` | **[Prof. Fei-Fei Li (`Stanford HAI` / `World Labs`)](Global-AI-Voices-United-States.md)** (`US`) | **`318,044`** | `171` | `594` | `🧠 Neuro-Symbolic / World-Model Realist` | `594` peer-reviewed OpenAlex works |
+| `#7` | **[Sir Demis Hassabis (`Google DeepMind` & `Isomorphic Labs`)](Global-AI-Voices-United-Kingdom.md)** (`UK`) | **`302,813`** | `103` | `168` | `🚀 AGI Believer / Scaling Maximalist` | `168` peer-reviewed OpenAlex works |
+| `#8` | **[Prof. Trevor Darrell (`UC Berkeley` — `BAIR` Co-Director)](Global-AI-Voices-United-States.md)** (`US`) | **`283,528`** | `171` | `898` | `🧠 Neuro-Symbolic / World-Model Realist` | `898` peer-reviewed OpenAlex works |
+| `#9` | **[Prof. Christopher D. Manning (`Stanford NLP Group`)](Global-AI-Voices-United-States.md)** (`US`) | **`277,799`** | `165` | `751` | `🧠 Neuro-Symbolic / World-Model Realist` | `751` peer-reviewed OpenAlex works |
+| `#10` | **[Prof. Michael I. Jordan (`UC Berkeley` — Statistical ML Pioneer)](Global-AI-Voices-United-States.md)** (`US`) | **`274,993`** | `195` | `1,223` | `🧠 Neuro-Symbolic / World-Model Realist` | `1,223` peer-reviewed OpenAlex works |
+| `#11` | **[Dr. Christian Szegedy (`Inception` & Formal-Math AI Pioneer)](Global-AI-Voices-United-States.md)** (`US`) | **`265,476`** | `36` | `60` | `🧠 Neuro-Symbolic / World-Model Realist` | `60` peer-reviewed OpenAlex works |
+| `#12` | **[Prof. Dr. Jürgen Schmidhuber (`IDSIA` Lugano / `KAUST`)](Global-AI-Voices-Switzerland.md)** (`CH`) | **`261,467`** | `115` | `609` | `🚀 AGI Believer / Scaling Maximalist` | `609` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
+
+---
+
 ## 🌍 Top 10 Global AI Voices (Foundational Pioneers + Daily Active Open-Source Builders)
 
 | Rank | Name / Lab | Signal Role | Base | Active Channels (`LinkedIn` · `X` · `Bluesky` · `GitHub` · `Web`) | What They Publish About | Why Builders Follow Them |

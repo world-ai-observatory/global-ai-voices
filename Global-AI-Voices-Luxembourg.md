@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`LU`):** Unified 2026 Score: **`48.2%`** (Rank `#28`) · Workforce Skill Multiplier: **`78.0%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/lu-luxembourg.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/lu-luxembourg-swot.md)
+> **📊 National AI Readiness & SWOT Context (`LU` · `2026-12`):** Latest Score: **`44.0%`** (Rank `#25`) · Workforce Skill Multiplier: **`76.9%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/lu-luxembourg.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/lu-luxembourg-swot.html)
 
 **Ecosystem Overview:** High sovereign compute-per-capita (`MeluXina` EuroHPC & AI Factory), `SnT` reliability research, `EIF` European venture capital hub, and cross-border RegTech/FinTech verification.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Luxembourg](https://img.shields.io/badge/Global_AI_Voices-Luxembourg_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Luxembourg.md)
 > ```
 > **Missing someone active in Luxembourg?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Luxembourg (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Luxembourg.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Luxembourg.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `LU` Builder & Research Footprint (`94` Featured Humans):** **`106,142`** peer-reviewed OpenAlex citations · **`11,605★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Luxembourg Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Luxembourg.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Decebal Constantin Mocanu (`University of Luxembourg`)** | **`60.8`** | `4,805` *(h=31)* | `267★` *(39 foll.)* | `Academic R&D` | `dcmocanu/sparse-evolutionary-artificial-neural-networks (264★)` |
+| `#2` | **Slava Vedenin (`Big Data, NLP & ML Engineer`)** | **`56.7`** | — | `6,328★` *(381 foll.)* | `Open-Source & Engineering` | `Vedenin/useful-java-links (6,215★)` |
+| `#3` | **Médéric Hurier (`Fmind` — AI Agents & MLOps Architect)** | **`52.6`** | — | `2,718★` *(315 foll.)* | `Open-Source & Engineering` | `fmind/mlops-python-package (1,424★)` |
+| `#4` | **Elnaz Davoodi (`Luxembourg Institute of Science and Technology`)** | **`50.5`** | `26,707` *(h=16)* | — | `Academic R&D` | `43` peer-reviewed OpenAlex works |
+| `#5` | **Prof. Pascal Bouvry (`University of Luxembourg` / `SnT`)** | **`48.7`** | `12,113` *(h=52)* | — | `Academic R&D` | `687` peer-reviewed OpenAlex works |
+| `#6` | **Prof. Vincent Lenders (`University of Luxembourg` / `SnT`)** | **`47.7`** | `9,149` *(h=47)* | — | `Academic R&D` | `241` peer-reviewed OpenAlex works |
+| `#7` | **Moad Hani (`Senior Data Scientist & AI/ML Project Lead`)** | **`46.4`** | — | `490★` *(274 foll.)* | `Open-Source & Engineering` | `Moado/The-Data-Scientist-s-Toolbox (405★)` |
+| `#8` | **Prof. Michael Spratling (`University of Luxembourg`)** | **`45.1`** | `5,230` *(h=30)* | — | `Academic R&D` | `109` peer-reviewed OpenAlex works |
+| `#9` | **Prof. Martin Theobald (`University of Luxembourg`)** | **`44.4`** | `4,003` *(h=29)* | — | `Academic R&D` | `207` peer-reviewed OpenAlex works |
+| `#10` | **Dr. Kai Li (`University of Luxembourg` / `SnT`)** | **`44.2`** | `3,502` *(h=30)* | — | `Academic R&D` | `165` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`SG`):** Unified 2026 Score: **`62.8%`** (Rank `#4`) · Workforce Skill Multiplier: **`91.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/sg-singapore.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/sg-singapore-swot.md)
+> **📊 National AI Readiness & SWOT Context (`SG` · `2026-12`):** Latest Score: **`59.1%`** (Rank `#5`) · Workforce Skill Multiplier: **`95.7%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/sg-singapore.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/sg-singapore-swot.html)
 
 **Ecosystem Overview:** World #1 on **`P9` Human-AI Reinforcement (`91.5%`)**, #1 Structural Intensity (`89.4%`), #1 IMF AIPI (`0.80`), home to `AI Singapore (SEA-LION)`, `IMDA AI Verify`, `NUS`/`NTU`/`A*STAR`, and pragmatic engineering bloggers.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Singapore](https://img.shields.io/badge/Global_AI_Voices-Singapore_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Singapore.md)
 > ```
 > **Missing someone active in Singapore?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Singapore (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Singapore.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Singapore.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `SG` Builder & Research Footprint (`94` Featured Humans):** **`595,323`** peer-reviewed OpenAlex citations · **`305,206★`** authored GitHub repository stars · **`213,323`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Singapore Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Singapore.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Dr. Huazhu Fu (`A*STAR IHPC` — Trustworthy Medical Image & Ophthalmic AI)** | **`74.6`** | `44,079` *(h=96)* | `913★` *(259 foll.)* | `Academic R&D` | `HzFu/COVID19_imaging_AI_paper_list (327★)` |
+| `#2` | **UncleCode (`Crawl4AI` Open-Source LLM Web Crawler & `Kidocode`)** | **`73.2`** | — | `89,537★` *(2,092 foll.)* | `Academic R&D` | `unclecode/crawl4ai (88,899★)` |
+| `#3` | **Eugene Yan (`eugeneyan.com` — Applied LLM Systems & RecSys)** | **`72.9`** | — | `48,526★` *(5,426 foll.)* | `Open-Source & Engineering` | `eugeneyan/applied-ml (31,054★)` |
+| `#4` | **Prof. Steven C. H. Hoi (`SMU` & `HyperGAI` — Multimodal Foundation Models)** | **`70.0`** | `78,012` *(h=100)* | `0★` *(53 foll.)* | `Academic R&D` | `434` peer-reviewed OpenAlex works |
+| `#5` | **Assoc. Prof. Ziwei Liu (`MMLab@NTU` — `VBench` & 3D/Video Generative Worlds)** | **`66.7`** | `748` *(h=15)* | `1,462★` *(1,842 foll.)* | `Academic R&D` | `liuziwei7/fashion-detection (496★)` |
+| `#6` | **Guan Wang (`Sapient Intelligence` — `OpenChat` & `HRM` Hierarchical Reasoning)** | **`64.3`** | — | `26,075★` *(571 foll.)* | `Startup / Industry` | `imoneoi/openchat (5,473★)` |
+| `#7` | **Asst. Prof. Pan Zhou (`SMU` — Deep Optimization, Diffusion & LLM Pre-Training)** | **`62.3`** | `22,538` *(h=72)* | `0★` *(22 foll.)* | `Academic R&D` | `422` peer-reviewed OpenAlex works |
+| `#8` | **Dr. Leslie Teo (`AI Singapore` — `SEA-LION` Open-Weight ASEAN LLMs)** | **`60.6`** | — | `7,129★` *(0 foll.)* | `Startup / Industry` | `aisingapore/TagUI (6,353★)` · HF `aisingapore/Qwen-SEA-LION-v5-9B-GGUF` (`59,322` dl/30d) |
+| `#9` | **Dr. William Tjhi (`AI Singapore` — `SEA-LION` Head of Applied Research)** | **`60.6`** | — | `7,129★` *(0 foll.)* | `Open-Source & Engineering` | `aisingapore/TagUI (6,353★)` · HF `aisingapore/Qwen-SEA-LION-v5-9B-GGUF` (`59,322` dl/30d) |
+| `#10` | **Dr. Bingyi Kang (`bingykang` — Creator of `Depth Anything` Visual Foundation Models)** | **`60.4`** | — | `10,355★` *(674 foll.)* | `Open-Source & Engineering` | `bingykang/Fewshot_Detection (563★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

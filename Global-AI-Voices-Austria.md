@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`AT`):** Unified 2026 Score: **`49.8%`** (Rank `#26`) · Workforce Skill Multiplier: **`77.8%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/at-austria.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/at-austria-swot.md)
+> **📊 National AI Readiness & SWOT Context (`AT` · `2026-12`):** Latest Score: **`45.3%`** (Rank `#23`) · Workforce Skill Multiplier: **`75.5%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/at-austria.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/at-austria-swot.html)
 
 **Ecosystem Overview:** Birthplace of **`LSTM` and `xLSTM`** (`Prof. Sepp Hochreiter` at `JKU Linz` / `NXAI`), world-class **Formal Logic & Verification** (`TU Wien`, `ISTA`), and precision alpine industrial engineering.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Austria](https://img.shields.io/badge/Global_AI_Voices-Austria_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Austria.md)
 > ```
 > **Missing someone active in Austria?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Austria (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Austria.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Austria.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `AT` Builder & Research Footprint (`92` Featured Humans):** **`668,862`** peer-reviewed OpenAlex citations · **`116,659★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Austria Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Austria.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Peter Steinberger (Open-Source Agent Developer)** | **`82.7`** | — | `56,356★` *(53,821 foll.)* | `Open-Source & Engineering` | `steipete/CodexBar (23,703★)` |
+| `#2` | **Prof. Dr. Sepp Hochreiter (`JKU Linz` / `NXAI`)** | **`76.7`** | `202,212` *(h=65)* | `3,502★` *(0 foll.)* | `Academic R&D` | `NX-AI/xlstm (2,224★)` |
+| `#3` | **Prof. Michael M. Bronstein (`AITHYRA` / `Austrian Academy of Sciences`)** | **`74.8`** | `57,381` *(h=101)* | — | `Academic R&D` | `570` peer-reviewed OpenAlex works |
+| `#4` | **Florian Dedov (`NeuralNine`)** | **`70.1`** | — | `2,945★` *(11,131 foll.)* | `Community & Media` | `NeuralNine/youtube-tutorials (762★)` |
+| `#5` | **Prof. Dan Alistarh (`ISTA`)** | **`67.4`** | `19,489` *(h=48)* | `5,362★` *(0 foll.)* | `Academic R&D` | `IST-DASLab/gptq (2,407★)` |
+| `#6` | **Alex J. Champandard (`creative.ai` / `nucl.ai`)** | **`66.1`** | — | `22,200★` *(1,626 foll.)* | `Startup / Industry` | `alexjc/neural-enhance (11,853★)` |
+| `#7` | **Prof. Johannes Fürnkranz (`JKU Linz`)** | **`61.3`** | `11,868` *(h=51)* | — | `Academic R&D` | `381` peer-reviewed OpenAlex works |
+| `#8` | **Martin Krasser (`Gradion AI`)** | **`58.6`** | — | `5,053★` *(973 foll.)* | `Community & Media` | `krasserm/bayesian-machine-learning (1,923★)` |
+| `#9` | **Prof. Christoph H. Lampert (`ISTA` / `ELLIS Unit Vienna`)** | **`57.5`** | `22,837` *(h=50)* | `0★` *(5 foll.)* | `Academic R&D` | `169` peer-reviewed OpenAlex works |
+| `#10` | **Prof. Axel Polleres (`WU Vienna` / `Complexity Science Hub`)** | **`56.4`** | `16,023` *(h=56)* | `0★` *(5 foll.)* | `Academic R&D` | `541` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

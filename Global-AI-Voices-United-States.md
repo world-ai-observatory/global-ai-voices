@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`US`):** Unified 2026 Score: **`80.4%`** (Rank `#1`) · Workforce Skill Multiplier: **`79.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/us-united-states.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/us-united-states-swot.md)
+> **📊 National AI Readiness & SWOT Context (`US` · `2026-12`):** Latest Score: **`85.2%`** (Rank `#1`) · Workforce Skill Multiplier: **`70.3%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/us-united-states.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/us-united-states-swot.html)
 
 **Ecosystem Overview:** Global frontier compute & venture superpower (`$285.9B+` VC, `75%` global GPU FLOPs), home to `OpenAI`, `Anthropic`, `Google`, `Meta`, `xAI`, `NVIDIA`, and Neuro-Symbolic / `ARC-AGI` pioneers (`François Chollet`, `Gary Marcus`, `Percy Liang`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — United States](https://img.shields.io/badge/Global_AI_Voices-United_States_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-States.md)
 > ```
 > **Missing someone active in United States?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — United States (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-United-States.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-United-States.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `US` Builder & Research Footprint (`99` Featured Humans):** **`5,105,858`** peer-reviewed OpenAlex citations · **`1,528,312★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — United States Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-United-States.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Kaiming He (`MIT CSAIL` — `ResNet` Creator)** | **`93.5`** | `763,150` *(h=88)* | `7,715★` *(13,746 foll.)* | `Academic R&D` | `KaimingHe/deep-residual-networks (6,777★)` |
+| `#2` | **Dr. Ian Goodfellow (`Google DeepMind` — `GANs` Inventor)** | **`92.0`** | `203,575` *(h=66)* | `8,391★` *(14,762 foll.)* | `Open-Source & Engineering` | `goodfeli/adversarial (4,091★)` |
+| `#3` | **Soumith Chintala (`PyTorch` Co-Creator)** | **`91.3`** | `168,331` *(h=33)* | `17,465★` *(13,810 foll.)* | `Open-Source & Engineering` | `soumith/ganhacks (11,608★)` |
+| `#4` | **Andrej Karpathy (`Eureka Labs`)** | **`87.0`** | — | `325,616★` *(237,356 foll.)* | `Community & Media` | `karpathy/autoresearch (102,070★)` |
+| `#5` | **Sebastian Raschka, PhD** | **`84.2`** | — | `159,129★` *(41,609 foll.)* | `Community & Media` | `rasbt/LLMs-from-scratch (109,863★)` |
+| `#6` | **Grant Sanderson (`3Blue1Brown`)** | **`83.1`** | — | `110,376★` *(42,620 foll.)* | `Community & Media` | `3b1b/manim (97,642★)` |
+| `#7` | **Prof. Yann LeCun (`NYU Courant` / `JEPA` World Models)** | **`82.4`** | `377,392` *(h=162)* | — | `Academic R&D` | `524` peer-reviewed OpenAlex works · ✅ [P10: Vindicated](AI-Doomers-Hype-and-Predictions-Ledger.md) |
+| `#8` | **Prof. Ali Farhadi (`Allen Institute for AI — Ai2`)** | **`81.8`** | `192,369` *(h=83)* | `47,088★` *(0 foll.)* | `Academic R&D` | `allenai/olmocr (19,869★)` |
+| `#9` | **Chip Huyen** | **`78.9`** | — | `53,767★` *(25,220 foll.)* | `Community & Media` | `chiphuyen/aie-book (18,615★)` |
+| `#10` | **Prof. Kyunghyun Cho (`NYU` / `Prescient Design`)** | **`77.0`** | `179,198` *(h=115)* | — | `Academic R&D` | `551` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

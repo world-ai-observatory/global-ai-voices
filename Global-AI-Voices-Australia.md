@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`AU`):** Unified 2026 Score: **`53.3%`** (Rank `#19`) · Workforce Skill Multiplier: **`77.2%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/au-australia.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/au-australia-swot.md)
+> **📊 National AI Readiness & SWOT Context (`AU` · `2026-12`):** Latest Score: **`47.4%`** (Rank `#20`) · Workforce Skill Multiplier: **`63.0%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/au-australia.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/au-australia-swot.html)
 
 **Ecosystem Overview:** Pioneer of **Neuromorphic Edge Silicon (`BrainChip Akida`)**, world's largest autonomous heavy-haulage robotics fleets (`Pilbara` mining), `AIML Adelaide`, `CSIRO Data61`, and `Canva`.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Australia](https://img.shields.io/badge/Global_AI_Voices-Australia_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Australia.md)
 > ```
 > **Missing someone active in Australia?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Australia (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Australia.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Australia.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `AU` Builder & Research Footprint (`94` Featured Humans):** **`476,487`** peer-reviewed OpenAlex citations · **`105,066★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Australia Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Australia.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Daniel Bourke (`mrdbourke` — PyTorch Deep Learning & `Nutrify`)** | **`75.3`** | — | `42,785★` *(12,614 foll.)* | `Community & Media` | `mrdbourke/pytorch-deep-learning (19,549★)` |
+| `#2` | **Jeremy Howard (`fast.ai` & `Answer.AI` — `ULMFiT` & `Solveit`)** | **`74.8`** | — | `25,586★` *(7,788 foll.)* | `Open-Source & Engineering` | `jph00/latex-ppt (221★)` |
+| `#3` | **Prof. Shirui Pan (`Griffith University` — Graph Neural Networks & Graph-LLM Lab)** | **`72.6`** | `69,079` *(h=95)* | `1★` *(146 foll.)* | `Academic R&D` | `shiruipan/span-web (1★)` |
+| `#4` | **Geoffrey Huntley (`ghuntley` — Creator of the `Ralph Loop` Coding Agent Pattern)** | **`65.2`** | — | `10,265★` *(3,063 foll.)* | `Open-Source & Engineering` | `ghuntley/how-to-build-a-coding-agent (5,959★)` |
+| `#5` | **Prof. Tongliang Liu (Director, `Sydney AI Centre — The University of Sydney`)** | **`63.5`** | `28,894` *(h=88)* | `5★` *(21 foll.)* | `Academic R&D` | `tongliang-liu/tongliang-liu.github.io (5★)` |
+| `#6` | **Distinguished Emeritus Prof. Peter Corke (`QUT` — `Robotics Toolbox`)** | **`62.7`** | — | `6,748★` *(2,257 foll.)* | `Academic R&D` | `petercorke/robotics-toolbox-python (3,623★)` |
+| `#7` | **Sam Witteveen (`@sam_witteveen` — Google Developer Expert ML)** | **`58.1`** | — | `3,402★` *(1,199 foll.)* | `Community & Media` | `samwit/langchain-tutorials (1,553★)` |
+| `#8` | **Prof. Liang Zheng (`Australian National University` — Data-Centric Computer Vision)** | **`55.3`** | `46,802` *(h=74)* | `1★` *(0 foll.)* | `Academic R&D` | `zheng-lab-anu/zheng-lab-anu.github.io (1★)` |
+| `#9` | **Prof. Eduard H. Hovy (`University of Melbourne` — `Melbourne Connect`)** | **`55.2`** | `59,706` *(h=101)* | — | `Academic R&D` | `676` peer-reviewed OpenAlex works |
+| `#10` | **Prof. Peter L. Bartlett (`Queensland University of Technology` & `UC Berkeley`)** | **`53.9`** | `45,297` *(h=84)* | — | `Academic R&D` | `426` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`CO`):** Unified 2026 Score: **`35.1%`** (Rank `#48`) · Workforce Skill Multiplier: **`47.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/co-colombia.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/co-colombia-swot.md)
+> **📊 National AI Readiness & SWOT Context (`CO` · `2026-12`):** Latest Score: **`27.3%`** (Rank `#46`) · Workforce Skill Multiplier: **`44.2%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/co-colombia.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/co-colombia-swot.html)
 
 **Ecosystem Overview:** Andean hub for Spanish conversational AI, fintech engineering (`Medellín` & `Bogotá`), `CONPES` public AI governance, `C4IR Colombia`, and `Uniandes` biomedical vision.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Colombia](https://img.shields.io/badge/Global_AI_Voices-Colombia_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Colombia.md)
 > ```
 > **Missing someone active in Colombia?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Colombia (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Colombia.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Colombia.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `CO` Builder & Research Footprint (`82` Featured Humans):** **`91,247`** peer-reviewed OpenAlex citations · **`11,932★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Colombia Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Colombia.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Freddy Vega (`Platzi` Co-Founder & CEO)** | **`67.3`** | — | `9,425★` *(5,239 foll.)* | `Startup / Industry` | `freddier/hyperblog (8,754★)` |
+| `#2` | **Oscar Barajas Tavares (`gndx` — Microsoft MVP)** | **`61.3`** | — | `738★` *(3,274 foll.)* | `Community & Media` | `gndx/gndx-challenges (229★)` |
+| `#3` | **Prof. Julián D. Arias-Londoño (`Universidad de Antioquia`)** | **`59.3`** | `3,213` *(h=28)* | `43★` *(80 foll.)* | `Academic R&D` | `jdariasl/ML_IntroductoryCourse (19★)` |
+| `#4` | **Prof. Henry Carrillo (`Pontificia Universidad Javeriana`)** | **`51.5`** | `6,648` *(h=18)* | `2★` *(4 foll.)* | `Academic R&D` | `hcarrillo/FaMUS (2★)` |
+| `#5` | **Prof. Ángel Alfonso Cruz Roa (`Universidad de los Llanos`)** | **`49.0`** | `3,700` *(h=16)* | `0★` *(4 foll.)* | `Academic R&D` | `73` peer-reviewed OpenAlex works |
+| `#6` | **Héctor Pulido (`Pequesoft`)** | **`48.1`** | — | `349★` *(424 foll.)* | `Startup / Industry` | `HectorPulido/Evolutionary-Neural-Networks-on-unity-for-bots (86★)` |
+| `#7` | **Gonzalo Peña-Castellanos (`goanpeca`)** | **`48.1`** | — | `7★` *(536 foll.)* | `Open-Source & Engineering` | `goanpeca/MeetingAlarm (2★)` |
+| `#8` | **Prof. Emmanuel Vázquez (`Universidad Autónoma de Bucaramanga`)** | **`47.5`** | `2,784` *(h=21)* | `1★` *(2 foll.)* | `Academic R&D` | `emvazquez/gpmp (1★)` |
+| `#9` | **Prof. Juan Rafael Orozco-Arroyave (`Universidad de Antioquia`)** | **`46.7`** | `6,904` *(h=43)* | — | `Academic R&D` | `274` peer-reviewed OpenAlex works |
+| `#10` | **Prof. Fabio Augusto González (`MindLab — Universidad Nacional de Colombia`)** | **`46.5`** | `20` *(h=3)* | `40★` *(107 foll.)* | `Academic R&D` | `fagonzalezo/qmc (14★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`FR`):** Unified 2026 Score: **`61.9%`** (Rank `#6`) · Workforce Skill Multiplier: **`75.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fr-france.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fr-france-swot.md)
+> **📊 National AI Readiness & SWOT Context (`FR` · `2026-12`):** Latest Score: **`58.9%`** (Rank `#7`) · Workforce Skill Multiplier: **`70.7%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fr-france.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fr-france-swot.html)
 
 **Ecosystem Overview:** Continental Europe's #1 open-weight model & math powerhouse (`Mistral AI`, `Kyutai`, `Hugging Face` roots, `Inria`, `AMI Labs`) backed by low-carbon nuclear `KAIROS`/`Jean Zay` supercomputing.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — France](https://img.shields.io/badge/Global_AI_Voices-France_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-France.md)
 > ```
 > **Missing someone active in France?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — France (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-France.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-France.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `FR` Builder & Research Footprint (`94` Featured Humans):** **`1,561,578`** peer-reviewed OpenAlex citations · **`945,279★`** authored GitHub repository stars · **`2,912`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — France Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-France.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Yann LeCun (`AMI Labs` / `NYU` / `Meta`)** | **`82.4`** | `377,392` *(h=162)* | — | `Academic R&D` | `524` peer-reviewed OpenAlex works · ✅ [P10: Vindicated](AI-Doomers-Hype-and-Predictions-Ledger.md) |
+| `#2` | **Gabriel Synnaeve (`Mistral AI` / `Inria`)** | **`80.4`** | `104,142` *(h=63)* | `2,057★` *(571 foll.)* | `Academic R&D` | `syhw/wer_are_we (1,861★)` |
+| `#3` | **François Chollet (`Keras` / `ARC Prize`)** | **`76.5`** | — | `36,352★` *(18,567 foll.)* | `Open-Source & Engineering` | `fchollet/deep-learning-with-python-notebooks (20,392★)` · ✅ [P09: Vindicated](AI-Doomers-Hype-and-Predictions-Ledger.md) |
+| `#4` | **Arthur Mensch (`Mistral AI`)** | **`75.8`** | `55,150` *(h=32)* | `281★` *(609 foll.)* | `Startup / Industry` | `arthurmensch/modl (140★)` |
+| `#5` | **Clémentine Fourrier, PhD (`Hugging Face`)** | **`71.9`** | — | `338,685★` *(0 foll.)* | `Open-Source & Engineering` | `huggingface/transformers (169,746★)` · HF `clefourrier/graphormer-base-pcqm4mv2` (`758` dl/30d) |
+| `#6` | **Francis Bach (`Inria` / `ENS`)** | **`71.3`** | `54,427` *(h=107)* | — | `Academic R&D` | `622` peer-reviewed OpenAlex works |
+| `#7` | **Amos Wenger (`fasterthanlime`)** | **`70.9`** | — | `1,995★` *(4,762 foll.)* | `Open-Source & Engineering` | `fasterthanlime/jsmad (755★)` |
+| `#8` | **Samuel Berthe (`samber`)** | **`70.0`** | — | `41,151★` *(2,410 foll.)* | `Community & Media` | `samber/lo (21,454★)` |
+| `#9` | **Luong Nguyen (`Agentic AI & Security`)** | **`69.0`** | — | `49,545★` *(1,189 foll.)* | `Open-Source & Engineering` | `luongnv89/claude-howto (47,988★)` |
+| `#10` | **Florian Rival (`GDevelop`)** | **`68.9`** | — | `30,175★` *(2,743 foll.)* | `Startup / Industry` | `4ian/GDevelop (29,922★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

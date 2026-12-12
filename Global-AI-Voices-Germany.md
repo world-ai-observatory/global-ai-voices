@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`DE`):** Unified 2026 Score: **`61.6%`** (Rank `#7`) · Workforce Skill Multiplier: **`80.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/de-germany.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/de-germany-swot.md)
+> **📊 National AI Readiness & SWOT Context (`DE` · `2026-12`):** Latest Score: **`61.6%`** (Rank `#4`) · Workforce Skill Multiplier: **`73.6%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/de-germany.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/de-germany-swot.html)
 
 **Ecosystem Overview:** Stronghold for open visual diffusion (`Black Forest Labs`), self-hosted workflow orchestration (`n8n`, `deepset`), tabular foundation models (`TabPFN`), neuro-symbolic & local-first architectures (`hessian.AI`, `YPipe`), medical segmentation (`nnU-Net`), and neuromorphic silicon (`SpiNNaker2`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Germany](https://img.shields.io/badge/Global_AI_Voices-Germany_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Germany.md)
 > ```
 > **Missing someone active in Germany?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Germany (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Germany.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Germany.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `DE` Builder & Research Footprint (`91` Featured Humans):** **`1,867,864`** peer-reviewed OpenAlex citations · **`192,374★`** authored GitHub repository stars · **`576`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Germany Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Germany.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Dr. Fabian Isensee (`DKFZ` / `Helmholtz Imaging` — `nnU-Net`)** | **`80.2`** | `46,368` *(h=53)* | `13,472★` *(760 foll.)* | `Academic R&D` | `FabianIsensee/BatchViewer (54★)` |
+| `#2` | **Prof. Dr. Björn Ommer (`LMU Munich` / `CompVis` / `MCML`)** | **`79.1`** | `53,016` *(h=51)* | `96,618★` *(0 foll.)* | `Academic R&D` | `CompVis/stable-diffusion (73,625★)` |
+| `#3` | **Andreas Blattmann (`Black Forest Labs` — Co-Founder)** | **`73.0`** | `60,205` *(h=16)* | `1★` *(265 foll.)* | `Startup / Industry` | `ablattmann/gan_stability-cvae (1★)` |
+| `#4` | **Ines Montani (`Explosion` — Co-Founder & `spaCy` Creator)** | **`67.1`** | — | `3,332★` *(4,082 foll.)* | `Startup / Industry` | `ines/termynal (1,805★)` |
+| `#5` | **Dr. Matthias Fey (`PyTorch Geometric` / `PyG` Creator)** | **`65.9`** | — | `4,418★` *(5,245 foll.)* | `Open-Source & Engineering` | `rusty1s/pytorch_scatter (1,749★)` |
+| `#6` | **Philipp Schmid (`philschmid.de` — Open-Source ML Engineer)** | **`65.2`** | — | `5,575★` *(4,238 foll.)* | `Community & Media` | `philschmid/deep-learning-pytorch-huggingface (1,396★)` |
+| `#7` | **Han Xiao (`Jina AI` Founder & VP of AI at `Elastic`)** | **`63.6`** | — | `1,754★` *(4,247 foll.)* | `Startup / Industry` | `hanxiao/claudecode-telegram (612★)` |
+| `#8` | **Dr. Larysa Visengeriyeva (`ml-ops.org`)** | **`63.0`** | — | `14,484★` *(1,026 foll.)* | `Community & Media` | `visenger/awesome-mlops (14,307★)` |
+| `#9` | **Prof. Dr. Bernhard Schölkopf (`Max Planck Institute for Intelligent Systems` & `ELLIS`)** | **`60.9`** | `211,213` *(h=177)* | — | `Academic R&D` | `1,611` peer-reviewed OpenAlex works |
+| `#10` | **Prof. Dr. Thomas Brox (`University of Freiburg` — Computer Vision Group)** | **`60.7`** | `215,386` *(h=104)* | — | `Academic R&D` | `375` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

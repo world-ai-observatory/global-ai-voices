@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`QA`):** Unified 2026 Score: **`46.4%`** (Rank `#30`) · Workforce Skill Multiplier: **`61.0%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/qa-qatar.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/qa-qatar-swot.md)
+> **📊 National AI Readiness & SWOT Context (`QA` · `2026-12`):** Latest Score: **`36.1%`** (Rank `#37`) · Workforce Skill Multiplier: **`50.0%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/qa-qatar.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/qa-qatar-swot.html)
 
 **Ecosystem Overview:** Home to the **`Qatar Computing Research Institute (QCRI)`** (`Fanar` Arabic sovereign AI), `HBKU`, `CMU-Qatar`, ultra-low-cost energy reserves, and `QIA` global deep-tech capital.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Qatar](https://img.shields.io/badge/Global_AI_Voices-Qatar_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Qatar.md)
 > ```
 > **Missing someone active in Qatar?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Qatar (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Qatar.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Qatar.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `QA` Builder & Research Footprint (`93` Featured Humans):** **`549,505`** peer-reviewed OpenAlex citations · **`1,314★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Qatar Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Qatar.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Ponnuthurai Nagaratnam Suganthan (`KINDI Center`, `Qatar University`)** | **`79.1`** | `78,852` *(h=123)* | `318★` *(842 foll.)* | `Academic R&D` | `P-N-Suganthan/CODES (134★)` |
+| `#2` | **Dr. Marc Owen Jones (`Northwestern University in Qatar` — AI Disinformation Forensics)** | **`68.3`** | `567` *(h=9)* | — | `Academic R&D` | `56` peer-reviewed OpenAlex works |
+| `#3` | **Dr. Andrew Heiss (`Georgetown University in Qatar` — Causal Inference & Bayesian Stats)** | **`67.8`** | `1,437` *(h=17)* | — | `Academic R&D` | `242` peer-reviewed OpenAlex works |
+| `#4` | **Dr. Mourad Ouzzani (`QCRI` Research Director — Data Integration & `Rayyan` AI)** | **`60.1`** | `39,603` *(h=44)* | `0★` *(6 foll.)* | `Startup / Industry` | `208` peer-reviewed OpenAlex works |
+| `#5` | **Dr. Michele Ceccarelli (`QCRI` Senior Scientist — Computational Oncology & Multi-Omics AI)** | **`59.4`** | `11,693` *(h=29)* | `54★` *(14 foll.)* | `Open-Source & Engineering` | `miccec/GBMstates (21★)` |
+| `#6` | **Prof. Mowafa Househ (`Hamad Bin Khalifa University` — Digital Health AI)** | **`56.5`** | `86,252` *(h=77)* | — | `Academic R&D` | `373` peer-reviewed OpenAlex works |
+| `#7` | **Dr. Sanjay Chawla (`QCRI` Chief Scientist & Data Analytics Lead)** | **`56.3`** | `12,777` *(h=48)* | `6★` *(5 foll.)* | `Startup / Industry` | `sanjay-chawla/ns3-lwa-dash-streaming (3★)` |
+| `#8` | **Prof. Junaid Qadir (`Qatar University` — Trustworthy & Human-Centered AI)** | **`54.7`** | `24,989` *(h=79)* | `0★` *(1 foll.)* | `Policy, Ethics & Philosophy` | `354` peer-reviewed OpenAlex works |
+| `#9` | **Dr. Ferda Ofli (`QCRI` Principal Scientist — Multimodal Vision & Crisis AI)** | **`54.7`** | `8,222` *(h=43)* | `0★` *(3 foll.)* | `Open-Source & Engineering` | `157` peer-reviewed OpenAlex works |
+| `#10` | **Prof. Bernard J. Jansen (`QCRI` Principal Scientist — Human-Centered AI)** | **`52.2`** | `28,672` *(h=79)* | — | `Academic R&D` | `584` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

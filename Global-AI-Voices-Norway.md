@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`NO`):** Unified 2026 Score: **`52.5%`** (Rank `#20`) · Workforce Skill Multiplier: **`81.8%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/no-norway.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/no-norway-swot.md)
+> **📊 National AI Readiness & SWOT Context (`NO` · `2026-12`):** Latest Score: **`46.1%`** (Rank `#21`) · Workforce Skill Multiplier: **`72.2%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/no-norway.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/no-norway-swot.html)
 
 **Ecosystem Overview:** Powered by `98%` renewable hydropower (`Narvik` gigawatt AI compute), `49.4%` citizen GenAI diffusion, `NORA.ai`, maritime/energy digital twins, and humanoid robotics (`1X Technologies`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Norway](https://img.shields.io/badge/Global_AI_Voices-Norway_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Norway.md)
 > ```
 > **Missing someone active in Norway?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Norway (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Norway.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Norway.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `NO` Builder & Research Footprint (`76` Featured Humans):** **`283,756`** peer-reviewed OpenAlex citations · **`30,964★`** authored GitHub repository stars · **`177`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Norway Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Norway.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Jon Gjengset (`Helsing AI` — Rust Systems Educator)** | **`73.1`** | — | `9,203★` *(14,106 foll.)* | `Community & Media` | `jonhoo/left-right (2,310★)` |
+| `#2` | **Prof. Geir Evensen (`NORCE Research` / `Bjerknes Centre`)** | **`67.9`** | `27,010` *(h=45)* | `113★` *(103 foll.)* | `Academic R&D` | `geirev/Data-Assimilation-Fundamentals (57★)` |
+| `#3` | **Prof. Filippo Maria Bianchi (`UiT` / `NORCE Research`)** | **`66.8`** | `5,793` *(h=33)* | `1,371★` *(252 foll.)* | `Academic R&D` | `FilippoMB/Time-series-classification-and-clustering-with-Reservoir-Computing (432★)` |
+| `#4` | **Prof. Michael Alexander Riegler (`SimulaMet` / `OsloMet`)** | **`66.4`** | `23,487` *(h=61)* | `115★` *(56 foll.)* | `Academic R&D` | `kelkalot/moltbook-observatory (56★)` |
+| `#5` | **Prof. Alexander Binder (`Oslo University Hospital`)** | **`63.4`** | `21,636` *(h=34)* | `30★` *(37 foll.)* | `Academic R&D` | `AlexBinder/LRP_Pytorch_Resnets_Densenet (27★)` |
+| `#6` | **Prof. Kostas Alexis (`NTNU` — Autonomous Robots Lab)** | **`63.4`** | `11,878` *(h=54)* | `5★` *(70 foll.)* | `Academic R&D` | `kostas-alexis/robust_mpc (5★)` |
+| `#7` | **Prof. Ole-Christoffer Granmo (`CAIR — University of Agder`)** | **`61.8`** | `5,463` *(h=36)* | `7★` *(111 foll.)* | `Academic R&D` | `olegranmo/Plug-and-Play-Collaboration-Between-Specialized-Tsetlin-Machines (4★)` |
+| `#8` | **Sven Nilsen (Founder of `Piston` & Creator of `Dyon`)** | **`59.5`** | — | `62★` *(332 foll.)* | `Startup / Industry` | `bvssvni/rust-idris-fs (22★)` |
+| `#9` | **Prof. Adil Rasheed (`NTNU` / `SINTEF`)** | **`58.4`** | `9,170` *(h=40)* | `2★` *(21 foll.)* | `Academic R&D` | `adil-rasheed/AgenticAIWorkshop (1★)` |
+| `#10` | **Prof. Sébastien Gros (`NTNU`)** | **`58.3`** | `6,915` *(h=44)* | `14★` *(21 foll.)* | `Academic R&D` | `sebchalmers/WTGen (4★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

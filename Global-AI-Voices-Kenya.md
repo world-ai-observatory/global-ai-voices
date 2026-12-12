@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`KE`):** Unified 2026 Score: **`34.0%`** (Rank `#50`) · Workforce Skill Multiplier: **`41.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ke-kenya.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ke-kenya-swot.md)
+> **📊 National AI Readiness & SWOT Context (`KE` · `2026-12`):** Latest Score: **`22.1%`** (Rank `#51`) · Workforce Skill Multiplier: **`31.8%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ke-kenya.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ke-kenya-swot.html)
 
 **Ecosystem Overview:** East Africa's `'Silicon Savannah'`, powered by **`90%+` renewable `Olkaria` geothermal electricity**, `M-Pesa` mobile rails, UN AI governance voice `Philip Thigo`, `Qhala`, `Jacaranda Health`, and `SunCulture`.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Kenya](https://img.shields.io/badge/Global_AI_Voices-Kenya_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Kenya.md)
 > ```
 > **Missing someone active in Kenya?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Kenya (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Kenya.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Kenya.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `KE` Builder & Research Footprint (`82` Featured Humans):** **`12,522`** peer-reviewed OpenAlex citations · **`3,650★`** authored GitHub repository stars · **`480`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Kenya Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Kenya.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Levy Omolo (`Nairobi Machine Learning & Full-Stack Tech Lead`)** | **`62.1`** | — | `114★` *(3,877 foll.)* | `Open-Source & Engineering` | `omololevy/omololevy (50★)` |
+| `#2` | **Maxwell Muthui Mwangi (`AI & Cybersecurity Full-Stack Engineer`)** | **`58.8`** | — | `44★` *(2,447 foll.)* | `Open-Source & Engineering` | `Maxwell-Muthui-Mwangi/Ballershopke-Python_Data-Science (21★)` |
+| `#3` | **James Mbitu (`Nairobi Open-Source & Machine Learning Developer`)** | **`55.1`** | — | `40★` *(1,439 foll.)* | `Open-Source & Engineering` | `mbitujames/portfolio (10★)` |
+| `#4` | **Harun Mbaabu (`Data Science East Africa` & `Lux Tech Academy`)** | **`53.4`** | — | `470★` *(982 foll.)* | `Startup / Industry` | `HarunMbaabu/Data-Science-For-EveryOne (170★)` |
+| `#5` | **Maina Wycliffe (`Garatropic` — AI Agents & TypeScript/JS Developer Tooling)** | **`51.8`** | — | `197★` *(281 foll.)* | `Startup / Industry` | `mainawycliffe/Responsive-Navbar-with-Angular-Material-and-Angular-Flex-Layout (51★)` |
+| `#6` | **Joe Njengah (`Nairobi Agentic Systems & LLM Evaluation Tooling Engineer`)** | **`50.8`** | — | `2,218★` *(231 foll.)* | `Open-Source & Engineering` | `Njengah/claude-code-cheat-sheet (2,003★)` |
+| `#7` | **Walter Onyango (`waltertaya` — Nairobi AI/ML & Backend Engineer)** | **`46.7`** | — | `5★` *(446 foll.)* | `Open-Source & Engineering` | `waltertaya/rag-research-assistant (2★)` |
+| `#8` | **Prof. Ciira wa Maina (`DSAIL — Dedan Kimathi University of Technology`)** | **`45.6`** | `611` *(h=14)* | `28★` *(0 foll.)* | `Academic R&D` | `DeKUT-DSAIL/dsa2021 (7★)` |
+| `#9` | **Dr. Lilian Wanzare (`Maseno University` — `KenCorpus` Principal Investigator)** | **`45.5`** | `533` *(h=11)* | `0★` *(7 foll.)* | `Academic R&D` | `38` peer-reviewed OpenAlex works |
+| `#10` | **Lewis Odero (`levos-snr` — Nairobi System Architecture & AI Builder)** | **`45.5`** | — | `17★` *(373 foll.)* | `Open-Source & Engineering` | `levos-snr/movie-app (5★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

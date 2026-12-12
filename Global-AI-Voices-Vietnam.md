@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`VN`):** Unified 2026 Score: **`40.0%`** (Rank `#41`) · Workforce Skill Multiplier: **`55.0%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/vn-vietnam.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/vn-vietnam-swot.md)
+> **📊 National AI Readiness & SWOT Context (`VN` · `2026-12`):** Latest Score: **`36.2%`** (Rank `#36`) · Workforce Skill Multiplier: **`50.9%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/vn-vietnam.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/vn-vietnam-swot.html)
 
 **Ecosystem Overview:** Elite International Math Olympiad (`IMO`) & STEM talent pipeline (`33.2y` median age), home to world-renowned Vietnamese ML founders/scientists (`Quoc V. Le`, `Hung Bui`, `Thang Luong`), `FPT AI Factory`, `VinAI`/`Qualcomm`, and `Viettel AI`.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Vietnam](https://img.shields.io/badge/Global_AI_Voices-Vietnam_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Vietnam.md)
 > ```
 > **Missing someone active in Vietnam?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Vietnam (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Vietnam.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Vietnam.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `VN` Builder & Research Footprint (`75` Featured Humans):** **`74,802`** peer-reviewed OpenAlex citations · **`126,235★`** authored GitHub repository stars · **`3,517,899`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Vietnam Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Vietnam.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Pham Nguyen Ngoc Bao (`pnnbao97` — `VieNeu-TTS` & Medical Speech NLP)** | **`77.9`** | — | `4,137★` *(273 foll.)* | `Open-Source & Engineering` | `pnnbao97/VieNeu-TTS (3,804★)` · HF `pnnbao-ump/VieNeu-TTS-v3-Turbo` (`2,851,467` dl/30d) |
+| `#2` | **Dr. Trieu H. Trinh (`AlphaGeometry` — Olympiad Neuro-Symbolic Deduction)** | **`71.8`** | — | `82,726★` *(1,380 foll.)* | `Open-Source & Engineering` | `thtrieu/darkflow (6,139★)` |
+| `#3` | **Binh Nguyen (`nguyenvulebinh` — Vietnamese Wav2Vec2 ASR & `EnviBERT`)** | **`65.2`** | — | `830★` *(278 foll.)* | `Open-Source & Engineering` | `nguyenvulebinh/android-firebase-chat (454★)` · HF `nguyenvulebinh/wav2vec2-base-vi-vlsp2020` (`172,853` dl/30d) |
+| `#4` | **Dr. Vu Huu Tiep (`tiepvupsu` — Author of `Machine Learning Cơ Bản`)** | **`62.0`** | — | `3,370★` *(2,752 foll.)* | `Community & Media` | `tiepvupsu/ebookMLCB (1,922★)` |
+| `#5` | **Quan Nguyen (`VILM` — `VinaLLaMA` Open-Weight Vietnamese LLMs)** | **`58.9`** | — | `2,117★` *(415 foll.)* | `Open-Source & Engineering` | `qnguyen3/chat-with-mlx (1,595★)` · HF `vilm/Quyen-SE-v0.1-GGUF` (`3,789` dl/30d) |
+| `#6` | **Ba Ngoc Nguyen (`Google Developer Expert` in ML & `ProtonX` / `VietAI Hanoi` Founder)** | **`58.1`** | — | `2,710★` *(1,381 foll.)* | `Startup / Industry` | `bangoc123/learn-machine-learning-in-two-months (2,142★)` |
+| `#7` | **Viet-Anh Nguyen (`vietanhdev` — Creator of `AnyLabeling` & Edge AI Lead)** | **`58.0`** | — | `5,378★` *(751 foll.)* | `Open-Source & Engineering` | `vietanhdev/anylabeling (3,541★)` |
+| `#8` | **Dr. Dat Quoc Nguyen (`PhoBERT`, `PhoWhisper` & `PhoGPT` Creator)** | **`56.6`** | — | `4,156★` *(677 foll.)* | `Open-Source & Engineering` | `datquocnguyen/LFTM (179★)` |
+| `#9` | **Nguyen Mau Dzung (`maudzung` — 3D LiDAR Vision & Autonomous Driving OSS)** | **`55.8`** | — | `3,929★` *(565 foll.)* | `Open-Source & Engineering` | `maudzung/Complex-YOLOv4-Pytorch (1,334★)` |
+| `#10` | **Vu Anh (`rain1024` — Creator of `Underthesea` Open-Source Vietnamese NLP)** | **`53.7`** | — | `3,076★` *(384 foll.)* | `Academic R&D` | `rain1024/slp2-pdf (456★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

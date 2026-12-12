@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`FI`):** Unified 2026 Score: **`56.1%`** (Rank `#16`) · Workforce Skill Multiplier: **`86.4%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fi-finland.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/fi-finland-swot.md)
+> **📊 National AI Readiness & SWOT Context (`FI` · `2026-12`):** Latest Score: **`51.8%`** (Rank `#14`) · Workforce Skill Multiplier: **`76.8%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fi-finland.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/fi-finland-swot.html)
 
 **Ecosystem Overview:** Home to hydro-cooled `CSC LUMI` EuroHPC, `#2` EU enterprise adoption (`37.8%`), `#4` global `HAIR` (`86.4%` — `Elements of AI`), `FCAI`, and open-weight multilingual ML.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Finland](https://img.shields.io/badge/Global_AI_Voices-Finland_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Finland.md)
 > ```
 > **Missing someone active in Finland?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Finland (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Finland.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Finland.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `FI` Builder & Research Footprint (`81` Featured Humans):** **`516,554`** peer-reviewed OpenAlex citations · **`117,288★`** authored GitHub repository stars · **`3,459,257`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Finland Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Finland.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Jörg Tiedemann (`University of Helsinki` — `Helsinki-NLP` & `OPUS-MT`)** | **`83.4`** | `12,102` *(h=52)* | `2,609★` *(0 foll.)* | `Academic R&D` | `Helsinki-NLP/Opus-MT (883★)` · HF `Helsinki-NLP/opus-mt-en-ru` (`3,438,396` dl/30d) |
+| `#2` | **Prof. Aki Vehtari (`Aalto University` — `Stan` & Bayesian Workflow)** | **`82.3`** | `52,730` *(h=66)* | `4,549★` *(1,064 foll.)* | `Academic R&D` | `avehtari/BDA_course_Aalto (2,295★)` |
+| `#3` | **Youssef Hosni (`Solita` & `Aalto University` — Founder of `To Data & Beyond`)** | **`66.5`** | — | `10,452★` *(4,093 foll.)* | `Academic R&D` | `youssefHosni/Data-Science-Interview-Questions-Answers (5,918★)` |
+| `#4` | **Prof. Luigi Acerbi (`University of Helsinki` & `FCAI` — Machine & Human Intelligence)** | **`65.5`** | `2,202` *(h=20)* | `248★` *(265 foll.)* | `Academic R&D` | `lacerbi/optimviz (159★)` |
+| `#5` | **Prof. Hannu Toivonen (`University of Helsinki` — Data Mining & Computational Creativity)** | **`64.5`** | `20,768` *(h=58)* | — | `Academic R&D` | `475` peer-reviewed OpenAlex works |
+| `#6` | **Prof. Filip Ginter (`University of Turku` — `TurkuNLP` & `ELLIS`)** | **`63.3`** | `11,600` *(h=42)* | `73★` *(63 foll.)* | `Academic R&D` | `fginter/w2v_demo (33★)` |
+| `#7` | **Prof. Antti Honkela (`University of Helsinki` & `FCAI` — Differential Privacy & Secure ML)** | **`62.6`** | `3,981` *(h=32)* | `1★` *(17 foll.)* | `Academic R&D` | `ahonkela/pol2rna (1★)` |
+| `#8` | **Prof. Indrė Žliobaitė (`University of Helsinki` — Concept Drift & Fair ML)** | **`61.0`** | `12,891` *(h=37)* | `28★` *(29 foll.)* | `Academic R&D` | `zliobaite/Scatt-analysis (11★)` |
+| `#9` | **Prof. Michael Cochez (`Åbo Akademi University` & `ELLIS Institute Finland`)** | **`60.8`** | `8,054` *(h=32)* | `20★` *(57 foll.)* | `Academic R&D` | `miselico/globalRDFEmbeddingsISWC (9★)` |
+| `#10` | **Prof. Jukka Corander (`University of Helsinki` & `FCAI` — Simulator-Based Inference)** | **`60.7`** | `27,270` *(h=73)* | `79★` *(0 foll.)* | `Academic R&D` | `c2-d2/pr_mort_official (36★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`TH`):** Unified 2026 Score: **`37.6%`** (Rank `#43`) · Workforce Skill Multiplier: **`48.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/th-thailand.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/th-thailand-swot.md)
+> **📊 National AI Readiness & SWOT Context (`TH` · `2026-12`):** Latest Score: **`31.7%`** (Rank `#40`) · Workforce Skill Multiplier: **`42.4%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/th-thailand.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/th-thailand-swot.html)
 
 **Ecosystem Overview:** #34 globally on Oxford Insights (`#2` in ASEAN after Singapore), `53.7%` NECTEC org AI uptake, anchored by **`SCB 10X` (`Typhoon` Thai LLMs)**, `VISTEC`, `NECTEC Lanta` HPC, `OpenThaiGPT`, and medical/banking AI.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Thailand](https://img.shields.io/badge/Global_AI_Voices-Thailand_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Thailand.md)
 > ```
 > **Missing someone active in Thailand?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Thailand (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Thailand.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Thailand.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `TH` Builder & Research Footprint (`70` Featured Humans):** **`65,958`** peer-reviewed OpenAlex citations · **`9,173★`** authored GitHub repository stars · **`400,928`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Thailand Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Thailand.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Assoc. Prof. Dr. Ekapol Chuangsuwanich (`Chulalongkorn AI Center` & `Gowajee` Chief AI Scientist)** | **`63.3`** | `2,055` *(h=25)* | `496★` *(359 foll.)* | `Academic R&D` | `ekapolc/nlp_course (128★)` |
+| `#2` | **Wannaphong Phatthiyaphaibun (`PyThaiNLP` Creator & `VISTEC` NLP Researcher)** | **`62.9`** | `1,661` *(h=8)* | `2,186★` *(400 foll.)* | `Academic R&D` | `wannaphong/ttsmms (236★)` · HF `pythainlp/thainer-corpus-v2-base-model` (`10,849` dl/30d) |
+| `#3` | **Phatrasek Jirabovonvisut (`SCB 10X` — `Typhoon` Core LLM Engineer)** | **`60.5`** | — | `85★` *(78 foll.)* | `Open-Source & Engineering` | `yoyoismee/Provably-Rare-Gem-Miner (33★)` · HF `typhoon-ai/typhoon-ocr1.5-2b` (`185,368` dl/30d) |
+| `#4` | **Kunat Pipatanakul (`SCB 10X` / `SCB DataX` — Principal Research Scientist of `Typhoon`)** | **`60.1`** | — | `57★` *(71 foll.)* | `Academic R&D` | `kunato/mt3-pytorch (43★)` · HF `typhoon-ai/typhoon-ocr1.5-2b` (`185,368` dl/30d) |
+| `#5` | **Prof. Dr. Poramate Manoonpong (`VISTEC` — Embodied Neural Control & Bio-Inspired Robotics)** | **`56.0`** | `4,388` *(h=35)* | `8★` *(18 foll.)* | `Academic R&D` | `pmanoonpong/gorobots_edu (6★)` |
+| `#6` | **Arm Patinyasakdikul (`narze` — `Manoonchai` ML-Optimized Thai Keyboard & Open-Source Builder)** | **`52.5`** | — | `537★` *(827 foll.)* | `Open-Source & Engineering` | `narze/dotfiles (177★)` |
+| `#7` | **Dr. Titipat Achakulvisut (`Mahidol University` — Biomedical NLP & Science-of-Science ML)** | **`52.3`** | — | `1,542★` *(515 foll.)* | `Academic R&D` | `titipata/pubmed_parser (739★)` |
+| `#8` | **Dr. Kobkrit Viriyayudhakorn (`iApp Technology`, `OpenThaiGPT` & `AIEAT`)** | **`47.5`** | — | `244★` *(0 foll.)* | `Startup / Industry` | `OpenThaiGPT/openthaigpt (122★)` · HF `openthaigpt/openthaigpt1.5-7b-instruct` (`19,343` dl/30d) |
+| `#9` | **Prof. Dr. Chotirat Ann Ratanamahatana (`Chulalongkorn University` — Time-Series Mining Pioneer)** | **`47.2`** | `10,053` *(h=32)* | — | `Academic R&D` | `92` peer-reviewed OpenAlex works |
+| `#10` | **Prof. Dr. Sujin Bureerat (`Khon Kaen University` — Evolutionary & Surrogate Optimization AI)** | **`47.1`** | `6,706` *(h=51)* | — | `Academic R&D` | `230` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

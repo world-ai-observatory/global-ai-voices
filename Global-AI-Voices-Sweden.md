@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`SE`):** Unified 2026 Score: **`56.0%`** (Rank `#17`) · Workforce Skill Multiplier: **`84.0%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/se-sweden.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/se-sweden-swot.md)
+> **📊 National AI Readiness & SWOT Context (`SE` · `2026-12`):** Latest Score: **`54.5%`** (Rank `#10`) · Workforce Skill Multiplier: **`77.8%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/se-sweden.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/se-sweden-swot.html)
 
 **Ecosystem Overview:** Powered by patient `Wallenberg WASP` foundation capital, low-cost hydro/nuclear power, `35.0%` enterprise AI adoption, and breakout AI product unicorns (`Lovable`, `Sana`, `Legora`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Sweden](https://img.shields.io/badge/Global_AI_Voices-Sweden_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Sweden.md)
 > ```
 > **Missing someone active in Sweden?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Sweden (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Sweden.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Sweden.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `SE` Builder & Research Footprint (`79` Featured Humans):** **`258,254`** peer-reviewed OpenAlex citations · **`223,927★`** authored GitHub repository stars · **`5,649`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Sweden Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Sweden.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Erik Linder-Norén (`ML-From-Scratch` & `PyTorch-GAN` Creator)** | **`74.6`** | — | `68,550★` *(6,023 foll.)* | `Community & Media` | `eriklindernoren/ML-From-Scratch (33,519★)` |
+| `#2` | **Emil Ernerfeldt (`Rerun.io` & Creator of `egui`)** | **`73.3`** | — | `37,155★` *(8,353 foll.)* | `Startup / Industry` | `emilk/egui (32,793★)` |
+| `#3` | **Anton Osika (`Lovable` — `gpt-engineer` & Full-Stack AI App Builder)** | **`72.1`** | — | `55,073★` *(3,379 foll.)* | `Startup / Industry` | `AntonOsika/gpt-engineer (54,918★)` |
+| `#4` | **Prof. Joakim Nivre (`Uppsala University` & `RISE` — `Universal Dependencies`)** | **`64.4`** | `23,049` *(h=70)* | `2★` *(43 foll.)* | `Academic R&D` | `jnivre/uu_nlp_course (2★)` |
+| `#5` | **Prof. Fahad Shahbaz Khan (`Linköping University` — Multimodal Computer Vision)** | **`56.4`** | `78,310` *(h=119)* | — | `Academic R&D` | `443` peer-reviewed OpenAlex works |
+| `#6` | **Daniel Nouri (`skorch` & `nolearn` Open-Source ML Creator)** | **`54.5`** | — | `1,717★` *(801 foll.)* | `Community & Media` | `dnouri/nolearn (950★)` |
+| `#7` | **Erik Bernhardsson (`Modal` & `Annoy` Vector Search)** | **`54.4`** | — | `54,584★` *(0 foll.)* | `Startup / Industry` | `spotify/luigi (18,807★)` |
+| `#8` | **Korey Stegared-Pace (`Microsoft` — `AI Agents for Beginners`)** | **`51.7`** | — | `11★` *(898 foll.)* | `Community & Media` | `koreyspace/IntegratingChatGPT (9★)` |
+| `#9` | **Prof. Danica Kragic (`KTH Royal Institute of Technology` — Robotics & Computer Vision)** | **`51.3`** | `22,894` *(h=73)* | — | `Academic R&D` | `614` peer-reviewed OpenAlex works |
+| `#10` | **Prof. Peter Gärdenfors (`Lund University` — `Conceptual Spaces`)** | **`50.2`** | `18,629` *(h=56)* | — | `Academic R&D` | `507` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

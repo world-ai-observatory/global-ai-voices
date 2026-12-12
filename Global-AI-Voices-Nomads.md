@@ -15,6 +15,30 @@
 
 ---
 
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Digital Nomads & Location-Independent AI Builders (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Nomads.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Nomads.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `NOMAD` Builder & Research Footprint (`99` Featured Humans):** **`0`** peer-reviewed OpenAlex citations · **`2,913,753★`** authored GitHub repository stars · **`1,516`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Digital Nomads & Location-Independent AI Builders Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Nomads.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Andrej Karpathy (`Eureka Labs` / `llm.c`)** | **`87.0`** | — | `325,616★` *(237,356 foll.)* | `Community & Media` | `karpathy/autoresearch (102,070★)` |
+| `#2` | **Sebastian Raschka, PhD (`Ahead of AI`)** | **`84.2`** | — | `159,129★` *(41,609 foll.)* | `Startup / Industry` | `rasbt/LLMs-from-scratch (109,863★)` |
+| `#3` | **Phil Wang (`@lucidrains`)** | **`83.9`** | — | `69,885★` *(61,848 foll.)* | `Open-Source & Engineering` | `lucidrains/vit-pytorch (25,597★)` |
+| `#4` | **Harrison Chase (`LangChain` & `LangGraph`)** | **`81.4`** | — | `285,731★` *(10,386 foll.)* | `Startup / Industry` | `hwchase17/langchain-hub (3,407★)` |
+| `#5` | **Teknium (`Nous Research`)** | **`80.7`** | — | `286,161★` *(7,482 foll.)* | `Startup / Industry` | `teknium1/GPTeacher (1,673★)` |
+| `#6` | **Simon Willison (`Datasette` & `llm`)** | **`80.6`** | — | `34,614★` *(18,305 foll.)* | `Community & Media` | `simonw/llm (13,000★)` |
+| `#7` | **comfyanonymous (`ComfyUI`)** | **`79.5`** | — | `181,430★` *(7,331 foll.)* | `Community & Media` | `comfyanonymous/ComfyUI_examples (4,739★)` |
+| `#8` | **Ashish Pratap Singh (`AlgoMaster.io`)** | **`79.1`** | — | `107,375★` *(14,499 foll.)* | `Startup / Industry` | `ashishps1/awesome-system-design-resources (43,890★)` |
+| `#9` | **Chip Huyen (`AI Engineering`)** | **`78.9`** | — | `53,767★` *(25,220 foll.)* | `Community & Media` | `chiphuyen/aie-book (18,615★)` |
+| `#10` | **Jeffrey Morgan (`Ollama`)** | **`77.9`** | — | `205,268★` *(2,911 foll.)* | `Startup / Industry` | `ollama/ollama (189,937★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
+
+---
+
 ## 🧭 AI Worldview & Stance Breakdown — Digital Nomads & Location-Independent AI Builders (`Doomers`, `Believers`, `Realists` & `Builders`)
 
 | AI Worldview / Stance Camp | Count | Featured Voices in This Camp |

@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`CA`):** Unified 2026 Score: **`61.0%`** (Rank `#8`) · Workforce Skill Multiplier: **`79.0%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ca-canada.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ca-canada-swot.md)
+> **📊 National AI Readiness & SWOT Context (`CA` · `2026-12`):** Latest Score: **`55.2%`** (Rank `#9`) · Workforce Skill Multiplier: **`71.2%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ca-canada.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ca-canada-swot.html)
 
 **Ecosystem Overview:** Birthplace of modern Deep Learning & Reinforcement Learning (`Hinton`, `Bengio`, `Sutton` — `Vector`, `Mila`, `Amii`), enterprise LLMs (`Cohere`), and RISC-V/AI silicon (`Tenstorrent`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Canada](https://img.shields.io/badge/Global_AI_Voices-Canada_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Canada.md)
 > ```
 > **Missing someone active in Canada?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Canada (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Canada.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Canada.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `CA` Builder & Research Footprint (`91` Featured Humans):** **`2,344,798`** peer-reviewed OpenAlex citations · **`83,076★`** authored GitHub repository stars · **`1,104`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Canada Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Canada.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Colin Raffel (`University of Toronto` / `Vector Institute`)** | **`82.1`** | `101,417` *(h=73)* | `1,917★` *(1,426 foll.)* | `Academic R&D` | `craffel/pretty-midi (1,060★)` |
+| `#2` | **Prof. Evan Shelhamer (`University of British Columbia` / `Vector Institute`)** | **`81.6`** | `85,589` *(h=31)* | `3,738★` *(1,377 foll.)* | `Academic R&D` | `shelhamer/fcn.berkeleyvision.org (3,351★)` |
+| `#3` | **Leland McInnes (`Tutte Institute for Mathematics and Computing` — `UMAP` Creator)** | **`80.4`** | `38,491` *(h=10)* | `9,800★` *(1,678 foll.)* | `Academic R&D` | `lmcinnes/umap (8,352★)` |
+| `#4` | **Prof. Jimmy Lin (`University of Waterloo` — `Anserini` & `Pyserini`)** | **`78.8`** | `43,599` *(h=102)* | `1,724★` *(1,371 foll.)* | `Academic R&D` | `lintool/MapReduceAlgorithms (628★)` |
+| `#5` | **Prof. Jimmy Ba (`University of Toronto`)** | **`76.0`** | `151,933` *(h=49)* | `2★` *(158 foll.)* | `Academic R&D` | `jimmylba/jimmylba.github.io (2★)` |
+| `#6` | **Prof. Marc G. Bellemare (`McGill University` / `Mila`)** | **`75.2`** | `63,375` *(h=45)* | `53★` *(429 foll.)* | `Academic R&D` | `mgbellemare/SkipCTS (53★)` |
+| `#7` | **Ross Wightman (`timm` Creator / `Hugging Face`)** | **`73.1`** | — | `4,407★` *(7,189 foll.)* | `Open-Source & Engineering` | `rwightman/efficientdet-pytorch (1,654★)` · HF `rwightman/naflexclap_mediumd_pf4_pt20_moderntextp.160m` (`1,104` dl/30d) |
+| `#8` | **Prof. Adriana Romero-Soriano (`McGill University` / `Mila` / `FAIR Montreal`)** | **`70.4`** | `42,904` *(h=36)* | `246★` *(104 foll.)* | `Academic R&D` | `adri-romsor/FitNets (209★)` |
+| `#9` | **Prof. Nicolas Papernot (`University of Toronto` / `Vector Institute` — `CleverHans Lab`)** | **`68.0`** | `51,013` *(h=66)* | — | `Academic R&D` | `195` peer-reviewed OpenAlex works |
+| `#10` | **Stas Bekman (`ML Engineering Open Book`)** | **`67.5`** | — | `22,041★` *(2,659 foll.)* | `Community & Media` | `stas00/ml-engineering (19,858★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

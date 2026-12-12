@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`NZ`):** Unified 2026 Score: **`45.4%`** (Rank `#32`) · Workforce Skill Multiplier: **`74.8%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/nz-new-zealand.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/nz-new-zealand-swot.md)
+> **📊 National AI Readiness & SWOT Context (`NZ` · `2026-12`):** Latest Score: **`38.0%`** (Rank `#32`) · Workforce Skill Multiplier: **`60.5%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/nz-new-zealand.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/nz-new-zealand-swot.html)
 
 **Ecosystem Overview:** Birthplace of **`WEKA` open-source Machine Learning** (`University of Waikato`), **`MOA` real-time stream mining**, `85%+` hydro/geothermal green power, indigenous *Māori* data sovereignty (`Te Hiku Media`), and ag/bio-tech edge AI.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — New Zealand](https://img.shields.io/badge/Global_AI_Voices-New_Zealand_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-New-Zealand.md)
 > ```
 > **Missing someone active in New Zealand?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — New Zealand (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-New-Zealand.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-New-Zealand.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `NZ` Builder & Research Footprint (`76` Featured Humans):** **`472,806`** peer-reviewed OpenAlex citations · **`86,050★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — New Zealand Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-New-Zealand.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Aurélien Géron (`Hands-On Machine Learning` — Global ML Author in Auckland)** | **`78.5`** | — | `74,668★` *(18,071 foll.)* | `Community & Media` | `ageron/handson-ml2 (29,946★)` |
+| `#2` | **Prof. Albert Bifet (`Waikato AI Institute` — `MOA` & `River` Stream ML)** | **`76.1`** | `26,890` *(h=61)* | `8,842★` *(280 foll.)* | `Academic R&D` | `abifet/adwin (44★)` |
+| `#3` | **Peter Reutemann (`University of Waikato` — `ADAMS` Workflow Engine & `waikato-datamining`)** | **`68.3`** | `22,515` *(h=10)* | `573★` *(123 foll.)* | `Academic R&D` | `fracpete/python-weka-wrapper3 (149★)` |
+| `#4` | **Dr. Jingfeng Zhang (`University of Auckland` — Adversarial ML Robustness & Safety)** | **`62.4`** | `8,332` *(h=26)* | `217★` *(57 foll.)* | `Academic R&D` | `zjfheart/Friendly-Adversarial-Training (125★)` |
+| `#5` | **Prof. Eibe Frank (`Waikato AI Institute` — `WEKA` & `TAIAO` Environmental AI)** | **`62.0`** | `65,233` *(h=68)* | `0★` *(5 foll.)* | `Academic R&D` | `212` peer-reviewed OpenAlex works |
+| `#6` | **Prof. Michael Witbrock (`Strong AI Lab — University of Auckland`)** | **`57.2`** | `5,038` *(h=34)* | `5★` *(27 foll.)* | `Academic R&D` | `witbrock/JacksonStream (5★)` |
+| `#7` | **Emeritus Prof. Ian H. Witten (`University of Waikato` — Co-Creator of `WEKA`)** | **`55.9`** | `75,099` *(h=76)* | — | `Academic R&D` | `535` peer-reviewed OpenAlex works |
+| `#8` | **Prof. Mark Billinghurst (`Empathic Computing Lab — University of Auckland`)** | **`53.6`** | `40,197` *(h=92)* | — | `Academic R&D` | `894` peer-reviewed OpenAlex works |
+| `#9` | **Prof. Geoffrey Holmes (`University of Waikato` — `WEKA`, `MOA` & Ag-Data ML)** | **`53.3`** | `42,941` *(h=56)* | — | `Academic R&D` | `206` peer-reviewed OpenAlex works |
+| `#10` | **Prof. Bernhard Pfahringer (`Waikato AI Institute` — Ensemble & Stream Learning)** | **`53.2`** | `41,205` *(h=60)* | — | `Academic R&D` | `376` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

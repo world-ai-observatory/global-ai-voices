@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`AE`):** Unified 2026 Score: **`59.3%`** (Rank `#12`) · Workforce Skill Multiplier: **`74.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ae-united-arab-emirates.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ae-united-arab-emirates-swot.md)
+> **📊 National AI Readiness & SWOT Context (`AE` · `2026-12`):** Latest Score: **`50.6%`** (Rank `#16`) · Workforce Skill Multiplier: **`60.4%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ae-united-arab-emirates.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ae-united-arab-emirates-swot.html)
 
 **Ecosystem Overview:** World #1 in working-age citizen GenAI adoption (`73.3%` Microsoft Q2 2026), home to the world's first AI Minister, `TII` (`Falcon` open models), `MBZUAI`, `G42`, and `$100B` `MGX`.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — United Arab Emirates (UAE)](https://img.shields.io/badge/Global_AI_Voices-United_Arab_Emirates_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-United-Arab-Emirates.md)
 > ```
 > **Missing someone active in United Arab Emirates (UAE)?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — United Arab Emirates (UAE) (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-United-Arab-Emirates.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-United-Arab-Emirates.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `AE` Builder & Research Footprint (`87` Featured Humans):** **`916,243`** peer-reviewed OpenAlex citations · **`11,058★`** authored GitHub repository stars · **`936,452`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — United Arab Emirates (UAE) Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-United-Arab-Emirates.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Prof. Nizar Habash (`NYU Abu Dhabi` — Director of `CAMeL Lab`)** | **`65.5`** | `18,234` *(h=68)* | `13★` *(77 foll.)* | `Academic R&D` | `nizarhabash1/catvar (11★)` |
+| `#2` | **Prof. Hisham Cholakkal (`MBZUAI` — Assistant Professor of Computer Vision)** | **`65.0`** | `8,594` *(h=40)* | `7,360★` *(0 foll.)* | `Academic R&D` | `mbzuai-oryx/Awesome-LLM-Post-training (2,597★)` |
+| `#3` | **Prof. Timothy Baldwin (`MBZUAI` — Provost & Professor of NLP)** | **`64.8`** | `30,960` *(h=83)* | `11★` *(29 foll.)* | `Academic R&D` | `eltimster/HAMSTER (6★)` |
+| `#4` | **Prof. Alham Fikri Aji (`MBZUAI` — Associate Professor of NLP & `AJI-Lab` Lead)** | **`64.7`** | `10,638` *(h=37)* | `26★` *(71 foll.)* | `Academic R&D` | `afaji/summerschool-KD-PEFT (9★)` · HF `afaji/fresh-2-layer-medmcqa20000-distill-of-fresh-2-layer-gpqa_EVAL_gpqa` (`2,564` dl/30d) |
+| `#5` | **Dr. Jingwei Zuo (`Technology Innovation Institute` — `Falcon` Foundational Models Team Lead)** | **`60.6`** | — | `55★` *(20 foll.)* | `Academic R&D` | `JingweiZuo/SMATE (20★)` · HF `tiiuae/falcon-7b` (`466,392` dl/30d) |
+| `#6` | **Zaid Alyafeai, PhD (`ArbML` Co-Founder — Open-Source Arabic NLP)** | **`58.5`** | — | `1,478★` *(642 foll.)* | `Startup / Industry` | `zaidalyafeai/ml-projects (662★)` · HF `arbml/Ashaar_model` (`1,104` dl/30d) |
+| `#7` | **Dr. Tuka Alhanai (`NYU Abu Dhabi` — Computer Engineering & UN Scientific Panel on AI)** | **`58.3`** | `1,698` *(h=20)* | `256★` *(73 foll.)* | `Policy, Ethics & Philosophy` | `talhanai/speech-nlp-datasets (133★)` |
+| `#8` | **Prof. Mérouane Debbah (`Khalifa University` `6G Center` & Founding `Falcon` AI Chief)** | **`57.4`** | `97,502` *(h=136)* | — | `Academic R&D` | `1,588` peer-reviewed OpenAlex works |
+| `#9` | **Prof. Ling Shao (Founding CEO & Chief Scientist, `Inception Institute of AI` Abu Dhabi)** | **`57.2`** | `91,629` *(h=140)* | — | `Academic R&D` | `839` peer-reviewed OpenAlex works |
+| `#10` | **Prof. Fahad Shahbaz Khan (`MBZUAI` — Deputy Chair of Computer Vision & `Oryx` Co-Lead)** | **`56.4`** | `78,310` *(h=119)* | — | `Academic R&D` | `443` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

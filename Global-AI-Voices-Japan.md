@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`JP`):** Unified 2026 Score: **`60.2%`** (Rank `#10`) · Workforce Skill Multiplier: **`81.0%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/jp-japan.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/jp-japan-swot.md)
+> **📊 National AI Readiness & SWOT Context (`JP` · `2026-12`):** Latest Score: **`52.6%`** (Rank `#13`) · Workforce Skill Multiplier: **`61.3%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/jp-japan.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/jp-japan-swot.html)
 
 **Ecosystem Overview:** World #2 precision robotics & actuator superpower (`Fanuc`, `Yaskawa`, `Harmonic Drive`), `81.0%` `HAIR` (*Monozukuri* mastery), `Sakana AI`, `Preferred Networks`, `Fugaku`, and permissive `Art. 30-4` AI training law.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Japan](https://img.shields.io/badge/Global_AI_Voices-Japan_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Japan.md)
 > ```
 > **Missing someone active in Japan?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Japan (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Japan.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Japan.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `JP` Builder & Research Footprint (`88` Featured Humans):** **`367,482`** peer-reviewed OpenAlex citations · **`401,608★`** authored GitHub repository stars · **`1,856,090`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Japan Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Japan.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Dr. Taku Kudo (`Google Tokyo` — Creator of `SentencePiece` & `MeCab`)** | **`74.7`** | — | `273,624★` *(425 foll.)* | `Open-Source & Engineering` | `taku910/mecab (1,117★)` |
+| `#2` | **Toru Nishikawa (`Preferred Networks` Co-Founder & Chairman — `MN-Core` & `PLaMo`)** | **`68.6`** | — | `6,320★` *(0 foll.)* | `Startup / Industry` | `pfnet/PaintsChainer (3,755★)` · HF `pfnet/plamo-embedding-1b` (`999,882` dl/30d) |
+| `#3` | **Prof. Sadao Kurohashi (`NII` — Director-General & `LLM-jp` Open Sovereign LLM Lead)** | **`65.0`** | — | `1,860★` *(0 foll.)* | `Academic R&D` | `llm-jp/awesome-japanese-llm (1,451★)` · HF `llm-jp/llm-jp-4-33b-thinking-gguf` (`751,067` dl/30d) |
+| `#4` | **Daisuke Majima (`john-rocky` / `MLBoy` — 400+ On-Device `LiteRT` & `ExecuTorch` Models)** | **`63.2`** | — | `3,057★` *(535 foll.)* | `Open-Source & Engineering` | `john-rocky/CoreML-Models (1,904★)` · HF `mlboydaisuke/LaMa-CoreML` (`21,449` dl/30d) |
+| `#5` | **Dr. Ryuichi Yamamoto (`r9y9` — `ParallelWaveGAN`, `nnmnkwii` & Neural Singing Synthesis)** | **`61.3`** | — | `6,018★` *(1,742 foll.)* | `Community & Media` | `r9y9/wavenet_vocoder (2,371★)` |
+| `#6` | **Masashi Shibata (`c-bata` — `Optuna` Core Committer & `Optuna Dashboard` Creator)** | **`59.5`** | — | `7,904★` *(749 foll.)* | `Open-Source & Engineering` | `c-bata/go-prompt (5,498★)` |
+| `#7` | **Koki Saitoh (`koki0702` — Author of *Deep Learning from Scratch* & `DeZero`)** | **`58.4`** | — | `8,602★` *(430 foll.)* | `Community & Media` | `koki0702/dezero-book (18★)` |
+| `#8` | **Naoki Orii (`nyanp` — Creator of `tiny-dnn` & Kaggle Competitions Grandmaster)** | **`56.3`** | — | `6,743★` *(296 foll.)* | `Community & Media` | `nyanp/nyaggle (292★)` |
+| `#9` | **Prof. Shun-ichi Amari (`RIKEN Center for Brain Science` — Information Geometry & SGD)** | **`53.9`** | `44,240` *(h=90)* | — | `Academic R&D` | `495` peer-reviewed OpenAlex works |
+| `#10` | **Prof. Rio Yokota (`Institute of Science Tokyo` — `tokyotech-llm` & Distributed LLM Training)** | **`53.9`** | — | `11★` *(49 foll.)* | `Academic R&D` | `rioyokota/sandbox (1★)` · HF `tokyotech-llm/Llama-3-Swallow-8B-Instruct-v0.1` (`53,387` dl/30d) |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

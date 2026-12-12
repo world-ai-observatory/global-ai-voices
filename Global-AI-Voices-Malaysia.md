@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`MY`):** Unified 2026 Score: **`43.8%`** (Rank `#35`) · Workforce Skill Multiplier: **`59.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/my-malaysia.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/my-malaysia-swot.md)
+> **📊 National AI Readiness & SWOT Context (`MY` · `2026-12`):** Latest Score: **`37.3%`** (Rank `#34`) · Workforce Skill Multiplier: **`58.4%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/my-malaysia.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/my-malaysia-swot.html)
 
 **Ecosystem Overview:** ASEAN's fastest-growing sovereign compute (`Johor >1.5 GW`) and semiconductor IC-design & optical-inspection powerhouse (`Penang` & `Selangor` — `SkyeChip`, `MaiStorage / aiDAPTIV+`, `ViTrox`, `Pentamaster`), anchored by open-weight **`Mesolitica` (`MaLLaM` & `Malaya`)**, **`YTL AI Labs` (`ILMU` & `MalayMMLU`)**, **`NAIO` / `MIMOS`**, rule-grounded fintech (`JurisTech`), `#1` global drone-inspection AI (`Aerodyne`), `Universiti Malaya` / `Monash Malaysia` labs, and `80,000+`-strong developer communities (`Developer Kaki`, `TF/DL Malaysia`, `LEAD`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Malaysia](https://img.shields.io/badge/Global_AI_Voices-Malaysia_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Malaysia.md)
 > ```
 > **Missing someone active in Malaysia?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Malaysia (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Malaysia.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Malaysia.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `MY` Builder & Research Footprint (`97` Featured Humans):** **`158,062`** peer-reviewed OpenAlex citations · **`17,619★`** authored GitHub repository stars · **`545,996`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Malaysia Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Malaysia.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Husein Zolkepli (`Mesolitica` Co-Founder & CTO — `Malaya`, `Malaya-Speech` & `MaLLaM`)** | **`76.3`** | — | `11,420★` *(1,905 foll.)* | `Startup / Industry` | `huseinzol05/Stock-Prediction-Models (9,526★)` · HF `mesolitica/llama2-embedding-1b-8k` (`539,462` dl/30d) |
+| `#2` | **Prof. Graham Kendall (`MILA University` — Constraint Satisfaction, Hyper-Heuristics & Scheduling)** | **`50.6`** | `18,709` *(h=73)* | — | `Academic R&D` | `401` peer-reviewed OpenAlex works |
+| `#3` | **Prof. Ir. Dr. Chan Chee Seng (`Universiti Malaya — CISIP`, `DeepIPR` & `ExDark`)** | **`50.3`** | — | `1,978★` *(232 foll.)* | `Academic R&D` | `cs-chan/Total-Text-Dataset (768★)` |
+| `#4` | **Prof. Dr. Nor Ashidi Mat Isa (`Universiti Sains Malaysia` — Medical Image Segmentation & Neural Vision)** | **`48.1`** | `9,932` *(h=51)* | — | `Academic R&D` | `293` peer-reviewed OpenAlex works |
+| `#5` | **Johnson Lai (`superoo7` — Head of Data & AI at `Chromia` & `evalengine` Verifiable AI Builder)** | **`48.0`** | — | `252★` *(109 foll.)* | `Open-Source & Engineering` | `superoo7/go-gecko (129★)` · HF `evalengine/decision-4b-gguf` (`3,558` dl/30d) |
+| `#6` | **Prof. Dr. Salama A. Mostafa (`Universiti Tun Hussein Onn Malaysia` — Adjustable-Autonomy Multi-Agent AI)** | **`47.8`** | `9,127` *(h=51)* | — | `Academic R&D` | `264` peer-reviewed OpenAlex works |
+| `#7` | **Alex Tan Hong Pin (`alextanhongpin` — Distributed Systems Architecture & GenAI Patterns)** | **`47.8`** | — | `1,033★` *(224 foll.)* | `Open-Source & Engineering` | `alextanhongpin/database-design (504★)` |
+| `#8` | **Prof. Dr. M. Azlan Hussain (`Universiti Malaya` — Neural Process Control & Industrial AI)** | **`47.7`** | `9,811` *(h=44)* | — | `Academic R&D` | `299` peer-reviewed OpenAlex works |
+| `#9` | **Prof. Tutut Herawan (`Universiti Malaya` — Rough Set Theory, Soft Sets & Symbolic Data Mining)** | **`47.3`** | `8,766` *(h=43)* | — | `Academic R&D` | `430` peer-reviewed OpenAlex works |
+| `#10` | **Assoc. Prof. Dr. Liyana Mohd Shuib (`Universiti Malaya` — Adaptive Educational AI & Recommender Systems)** | **`47.3`** | `8,201` *(h=46)* | — | `Academic R&D` | `151` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`DK`):** Unified 2026 Score: **`55.6%`** (Rank `#18`) · Workforce Skill Multiplier: **`86.0%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/dk-denmark.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/dk-denmark-swot.md)
+> **📊 National AI Readiness & SWOT Context (`DK` · `2026-12`):** Latest Score: **`49.9%`** (Rank `#17`) · Workforce Skill Multiplier: **`77.6%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/dk-denmark.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/dk-denmark-swot.html)
 
 **Ecosystem Overview:** #1 in the EU for enterprise AI adoption (`42.0%` Eurostat), `86.0%` `HAIR` workforce skill, and home to the sovereign `Gefion` AI supercomputer (`DCAI`) and `Pioneer Centre for AI`.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Denmark](https://img.shields.io/badge/Global_AI_Voices-Denmark_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Denmark.md)
 > ```
 > **Missing someone active in Denmark?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Denmark (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Denmark.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Denmark.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `DK` Builder & Research Footprint (`94` Featured Humans):** **`604,611`** peer-reviewed OpenAlex citations · **`153,343★`** authored GitHub repository stars · **`0`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Denmark Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Denmark.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Leon Derczynski, PhD (`ITU Copenhagen` / `garak`)** | **`85.1`** | `9,942` *(h=39)* | `126,756★` *(0 foll.)* | `Open-Source & Engineering` | `NVIDIA/SkillSpector (29,519★)` |
+| `#2` | **Prof. Serge Belongie (`Pioneer Centre for AI` — `UCPH`)** | **`77.6`** | `201,789` *(h=112)* | — | `Academic R&D` | `362` peer-reviewed OpenAlex works |
+| `#3` | **Prof. Sebastian Risi (`ITU Copenhagen`)** | **`68.9`** | `6,982` *(h=42)* | `23★` *(27 foll.)* | `Academic R&D` | `sebastianrisi/ga-world-models (20★)` |
+| `#4` | **Prof. Isabelle Augenstein (`UCPH` — `CopeNLU`)** | **`65.9`** | `12,076` *(h=55)* | `0★` *(158 foll.)* | `Academic R&D` | `305` peer-reviewed OpenAlex works |
+| `#5` | **Prof. Zheng-Hua Tan (`Aalborg University`)** | **`64.5`** | `8,181` *(h=41)* | `342★` *(87 foll.)* | `Academic R&D` | `zhenghuatan/rVADfast (155★)` |
+| `#6` | **Nicolai Høirup Nielsen (`niconielsen32` — CV & Robotics Educator)** | **`63.6`** | — | `2,474★` *(4,002 foll.)* | `Community & Media` | `niconielsen32/ComputerVision (1,153★)` |
+| `#7` | **Tony Beltramelli (`Uizard` / `Miro AI`)** | **`62.0`** | — | `12,448★` *(891 foll.)* | `Startup / Industry` | `tonybeltramelli/pix2code (12,004★)` |
+| `#8` | **Prof. Anders Søgaard (`UCPH` — `CoAStaL` NLP)** | **`61.5`** | `13,828` *(h=53)* | `477★` *(0 foll.)* | `Academic R&D` | `coastalcph/lex-glue (275★)` |
+| `#9` | **Thomas Vitale (`CNCF Ambassador` & Author)** | **`60.0`** | — | `2,999★` *(1,311 foll.)* | `Community & Media` | `ThomasVitale/awesome-spring (1,309★)` |
+| `#10` | **Prof. Desmond Elliott (`UCPH`)** | **`59.8`** | `6,810` *(h=37)* | `68★` *(29 foll.)* | `Academic R&D` | `elliottd/GroundedTranslation (45★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

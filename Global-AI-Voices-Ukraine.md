@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`UA`):** Unified 2026 Score: **`41.8%`** (Rank `#36`) · Workforce Skill Multiplier: **`67.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ua-ukraine.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/ua-ukraine-swot.md)
+> **📊 National AI Readiness & SWOT Context (`UA` · `2026-12`):** Latest Score: **`33.1%`** (Rank `#38`) · Workforce Skill Multiplier: **`54.2%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ua-ukraine.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/ua-ukraine-swot.html)
 
 **Ecosystem Overview:** World's #1 live proving ground for **ultra-low-wattage, GPS-denied, jammed-environment Edge `AI 4.0` (`Brave1`)**, `Diia` digital state AI, and battle-hardened NLP/audio/vision engineering (`Grammarly`, `Respeecher`, `MacPaw`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Ukraine](https://img.shields.io/badge/Global_AI_Voices-Ukraine_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Ukraine.md)
 > ```
 > **Missing someone active in Ukraine?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Ukraine (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Ukraine.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Ukraine.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `UA` Builder & Research Footprint (`75` Featured Humans):** **`39,373`** peer-reviewed OpenAlex citations · **`29,149★`** authored GitHub repository stars · **`7,756`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Ukraine Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Ukraine.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Dmytro Mishkin, PhD (`Kornia` Differentiable Computer Vision)** | **`62.9`** | — | `15,352★` *(903 foll.)* | `Open-Source & Engineering` | `ducha-aiki/caffenet-benchmark (743★)` |
+| `#2` | **Yehor Smoliakov (`egorsmkv` — Ukrainian ASR & TTS Open-Source Builder)** | **`58.5`** | — | `1,518★` *(497 foll.)* | `Open-Source & Engineering` | `egorsmkv/simple-django-login-and-register (888★)` · HF `lang-uk/ukr-paraphrase-multilingual-mpnet-base` (`3,976` dl/30d) |
+| `#3` | **Evgeni Chasnovski (`echasnovski` — Open-Source Data Science & Developer Tooling)** | **`55.9`** | — | `312★` *(1,283 foll.)* | `Community & Media` | `echasnovski/nvim (206★)` |
+| `#4` | **Alexander Myasoedov (`msoedov` — LLM Agent Harness Engineer)** | **`55.4`** | — | `4,522★` *(400 foll.)* | `Open-Source & Engineering` | `msoedov/agentic_security (2,070★)` |
+| `#5` | **Volodymyr Kyrylov (`proger` — Systems & Speech/NLP ML Hacker)** | **`51.2`** | — | `912★` *(547 foll.)* | `Open-Source & Engineering` | `proger/eflame (428★)` |
+| `#6` | **Andrey Nikishaev (`creotiv` — Computer Vision & ML Architect)** | **`51.0`** | — | `1,451★` *(389 foll.)* | `Community & Media` | `creotiv/MiBand2 (549★)` |
+| `#7` | **Prof. Victoria Vysotska (`Lviv Polytechnic National University`)** | **`50.3`** | `46` *(h=3)* | — | `Academic R&D` | `50` peer-reviewed OpenAlex works |
+| `#8` | **Yelyzaveta Losieva (`ElizaLo` — Deep Learning & NLP Engineer)** | **`48.7`** | — | `1,238★` *(241 foll.)* | `Open-Source & Engineering` | `ElizaLo/NLP-Natural-Language-Processing (435★)` |
+| `#9` | **Yakiv Kramarenko (`yashaka` — `Synoetic` Multi-Agent Worlds & `Selene`)** | **`48.6`** | — | `925★` *(304 foll.)* | `Community & Media` | `yashaka/selene (734★)` |
+| `#10` | **Yuriy Guts (`YuriyGuts` — Applied ML & Kaggle Competitions Expert)** | **`48.2`** | — | `507★` *(386 foll.)* | `Community & Media` | `YuriyGuts/snake-ai-reinforcement (174★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

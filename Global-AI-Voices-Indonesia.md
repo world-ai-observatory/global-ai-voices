@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`ID`):** Unified 2026 Score: **`37.0%`** (Rank `#45`) · Workforce Skill Multiplier: **`43.0%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/id-indonesia.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/id-indonesia-swot.md)
+> **📊 National AI Readiness & SWOT Context (`ID` · `2026-12`):** Latest Score: **`31.1%`** (Rank `#41`) · Workforce Skill Multiplier: **`40.1%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/id-indonesia.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/id-indonesia-swot.html)
 
 **Ecosystem Overview:** Southeast Asia's largest digital nation (`280M` people, `30.4y` median age, `700+` living languages), anchored by sovereign open-weight **`Sahabat-AI`** (`Indosat` + `GoTo`), the world-renowned **`IndoNLP` / `SEACrowd`** open-science NLP collective, **`KORIKA`**'s `Stranas KA 2045` national strategy, `ITB Bandung` / `UI` / `Monash Indonesia` research labs, civic graph analytics (`Drone Emprit`, `KawalPemilu`), `Batam`/`Jakarta` compute hubs, and `900k+`-developer grassroots academies (`Dicoding`, `Web Programming UNPAS`, `Data Science Indonesia`).
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — Indonesia](https://img.shields.io/badge/Global_AI_Voices-Indonesia_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-Indonesia.md)
 > ```
 > **Missing someone active in Indonesia?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — Indonesia (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Indonesia.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Indonesia.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `ID` Builder & Research Footprint (`90` Featured Humans):** **`101,269`** peer-reviewed OpenAlex citations · **`12,692★`** authored GitHub repository stars · **`834,098`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — Indonesia Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Indonesia.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Sandhika Galih (`Web Programming UNPAS` — Google Developer Expert & `900k+` YouTube Educator)** | **`73.5`** | — | `2,741★` *(18,735 foll.)* | `Community & Media` | `sandhikagalih/project-kalian (1,121★)` |
+| `#2` | **Cahya Wirawan (`cahya` — Open-Weight Indonesian BERT, RoBERTa, GPT-2 & Whisper Pioneer)** | **`67.0`** | — | `304★` *(353 foll.)* | `Open-Source & Engineering` | `cahya-wirawan/indonesian-language-models (165★)` · HF `cahya/wav2vec2-large-xlsr-indonesian` (`311,210` dl/30d) |
+| `#3` | **Dea Afrizal (`@deaafrizal` — Grassroots Bahasa Indonesia AI-Coding & Web Educator)** | **`64.1`** | — | `595★` *(5,004 foll.)* | `Community & Media` | `deaafrizal/cuyuniverse-forum (212★)` |
+| `#4` | **Eko Kurniawan Khannedy (`Programmer Zaman Now` — Enterprise Backend & Applied AI Educator)** | **`63.5`** | — | `1,536★` *(4,253 foll.)* | `Startup / Industry` | `khannedy/golang-clean-architecture (1,106★)` |
+| `#5` | **Alham Fikri Aji, PhD (`MBZUAI` / `Monash University Indonesia` — `IndoNLP` & `SEACrowd` Co-Founder)** | **`62.6`** | `10,638` *(h=37)* | `26★` *(71 foll.)* | `Academic R&D` | `afaji/summerschool-KD-PEFT (9★)` · HF `SEACrowd/mdeberta-v3_sea_translationese` (`85` dl/30d) |
+| `#6` | **Eko Hari Rachmawanto (`Universitas Dian Nuswantoro` — Neural Multimedia Security & Medical Vision)** | **`60.0`** | `3,904` *(h=33)* | — | `Academic R&D` | `295` peer-reviewed OpenAlex works |
+| `#7` | **Fajri Koto, PhD (`MBZUAI` — `IndoLEM`, `IndoBERTweet` & `IndoMMLU` Creator)** | **`59.9`** | `5,890` *(h=32)* | `1,206★` *(0 foll.)* | `Academic R&D` | `IndoNLP/indonlu (659★)` |
+| `#8` | **Holy Lovenia (`SEACrowd`, `NusaCrowd` & `NusaWrites` Lead Researcher)** | **`59.0`** | `3,978` *(h=19)* | `89★` *(70 foll.)* | `Open-Source & Engineering` | `holylovenia/question-answer-generation (70★)` |
+| `#9` | **Bryan Wilie (`IndoBenchmark` — `IndoNLU` & `IndoBERT` First Author)** | **`58.5`** | — | `29★` *(39 foll.)* | `Community & Media` | `bryanwilie/pick (2★)` · HF `indobenchmark/indobert-base-p1` (`204,296` dl/30d) |
+| `#10` | **Dr. Bagus Tris Atmaja (`BRIN` / `ITS Surabaya` — Speech Emotion & Affective Computing Scientist)** | **`57.5`** | `1,110` *(h=17)* | `140★` *(121 foll.)* | `Open-Source & Engineering` | `bagustris/VBL-VA001 (31★)` |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 

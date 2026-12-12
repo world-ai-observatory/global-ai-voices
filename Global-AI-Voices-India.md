@@ -2,7 +2,7 @@
 
 [← `Global AI Voices` Master Directory](README.md) · [🧭 Doomers vs. Believers Stance Atlas](Global-AI-Voices-Stances-Doomers-Believers-Realists.md) · [⚠️ Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [🌐 Nomads List](Global-AI-Voices-Nomads.md) · [📝 Suggest a Voice / Fix (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) · [➕ Open a PR](CONTRIBUTING.md)
 
-> **📊 National AI Readiness & SWOT Context (`IN`):** Unified 2026 Score: **`56.6%`** (Rank `#15`) · Workforce Skill Multiplier: **`49.5%`** · [9-Axis Country Scorecard](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/in-india.md) · [Strategic AI SWOT & Red Lines](https://github.com/world-ai-observatory/global-ai-nations-scorecard/blob/main/countries/in-india-swot.md)
+> **📊 National AI Readiness & SWOT Context (`IN` · `2026-12`):** Latest Score: **`45.5%`** (Rank `#22`) · Workforce Skill Multiplier: **`47.1%`** · [9-Axis Country Scorecard](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/in-india.html) · [Strategic AI SWOT & Red Lines](https://world-ai-observatory.github.io/global-ai-nations-scorecard/countries/in-india-swot.html)
 
 **Ecosystem Overview:** World #2 developer nation (`32.0M` GitHub devs, on pace to pass US `#1` before 2030), `28.8y` median age, anchored by `IIT Madras AI4Bharat`, `Sarvam AI`, `IndiaAI Mission`, and massive open-source practitioners.
 
@@ -12,6 +12,30 @@
 > [![Featured in Global AI Voices — India](https://img.shields.io/badge/Global_AI_Voices-India_2027-10B981?style=flat-square&logo=github)](https://github.com/world-ai-observatory/global-ai-voices/blob/main/Global-AI-Voices-India.md)
 > ```
 > **Missing someone active in India?** [Submit a 1-Click Issue (No Git Needed)](https://github.com/world-ai-observatory/global-ai-voices/issues/new?template=suggest-voice-or-correction.yml) or [Open a Pull Request](CONTRIBUTING.md) — every verified builder, researcher, LinkedIn Top Voice, and AI startup is welcome!
+
+---
+
+<!-- LIVE-VOICE-TELEMETRY:START -->
+## 🔬 Live Builder & Research Substance Leaderboard — India (`Edition 2026-12`)
+
+> **📰 Journalist & University Press Quick-Cite (`CC BY 4.0` · Zero Opinion Polls):**
+> - **Interactive Web Edition (`dofollow`):** **[https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-India.html](https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-India.html)** · **Raw Telemetry CSV:** [`data/voice-telemetry-latest.csv`](data/voice-telemetry-latest.csv)
+> - **Aggregate `IN` Builder & Research Footprint (`98` Featured Humans):** **`76,227`** peer-reviewed OpenAlex citations · **`287,960★`** authored GitHub repository stars · **`127,800`** 30-day Hugging Face open-weight downloads.
+> - **Press Citation:** *"World AI Observatory (2026-12): Global AI Voices — India Substance & Builder Leaderboard. Open Dataset: https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-India.html"*
+
+| Substance Rank | Verified Researcher / Builder | Substance (`0–100`) | OpenAlex Citations *(h-Index)* | Authored GitHub Stars *(Followers)* | Track | Flagship Shipped Code, Models & Forecast Record |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| `#1` | **Krish Naik (`KrishAI Technologies` — Practical ML, MLOps & Agentic RAG Educator)** | **`80.5`** | — | `26,621★` *(43,523 foll.)* | `Community & Media` | `krishnaik06/The-Grand-Complete-Data-Science-Materials (9,233★)` |
+| `#2` | **Abhishek Thakur (`Hugging Face` — World's First `4x Kaggle Grandmaster`)** | **`71.3`** | — | `13,483★` *(10,074 foll.)* | `Community & Media` | `abhishekkrthakur/approachingalmost (8,409★)` |
+| `#3` | **Soham Ganatra (`Composio` — Deterministic Agent Tooling & Auth Infrastructure)** | **`58.1`** | — | `114,052★` *(0 foll.)* | `Startup / Industry` | `ComposioHQ/awesome-claude-skills (81,506★)` |
+| `#4` | **Karan Vaidya (`Composio` — Agentic Function-Calling & Runtime Architecture)** | **`58.1`** | — | `114,052★` *(0 foll.)* | `Startup / Industry` | `ComposioHQ/awesome-claude-skills (81,506★)` |
+| `#5` | **Dr. Pratyush Kumar (`Sarvam AI` & `AI4Bharat` — Compact Indic Foundation Models)** | **`53.0`** | — | `437★` *(0 foll.)* | `Open-Source & Engineering` | `sarvamai/sarvam-ai-cookbook (200★)` · HF `sarvamai/sarvam-translate` (`63,900` dl/30d) |
+| `#6` | **Prof. Sankar Kumar Pal (`Indian Statistical Institute` — `Padma Shri` Soft-Computing Pioneer)** | **`51.6`** | `25,811` *(h=71)* | — | `Academic R&D` | `541` peer-reviewed OpenAlex works |
+| `#7` | **Prof. Pushpak Bhattacharyya (`CFILT — IIT Bombay` — Indian Computational Linguistics)** | **`50.5`** | `20,013` *(h=60)* | — | `Academic R&D` | `836` peer-reviewed OpenAlex works |
+| `#8` | **Sourab Mangrulkar (`Hugging Face` — Co-Creator of `PEFT` & `Accelerate`)** | **`49.8`** | — | `473★` *(531 foll.)* | `Community & Media` | `pacman100/LLM-Workshop (399★)` |
+| `#9` | **Dr. Anoop Kunchukuttan (`AI4Bharat` & `Microsoft` — `IndicNLP` & `IndicTrans2`)** | **`49.7`** | — | `823★` *(423 foll.)* | `Startup / Industry` | `anoopkunchukuttan/indic_nlp_library (655★)` |
+| `#10` | **Prof. Sanghamitra Bandyopadhyay (`Indian Statistical Institute` — `Padma Shri` AI Scientist)** | **`49.4`** | `15,392` *(h=52)* | — | `Academic R&D` | `373` peer-reviewed OpenAlex works |
+<!-- LIVE-VOICE-TELEMETRY:END -->
 
 ---
 
