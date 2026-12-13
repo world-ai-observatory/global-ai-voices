@@ -116,7 +116,7 @@ US,United States,15,Hamel Husain (`Parlance Labs`),🛠️ Pragmatic Builder & E
 US,United States,16,Daniel Han & Michael Han (`Unsloth AI`),🔓 Open-Weight & Sovereign Champion,Open-Source & Engineering,57.0,92380,0,5,"unslothai/unsloth (83,555★)",0,0,0,0,,0,,Global-AI-Voices-United-States.md
 US,United States,17,Eliezer Yudkowsky (`MIRI`),🚨 Doomer / X-Risk Hawk,"Policy, Ethics & Philosophy",0.0,0,0,0,,0,0,0,0,,0,P02: Unmaterialized Extreme Doom Vision,Global-AI-Voices-United-States.md
 US,United States,18,Dan Hendrycks (`Center for AI Safety — CAIS`),🚨 Doomer / X-Risk Hawk,"Policy, Ethics & Philosophy",59.9,5944,1196,21,"hendrycks/test (1,630★)",0,0,0,0,,0,,Global-AI-Voices-United-States.md
-US,United States,19,Sam Altman (`OpenAI`),🚀 AGI Believer / Scaling Maximalist,Startup / Industry,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-United-States.md
+US,United States,19,Sam Altman (`OpenAI`),🚀 AGI Believer / Scaling Maximalist,Startup / Industry,0.0,0,0,0,,0,0,0,0,,0,P17: Redefined Around Verification Harnesses,Global-AI-Voices-United-States.md
 US,United States,20,Marc Andreessen (`a16z`),🚀 AGI Believer / Scaling Maximalist,Startup / Industry,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-United-States.md
 US,United States,21,Prof. Subbarao Kambhampati (`Arizona State University`),🧠 Neuro-Symbolic / World-Model Realist,Academic R&D,0.0,0,0,0,,0,0,0,0,,0,P12: Vindicated,Global-AI-Voices-United-States.md
 US,United States,22,Prof. Yann LeCun (`NYU Courant` / `JEPA` World Models),🧠 Neuro-Symbolic / World-Model Realist,Academic R&D,82.4,0,0,0,,377392,162,524,0,,17008,P10: Vindicated,Global-AI-Voices-United-States.md
@@ -150,7 +150,7 @@ US,United States,49,Prof. Zico Kolter (`CMU ML Dept Head` / `Gray Swan AI`),"⚖
 US,United States,50,Grant Sanderson (`3Blue1Brown`),🛠️ Pragmatic Builder & Educator,Community & Media,83.1,110376,42620,6,"3b1b/manim (97,642★)",0,0,0,0,,0,,Global-AI-Voices-United-States.md
 US,United States,51,Leonardo de Moura (`Lean FRO` — `Lean 4` & `Z3`),🧠 Neuro-Symbolic / World-Model Realist,Open-Source & Engineering,53.0,60,1062,14,leodemoura/RadixExperiment (24★),0,0,0,0,,0,,Global-AI-Voices-United-States.md
 US,United States,52,Shreya Shankar (`UC Berkeley` — `DocETL` / AI Evals),🛠️ Pragmatic Builder & Educator,Academic R&D,61.2,4062,2164,32,"shreyashankar/gpt3-sandbox (2,865★)",0,0,0,0,,0,,Global-AI-Voices-United-States.md
-US,United States,53,Prof. Judea Pearl (`UCLA` — Causal Inference Pioneer),🧠 Neuro-Symbolic / World-Model Realist,Academic R&D,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-United-States.md
+US,United States,53,Prof. Judea Pearl (`UCLA` — Causal Inference Pioneer),🧠 Neuro-Symbolic / World-Model Realist,Academic R&D,0.0,0,0,0,,0,0,0,0,,0,P19: Vindicated,Global-AI-Voices-United-States.md
 US,United States,54,Prof. Josh Tenenbaum (`MIT CSAIL` / `BCS`),🧠 Neuro-Symbolic / World-Model Realist,Academic R&D,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-United-States.md
 US,United States,55,Prof. Chelsea Finn (`Stanford AI Lab` / `Physical Intelligence`),🧠 Neuro-Symbolic / World-Model Realist,Academic R&D,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-United-States.md
 US,United States,56,Prof. Sergey Levine (`UC Berkeley` / `Physical Intelligence`),🧠 Neuro-Symbolic / World-Model Realist,Academic R&D,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-United-States.md
@@ -197,6 +197,9 @@ US,United States,96,Prof. Byron Boots (`University of Washington` — Robotics),
 US,United States,97,Prof. Jeannette Wing (`Columbia University` — Data Science Institute),"⚖️ Safety, Security & Governance Critic",Academic R&D,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-United-States.md
 US,United States,98,Dr. Ashish Vaswani (`Essential AI` — Transformer Lead Author),🚀 AGI Believer / Scaling Maximalist,Startup / Industry,58.9,0,0,0,,155132,32,61,0,,0,,Global-AI-Voices-United-States.md
 US,United States,99,Dr. Christian Szegedy (`Inception` & Formal-Math AI Pioneer),🧠 Neuro-Symbolic / World-Model Realist,Open-Source & Engineering,61.5,0,0,0,,265476,36,60,0,,0,,Global-AI-Voices-United-States.md
+US,United States,100,Daniel Kokotajlo (`AI Futures Project` — *AI 2027* Lead Author),🚨 Doomer / X-Risk Hawk,"Policy, Ethics & Philosophy",0.0,0,0,0,,0,0,0,0,,0,P04: Tracking Below Exponential Takeoff,Global-AI-Voices-United-States.md
+US,United States,101,Prof. Terence Tao (`UCLA` — Fields Medalist & `Lean 4` Formalization Pioneer),🧠 Neuro-Symbolic / World-Model Realist,Academic R&D,55.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-United-States.md
+US,United States,102,Dr. Levent Alpöge (`Anthropic` — Number Theorist & `Lean 4` Formal Proof Researcher),🧠 Neuro-Symbolic / World-Model Realist,Academic R&D,55.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-United-States.md
 CN,China,1,"Junyang Lin (`Qwen` Technical Lead, `Alibaba Cloud`)",🔓 Open-Weight & Sovereign Champion,Open-Source & Engineering,81.5,135818,0,60,"QwenLM/qwen-code (31,319★)",77944,50,108,0,,0,,Global-AI-Voices-China.md
 CN,China,2,Dr. Kai-Fu Lee (`01.AI` & `Sinovation Ventures`),🚀 AGI Believer / Scaling Maximalist,Startup / Industry,45.5,9098,0,11,"01-ai/Yi (7,825★)",0,0,0,0,,0,,Global-AI-Voices-China.md
 CN,China,3,"Yang Zhilin, PhD (`Moonshot AI` — `Kimi`)",🛠️ Pragmatic Builder & Educator,Startup / Industry,53.8,48451,0,44,"MoonshotAI/kimi-cli (11,381★)",0,0,0,0,,0,,Global-AI-Voices-China.md
@@ -535,8 +538,8 @@ AE,United Arab Emirates (UAE),84,Dr. Fan Zhu (`Inception Institute of Artificial
 AE,United Arab Emirates (UAE),85,Prof. Dalia Yousri (`United Arab Emirates University` — Photovoltaic & Bio-Inspired Optimization AI),🛠️ Pragmatic Builder & Educator,Academic R&D,47.8,0,0,0,,9256,49,122,0,,0,,Global-AI-Voices-United-Arab-Emirates.md
 AE,United Arab Emirates (UAE),86,Prof. Hany Mohamed Hasanien (`University of Sharjah` — Smart-Grid & Power Optimization AI),🛠️ Pragmatic Builder & Educator,Academic R&D,50.6,0,0,0,,18204,75,434,0,,0,,Global-AI-Voices-United-Arab-Emirates.md
 AE,United Arab Emirates (UAE),87,Prof. Mohamed Abd Elaziz (`Ajman University` — Multi-Objective Optimization & Medical Vision),🛠️ Pragmatic Builder & Educator,Academic R&D,53.5,0,0,0,,38082,99,556,0,,0,,Global-AI-Voices-United-Arab-Emirates.md
-CA,Canada,1,Prof. Geoffrey Hinton (`University of Toronto` / `Vector Institute`),🚨 Doomer / X-Risk Hawk,Academic R&D,0.0,0,0,0,,0,0,0,0,,0,P01: Falsified (Bad Labor Vision),Global-AI-Voices-Canada.md
-CA,Canada,2,Prof. Yoshua Bengio (`Université de Montréal` / `Mila` / `LawZero`),🚨 Doomer / X-Risk Hawk,Academic R&D,62.0,0,0,0,,772382,240,1383,0,,0,,Global-AI-Voices-Canada.md
+CA,Canada,1,Prof. Geoffrey Hinton (`University of Toronto` / `Vector Institute`),🚨 Doomer / X-Risk Hawk,Academic R&D,0.0,0,0,0,,0,0,0,0,,0,P01: Falsified (Bad Labor Vision); P13: Unmaterialized Autonomous Agency Claim,Global-AI-Voices-Canada.md
+CA,Canada,2,Prof. Yoshua Bengio (`Université de Montréal` / `Mila` / `LawZero`),🚨 Doomer / X-Risk Hawk,Academic R&D,62.0,0,0,0,,772382,240,1383,0,,0,P14: Pivoted Toward Non-Agentic Verification,Global-AI-Voices-Canada.md
 CA,Canada,3,Aidan Gomez (`Cohere` — Co-Founder & CEO),🔓 Open-Weight & Sovereign Champion,Startup / Industry,49.9,45,685,6,aidangomez/welcome (22★),0,0,0,0,,0,,Global-AI-Voices-Canada.md
 CA,Canada,4,Jim Keller (`Tenstorrent` — CEO),🛠️ Pragmatic Builder & Educator,Startup / Industry,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-Canada.md
 CA,Canada,5,"Sasha Luccioni, PhD (`Hugging Face` Climate Lead)","⚖️ Safety, Security & Governance Critic",Open-Source & Engineering,48.9,0,0,0,,0,0,0,0,,12145,,Global-AI-Voices-Canada.md
@@ -1409,7 +1412,7 @@ DE,Germany,18,Roman Hölzl (`RobCo` — Modular Industrial Robotics & `TUM` Spin
 DE,Germany,19,Flora Geske (`SUMM AI`),🛠️ Pragmatic Builder & Educator,Startup / Industry,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-Germany.md
 DE,Germany,20,"Rasmus Rothe, PhD (`Merantix` & `AI Campus Berlin`)","⚖️ Safety, Security & Governance Critic",Startup / Industry,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-Germany.md
 DE,Germany,21,Prof. Dr. Thomas Metzinger (`Johannes Gutenberg University Mainz`),🚨 Doomer / X-Risk Hawk,"Policy, Ethics & Philosophy",34.9,0,0,0,,0,0,0,0,,825,,Global-AI-Voices-Germany.md
-DE,Germany,22,Leopold Aschenbrenner (`Situational Awareness`),🚀 AGI Believer / Scaling Maximalist,Startup / Industry,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-Germany.md
+DE,Germany,22,Leopold Aschenbrenner (`Situational Awareness`),🚀 AGI Believer / Scaling Maximalist,Startup / Industry,0.0,0,0,0,,0,0,0,0,,0,P16: Tracking Below Pure-Scaling Curve,Global-AI-Voices-Germany.md
 DE,Germany,23,Jonas Andrulis (`Aleph Alpha` — Founder),🔓 Open-Weight & Sovereign Champion,Startup / Industry,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-Germany.md
 DE,Germany,24,Dr. Jaroslaw Kutylowski (`DeepL` — Founder & CEO),🛠️ Pragmatic Builder & Educator,Startup / Industry,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-Germany.md
 DE,Germany,25,Han Xiao (`Jina AI` Founder & VP of AI at `Elastic`),🔓 Open-Weight & Sovereign Champion,Startup / Industry,63.6,1754,4247,71,hanxiao/claudecode-telegram (612★),0,0,0,0,,0,,Global-AI-Voices-Germany.md
@@ -1479,6 +1482,7 @@ DE,Germany,88,Dr. Soledad Galli (`Feature-engine` & `Train in Data`),🛠️ Pra
 DE,Germany,89,Dr. Larysa Visengeriyeva (`ml-ops.org`),🛠️ Pragmatic Builder & Educator,Community & Media,63.0,14484,1026,24,"visenger/awesome-mlops (14,307★)",0,0,0,0,,0,,Global-AI-Voices-Germany.md
 DE,Germany,90,"Matthias Plappert (`ML, Robotics & Code Synthesis Researcher`)",🛠️ Pragmatic Builder & Educator,Academic R&D,50.5,451,551,28,matthiasplappert/Secure-NSUserDefaults (201★),0,0,0,0,,173,,Global-AI-Voices-Germany.md
 DE,Germany,91,Dr. Mikio L. Braun (`Applied Machine Learning Berlin`),🛠️ Pragmatic Builder & Educator,Community & Media,49.8,55,219,30,mikiobraun/ml4tsa (19★),0,0,0,0,,1078,,Global-AI-Voices-Germany.md
+DE,Germany,92,Prof. Dr. Karl Lauterbach (`Deutscher Bundestag` — Chair of Research & Technology Committee),🚨 Doomer / X-Risk Hawk,"Policy, Ethics & Philosophy",0.0,0,0,0,,0,0,0,0,,0,P15: Conflates Symbolic Harnesses with Self-Improvement,Global-AI-Voices-Germany.md
 AU,Australia,1,Jeremy Howard (`fast.ai` & `Answer.AI` — `ULMFiT` & `Solveit`),🛠️ Pragmatic Builder & Educator,Open-Source & Engineering,74.8,25586,7788,278,jph00/latex-ppt (221★),0,0,0,0,,21079,,Global-AI-Voices-Australia.md
 AU,Australia,2,Prof. Marcus Hutter (`Australian National University` — `AIXI` Universal AI),🧠 Neuro-Symbolic / World-Model Realist,Academic R&D,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-Australia.md
 AU,Australia,3,Prof. Toby Walsh (`UNSW AI Institute`),"⚖️ Safety, Security & Governance Critic","Policy, Ethics & Philosophy",48.0,0,0,0,,0,0,0,0,,10125,,Global-AI-Voices-Australia.md
@@ -1759,6 +1763,8 @@ UK,United Kingdom,89,Kieran Wood (`NVIDIA` / `University of Oxford`),🛠️ Pra
 UK,United Kingdom,90,Owain Lewis (`GradientWork`),🛠️ Pragmatic Builder & Educator,Startup / Industry,65.8,19183,1802,80,"owainlewis/awesome-artificial-intelligence (16,948★)",0,0,0,0,,0,,Global-AI-Voices-United-Kingdom.md
 UK,United Kingdom,91,Mikel Bober-Irizar (`Iconic` / ML & Security Researcher),🛠️ Pragmatic Builder & Educator,Community & Media,54.8,801,1137,44,mxbi/mlcrate (333★),0,0,0,0,,0,,Global-AI-Voices-United-Kingdom.md
 UK,United Kingdom,92,Vasilis Vryniotis (`Datumbox`),🔓 Open-Weight & Sovereign Champion,Open-Source & Engineering,51.7,1364,491,20,"datumbox/datumbox-framework (1,081★)",0,0,0,0,,0,,Global-AI-Voices-United-Kingdom.md
+UK,United Kingdom,93,Dr. Ilia Shumailov (`University of Oxford` — Lead Author on *Nature* Model Collapse),🧠 Neuro-Symbolic / World-Model Realist,Academic R&D,55.0,0,0,0,,0,0,0,0,,0,P18: Vindicated,Global-AI-Voices-United-Kingdom.md
+UK,United Kingdom,94,"Prof. Artur d'Avila Garcez (`City St George's, University of London` — Neuro-Symbolic AI Pioneer)",🧠 Neuro-Symbolic / World-Model Realist,Academic R&D,55.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-United-Kingdom.md
 IE,Ireland,1,Prof. Barry O'Sullivan (`University College Cork` / `Insight`),"⚖️ Safety, Security & Governance Critic","Policy, Ethics & Philosophy",24.7,0,0,0,,2,1,6,0,,0,,Global-AI-Voices-Ireland.md
 IE,Ireland,2,Dr. Abeba Birhane (`Trinity College Dublin` — `AI Accountability Lab`),"⚖️ Safety, Security & Governance Critic",Academic R&D,76.2,0,0,0,,12754,34,61,0,,55489,,Global-AI-Voices-Ireland.md
 IE,Ireland,3,Dr. Patricia Scanlon (`AI Advisory Council` / `SoapBox Labs` Founder),🛠️ Pragmatic Builder & Educator,Startup / Industry,0.0,0,0,0,,0,0,0,0,,0,,Global-AI-Voices-Ireland.md

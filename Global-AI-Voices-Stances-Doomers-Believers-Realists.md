@@ -1,18 +1,18 @@
 # 🧭 Global AI Voices by Worldview & Stance: Doomers, AGI Believers, Neuro-Symbolic Realists, Open-Weight Champions & Builders
 
-[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`4511` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
+[← Back to `Global AI Voices` Master Directory (`README.md`)](README.md) · [⚠️ Audited Predictions Ledger](AI-Doomers-Hype-and-Predictions-Ledger.md) · [📊 Master CSV (`4517` Voices)](data/global-ai-voices.csv) · [➕ Nominate a Country Doomer / Believer / Builder via PR](CONTRIBUTING.md)
 
-Every one of the **`4511` curated human AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
+Every one of the **`4517` curated human AI voices** across all `53` country and Nomad dossiers in this observatory is classified into **one of `6` evidence-based AI Worldview & Stance Camps**—letting journalists, researchers, and engineers immediately compare **who predicts imminent superintelligence extinction (`Doomers`)**, **who bets trillions on pure scaling (`AGI Believers`)**, **who proves formal verification & world models are required (`Neuro-Symbolic Realists`)**, and **who ships open weights or production tools** country by country.
 
 ---
 
-## 1. The 6 Global AI Worldview & Stance Camps (`4511` Classified Voices)
+## 1. The 6 Global AI Worldview & Stance Camps (`4517` Classified Voices)
 
 | Stance / Worldview Camp | Voices | Core Thesis & Distinguishing Signal | Jump to Leaderboard |
 | :--- | :---: | :--- | :--- |
-| **`🚨 Doomer / X-Risk Hawk`** | **`38`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
+| **`🚨 Doomer / X-Risk Hawk`** | **`40`** | Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps. | [View `doomer` Voices](#camp-doomer) |
 | **`🚀 AGI Believer / Scaling Maximalist`** | **`130`** | Predicts near-term AGI/ASI or sweeping task automation primarily via massive compute scaling, end-to-end RL, or `e/acc` acceleration. | [View `believer` Voices](#camp-believer) |
-| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`1080`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
+| **`🧠 Neuro-Symbolic / World-Model Realist`** | **`1084`** | Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models. | [View `realist` Voices](#camp-realist) |
 | **`🔓 Open-Weight & Sovereign Champion`** | **`559`** | Champions open-weight models, local CPU/NPU/edge inference (`llama.cpp`), and national/regional AI sovereignty over closed API monopolies. | [View `open-sovereign` Voices](#camp-open-sovereign) |
 | **`⚖️ Safety, Security & Governance Critic`** | **`544`** | Focuses on empirical present-day security (jailbreaks, prompt injection), algorithmic accountability, autonomous-weapons bans, and statutory governance. | [View `safety-governance` Voices](#camp-safety-governance) |
 | **`🛠️ Pragmatic Builder & Educator`** | **`2160`** | Ships production software, physical robotics, biotech, developer tools, bootstrapped SaaS, or hands-on engineering education without ideological dogma. | [View `builder` Voices](#camp-builder) |
@@ -20,7 +20,7 @@ Every one of the **`4511` curated human AI voices** across all `53` country and 
 ---
 
 <a id="camp-doomer"></a>
-## 🚨 Doomer / X-Risk Hawk (`38` Voices Across `22` Countries/Groups)
+## 🚨 Doomer / X-Risk Hawk (`40` Voices Across `22` Countries/Groups)
 
 > *Warns of existential superintelligence takeover (`P(doom)`), loss of human control, or demands frontier training pauses / compute caps.*
 
@@ -30,6 +30,7 @@ Every one of the **`4511` curated human AI voices** across all `53` country and 
 | [`US`](Global-AI-Voices-United-States.md) | **Eliezer Yudkowsky (`MIRI`)** | `Existential-Risk Theorist & MIRI Co-Founder` | Superintelligence alignment impossibility, `P(doom) > 95%` extinction arguments, and global GPU cluster shutdown proposals. | [United States](Global-AI-Voices-United-States.md) |
 | [`US`](Global-AI-Voices-United-States.md) | **Dan Hendrycks (`Center for AI Safety — CAIS`)** | `AI Extinction-Risk Benchmark & Policy Director` | `MMLU` & catastrophic-risk benchmarks (`WMDP`), AI safety textbooks, and the 2023 *Statement on AI Risk*. | [United States](Global-AI-Voices-United-States.md) |
 | [`US`](Global-AI-Voices-United-States.md) | **Prof. Max Tegmark (`MIT` / `Future of Life Institute`)** | `AI Existential-Risk Advocate & Mechanistic Interpretability Researcher` | Superintelligence containment, formal verification of neural networks, and global frontier AI compute treaties. | [United States](Global-AI-Voices-United-States.md) |
+| [`US`](Global-AI-Voices-United-States.md) | **Daniel Kokotajlo (`AI Futures Project` — *AI 2027* Lead Author)** | `AI Governance Forecaster & Lead Author of *AI 2027*` | Recursive self-improving coding agent takeoff scenarios (*AI 2027*), frontier lab whistleblower governance, and superhuman AI R&D timelines. | [United States](Global-AI-Voices-United-States.md) |
 | [`CN`](Global-AI-Voices-China.md) | **Prof. Yi Zeng (`Center for Long-term AI` & `Beijing-AISI`)** | `Existential AI Risk Researcher & UN AI Advisory Body Member` | Researches brain-inspired cognitive AI (`BrainCog`), superalignment red lines, self-awareness hazards, and catastrophic frontier AI risk mitigation. | [China](Global-AI-Voices-China.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Prof. Yuval Noah Harari (`Hebrew University` / `Sapienship` — *Nexus*)** | `Global AI Existential-Risk Historian & Author of *Nexus*` | Authors global bestsellers (*Homo Deus*, *Nexus*) warning that autonomous AI agents hacking human language, financial systems, and democratic institutions pose civilization-scale existential risk. | [Israel](Global-AI-Voices-Israel.md) |
 | [`IL`](Global-AI-Voices-Israel.md) | **Ram Rachum (`CHAI` / `IAEAI` — Open-Source & AI Safety Researcher)** | `AI Alignment & Safety Researcher (`PSF` Fellow)` | Conducts technical AI alignment and agentic safety research affiliated with UC Berkeley CHAI and IAEAI while maintaining widely used open-source Python debugging tools (`PySnooper`). | [Israel](Global-AI-Voices-Israel.md) |
@@ -44,6 +45,7 @@ Every one of the **`4511` curated human AI voices** across all `53` country and 
 | [`SG`](Global-AI-Voices-Singapore.md) | **Miro Plueckebaum (`Singapore AI Safety Hub — SASH` Frontier Risk Hub)** | `Founder & Director of Strategy at Singapore AI Safety Hub` | Catastrophic and existential risks from frontier autonomous AI, East-West international safety treaties, and technical alignment verification. | [Singapore](Global-AI-Voices-Singapore.md) |
 | [`DE`](Global-AI-Voices-Germany.md) | **Marius Hobbhahn (`Apollo Research`)** | `Co-Founder & CEO, AI Evaluation & Interpretability` | Deception and scheming evaluations in frontier AI agents and mechanistic interpretability. | [Germany](Global-AI-Voices-Germany.md) |
 | [`DE`](Global-AI-Voices-Germany.md) | **Prof. Dr. Thomas Metzinger (`Johannes Gutenberg University Mainz`)** | `Cognitive Philosopher & Synthetic-Consciousness Moratorium Voice` | Philosophy of mind, EU AI Ethics red lines, and advocating a global moratorium until 2050 on synthetic phenomenology. | [Germany](Global-AI-Voices-Germany.md) |
+| [`DE`](Global-AI-Voices-Germany.md) | **Prof. Dr. Karl Lauterbach (`Deutscher Bundestag` — Chair of Research & Technology Committee)** | `Chair of Bundestag Committee on Research & Technology, Former Federal Health Minister` | Parliamentary AI research policy, public warnings on recursive AI self-improvement and superintelligence acceleration after US/China lab visits, and clinical/scientific AI regulation. | [Germany](Global-AI-Voices-Germany.md) |
 | [`AU`](Global-AI-Voices-Australia.md) | **Prof. Huw Price (`Cambridge CSER` Co-Founder / Australian Philosopher)** | `Co-Founder of Academic AI Existential-Risk Research & Philosopher of Causality` | Examines long-term existential risk from machine superintelligence, causal decision theory, and scientific governance of transformative AI. | [Australia](Global-AI-Voices-Australia.md) |
 | [`AU`](Global-AI-Voices-Australia.md) | **Dr. Toby Ord (Australian Existential-Risk Philosopher & Author of *The Precipice*)** | `Moral Philosopher Quantifying Anthropogenic & AI Existential Risk` | Authored The Precipice analyzing unaligned artificial general intelligence as the largest single contributor to century-scale human existential risk. | [Australia](Global-AI-Voices-Australia.md) |
 | [`AU`](Global-AI-Voices-Australia.md) | **Greg Sadler (`Good Ancestors Policy` & `Australians for AI Safety`)** | `CEO Advocating Frontier AI Catastrophic-Risk Legislation in Australia` | Produces parliamentary submissions, national security briefings, and public policy proposals on mandatory frontier-AI safety evaluations and biosecurity. | [Australia](Global-AI-Voices-Australia.md) |
@@ -201,11 +203,11 @@ Every one of the **`4511` curated human AI voices** across all `53` country and 
 ---
 
 <a id="camp-realist"></a>
-## 🧠 Neuro-Symbolic / World-Model Realist (`1080` Voices Across `53` Countries/Groups)
+## 🧠 Neuro-Symbolic / World-Model Realist (`1084` Voices Across `53` Countries/Groups)
 
 > *Demonstrates pure-LLM hallucination/planning ceilings (`TC0`, `ARC-AGI`) and builds hybrid symbolic verification, formal methods, causal ML, or world models.*
 
-> *Showing up to `6` flagship `realist` voices per country (`317` of `1080`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
+> *Showing up to `6` flagship `realist` voices per country (`317` of `1084`) — full list in each country dossier and [`data/global-ai-voices.csv`](data/global-ai-voices.csv).*
 
 | Country | Voice | Role | Core Thesis & Focus | Country Dossier |
 | :---: | :--- | :--- | :--- | :--- |

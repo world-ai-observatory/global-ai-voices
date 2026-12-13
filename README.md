@@ -54,7 +54,7 @@ If you or your AI startup/lab are listed in any of the 53 files below, paste thi
 
 | Rank | Scientist (`Country`) | OpenAlex Citations | `h-Index` | Peer-Reviewed Works | Worldview Camp | Notes & Forecast Accountability |
 | :---: | :--- | :---: | :---: | :---: | :--- | :--- |
-| `#1` | **[Prof. Yoshua Bengio (`Université de Montréal` / `Mila` / `LawZero`)](Global-AI-Voices-Canada.md)** (`CA`) | **`772,382`** | `240` | `1,383` | `🚨 Doomer / X-Risk Hawk` | `1,383` peer-reviewed OpenAlex works |
+| `#1` | **[Prof. Yoshua Bengio (`Université de Montréal` / `Mila` / `LawZero`)](Global-AI-Voices-Canada.md)** (`CA`) | **`772,382`** | `240` | `1,383` | `🚨 Doomer / X-Risk Hawk` | `1,383` peer-reviewed OpenAlex works · ⚠️ [P14: Pivoted Toward Non-Agentic Verification](AI-Doomers-Hype-and-Predictions-Ledger.md) |
 | `#2` | **[Prof. Kaiming He (`MIT CSAIL` — `ResNet` Creator)](Global-AI-Voices-United-States.md)** (`US`) | **`763,150`** | `88` | `115` | `🧠 Neuro-Symbolic / World-Model Realist` | `KaimingHe/deep-residual-networks (6,777★)` |
 | `#3` | **[Dr. Xiangyu Zhang (`Megvii` / `StepFun` — Co-Inventor of `ResNet` & `YOLOX`)](Global-AI-Voices-China.md)** (`CN`) | **`431,877`** | `86` | `222` | `🛠️ Pragmatic Builder & Educator` | `222` peer-reviewed OpenAlex works |
 | `#4` | **[Prof. Yann LeCun (`NYU Courant` / `JEPA` World Models)](Global-AI-Voices-United-States.md)** (`US`) | **`377,392`** | `162` | `524` | `🧠 Neuro-Symbolic / World-Model Realist` | `524` peer-reviewed OpenAlex works · ✅ [P10: Vindicated](AI-Doomers-Hype-and-Predictions-Ledger.md) |
